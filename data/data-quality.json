@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-28T07:41:19Z",
+ "generatedAt": "2026-11-28T17:31:01Z",
  "summary": {
   "files": 104,
   "errors": 0,
@@ -1050,7 +1050,7 @@
     "points": 9086,
     "lines": 0
    },
-   "generatedAt": "2026-11-27T16:52:00Z",
+   "generatedAt": "2026-11-28T15:43:40Z",
    "info": [],
    "nWarnings": 11,
    "nErrors": 0
@@ -1707,10 +1707,10 @@
    "warnings": [],
    "stats": {
     "series": 35,
-    "points": 4635,
+    "points": 4674,
     "lines": 0
    },
-   "generatedAt": "2026-11-26T03:35:04Z",
+   "generatedAt": "2026-11-28T07:44:57Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1779,10 +1779,10 @@
    "warnings": [],
    "stats": {
     "series": 219,
-    "points": 6857,
+    "points": 6859,
     "lines": 0
    },
-   "generatedAt": "2026-11-21T02:34:51Z",
+   "generatedAt": "2026-11-28T13:56:50Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
