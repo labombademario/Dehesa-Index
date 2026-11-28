@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-28T20:54:00Z",
+ "generatedAt": "2026-11-28T21:29:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 319,
@@ -17,7 +17,7 @@
   "lagHours": 8.1,
   "prodGeneratedAt": "2026-11-28T11:52:03.976885+00:00",
   "repoGeneratedAt": "2026-11-28T19:58:13.198612+00:00",
-  "checkedAt": "2026-11-28T20:54:00Z"
+  "checkedAt": "2026-11-28T21:29:00Z"
  },
  "pipelines": [
   {
@@ -88,19 +88,19 @@
     },
     {
      "path": "data/ams-grain-daily.json",
-     "lastChange": "2026-11-28T05:09:35Z"
+     "lastChange": "2026-11-28T21:19:18Z"
     },
     {
      "path": "data/us-fertilizers.json",
-     "lastChange": "2026-11-28T05:09:35Z"
+     "lastChange": "2026-11-28T21:19:18Z"
     }
    ],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-28T04:56:41Z",
-    "durationSec": 780,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46109833344"
+    "startedAt": "2026-11-28T21:08:54Z",
+    "durationSec": 630,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46190065612"
    },
    "recent": {
     "runs": 10,
@@ -1888,7 +1888,7 @@
    "crons": [
     "25 5,13,21 * * *"
    ],
-   "nextRun": "2026-11-28T21:25:00Z",
+   "nextRun": "2026-11-29T05:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5224,7 +5224,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-11-28T21:17:00Z",
+   "nextRun": "2026-11-29T00:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5550,7 +5550,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-11-28T21:10:00Z",
+   "nextRun": "2026-11-29T00:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5601,7 +5601,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-11-28T19:12:55Z"
+     "lastChange": "2026-11-28T20:57:28Z"
     },
     {
      "path": "data/source-candidates.json",
