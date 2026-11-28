@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0",
- "generatedAt": "2026-11-28T05:09:32.194Z",
+ "generatedAt": "2026-11-28T21:19:15.622Z",
  "source": "USDA AMS Market News (MARS API)",
  "reports": [
   {
@@ -1880,9 +1880,9 @@
    "title": "Illinois Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 330,
-   "kb": 181
+   "lastDate": "2026-11-28",
+   "series": 331,
+   "kb": 182
   },
   {
    "id": 2046,
@@ -4681,7 +4681,7 @@
    "freq": "w",
    "lastDate": "2026-11-20",
    "series": 57,
-   "kb": 145
+   "kb": 144
   },
   {
    "id": 3617,
