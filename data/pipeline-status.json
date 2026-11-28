@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-28T21:58:00Z",
+ "generatedAt": "2026-11-28T22:22:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 319,
@@ -17,7 +17,7 @@
   "lagHours": 8.1,
   "prodGeneratedAt": "2026-11-28T11:52:03.976885+00:00",
   "repoGeneratedAt": "2026-11-28T19:58:13.198612+00:00",
-  "checkedAt": "2026-11-28T21:58:00Z"
+  "checkedAt": "2026-11-28T22:22:00Z"
  },
  "pipelines": [
   {
@@ -58,13 +58,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-21T20:55:36Z",
-    "durationSec": 157,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/44948826713"
+    "startedAt": "2026-11-28T22:09:46Z",
+    "durationSec": 115,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46195241012"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -84,7 +84,7 @@
     },
     {
      "path": "data/search-index.json",
-     "lastChange": "2026-11-28T05:09:35Z"
+     "lastChange": "2026-11-28T22:11:35Z"
     },
     {
      "path": "data/ams-grain-daily.json",
@@ -5601,7 +5601,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-11-28T21:34:31Z"
+     "lastChange": "2026-11-28T22:02:14Z"
     },
     {
      "path": "data/source-candidates.json",
