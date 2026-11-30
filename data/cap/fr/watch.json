@@ -3,7 +3,7 @@
  "country": "FR",
  "source": "dila_jorf",
  "status": "OK",
- "checkedAt": "2026-11-23",
+ "checkedAt": "2026-11-30",
  "baseline": {
   "fingerprints": {},
   "acknowledged": [
@@ -119,9 +119,117 @@
     "title": "Arrêté du 30 septembre 2022 relatif à la réserve de vins de base destinés à l'élaboration des vins susceptibles de bénéficier de l'appellation d'origine contrôlée « Champagne » jusqu'à la campagne 2025-2026",
     "date": "2026-11-20",
     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046383797"
+   },
+   {
+    "id": "JORFTEXT000055150433",
+    "title": "Arrêté du 13 novembre 2026 fixant le coefficient stabilisateur budgétaire appliqué aux montants des indemnités compensatoires de handicap naturel au titre de la campagne 2026, hors Corse",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150433"
+   },
+   {
+    "id": "JORFTEXT000055150439",
+    "title": "Arrêté du 20 novembre 2026 modifiant l'arrêté du 16 septembre 2026 fixant les montants de l'aide redistributive complémentaire au revenu pour un développement durable, de l'aide complémentaire au revenu pour les jeunes agriculteurs et du taux de réduction des montants de l'aide de base au revenu pour la campagne 2026",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150439"
+   },
+   {
+    "id": "JORFTEXT000055150450",
+    "title": "Arrêté du 20 novembre 2026 modifiant l'arrêté du 16 septembre 2026 fixant les montants unitaires du programme volontaire pour le climat et le bien-être animal dit « écorégime » pour la campagne 2026",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150450"
+   },
+   {
+    "id": "JORFTEXT000055150470",
+    "title": "Arrêté du 20 novembre 2026 modifiant l'arrêté du 16 septembre 2026 relatif aux montants de l'aide aux petits ruminants en Corse pour la campagne 2026",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150470"
+   },
+   {
+    "id": "JORFTEXT000055150477",
+    "title": "Arrêté du 20 novembre 2026 modifiant l'arrêté du 16 septembre 2026 relatif aux montants des aides ovines et de l'aide caprine dans les départements métropolitains hors Corse pour la campagne 2026",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150477"
+   },
+   {
+    "id": "JORFTEXT000054930369",
+    "title": "Arrêté du 16 septembre 2026 fixant les montants de l'aide redistributive complémentaire au revenu pour un développement durable, de l'aide complémentaire au revenu pour les jeunes agriculteurs et du taux de réduction des montants de l'aide de base au revenu pour la campagne 2026",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930369"
+   },
+   {
+    "id": "JORFTEXT000054930379",
+    "title": "Arrêté du 16 septembre 2026 fixant les montants unitaires du programme volontaire pour le climat et le bien-être animal dit « écorégime » pour la campagne 2026",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930379"
+   },
+   {
+    "id": "JORFTEXT000054930398",
+    "title": "Arrêté du 16 septembre 2026 relatif aux montants de l'aide aux petits ruminants en Corse pour la campagne 2026",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930398"
+   },
+   {
+    "id": "JORFTEXT000054930408",
+    "title": "Arrêté du 16 septembre 2026 relatif aux montants des aides ovines et de l'aide caprine dans les départements métropolitains hors Corse pour la campagne 2026",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054930408"
+   },
+   {
+    "id": "JORFTEXT000054245528",
+    "title": "Arrêté du 8 juin 2026 portant reconnaissance d'un référentiel en application du dernier alinéa du IV de l'article D. 614-111 du code rural et de la pêche maritime",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054245528"
+   },
+   {
+    "id": "JORFTEXT000047678828",
+    "title": "Arrêté du 7 juin 2023 fixant les conditions d'accès au programme volontaire pour le climat, l'environnement et le bien-être animal dit « écorégime » pour le « bonus haies »",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047678828"
+   },
+   {
+    "id": "JORFTEXT000047650424",
+    "title": "Arrêté du 5 juin 2023 relatif à la mise en œuvre des aides découplées hors « écorégime »",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047650424"
+   },
+   {
+    "id": "JORFTEXT000047329692",
+    "title": "Arrêté du 17 mars 2023 fixant les conditions d'accès au programme volontaire pour le climat, l'environnement et le bien-être animal dit « écorégime » pour les voies d'accès « pratiques de gestion agro-écologique des surfaces agricoles » et « éléments favorables à la biodiversité »",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047329692"
+   },
+   {
+    "id": "JORFTEXT000047317128",
+    "title": "Arrêté du 8 mars 2023 portant reconnaissance d'un référentiel en application du dernier alinéa du II de l'article D. 614-111 du code rural et de la pêche maritime",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047317128"
+   },
+   {
+    "id": "JORFTEXT000047310868",
+    "title": "Arrêté du 8 mars 2023 fixant les conditions d'accès au programme volontaire pour le climat, l'environnement et le bien-être animal dit « écorégime » pour le niveau d'exigence dit « CE2+ »",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047310868"
+   },
+   {
+    "id": "JORFTEXT000047069431",
+    "title": "Arrêté du 23 janvier 2023 fixant les conditions d'accès aux aides couplées animales des filières ovines et caprines en faveur des agriculteurs de l'Hexagone à compter de la campagne 2023",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047069431"
+   },
+   {
+    "id": "JORFTEXT000047069457",
+    "title": "Arrêté du 26 janvier 2023 fixant les conditions d'accès à l'aide aux petits ruminants en Corse dans le cadre de la politique agricole commune à compter de la campagne 2023",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047069457"
+   },
+   {
+    "id": "JORFTEXT000048151800",
+    "title": "Arrêté du 3 octobre 2023 portant reconnaissance d'un référentiel en application du dernier alinéa du IV de l'article D. 614-111 du code rural et de la pêche maritime",
+    "date": "2026-11-27",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048151800"
    }
   ],
-  "lastScanned": "2026-11-23"
+  "lastScanned": "2026-11-30"
  },
  "reviewNeeded": [
   "texto nuevo: Arrêté du 14 octobre 2026 relatif aux dispositions de l'avenant à l'accord interprofessionnel triennal relatif aux cotisations destinées à f (2026-10-20)",
@@ -135,7 +243,22 @@
   "texto nuevo: Arrêté du 18 novembre 2026 relatif à la décision V.1.2026 du comité interprofessionnel du vin de Champagne portant sur l'approvisionnement d (2026-11-20)",
   "texto nuevo: Arrêté du 20 janvier 2025 relatif à la décision 192-2 du comité interprofessionnel du vin de Champagne relative à la réserve de vins de base (2026-11-20)",
   "texto nuevo: Arrêté du 6 décembre 2023 relatif à la décision n° 192-1 modifiant la décision n° 192 du 30 septembre 2022 sur la réserve de vins de base de (2026-11-20)",
-  "texto nuevo: Arrêté du 30 septembre 2022 relatif à la réserve de vins de base destinés à l'élaboration des vins susceptibles de bénéficier de l'appellati (2026-11-20)"
+  "texto nuevo: Arrêté du 30 septembre 2022 relatif à la réserve de vins de base destinés à l'élaboration des vins susceptibles de bénéficier de l'appellati (2026-11-20)",
+  "texto nuevo: Arrêté du 13 novembre 2026 fixant le coefficient stabilisateur budgétaire appliqué aux montants des indemnités compensatoires de handicap na (2026-11-27)",
+  "texto nuevo: Arrêté du 20 novembre 2026 modifiant l'arrêté du 16 septembre 2026 fixant les montants de l'aide redistributive complémentaire au revenu pou (2026-11-27)",
+  "texto nuevo: Arrêté du 20 novembre 2026 modifiant l'arrêté du 16 septembre 2026 fixant les montants unitaires du programme volontaire pour le climat et l (2026-11-27)",
+  "texto nuevo: Arrêté du 20 novembre 2026 modifiant l'arrêté du 16 septembre 2026 relatif aux montants de l'aide aux petits ruminants en Corse pour la camp (2026-11-27)",
+  "texto nuevo: Arrêté du 20 novembre 2026 modifiant l'arrêté du 16 septembre 2026 relatif aux montants des aides ovines et de l'aide caprine dans les dépar (2026-11-27)",
+  "texto nuevo: Arrêté du 16 septembre 2026 fixant les montants unitaires du programme volontaire pour le climat et le bien-être animal dit « écorégime » po (2026-11-27)",
+  "texto nuevo: Arrêté du 8 juin 2026 portant reconnaissance d'un référentiel en application du dernier alinéa du IV de l'article D. 614-111 du code rural e (2026-11-27)",
+  "texto nuevo: Arrêté du 7 juin 2023 fixant les conditions d'accès au programme volontaire pour le climat, l'environnement et le bien-être animal dit « éco (2026-11-27)",
+  "texto nuevo: Arrêté du 5 juin 2023 relatif à la mise en œuvre des aides découplées hors « écorégime » (2026-11-27)",
+  "texto nuevo: Arrêté du 17 mars 2023 fixant les conditions d'accès au programme volontaire pour le climat, l'environnement et le bien-être animal dit « éc (2026-11-27)",
+  "texto nuevo: Arrêté du 8 mars 2023 portant reconnaissance d'un référentiel en application du dernier alinéa du II de l'article D. 614-111 du code rural e (2026-11-27)",
+  "texto nuevo: Arrêté du 8 mars 2023 fixant les conditions d'accès au programme volontaire pour le climat, l'environnement et le bien-être animal dit « éco (2026-11-27)",
+  "texto nuevo: Arrêté du 23 janvier 2023 fixant les conditions d'accès aux aides couplées animales des filières ovines et caprines en faveur des agriculteu (2026-11-27)",
+  "texto nuevo: Arrêté du 26 janvier 2023 fixant les conditions d'accès à l'aide aux petits ruminants en Corse dans le cadre de la politique agricole commun (2026-11-27)",
+  "texto nuevo: Arrêté du 3 octobre 2023 portant reconnaissance d'un référentiel en application du dernier alinéa du IV de l'article D. 614-111 du code rura (2026-11-27)"
  ],
  "note": "Vigilancia de los boletines diarios del JORF desde el 1 de octubre de 2026 (último día leído a mano). Los textos que aparecen son candidatos: no se interpretan."
 }
