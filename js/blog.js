@@ -13,16 +13,20 @@
     spglobal: 'https://press.spglobal.com/2026-10-19-Out-of-Hormuz-Energy-Shocks,-the-Ingredients-for-a-Global-Food-Crisis',
     agronewscyl: 'https://www.agronewscastillayleon.com/precios-agrarios-2-6-noviembre-2026-porcino-cereales-vacuno',
     pigsitecme: 'https://www.thepigsite.com/news/2026/11/cattle-futures-fall-for-an-eighth-session-on-weak-cash-prices-cme',
-    pigsiteweekly: 'https://www.thepigsite.com/articles/weekly-pig-report-lean-hog-futures-extend-losses-as-cash-hog-prices-weaken'
+    pigsiteweekly: 'https://www.thepigsite.com/articles/weekly-pig-report-lean-hog-futures-extend-losses-as-cash-hog-prices-weaken',
+    segoviaovino: 'https://www.agronewscastillayleon.com/lonja-segovia-26-noviembre-2026-cereales-ovino-porcino',
+    leonovino: 'https://www.agronewscastillayleon.com/lonja-leon-maiz-252-euros-cereales-26-noviembre-2026',
+    ecsheep: 'https://agriculture.ec.europa.eu/document/download/37916a18-8d73-4aee-bd6d-3675b0f3ca0d_en',
+    fwlamb: 'https://www.fwi.co.uk/business/markets-and-trends/meat-prices/tighter-lamb-numbers-help-lift-prices-of-finished-sheep'
   };
 
   // Categorías: mismas etiquetas que el resto del sitio para el mismo grupo
   // de producto (Precios, Dehesa Market Map).
   var CAT = {
-    es: { cereales: 'Cereales', fertilizantes: 'Fertilizantes', lacteos: 'Lácteos', energia: 'Energía', porcino: 'Porcino' },
-    en: { cereales: 'Grains', fertilizantes: 'Fertilizer', lacteos: 'Dairy', energia: 'Energy', porcino: 'Pork' },
-    fr: { cereales: 'Céréales', fertilizantes: 'Engrais', lacteos: 'Produits laitiers', energia: 'Énergie', porcino: 'Porc' },
-    it: { cereales: 'Cereali', fertilizantes: 'Fertilizzanti', lacteos: 'Lattiero-caseario', energia: 'Energia', porcino: 'Suini' }
+    es: { cereales: 'Cereales', fertilizantes: 'Fertilizantes', lacteos: 'Lácteos', energia: 'Energía', porcino: 'Porcino', ovino: 'Ovino' },
+    en: { cereales: 'Grains', fertilizantes: 'Fertilizer', lacteos: 'Dairy', energia: 'Energy', porcino: 'Pork', ovino: 'Sheep' },
+    fr: { cereales: 'Céréales', fertilizantes: 'Engrais', lacteos: 'Produits laitiers', energia: 'Énergie', porcino: 'Porc', ovino: 'Ovins' },
+    it: { cereales: 'Cereali', fertilizantes: 'Fertilizzanti', lacteos: 'Lattiero-caseario', energia: 'Energia', porcino: 'Suini', ovino: 'Ovini' }
   };
 
   function buildStrings() {
@@ -31,11 +35,18 @@
     Object.keys(CAT).forEach(function (lg) { langCat[lg] = CAT[lg]; });
 
     STRINGS.es = {
-      title: 'Blog: qué mueve los mercados agrícolas | Dehesa Index', badge: 'NOTAS REALES', updated: 'Actualizado 9 nov 2026',
+      title: 'Blog: qué mueve los mercados agrícolas | Dehesa Index', badge: 'NOTAS REALES', updated: 'Actualizado 30 nov 2026',
       h1: 'Blog',
       sub: 'Contexto corto sobre qué mueve estos mercados esta semana, con cifras y fuentes reales — no un resumen de titulares, sino la lectura de Dehesa Index sobre lo que hay detrás.',
       disclaimer: 'Cada nota cita datos y fechas reales, verificables en las fuentes enlazadas al pie. Cuando un dato concreto no está disponible (por ejemplo, un precio objetivo aún no publicado), se dice explícitamente en vez de estimarlo.',
       posts: [
+        {
+          category: CAT.es.ovino, date: '2026-11-30', dateLabel: '30 nov 2026',
+          title: 'El cordero llega a diciembre con diez semanas seguidas de subidas',
+          para1: 'La canal de cordero pesado en España —la referencia semanal que publica la Comisión Europea y sigue Dehesa Index— cotizó a 1.244,2 €/100 kg la semana del 22 de noviembre: es la décima subida semanal seguida y un 24% más que los 1.003,1 € del 13 de septiembre. Frente a la misma semana de 2025 (1.080,1 €) está un 15,2% más cara. Las lonjas cuentan lo mismo en vivo: en Segovia, el 26 de noviembre todas las categorías de cordero con precio subieron entre 5 y 10 céntimos, con el cordero extra IGP a 10,70 €/kg vivo; en León, los corderos de 12 a 35 kg ganaron entre 10 y 20 € por animal, y el de 27 a 35 kg pasó de 150 a 170 €. La lonja de León lo explica por la escasa oferta: con el lechazo bien pagado, muchos ganaderos venden antes en vez de alargar el cebo, y quedan menos corderos pesados.',
+          para2: 'No es solo cosa de España. En su informe de noviembre (actualizado el 23 de noviembre), la Comisión Europea sitúa la media de la UE en 961 €/100 kg para el cordero pesado y 1.109 € para el ligero en la semana del 2 al 8 de noviembre, un 9,6% y un 13,2% más que un año antes, y habla de una oferta ajustada: la producción española de carne de ovino cayó cerca de un 5% en el primer semestre, y en Francia la lengua azul ha dejado un déficit de alrededor de un millón de corderos. En Reino Unido, Farmers Weekly contaba el 12 de noviembre que algunos mataderos subieron entre 10 y 15 peniques por kilo ante la falta de corderos terminados, tras las pérdidas por el calor del verano y la lengua azul. Como contexto, no como previsión: el año pasado esta misma serie española tocó techo a mediados de diciembre (1.134,3 € la semana del 14 de diciembre) y bajó a 1.078,5 € la semana siguiente.',
+          sources: [{ label: 'Agronews Castilla y León, lonja de Segovia (27 nov 2026)', url: SRC.segoviaovino }, { label: 'Agronews Castilla y León, lonja de León (26 nov 2026)', url: SRC.leonovino }, { label: 'Comisión Europea (23 nov 2026)', url: SRC.ecsheep }, { label: 'Farmers Weekly (12 nov 2026)', url: SRC.fwlamb }]
+        },
         {
           category: CAT.es.porcino, date: '2026-11-09', dateLabel: '9 nov 2026',
           title: 'El cerdo encadena semanas a la baja a ambos lados del Atlántico',
@@ -67,11 +78,18 @@
       ]
     };
     STRINGS.en = {
-      title: 'Blog: what moves farm markets | Dehesa Index', badge: 'REAL NOTES', updated: 'Updated Nov 9, 2026',
+      title: 'Blog: what moves farm markets | Dehesa Index', badge: 'REAL NOTES', updated: 'Updated Nov 30, 2026',
       h1: 'Blog',
       sub: "Short context on what's moving these markets this week, with real figures and sources — not a headline roundup, but Dehesa Index's own read on what's behind them.",
       disclaimer: 'Each note cites real, dated facts, verifiable at the sources linked below. When a specific figure isn’t available (a target price not yet published, say), that’s stated outright rather than estimated.',
       posts: [
+        {
+          category: CAT.en.ovino, date: '2026-11-30', dateLabel: 'Nov 30, 2026',
+          title: 'Lamb heads into December after ten straight weeks of gains',
+          para1: 'The Spanish heavy lamb carcass price — the weekly reference published by the European Commission and tracked by Dehesa Index — stood at €1,244.2/100 kg in the week of November 22: its tenth weekly rise in a row and 24% above the €1,003.1 of September 13. Against the same week of 2025 (€1,080.1) it is 15.2% dearer. Livestock exchanges tell the same story for live animals: in Segovia, on November 26 every priced lamb category rose by 5 to 10 cents, with PGI extra lamb at €10.70/kg liveweight; in León, lambs of 12 to 35 kg gained €10 to €20 a head, and the 27–35 kg category went from €150 to €170. The León exchange puts it down to scarce supply: with suckling lamb fetching good prices, many farmers sell early rather than extend fattening, leaving fewer heavy lambs.',
+          para2: 'It is not just a Spanish story. In its November report (updated November 23), the European Commission puts the EU average at €961/100 kg for heavy lamb and €1,109 for light lamb in the week of November 2–8, up 9.6% and 13.2% year on year, and describes tight supply: Spanish sheepmeat output fell about 5% in the first half of the year, and in France bluetongue has left a gap of around one million lambs. In the UK, Farmers Weekly reported on November 12 that some abattoirs raised prices by 10–15p/kg amid a shortage of finished lambs, after losses from last summer’s heat and bluetongue. As context, not a forecast: last year this same Spanish series peaked in mid-December (€1,134.3 in the week of December 14) and fell to €1,078.5 the following week.',
+          sources: [{ label: 'Agronews Castilla y León, Segovia exchange (Nov 27, 2026)', url: SRC.segoviaovino }, { label: 'Agronews Castilla y León, León exchange (Nov 26, 2026)', url: SRC.leonovino }, { label: 'European Commission (Nov 23, 2026)', url: SRC.ecsheep }, { label: 'Farmers Weekly (Nov 12, 2026)', url: SRC.fwlamb }]
+        },
         {
           category: CAT.en.porcino, date: '2026-11-09', dateLabel: 'Nov 9, 2026',
           title: 'Pig prices keep sliding on both sides of the Atlantic',
@@ -103,11 +121,18 @@
       ]
     };
     STRINGS.fr = {
-      title: 'Blog : ce qui fait bouger les marchés agricoles | Dehesa Index', badge: 'NOTES RÉELLES', updated: 'Mis à jour le 9 nov. 2026',
+      title: 'Blog : ce qui fait bouger les marchés agricoles | Dehesa Index', badge: 'NOTES RÉELLES', updated: 'Mis à jour le 30 nov. 2026',
       h1: 'Blog',
       sub: "Un contexte court sur ce qui fait bouger ces marchés cette semaine, avec des chiffres et des sources réels — pas un résumé de titres, mais la lecture de Dehesa Index sur ce qu'il y a derrière.",
       disclaimer: "Chaque note cite des faits réels et datés, vérifiables sur les sources indiquées ci-dessous. Quand un chiffre précis n'est pas disponible (un prix cible pas encore publié, par exemple), cela est dit explicitement plutôt qu'estimé.",
       posts: [
+        {
+          category: CAT.fr.ovino, date: '2026-11-30', dateLabel: '30 nov. 2026',
+          title: 'L’agneau aborde décembre après dix semaines de hausse d’affilée',
+          para1: 'La carcasse d’agneau lourd en Espagne — la référence hebdomadaire publiée par la Commission européenne et suivie par Dehesa Index — s’est établie à 1 244,2 €/100 kg la semaine du 22 novembre : c’est la dixième hausse hebdomadaire d’affilée, soit 24 % de plus que les 1 003,1 € du 13 septembre. Par rapport à la même semaine de 2025 (1 080,1 €), elle est 15,2 % plus chère. Les marchés au cadran racontent la même chose pour les animaux vifs : à Ségovie, le 26 novembre, toutes les catégories d’agneau cotées ont gagné entre 5 et 10 centimes, l’agneau extra IGP atteignant 10,70 €/kg vif ; à León, les agneaux de 12 à 35 kg ont pris entre 10 et 20 € par tête, et la catégorie 27–35 kg est passée de 150 à 170 €. Le marché de León l’explique par une offre rare : l’agneau de lait étant bien payé, beaucoup d’éleveurs vendent plus tôt au lieu de prolonger l’engraissement, ce qui laisse moins d’agneaux lourds.',
+          para2: 'Ce n’est pas qu’une affaire espagnole. Dans son rapport de novembre (mis à jour le 23 novembre), la Commission européenne situe la moyenne de l’UE à 961 €/100 kg pour l’agneau lourd et 1 109 € pour l’agneau léger la semaine du 2 au 8 novembre, soit 9,6 % et 13,2 % de plus qu’un an plus tôt, et décrit une offre tendue : la production espagnole de viande ovine a reculé d’environ 5 % au premier semestre, et en France la fièvre catarrhale ovine a laissé un déficit d’environ un million d’agneaux. Au Royaume-Uni, Farmers Weekly rapportait le 12 novembre que certains abattoirs avaient relevé leurs prix de 10 à 15 pence/kg faute d’agneaux finis, après les pertes dues à la chaleur de l’été et à la fièvre catarrhale. À titre de contexte, pas de prévision : l’an dernier, cette même série espagnole avait culminé à la mi-décembre (1 134,3 € la semaine du 14 décembre) avant de redescendre à 1 078,5 € la semaine suivante.',
+          sources: [{ label: 'Agronews Castilla y León, marché de Ségovie (27 nov. 2026)', url: SRC.segoviaovino }, { label: 'Agronews Castilla y León, marché de León (26 nov. 2026)', url: SRC.leonovino }, { label: 'Commission européenne (23 nov. 2026)', url: SRC.ecsheep }, { label: 'Farmers Weekly (12 nov. 2026)', url: SRC.fwlamb }]
+        },
         {
           category: CAT.fr.porcino, date: '2026-11-09', dateLabel: '9 nov. 2026',
           title: 'Le porc enchaîne les semaines de baisse des deux côtés de l’Atlantique',
@@ -139,11 +164,18 @@
       ]
     };
     STRINGS.it = {
-      title: 'Blog: cosa muove i mercati agricoli | Dehesa Index', badge: 'NOTE REALI', updated: 'Aggiornato 9 nov 2026',
+      title: 'Blog: cosa muove i mercati agricoli | Dehesa Index', badge: 'NOTE REALI', updated: 'Aggiornato 30 nov 2026',
       h1: 'Blog',
       sub: 'Un contesto breve su cosa muove questi mercati questa settimana, con cifre e fonti reali — non un riassunto di titoli, ma la lettura di Dehesa Index su cosa c’è dietro.',
       disclaimer: 'Ogni nota cita fatti reali e datati, verificabili nelle fonti collegate in fondo. Quando un dato preciso non è disponibile (un prezzo obiettivo non ancora pubblicato, ad esempio), questo viene dichiarato esplicitamente invece di essere stimato.',
       posts: [
+        {
+          category: CAT.it.ovino, date: '2026-11-30', dateLabel: '30 nov 2026',
+          title: 'L’agnello arriva a dicembre dopo dieci settimane di rialzi di fila',
+          para1: 'La carcassa di agnello pesante in Spagna — il riferimento settimanale pubblicato dalla Commissione europea e seguito da Dehesa Index — ha quotato 1.244,2 €/100 kg nella settimana del 22 novembre: è il decimo rialzo settimanale di fila e il 24% in più rispetto ai 1.003,1 € del 13 settembre. Rispetto alla stessa settimana del 2025 (1.080,1 €) è più cara del 15,2%. Le borse merci raccontano lo stesso per il vivo: a Segovia, il 26 novembre tutte le categorie di agnello quotate sono salite tra 5 e 10 centesimi, con l’agnello extra IGP a 10,70 €/kg vivo; a León gli agnelli da 12 a 35 kg hanno guadagnato tra 10 e 20 € a capo, e la categoria 27–35 kg è passata da 150 a 170 €. La borsa di León lo spiega con la scarsa offerta: con l’agnello da latte ben pagato, molti allevatori vendono prima invece di prolungare l’ingrasso, e restano meno agnelli pesanti.',
+          para2: 'Non è solo una questione spagnola. Nel rapporto di novembre (aggiornato il 23 novembre), la Commissione europea indica una media UE di 961 €/100 kg per l’agnello pesante e di 1.109 € per quello leggero nella settimana dal 2 all’8 novembre, il 9,6% e il 13,2% in più di un anno prima, e descrive un’offerta scarsa: la produzione spagnola di carne ovina è calata di circa il 5% nel primo semestre, e in Francia la lingua blu ha lasciato un ammanco di circa un milione di agnelli. Nel Regno Unito, Farmers Weekly riportava il 12 novembre che alcuni macelli avevano alzato i prezzi di 10-15 pence/kg per la mancanza di agnelli finiti, dopo le perdite dovute al caldo estivo e alla lingua blu. Come contesto, non come previsione: l’anno scorso questa stessa serie spagnola ha toccato il massimo a metà dicembre (1.134,3 € nella settimana del 14 dicembre) ed è scesa a 1.078,5 € la settimana successiva.',
+          sources: [{ label: 'Agronews Castilla y León, borsa di Segovia (27 nov 2026)', url: SRC.segoviaovino }, { label: 'Agronews Castilla y León, borsa di León (26 nov 2026)', url: SRC.leonovino }, { label: 'Commissione europea (23 nov 2026)', url: SRC.ecsheep }, { label: 'Farmers Weekly (12 nov 2026)', url: SRC.fwlamb }]
+        },
         {
           category: CAT.it.porcino, date: '2026-11-09', dateLabel: '9 nov 2026',
           title: 'Il suino continua a scendere su entrambe le sponde dell’Atlantico',
