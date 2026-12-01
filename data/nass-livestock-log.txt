@@ -23,14 +23,14 @@ frigoríficos WHEY filas 759 usadas 0
 leche existencias lácteos secos filas 267 usadas 267
 leche producción estados filas 5534 usadas 4382
 leche producción nacional filas 970 usadas 186
-leche precio recibido filas 199 usadas 189
+leche precio recibido filas 200 usadas 190
 vacas lecheras filas 0 usadas 0
 vacas lecheras nacional filas 0 usadas 0
 ovino SHEEP, INCL LAMBS - INVENTORY filas 96 usadas 7
 ovino SHEEP, EWES, BREEDING, GE 1 YEAR - INVENTORY filas 6 usadas 6
 ovino SHEEP - LAMB CROP, MEASURED IN HEAD filas 5 usadas 0
-cordero y cordero adulto producción filas 465 usadas 70
-huevos producción filas 1082 usadas 70
+cordero y cordero adulto producción filas 466 usadas 70
+huevos producción filas 1087 usadas 70
 BUTTER producción filas 79 usadas 69
 CHEESE producción filas 1884 usadas 69
  • BEEF, BONE-IN, COLD STORAGE, FROZEN - STOCKS, MEASURED IN LB | LB | nac 70 2026-10 | estados 0
@@ -116,7 +116,7 @@ CHEESE producción filas 1884 usadas 69
  • HOGS, OTHER PRACTICES - OPERATIONS WITH INVENTORY | OPERATIONS | nac 1 2022-12 | estados 0
  • LAMB & MUTTON, COLD STORAGE, FROZEN - STOCKS, MEASURED IN LB | LB | nac 70 2026-10 | estados 0
  • LAMB & MUTTON, SLAUGHTER, COMMERCIAL - PRODUCTION, MEASURED IN LB | LB | nac 70 2026-10 | estados 0
- • MILK - PRICE RECEIVED, MEASURED IN $ / CWT | $ / CWT | nac 69 2026-09 | estados 0
+ • MILK - PRICE RECEIVED, MEASURED IN $ / CWT | $ / CWT | nac 70 2026-10 | estados 0
  • MILK - PRODUCTION, MEASURED IN LB | LB | nac 70 2026-10 | estados 49
  • MILK - PRODUCTION, MEASURED IN LB / HEAD | LB / HEAD | nac 70 2026-10 | estados 24
  • MILK, DRY, NONFAT, HUMAN - STOCKS, MEASURED IN LB | LB | nac 69 2026-09 | estados 0
