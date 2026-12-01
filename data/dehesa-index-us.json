@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T21:08:11.477Z",
+  "generatedAt": "2026-12-01T01:12:40.666Z",
   "region": "us",
   "base": {
     "period": "2024-10",
     "value": 100
   },
-  "lastPeriod": "2026-09",
-  "value": 100.96,
-  "changeMoMPct": 3.47,
-  "changeYoYPct": 6.35,
+  "lastPeriod": "2026-10",
+  "value": 99.67,
+  "changeMoMPct": -1.28,
+  "changeYoYPct": 10.54,
   "weights": {
     "cereales": 27.78,
     "ganaderia": 27.78,
@@ -21,7 +21,7 @@
     {
       "id": "cereales",
       "weightPct": 27.78,
-      "value": 106.99,
+      "value": 103.68,
       "members": [
         "trigo",
         "maiz",
@@ -31,7 +31,7 @@
     {
       "id": "ganaderia",
       "weightPct": 27.78,
-      "value": 83.18,
+      "value": 80.13,
       "members": [
         "cerdo",
         "vaca",
@@ -42,7 +42,7 @@
     {
       "id": "lacteos",
       "weightPct": 16.67,
-      "value": 77.69,
+      "value": 79.68,
       "members": [
         "leche"
       ]
@@ -50,7 +50,7 @@
     {
       "id": "pienso",
       "weightPct": 16.67,
-      "value": 113.91,
+      "value": 112.75,
       "members": [
         "harina_soja"
       ]
@@ -58,7 +58,7 @@
     {
       "id": "energia",
       "weightPct": 11.11,
-      "value": 145.78,
+      "value": 148.88,
       "members": [
         "diesel",
         "petroleo_wti",
@@ -469,6 +469,17 @@
         "lacteos": 77.69,
         "pienso": 113.91,
         "energia": 145.78
+      }
+    },
+    {
+      "period": "2026-10",
+      "value": 99.67,
+      "groups": {
+        "cereales": 103.68,
+        "ganaderia": 80.13,
+        "lacteos": 79.68,
+        "pienso": 112.75,
+        "energia": 148.88
       }
     }
   ],

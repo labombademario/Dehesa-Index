@@ -1,15 +1,16 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-30T22:32:27.105Z",
+  "generatedAt": "2026-12-01T01:12:39.855Z",
   "scope": {
     "latestObservations": 209,
-    "historyObservations": 49435,
+    "historyObservations": 49451,
     "verified": 209,
     "pending": 0,
     "stale": 2,
     "freshness": {
-      "FRESH": 92,
-      "LIVE": 114,
+      "FRESH": 78,
+      "LIVE": 127,
+      "EXPECTED_DELAY": 1,
       "HISTORICAL": 1,
       "STALE": 2
     },
@@ -210,7 +211,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -226,7 +227,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -242,7 +243,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 297,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -258,7 +259,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 292,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -274,7 +275,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -290,7 +291,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 370,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -306,7 +307,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -322,7 +323,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -338,7 +339,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 59,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -354,7 +355,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 436,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -370,7 +371,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -386,7 +387,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -402,7 +403,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 264,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -418,7 +419,7 @@
       "verifiedAt": "2026-11-26T22:54:46.334Z",
       "frequency": "weekly",
       "historyPoints": 228,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -429,13 +430,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:28:31.315Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:05.196Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -450,7 +451,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 21,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -466,7 +467,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -482,7 +483,7 @@
       "verifiedAt": "2026-11-26T22:54:55.757Z",
       "frequency": "weekly",
       "historyPoints": 133,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -493,13 +494,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:29:12.441Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:09.646Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -514,7 +515,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -530,7 +531,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -546,7 +547,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -562,8 +563,8 @@
       "verifiedAt": "2026-11-26T22:54:44.442Z",
       "frequency": "monthly",
       "historyPoints": 242,
-      "ageDays": 91,
-      "freshness": "FRESH",
+      "ageDays": 92,
+      "freshness": "EXPECTED_DELAY",
       "stale": false
     },
     {
@@ -578,7 +579,7 @@
       "verifiedAt": "2026-10-21T17:19:54.000Z",
       "frequency": "monthly",
       "historyPoints": 797,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -594,7 +595,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -610,7 +611,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 358,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -626,7 +627,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -642,7 +643,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -658,7 +659,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -674,7 +675,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -690,7 +691,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -706,7 +707,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 23,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -722,7 +723,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -738,7 +739,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 334,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -754,7 +755,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 23,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -770,7 +771,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -786,7 +787,7 @@
       "verifiedAt": "2026-11-26T22:54:51.485Z",
       "frequency": "weekly",
       "historyPoints": 132,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -797,13 +798,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:29:00.723Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:07.705Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -818,7 +819,7 @@
       "verifiedAt": "2026-11-26T22:55:00.425Z",
       "frequency": "weekly",
       "historyPoints": 133,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -834,7 +835,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 23,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -850,7 +851,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -866,7 +867,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -882,7 +883,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -898,7 +899,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -914,7 +915,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -930,7 +931,7 @@
       "verifiedAt": "2026-11-26T22:53:39.069Z",
       "frequency": "weekly",
       "historyPoints": 149,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -941,13 +942,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "not_comparable",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:30:17.511Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:20.214Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -962,8 +963,8 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "weekly",
       "historyPoints": 121,
-      "ageDays": 9,
-      "freshness": "LIVE",
+      "ageDays": 10,
+      "freshness": "FRESH",
       "stale": false
     },
     {
@@ -978,7 +979,7 @@
       "verifiedAt": "2026-11-28T01:40:37Z",
       "frequency": "weekly",
       "historyPoints": 66,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -994,7 +995,7 @@
       "verifiedAt": "2026-11-28T01:40:37Z",
       "frequency": "weekly",
       "historyPoints": 65,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1010,7 +1011,7 @@
       "verifiedAt": "2026-11-28T01:40:37Z",
       "frequency": "weekly",
       "historyPoints": 71,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1026,7 +1027,7 @@
       "verifiedAt": "2026-11-28T01:40:37Z",
       "frequency": "weekly",
       "historyPoints": 71,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1042,7 +1043,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1058,7 +1059,7 @@
       "verifiedAt": "2026-11-26T22:54:56.279Z",
       "frequency": "weekly",
       "historyPoints": 68,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1069,13 +1070,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:29:30.026Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:11.326Z",
       "frequency": "monthly",
-      "historyPoints": 229,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 230,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -1090,7 +1091,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1106,7 +1107,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1122,7 +1123,7 @@
       "verifiedAt": "2026-11-26T22:54:27.628Z",
       "frequency": "weekly",
       "historyPoints": 143,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1138,7 +1139,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 48,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1151,10 +1152,10 @@
       "comparability": "not_comparable",
       "observationDate": "2011-09",
       "publicationDate": "2011-09-30",
-      "verifiedAt": "2026-11-23T23:32:03.113Z",
+      "verifiedAt": "2026-12-01T01:12:37.447Z",
       "frequency": "monthly",
       "historyPoints": 333,
-      "ageDays": 5540,
+      "ageDays": 5541,
       "freshness": "HISTORICAL",
       "stale": false
     },
@@ -1170,7 +1171,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "monthly",
       "historyPoints": 360,
-      "ageDays": 153,
+      "ageDays": 154,
       "freshness": "STALE",
       "stale": true
     },
@@ -1186,7 +1187,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1202,7 +1203,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1218,7 +1219,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1234,7 +1235,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1250,7 +1251,7 @@
       "verifiedAt": "2026-11-26T22:55:04.006Z",
       "frequency": "monthly",
       "historyPoints": 93,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1266,7 +1267,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "monthly",
       "historyPoints": 313,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1282,7 +1283,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1298,7 +1299,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1314,7 +1315,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1330,7 +1331,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1346,7 +1347,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1362,7 +1363,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1378,7 +1379,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1394,7 +1395,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1410,7 +1411,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1426,7 +1427,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1442,7 +1443,7 @@
       "verifiedAt": "2026-11-27T19:07:44.819123Z",
       "frequency": "monthly",
       "historyPoints": 153,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1458,7 +1459,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 59,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1474,7 +1475,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1490,7 +1491,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1506,7 +1507,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1522,7 +1523,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1538,7 +1539,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 430,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1554,7 +1555,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1570,7 +1571,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 120,
-      "ageDays": 7,
+      "ageDays": 8,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1586,7 +1587,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1602,7 +1603,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1618,7 +1619,7 @@
       "verifiedAt": "2026-11-27T21:34:07.386572Z",
       "frequency": "weekly",
       "historyPoints": 263,
-      "ageDays": 7,
+      "ageDays": 8,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1634,7 +1635,7 @@
       "verifiedAt": "2026-11-27T21:34:03.759Z",
       "frequency": "weekly",
       "historyPoints": 393,
-      "ageDays": 7,
+      "ageDays": 8,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1650,7 +1651,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 59,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1666,7 +1667,7 @@
       "verifiedAt": "2026-11-05T14:32:37.486Z",
       "frequency": "quarterly",
       "historyPoints": 24,
-      "ageDays": 153,
+      "ageDays": 154,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1682,7 +1683,7 @@
       "verifiedAt": "2026-11-05T14:32:37.486Z",
       "frequency": "quarterly",
       "historyPoints": 24,
-      "ageDays": 153,
+      "ageDays": 154,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1698,7 +1699,7 @@
       "verifiedAt": "2026-11-05T14:32:37.486Z",
       "frequency": "quarterly",
       "historyPoints": 24,
-      "ageDays": 153,
+      "ageDays": 154,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1714,7 +1715,7 @@
       "verifiedAt": "2026-11-05T14:32:37.486Z",
       "frequency": "quarterly",
       "historyPoints": 24,
-      "ageDays": 153,
+      "ageDays": 154,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1730,7 +1731,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 59,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1746,7 +1747,7 @@
       "verifiedAt": "2026-11-27T23:29:04Z",
       "frequency": "monthly",
       "historyPoints": 562,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1762,7 +1763,7 @@
       "verifiedAt": "2026-11-27T23:29:01.546Z",
       "frequency": "weekly",
       "historyPoints": 359,
-      "ageDays": 6,
+      "ageDays": 7,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1778,7 +1779,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1794,7 +1795,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "monthly",
       "historyPoints": 277,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1810,7 +1811,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 250,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1826,7 +1827,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 120,
-      "ageDays": 7,
+      "ageDays": 8,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1842,7 +1843,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 475,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1853,13 +1854,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:31:34.128Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:32.114Z",
       "frequency": "monthly",
-      "historyPoints": 285,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 286,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -1874,7 +1875,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 23,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1890,7 +1891,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1906,7 +1907,7 @@
       "verifiedAt": "2026-11-26T22:55:05.269Z",
       "frequency": "weekly",
       "historyPoints": 70,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1922,7 +1923,7 @@
       "verifiedAt": "2026-11-28T04:02:35.913Z",
       "frequency": "weekly",
       "historyPoints": 26,
-      "ageDays": 10,
+      "ageDays": 11,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1938,7 +1939,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 59,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1954,7 +1955,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "quarterly",
       "historyPoints": 115,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -1970,7 +1971,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -1986,7 +1987,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "quarterly",
       "historyPoints": 115,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2002,7 +2003,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "quarterly",
       "historyPoints": 115,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2018,7 +2019,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2034,7 +2035,7 @@
       "verifiedAt": "2026-11-26T22:54:28.735Z",
       "frequency": "weekly",
       "historyPoints": 203,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2045,13 +2046,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:30:05.813Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:17.747Z",
       "frequency": "monthly",
-      "historyPoints": 310,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 311,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -2066,7 +2067,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2082,7 +2083,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2098,7 +2099,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2114,7 +2115,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2130,7 +2131,7 @@
       "verifiedAt": "2026-11-26T22:55:03.621Z",
       "frequency": "weekly",
       "historyPoints": 242,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2146,7 +2147,7 @@
       "verifiedAt": "2026-11-28T04:02:35.975Z",
       "frequency": "weekly",
       "historyPoints": 25,
-      "ageDays": 10,
+      "ageDays": 11,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2162,7 +2163,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2178,7 +2179,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 362,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2194,7 +2195,7 @@
       "verifiedAt": "2026-11-26T22:55:04.803Z",
       "frequency": "monthly",
       "historyPoints": 262,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2210,7 +2211,7 @@
       "verifiedAt": "2026-11-27T19:07:42.790811Z",
       "frequency": "monthly",
       "historyPoints": 680,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2221,13 +2222,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:29:59.075Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:15.370Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -2242,7 +2243,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 23,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2258,7 +2259,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 477,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2269,13 +2270,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:31:19.681Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:30.250Z",
       "frequency": "monthly",
-      "historyPoints": 284,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 285,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -2290,7 +2291,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2301,13 +2302,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:31:57.411Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:35.049Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -2322,7 +2323,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2338,7 +2339,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2354,7 +2355,7 @@
       "verifiedAt": "2026-11-26T22:54:47.215Z",
       "frequency": "weekly",
       "historyPoints": 131,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2365,13 +2366,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:28:09.153Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:03.059Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -2386,7 +2387,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2402,7 +2403,7 @@
       "verifiedAt": "2026-11-26T22:55:02.067Z",
       "frequency": "weekly",
       "historyPoints": 242,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2418,8 +2419,8 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "weekly",
       "historyPoints": 121,
-      "ageDays": 9,
-      "freshness": "LIVE",
+      "ageDays": 10,
+      "freshness": "FRESH",
       "stale": false
     },
     {
@@ -2434,7 +2435,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2450,7 +2451,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2466,7 +2467,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2482,7 +2483,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2498,7 +2499,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2514,7 +2515,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 59,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2530,7 +2531,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 59,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2546,7 +2547,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 23,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2562,7 +2563,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2578,7 +2579,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2594,7 +2595,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 59,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2610,7 +2611,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 59,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2626,7 +2627,7 @@
       "verifiedAt": "2026-11-26T22:54:45.781Z",
       "frequency": "weekly",
       "historyPoints": 242,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2642,7 +2643,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2658,7 +2659,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2674,7 +2675,7 @@
       "verifiedAt": "2026-11-27T23:29:01.546Z",
       "frequency": "weekly",
       "historyPoints": 475,
-      "ageDays": 10,
+      "ageDays": 11,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2690,7 +2691,7 @@
       "verifiedAt": "2026-11-27T23:29:01.546Z",
       "frequency": "weekly",
       "historyPoints": 491,
-      "ageDays": 10,
+      "ageDays": 11,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2706,7 +2707,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2722,7 +2723,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2738,7 +2739,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2754,7 +2755,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2770,7 +2771,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2786,7 +2787,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2802,7 +2803,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 501,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2818,7 +2819,7 @@
       "verifiedAt": "2026-11-26T22:54:28.151Z",
       "frequency": "weekly",
       "historyPoints": 242,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2829,13 +2830,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "not_comparable",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:30:57.619Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:25.231Z",
       "frequency": "monthly",
-      "historyPoints": 429,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 430,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -2850,7 +2851,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2866,7 +2867,7 @@
       "verifiedAt": "2026-11-26T22:55:04.365Z",
       "frequency": "monthly",
       "historyPoints": 93,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2882,7 +2883,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -2898,7 +2899,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2914,7 +2915,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2930,7 +2931,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 417,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -2941,13 +2942,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:31:02.184Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:28.738Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -2957,13 +2958,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:29:40.570Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:13.203Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -2978,8 +2979,8 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "weekly",
       "historyPoints": 121,
-      "ageDays": 9,
-      "freshness": "LIVE",
+      "ageDays": 10,
+      "freshness": "FRESH",
       "stale": false
     },
     {
@@ -2994,7 +2995,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3010,7 +3011,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3026,7 +3027,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 18,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3042,7 +3043,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 439,
-      "ageDays": 122,
+      "ageDays": 123,
       "freshness": "STALE",
       "stale": true
     },
@@ -3058,7 +3059,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3074,7 +3075,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3090,7 +3091,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3106,7 +3107,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3122,7 +3123,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3138,7 +3139,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3154,7 +3155,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 59,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3170,7 +3171,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 59,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3186,7 +3187,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 23,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3202,7 +3203,7 @@
       "verifiedAt": "2026-11-26T22:54:50.632Z",
       "frequency": "weekly",
       "historyPoints": 111,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3218,7 +3219,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3234,7 +3235,7 @@
       "verifiedAt": "2026-11-29T02:32:13Z",
       "frequency": "weekly",
       "historyPoints": 23,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3250,7 +3251,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3266,7 +3267,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 170,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3282,7 +3283,7 @@
       "verifiedAt": "2026-11-26T22:54:48.984Z",
       "frequency": "weekly",
       "historyPoints": 109,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3293,13 +3294,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:27:50.893Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:00.298Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -3314,7 +3315,7 @@
       "verifiedAt": "2026-11-04T10:43:24Z",
       "frequency": "monthly",
       "historyPoints": 442,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3330,7 +3331,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 59,
-      "ageDays": 0,
+      "ageDays": 1,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3346,7 +3347,7 @@
       "verifiedAt": "2026-11-29T21:08:07Z",
       "frequency": "monthly",
       "historyPoints": 562,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3362,7 +3363,7 @@
       "verifiedAt": "2026-11-28T04:56:01.718094Z",
       "frequency": "monthly",
       "historyPoints": 394,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3378,7 +3379,7 @@
       "verifiedAt": "2026-11-28T04:56:01.715571Z",
       "frequency": "monthly",
       "historyPoints": 69,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3394,7 +3395,7 @@
       "verifiedAt": "2026-11-28T04:56:01.715494Z",
       "frequency": "monthly",
       "historyPoints": 69,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3410,7 +3411,7 @@
       "verifiedAt": "2026-11-28T04:56:01.717819Z",
       "frequency": "monthly",
       "historyPoints": 394,
-      "ageDays": 30,
+      "ageDays": 31,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3426,7 +3427,7 @@
       "verifiedAt": "2026-11-26T22:34:25Z",
       "frequency": "monthly",
       "historyPoints": 417,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     },
@@ -3442,7 +3443,7 @@
       "verifiedAt": "2026-11-26T22:54:27.101Z",
       "frequency": "weekly",
       "historyPoints": 242,
-      "ageDays": 8,
+      "ageDays": 9,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3458,7 +3459,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 59,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3474,7 +3475,7 @@
       "verifiedAt": "2026-11-28T01:28:14Z",
       "frequency": "weekly",
       "historyPoints": 59,
-      "ageDays": 9,
+      "ageDays": 10,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3485,13 +3486,13 @@
       "sourceId": "usda_nass",
       "status": "verified",
       "comparability": "not_comparable",
-      "observationDate": "2026-09",
-      "publicationDate": "2026-09-30",
-      "verifiedAt": "2026-11-23T23:30:34.160Z",
+      "observationDate": "2026-10",
+      "publicationDate": "2026-10-30",
+      "verifiedAt": "2026-12-01T01:12:23.448Z",
       "frequency": "monthly",
-      "historyPoints": 561,
-      "ageDays": 61,
-      "freshness": "FRESH",
+      "historyPoints": 562,
+      "ageDays": 31,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -3506,7 +3507,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3522,7 +3523,7 @@
       "verifiedAt": "2026-11-28T04:56:01Z",
       "frequency": "daily",
       "historyPoints": 26,
-      "ageDays": 3,
+      "ageDays": 4,
       "freshness": "LIVE",
       "stale": false
     },
@@ -3538,7 +3539,7 @@
       "verifiedAt": "2026-11-28T00:42:53Z",
       "frequency": "monthly",
       "historyPoints": 117,
-      "ageDays": 61,
+      "ageDays": 62,
       "freshness": "FRESH",
       "stale": false
     }

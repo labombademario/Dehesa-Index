@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T21:08:11.531Z",
+  "generatedAt": "2026-12-01T01:12:40.714Z",
   "status": "informational",
   "rules": [
     {
@@ -39,12 +39,21 @@
     },
     {
       "type": "period_move",
-      "product": "cerdo",
+      "product": "cebada",
       "region": "us",
       "sourceId": "usda_nass",
       "severity": "watch",
-      "changePct": -8.09,
-      "observationDate": "2026-09-01"
+      "changePct": -5.02,
+      "observationDate": "2026-10-01"
+    },
+    {
+      "type": "period_move",
+      "product": "cerdo",
+      "region": "us",
+      "sourceId": "usda_nass",
+      "severity": "high",
+      "changePct": -11.11,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -61,8 +70,8 @@
       "region": "us",
       "sourceId": "usda_nass",
       "severity": "watch",
-      "changePct": 6.25,
-      "observationDate": "2026-09-01"
+      "changePct": -5.04,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -70,17 +79,17 @@
       "region": "us",
       "sourceId": "usda_nass",
       "severity": "watch",
-      "changePct": 8.09,
-      "observationDate": "2026-09-01"
+      "changePct": -7.07,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
       "product": "sorgo",
       "region": "us",
       "sourceId": "usda_nass",
-      "severity": "watch",
-      "changePct": 5.06,
-      "observationDate": "2026-09-01"
+      "severity": "high",
+      "changePct": -10.88,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -231,9 +240,9 @@
       "product": "huevos",
       "region": "us",
       "sourceId": "usda_nass",
-      "severity": "high",
-      "changePct": -15.58,
-      "observationDate": "2026-09-01"
+      "severity": "watch",
+      "changePct": -6.15,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -241,17 +250,8 @@
       "region": "us",
       "sourceId": "usda_nass",
       "severity": "high",
-      "changePct": 22.98,
-      "observationDate": "2026-09-01"
-    },
-    {
-      "type": "period_move",
-      "product": "guisante_seco",
-      "region": "us",
-      "sourceId": "usda_nass",
-      "severity": "high",
-      "changePct": 10.52,
-      "observationDate": "2026-09-01"
+      "changePct": -20.2,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -279,15 +279,6 @@
       "severity": "watch",
       "changePct": -7.77,
       "observationDate": "2026-11-01"
-    },
-    {
-      "type": "period_move",
-      "product": "colza",
-      "region": "us",
-      "sourceId": "usda_nass",
-      "severity": "watch",
-      "changePct": -9.73,
-      "observationDate": "2026-09-01"
     },
     {
       "type": "period_move",
