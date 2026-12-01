@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-01T01:53:09.203Z",
+  "generatedAt": "2026-12-01T02:54:45.022Z",
   "scope": {
     "latestObservations": 209,
     "historyObservations": 49451,
@@ -8,8 +8,8 @@
     "pending": 0,
     "stale": 2,
     "freshness": {
-      "FRESH": 78,
-      "LIVE": 127,
+      "FRESH": 77,
+      "LIVE": 128,
       "EXPECTED_DELAY": 1,
       "HISTORICAL": 1,
       "STALE": 2
@@ -1920,7 +1920,7 @@
       "comparability": "directional",
       "observationDate": "2026-11-20",
       "publicationDate": "2026-11-20",
-      "verifiedAt": "2026-11-28T04:02:35.913Z",
+      "verifiedAt": "2026-12-01T02:54:42.564Z",
       "frequency": "weekly",
       "historyPoints": 26,
       "ageDays": 11,
@@ -2142,13 +2142,13 @@
       "sourceId": "usda_ams_mars",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-11-20",
-      "publicationDate": "2026-11-20",
-      "verifiedAt": "2026-11-28T04:02:35.975Z",
+      "observationDate": "2026-11-27",
+      "publicationDate": "2026-11-27",
+      "verifiedAt": "2026-12-01T02:54:42.643Z",
       "frequency": "weekly",
       "historyPoints": 25,
-      "ageDays": 11,
-      "freshness": "FRESH",
+      "ageDays": 4,
+      "freshness": "LIVE",
       "stale": false
     },
     {
