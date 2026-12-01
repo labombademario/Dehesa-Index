@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-29",
+ "generatedAt": "2026-12-01",
  "policy": "Solo fuentes con veredicto comercial apto o con condiciones (data/commercial-summary.json). Sin estimaciones ni relleno.",
  "columns": [
   "product_key",
@@ -18,7 +18,7 @@
  "summary": {
   "files": 209,
   "excluded": 0,
-  "rows": 76692
+  "rows": 76708
  },
  "files": [
   {
@@ -75,13 +75,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/arroz.csv",
    "xlsx": "data/pack/us/arroz.xlsx",
-   "csvBytes": 104354,
-   "xlsxBytes": 30987
+   "csvBytes": 104540,
+   "xlsxBytes": 31024
   },
   {
    "product": "avena",
@@ -106,13 +106,13 @@
    "unit": "bushel",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/avena.csv",
    "xlsx": "data/pack/us/avena.xlsx",
-   "csvBytes": 106060,
-   "xlsxBytes": 31100
+   "csvBytes": 106249,
+   "xlsxBytes": 31140
   },
   {
    "product": "azucar",
@@ -168,13 +168,13 @@
    "unit": "bushel",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/cebada.csv",
    "xlsx": "data/pack/us/cebada.xlsx",
-   "csvBytes": 107177,
-   "xlsxBytes": 31267
+   "csvBytes": 107367,
+   "xlsxBytes": 31309
   },
   {
    "product": "cerdo",
@@ -199,13 +199,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/cerdo.csv",
    "xlsx": "data/pack/us/cerdo.xlsx",
-   "csvBytes": 104340,
-   "xlsxBytes": 31170
+   "csvBytes": 104526,
+   "xlsxBytes": 31211
   },
   {
    "product": "cerdo_base_us",
@@ -292,13 +292,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 229,
+   "rows": 230,
    "first": "2007-07",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/colza.csv",
    "xlsx": "data/pack/us/colza.xlsx",
-   "csvBytes": 42652,
-   "xlsxBytes": 16665
+   "csvBytes": 42836,
+   "xlsxBytes": 16702
   },
   {
    "product": "cordero",
@@ -633,13 +633,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 285,
+   "rows": 286,
    "first": "2003-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/guisante_seco.csv",
    "xlsx": "data/pack/us/guisante_seco.xlsx",
-   "csvBytes": 58197,
-   "xlsxBytes": 19477
+   "csvBytes": 58401,
+   "xlsxBytes": 19521
   },
   {
    "product": "harina_soja",
@@ -695,13 +695,13 @@
    "unit": "docena",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 310,
+   "rows": 311,
    "first": "2000-12",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/huevos.csv",
    "xlsx": "data/pack/us/huevos.xlsx",
-   "csvBytes": 59267,
-   "xlsxBytes": 20374
+   "csvBytes": 59458,
+   "xlsxBytes": 20416
   },
   {
    "product": "jamon_cerdo",
@@ -757,13 +757,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/leche.csv",
    "xlsx": "data/pack/us/leche.xlsx",
-   "csvBytes": 104340,
-   "xlsxBytes": 30624
+   "csvBytes": 104524,
+   "xlsxBytes": 30666
   },
   {
    "product": "leche_polvo",
@@ -819,13 +819,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 284,
+   "rows": 285,
    "first": "2002-12",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/lenteja.csv",
    "xlsx": "data/pack/us/lenteja.xlsx",
-   "csvBytes": 54267,
-   "xlsxBytes": 19234
+   "csvBytes": 54458,
+   "xlsxBytes": 19277
   },
   {
    "product": "lino",
@@ -850,13 +850,13 @@
    "unit": "bushel",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/lino.csv",
    "xlsx": "data/pack/us/lino.xlsx",
-   "csvBytes": 109958,
-   "xlsxBytes": 31651
+   "csvBytes": 110154,
+   "xlsxBytes": 31692
   },
   {
    "product": "lomo_cerdo",
@@ -943,13 +943,13 @@
    "unit": "bushel",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/maiz.csv",
    "xlsx": "data/pack/us/maiz.xlsx",
-   "csvBytes": 105490,
-   "xlsxBytes": 31451
+   "csvBytes": 105678,
+   "xlsxBytes": 31492
   },
   {
    "product": "novilla_canal_us",
@@ -1191,13 +1191,13 @@
    "unit": "lb",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 429,
+   "rows": 430,
    "first": "1991-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/pollo.csv",
    "xlsx": "data/pack/us/pollo.xlsx",
-   "csvBytes": 79417,
-   "xlsxBytes": 24810
+   "csvBytes": 79602,
+   "xlsxBytes": 24843
   },
   {
    "product": "cheddar",
@@ -1253,13 +1253,13 @@
    "unit": "bushel",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/soja_grano.csv",
    "xlsx": "data/pack/us/soja_grano.xlsx",
-   "csvBytes": 113341,
-   "xlsxBytes": 31951
+   "csvBytes": 113543,
+   "xlsxBytes": 31990
   },
   {
    "product": "sorgo",
@@ -1284,13 +1284,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/sorgo.csv",
    "xlsx": "data/pack/us/sorgo.xlsx",
-   "csvBytes": 104364,
-   "xlsxBytes": 31290
+   "csvBytes": 104550,
+   "xlsxBytes": 31330
   },
   {
    "product": "suero",
@@ -1346,13 +1346,13 @@
    "unit": "bushel",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/trigo.csv",
    "xlsx": "data/pack/us/trigo.xlsx",
-   "csvBytes": 106063,
-   "xlsxBytes": 31274
+   "csvBytes": 106252,
+   "xlsxBytes": 31313
   },
   {
    "product": "vaca",
@@ -1377,13 +1377,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 561,
+   "rows": 562,
    "first": "1980-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/us/vaca.csv",
    "xlsx": "data/pack/us/vaca.xlsx",
-   "csvBytes": 108094,
-   "xlsxBytes": 31413
+   "csvBytes": 108286,
+   "xlsxBytes": 31456
   },
   {
    "product": "vacuno_canal_us",

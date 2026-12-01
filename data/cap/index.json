@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-11-30",
+ "asOf": "2026-12-01",
  "contract": {
   "doc": "Contrato comun de la PAC por pais en data/cap/<CC>/. Cada componente declara INGESTED, PARTIAL o NOT_INGESTED (con razon). Un pais solo pasa a INGESTED con una fuente institucional oficial y licencia aprobada en el License Gate. Sin consejo juridico ni calculo de ayudas individuales.",
   "components": [
@@ -1545,15 +1545,6 @@
   "deadlines": [
    {
     "cc": "AT",
-    "id": "slurry-quantity",
-    "kind": "deadline",
-    "date": "2026-11-30",
-    "text": "Fecha límite de la cantidad de purín aplicado con baja emisión (medida 70-08, 30 de noviembre).",
-    "legalBasis": "GAP-Strategieplan-Anwendungsverordnung (GSP-AV), BGBl. II Nr. 403/2022, § 33 Abs. 2 Z 6",
-    "officialUrl": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40275103/NOR40275103.pdf"
-   },
-   {
-    "cc": "AT",
     "id": "payment-open",
     "kind": "window-start",
     "date": "2026-12-01",
@@ -1989,6 +1980,15 @@
     "text": "El FEGA publica el importe unitario provisional revisado y el porcentaje del primer saldo (a más tardar el 15 de noviembre).",
     "legalBasis": "RD 1048/2022, art. 124.3",
     "officialUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23048"
+   },
+   {
+    "cc": "AT",
+    "id": "slurry-quantity",
+    "kind": "deadline",
+    "date": "2027-11-30",
+    "text": "Fecha límite de la cantidad de purín aplicado con baja emisión (medida 70-08, 30 de noviembre).",
+    "legalBasis": "GAP-Strategieplan-Anwendungsverordnung (GSP-AV), BGBl. II Nr. 403/2022, § 33 Abs. 2 Z 6",
+    "officialUrl": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40275103/NOR40275103.pdf"
    }
   ]
  }
