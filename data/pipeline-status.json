@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T15:17:00Z",
+ "generatedAt": "2026-12-02T15:38:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 330,
-  "late": 3,
+  "ok": 329,
+  "late": 4,
   "error": 15,
   "not_run": 0,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-02T02:12:56.916379+00:00",
   "repoGeneratedAt": "2026-12-02T02:12:56.916379+00:00",
-  "checkedAt": "2026-12-02T15:17:00Z"
+  "checkedAt": "2026-12-02T15:38:00Z"
  },
  "pipelines": [
   {
@@ -5258,7 +5258,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 3.0
   },
   {
@@ -5600,7 +5600,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-02T15:10:53Z"
+     "lastChange": "2026-12-02T15:23:16Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7560,7 +7560,7 @@
    "crons": [
     "20 15 * * 1-5"
    ],
-   "nextRun": "2026-12-02T15:20:00Z",
+   "nextRun": "2026-12-03T15:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
