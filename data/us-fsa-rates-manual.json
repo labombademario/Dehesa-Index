@@ -4,5 +4,6 @@
   "2026-07": {"us-fsa-rate-operating-direct": 5.125, "us-fsa-rate-ownership-direct": 6.0, "us-fsa-rate-ownership-joint": 4.0, "us-fsa-rate-ownership-down-payment": 2.0, "us-fsa-rate-emergency": 3.75},
   "2026-09": {"us-fsa-rate-operating-direct": 5.25, "us-fsa-rate-ownership-direct": 6.0, "us-fsa-rate-ownership-joint": 4.0, "us-fsa-rate-ownership-down-payment": 2.0, "us-fsa-rate-emergency": 3.75},
   "2026-10": {"us-fsa-rate-operating-direct": 5.375, "us-fsa-rate-ownership-direct": 6.25, "us-fsa-rate-ownership-joint": 4.25, "us-fsa-rate-ownership-down-payment": 2.25, "us-fsa-rate-emergency": 3.75},
-  "2026-11": {"us-fsa-rate-operating-direct": 5.625, "us-fsa-rate-ownership-direct": 6.25, "us-fsa-rate-ownership-joint": 4.25, "us-fsa-rate-ownership-down-payment": 2.25, "us-fsa-rate-emergency": 3.75}
+  "2026-11": {"us-fsa-rate-operating-direct": 5.625, "us-fsa-rate-ownership-direct": 6.25, "us-fsa-rate-ownership-joint": 4.25, "us-fsa-rate-ownership-down-payment": 2.25, "us-fsa-rate-emergency": 3.75},
+  "2026-12": {"us-fsa-rate-operating-direct": 6.0, "us-fsa-rate-operating-microloan": 6.0, "us-fsa-rate-ownership-direct": 6.5, "us-fsa-rate-ownership-joint": 4.5, "us-fsa-rate-ownership-down-payment": 2.5, "us-fsa-rate-emergency": 3.75}
 }

@@ -1,4 +1,4 @@
-entrada manual: 5 valores
+entrada manual: 6 valores
 modo --manual-only: sin peticiones a la FSA
-pocos datos us-fsa-rate-operating-microloan 0
-escrito us-fsa-rates-stats.json 5 series [('us-fsa-rate-operating-direct', 6), ('us-fsa-rate-ownership-direct', 6), ('us-fsa-rate-ownership-joint', 6), ('us-fsa-rate-ownership-down-payment', 6), ('us-fsa-rate-emergency', 6)]
+pocos datos us-fsa-rate-operating-microloan 1
+escrito us-fsa-rates-stats.json 5 series [('us-fsa-rate-operating-direct', 7), ('us-fsa-rate-ownership-direct', 7), ('us-fsa-rate-ownership-joint', 7), ('us-fsa-rate-ownership-down-payment', 7), ('us-fsa-rate-emergency', 7)]
