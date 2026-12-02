@@ -1,6 +1,6 @@
-19:44:31 us-policy-rate: 443 puntos, ultimo 2026-11=3.88 (primaria)
-19:44:33 eu-policy-rate: 46 puntos, ultimo 2026-09=2.65 (primaria)
-19:44:36 eu-deposit-rate: 64 puntos, ultimo 2026-09=2.5 (primaria)
-19:44:36 ca-policy-rate: 212 puntos, ultimo 2026-11=2.5 (primaria)
-19:44:37 au-policy-rate: 435 puntos, ultimo 2026-10=4.6 (primaria)
-19:44:38 uk-policy-rate: 443 puntos, ultimo 2026-11=4.0 (primaria)
+03:35:54 us-policy-rate: sin datos
+03:35:56 eu-policy-rate: 46 puntos, ultimo 2026-09=2.65 (primaria)
+03:35:57 eu-deposit-rate: 64 puntos, ultimo 2026-09=2.5 (primaria)
+03:35:57 ca-policy-rate: 212 puntos, ultimo 2026-11=2.5 (primaria)
+03:35:58 au-policy-rate: 436 puntos, ultimo 2026-11=4.83 (primaria)
+03:36:00 uk-policy-rate: 443 puntos, ultimo 2026-11=4.0 (primaria)
