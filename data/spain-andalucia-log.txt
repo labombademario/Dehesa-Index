@@ -1,4 +1,1 @@
-año 2025: 8184 precios
-año 2026: 6168 precios
-filas descartadas: {'bad_date': 0, 'not_monday': 0, 'bad_price': 0, 'nonpositive': 0}
-escrito: 296 series, 413 semanas (2018-12-31 a 2026-11-23)
+ERROR: año 2025: ValueError('respuesta inesperada: \'\\n\\n\\n\\n\\n<!DOCTYPE html>\\n<html lang="es">\\n\\n    <head>\\n    \\n    \\t<!-- Google tag (gtag.js) -->\\n\\t\\t<script async src="https://w\'')
