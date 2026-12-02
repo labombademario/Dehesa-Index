@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-02T15:11:48.597Z",
+  "generatedAt": "2026-12-02T18:28:19.855Z",
   "status": "informational",
   "rules": [
     {
@@ -408,15 +408,6 @@
     },
     {
       "type": "period_move",
-      "product": "us_energy_input_index",
-      "region": "us",
-      "sourceId": "usda_nass",
-      "severity": "high",
-      "changePct": 14.48,
-      "observationDate": "2026-09-01"
-    },
-    {
-      "type": "period_move",
       "product": "gas_natural_ab",
       "region": "ca",
       "sourceId": "alberta_ag",
@@ -439,8 +430,8 @@
       "region": "us",
       "sourceId": "usda_ams_lmr",
       "severity": "high",
-      "changePct": -16.99,
-      "observationDate": "2026-11-01"
+      "changePct": -13.63,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
@@ -448,26 +439,17 @@
       "region": "us",
       "sourceId": "usda_ams_lmr",
       "severity": "high",
-      "changePct": -17.04,
-      "observationDate": "2026-11-01"
-    },
-    {
-      "type": "period_move",
-      "product": "costilla_cerdo",
-      "region": "us",
-      "sourceId": "usda_ams_lmr",
-      "severity": "high",
-      "changePct": -10.87,
-      "observationDate": "2026-11-01"
+      "changePct": -13.76,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
       "product": "cutout_cerdo",
       "region": "us",
       "sourceId": "usda_ams_lmr",
-      "severity": "high",
-      "changePct": -15.25,
-      "observationDate": "2026-11-01"
+      "severity": "watch",
+      "changePct": -7.29,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
@@ -480,30 +462,12 @@
     },
     {
       "type": "period_move",
-      "product": "jamon_cerdo",
-      "region": "us",
-      "sourceId": "usda_ams_lmr",
-      "severity": "high",
-      "changePct": -20.67,
-      "observationDate": "2026-11-01"
-    },
-    {
-      "type": "period_move",
       "product": "lomo_cerdo",
       "region": "us",
       "sourceId": "usda_ams_lmr",
-      "severity": "watch",
-      "changePct": -8.72,
-      "observationDate": "2026-11-01"
-    },
-    {
-      "type": "period_move",
-      "product": "paleta_cerdo",
-      "region": "us",
-      "sourceId": "usda_ams_lmr",
       "severity": "high",
-      "changePct": -14.99,
-      "observationDate": "2026-11-01"
+      "changePct": -17.32,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
@@ -511,17 +475,17 @@
       "region": "us",
       "sourceId": "usda_ams_lmr",
       "severity": "high",
-      "changePct": -20.67,
-      "observationDate": "2026-11-01"
+      "changePct": -12.68,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
       "product": "picnic_cerdo",
       "region": "us",
       "sourceId": "usda_ams_lmr",
-      "severity": "high",
-      "changePct": -17.72,
-      "observationDate": "2026-11-01"
+      "severity": "watch",
+      "changePct": 9.43,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
