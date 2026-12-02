@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T14:20:00Z",
+ "generatedAt": "2026-12-02T14:39:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 329,
-  "late": 3,
+  "ok": 328,
+  "late": 4,
   "error": 16,
   "not_run": 0,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 20.4,
   "prodGeneratedAt": "2026-12-01T05:46:20.808355+00:00",
   "repoGeneratedAt": "2026-12-02T02:12:56.916379+00:00",
-  "checkedAt": "2026-12-02T14:20:00Z"
+  "checkedAt": "2026-12-02T14:39:00Z"
  },
  "pipelines": [
   {
@@ -812,9 +812,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-28T00:42:28Z",
-    "durationSec": 49,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46089326369"
+    "startedAt": "2026-12-02T14:38:21Z",
+    "durationSec": 60,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46904928101"
    },
    "recent": {
     "runs": 10,
@@ -1563,7 +1563,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-02T14:08:29Z"
+     "lastChange": "2026-12-02T14:38:16Z"
     }
    ],
    "last": {
@@ -3488,9 +3488,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-28T00:40:17Z",
-    "durationSec": 74,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46089125646"
+    "startedAt": "2026-12-02T14:37:20Z",
+    "durationSec": 62,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46904727368"
    },
    "recent": {
     "runs": 10,
@@ -4970,9 +4970,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-28T00:37:20Z",
-    "durationSec": 42,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46088864275"
+    "startedAt": "2026-12-02T14:32:50Z",
+    "durationSec": 55,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46903849043"
    },
    "recent": {
     "runs": 10,
@@ -5146,7 +5146,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 94.5
   },
   {
@@ -5526,7 +5526,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-02T14:08:29Z"
+     "lastChange": "2026-12-02T14:38:16Z"
     }
    ],
    "last": {
@@ -5586,11 +5586,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-02T11:33:16Z"
+     "lastChange": "2026-12-02T14:39:11Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-02T11:33:16Z"
+     "lastChange": "2026-12-02T14:39:11Z"
     },
     {
      "path": "data/products"
@@ -5601,7 +5601,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-02T14:05:05Z"
+     "lastChange": "2026-12-02T14:25:01Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5845,9 +5845,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-28T00:41:55Z",
-    "durationSec": 48,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46089272630"
+    "startedAt": "2026-12-02T14:37:53Z",
+    "durationSec": 47,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46904835435"
    },
    "recent": {
     "runs": 10,
@@ -7474,13 +7474,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-25T01:21:00Z",
-    "durationSec": 41,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45525082949"
+    "startedAt": "2026-12-02T14:24:14Z",
+    "durationSec": 44,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46902163559"
    },
    "recent": {
-    "runs": 7,
-    "success": 7,
+    "runs": 8,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
@@ -7768,7 +7768,7 @@
    "crons": [
     "25 14 * * *"
    ],
-   "nextRun": "2026-12-02T14:25:00Z",
+   "nextRun": "2026-12-03T14:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
