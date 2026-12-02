@@ -3663,12 +3663,12 @@
    "currency": "GBP",
    "frequency": "weekly",
    "rows": 520,
-   "first": "2016-12-12",
-   "last": "2026-11-23",
+   "first": "2016-12-19",
+   "last": "2026-11-30",
    "csv": "data/pack/uk/gasolina_uk.csv",
    "xlsx": "data/pack/uk/gasolina_uk.xlsx",
    "csvBytes": 169550,
-   "xlsxBytes": 31370
+   "xlsxBytes": 31378
   },
   {
    "product": "diesel_uk",
@@ -3694,12 +3694,12 @@
    "currency": "GBP",
    "frequency": "weekly",
    "rows": 520,
-   "first": "2016-12-12",
-   "last": "2026-11-23",
+   "first": "2016-12-19",
+   "last": "2026-11-30",
    "csv": "data/pack/uk/diesel_uk.csv",
    "xlsx": "data/pack/uk/diesel_uk.xlsx",
    "csvBytes": 163318,
-   "xlsxBytes": 30765
+   "xlsxBytes": 30769
   },
   {
    "product": "huevos_campero_uk",
