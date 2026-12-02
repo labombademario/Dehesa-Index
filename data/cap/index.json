@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-01",
+ "asOf": "2026-12-02",
  "contract": {
   "doc": "Contrato comun de la PAC por pais en data/cap/<CC>/. Cada componente declara INGESTED, PARTIAL o NOT_INGESTED (con razon). Un pais solo pasa a INGESTED con una fuente institucional oficial y licencia aprobada en el License Gate. Sin consejo juridico ni calculo de ayudas individuales.",
   "components": [
@@ -1544,60 +1544,6 @@
   ],
   "deadlines": [
    {
-    "cc": "AT",
-    "id": "payment-open",
-    "kind": "window-start",
-    "date": "2026-12-01",
-    "text": "Empieza el período de pago de los pagos directos (1 de diciembre); la AMA suele pagar a mediados de diciembre. Base: art. 44 del Reglamento (UE) 2021/2116, leído en copia no oficial.",
-    "legalBasis": "Reglamento (UE) 2021/2116, art. 44 (leído en copia de gesetze.legal, no en EUR-Lex)",
-    "officialUrl": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40275103/NOR40275103.pdf"
-   },
-   {
-    "cc": "ES",
-    "id": "balance",
-    "kind": "window",
-    "date": "2026-12-01",
-    "text": "Periodo de pago del saldo, del 1 de diciembre al 30 de junio del año siguiente.",
-    "legalBasis": "RD 1048/2022, art. 118.1",
-    "officialUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23048"
-   },
-   {
-    "cc": "IE",
-    "id": "payment-open",
-    "kind": "window-start",
-    "date": "2026-12-01",
-    "text": "Empieza el periodo ordinario de pago de los pagos directos (1 de diciembre).",
-    "legalBasis": "Reglamento (UE) 2021/2116, art. 44, apdo. 2",
-    "officialUrl": "https://www.gov.ie/en/service/4ae67-basic-income-support-for-sustainability-biss-scheme/"
-   },
-   {
-    "cc": "NL",
-    "id": "payment-open",
-    "kind": "window-start",
-    "date": "2026-12-01",
-    "text": "Empieza el período de pago de los pagos directos (1 de diciembre); RVO empieza a pagar ese día. Base: art. 44 del Reglamento (UE) 2021/2116, leído en copia no oficial.",
-    "legalBasis": "Reglamento (UE) 2021/2116, art. 44 (leído en copia de gesetze.legal, no en EUR-Lex)",
-    "officialUrl": "https://wetten.overheid.nl/BWBR0047444/2026-01-21"
-   },
-   {
-    "cc": "PT",
-    "id": "advance-close",
-    "kind": "deadline",
-    "date": "2026-12-01",
-    "text": "Termina el período de anticipos y empieza el de pagos de las intervenciones del art. 19.2 (1 de diciembre).",
-    "legalBasis": "Portaria n.º 54-L/2023, de 27 de fevereiro (texto consolidado pelo PEPACC a 21-10-2024), art. 13, n.º 6",
-    "officialUrl": "https://files.dre.pt/1s/2023/02/04101/0014700163.pdf"
-   },
-   {
-    "cc": "RO",
-    "id": "payment-open",
-    "kind": "window-start",
-    "date": "2026-12-01",
-    "text": "Empieza el periodo ordinario de pago de los pagos directos (1 de diciembre); la APIA paga entonces la diferencia entre el importe fijado y los anticipos.",
-    "legalBasis": "Reglamento (UE) 2021/2116, art. 44, apdo. 2; Ordinul MADR nr. 447/2023 (MO nr. 956/23-10-2023), art. 5",
-    "officialUrl": "https://legeaz.net/monitorul-oficial-224-2024/hg-208-2024"
-   },
-   {
     "cc": "ES",
     "id": "su-open",
     "kind": "window-start",
@@ -1989,6 +1935,60 @@
     "text": "Fecha límite de la cantidad de purín aplicado con baja emisión (medida 70-08, 30 de noviembre).",
     "legalBasis": "GAP-Strategieplan-Anwendungsverordnung (GSP-AV), BGBl. II Nr. 403/2022, § 33 Abs. 2 Z 6",
     "officialUrl": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40275103/NOR40275103.pdf"
+   },
+   {
+    "cc": "AT",
+    "id": "payment-open",
+    "kind": "window-start",
+    "date": "2027-12-01",
+    "text": "Empieza el período de pago de los pagos directos (1 de diciembre); la AMA suele pagar a mediados de diciembre. Base: art. 44 del Reglamento (UE) 2021/2116, leído en copia no oficial.",
+    "legalBasis": "Reglamento (UE) 2021/2116, art. 44 (leído en copia de gesetze.legal, no en EUR-Lex)",
+    "officialUrl": "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40275103/NOR40275103.pdf"
+   },
+   {
+    "cc": "ES",
+    "id": "balance",
+    "kind": "window",
+    "date": "2027-12-01",
+    "text": "Periodo de pago del saldo, del 1 de diciembre al 30 de junio del año siguiente.",
+    "legalBasis": "RD 1048/2022, art. 118.1",
+    "officialUrl": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-23048"
+   },
+   {
+    "cc": "IE",
+    "id": "payment-open",
+    "kind": "window-start",
+    "date": "2027-12-01",
+    "text": "Empieza el periodo ordinario de pago de los pagos directos (1 de diciembre).",
+    "legalBasis": "Reglamento (UE) 2021/2116, art. 44, apdo. 2",
+    "officialUrl": "https://www.gov.ie/en/service/4ae67-basic-income-support-for-sustainability-biss-scheme/"
+   },
+   {
+    "cc": "NL",
+    "id": "payment-open",
+    "kind": "window-start",
+    "date": "2027-12-01",
+    "text": "Empieza el período de pago de los pagos directos (1 de diciembre); RVO empieza a pagar ese día. Base: art. 44 del Reglamento (UE) 2021/2116, leído en copia no oficial.",
+    "legalBasis": "Reglamento (UE) 2021/2116, art. 44 (leído en copia de gesetze.legal, no en EUR-Lex)",
+    "officialUrl": "https://wetten.overheid.nl/BWBR0047444/2026-01-21"
+   },
+   {
+    "cc": "PT",
+    "id": "advance-close",
+    "kind": "deadline",
+    "date": "2027-12-01",
+    "text": "Termina el período de anticipos y empieza el de pagos de las intervenciones del art. 19.2 (1 de diciembre).",
+    "legalBasis": "Portaria n.º 54-L/2023, de 27 de fevereiro (texto consolidado pelo PEPACC a 21-10-2024), art. 13, n.º 6",
+    "officialUrl": "https://files.dre.pt/1s/2023/02/04101/0014700163.pdf"
+   },
+   {
+    "cc": "RO",
+    "id": "payment-open",
+    "kind": "window-start",
+    "date": "2027-12-01",
+    "text": "Empieza el periodo ordinario de pago de los pagos directos (1 de diciembre); la APIA paga entonces la diferencia entre el importe fijado y los anticipos.",
+    "legalBasis": "Reglamento (UE) 2021/2116, art. 44, apdo. 2; Ordinul MADR nr. 447/2023 (MO nr. 956/23-10-2023), art. 5",
+    "officialUrl": "https://legeaz.net/monitorul-oficial-224-2024/hg-208-2024"
    }
   ]
  }
