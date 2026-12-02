@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T07:57:00Z",
+ "generatedAt": "2026-12-02T08:26:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 326,
@@ -17,7 +17,7 @@
   "lagHours": 20.4,
   "prodGeneratedAt": "2026-12-01T05:46:20.808355+00:00",
   "repoGeneratedAt": "2026-12-02T02:12:56.916379+00:00",
-  "checkedAt": "2026-12-02T07:57:00Z"
+  "checkedAt": "2026-12-02T08:26:00Z"
  },
  "pipelines": [
   {
@@ -2050,7 +2050,7 @@
    "crons": [
     "2 8 * * *"
    ],
-   "nextRun": "2026-12-02T08:02:00Z",
+   "nextRun": "2026-12-03T08:02:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2355,9 +2355,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-24T20:52:38Z",
-    "durationSec": 60,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45485315357"
+    "startedAt": "2026-12-02T08:15:09Z",
+    "durationSec": 61,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46839577578"
    },
    "recent": {
     "runs": 10,
@@ -2396,7 +2396,7 @@
    "crons": [
     "10 8 2,9,16,23 * *"
    ],
-   "nextRun": "2026-12-02T08:10:00Z",
+   "nextRun": "2026-12-09T08:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2411,7 +2411,7 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 240.0
   },
   {
    "workflow": "update-es-esyrce-extra.yml",
@@ -2861,7 +2861,7 @@
    "crons": [
     "25 8 * * *"
    ],
-   "nextRun": "2026-12-02T08:25:00Z",
+   "nextRun": "2026-12-03T08:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3258,13 +3258,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-24T20:53:37Z",
-    "durationSec": 73,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45485482753"
+    "startedAt": "2026-12-02T08:18:02Z",
+    "durationSec": 75,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46840011633"
    },
    "recent": {
-    "runs": 8,
-    "success": 7,
+    "runs": 9,
+    "success": 8,
     "failed": 1
    },
    "status": "ok",
@@ -4642,7 +4642,7 @@
    "crons": [
     "5 8 * * *"
    ],
-   "nextRun": "2026-12-02T08:05:00Z",
+   "nextRun": "2026-12-03T08:05:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4758,7 +4758,7 @@
    "crons": [
     "58 7 * * *"
    ],
-   "nextRun": "2026-12-02T07:58:00Z",
+   "nextRun": "2026-12-03T07:58:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5337,7 +5337,7 @@
    "crons": [
     "10 8 * * *"
    ],
-   "nextRun": "2026-12-02T08:10:00Z",
+   "nextRun": "2026-12-03T08:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5601,7 +5601,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-02T07:42:45Z"
+     "lastChange": "2026-12-02T08:01:20Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5955,7 +5955,7 @@
    "crons": [
     "20 8 * * *"
    ],
-   "nextRun": "2026-12-02T08:20:00Z",
+   "nextRun": "2026-12-03T08:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
