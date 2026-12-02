@@ -25,7 +25,7 @@ tabla 18100268 29337 filas
 rmpi 74 series
 tabla 18100004 1156923 filas
 cpi 15 series
-tabla 32100107 9710 filas
+tabla 32100107 9996 filas
 descartada ca-sc-aqua-alberta-total-aquaculture-cad-a: 7 puntos, ultimo 1997
 descartada ca-sc-aqua-alberta-total-aquaculture-t-a: 7 puntos, ultimo 1997
 descartada ca-sc-aqua-canada-re-stocking-cad-a: 17 puntos, ultimo 2012
