@@ -28,7 +28,12 @@ def opener():
     cj = http.cookiejar.CookieJar()
     op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
     op.addheaders = [("User-Agent", "Mozilla/5.0 (compatible; DehesaIndex/1.0; +https://dehesaindex.com)")]
-    op.open(URL + "?ec=default&action=Static&url=openData.jsp&page=1", timeout=120).read()   # sesión (cookie) como en el navegador
+    global URL
+    r = op.open(URL + "?ec=default&action=Static&url=openData.jsp&page=1", timeout=120)   # sesión (cookie) como en el navegador
+    r.read()
+    # La Junta redirige (302) el servlet a otro host (ws142, dic 2026); un POST redirigido llega como GET y devuelve la portada.
+    # Se usa la dirección final de la redirección para los POST.
+    URL = r.geturl().split("?", 1)[0]
     return op
 def fetch_year(op, y, last_week):
     data = [("ec", "default"), ("action", "OpenData"), ("tiposPrecio", "-1,0"), ("listPosComercial", POSICIONES), ("desglose", "subtipo"),
