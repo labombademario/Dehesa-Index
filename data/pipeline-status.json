@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T14:39:00Z",
+ "generatedAt": "2026-12-02T14:57:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 328,
@@ -11,13 +11,13 @@
  },
  "global": "error",
  "deploy": {
-  "status": "error",
+  "status": "ok",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 20.4,
-  "prodGeneratedAt": "2026-12-01T05:46:20.808355+00:00",
+  "lagHours": 0.0,
+  "prodGeneratedAt": "2026-12-02T02:12:56.916379+00:00",
   "repoGeneratedAt": "2026-12-02T02:12:56.916379+00:00",
-  "checkedAt": "2026-12-02T14:39:00Z"
+  "checkedAt": "2026-12-02T14:57:00Z"
  },
  "pipelines": [
   {
@@ -1551,7 +1551,7 @@
    "crons": [
     "50 14 * * 3"
    ],
-   "nextRun": "2026-12-02T14:50:00Z",
+   "nextRun": "2026-12-09T14:50:00Z",
    "files": [
     {
      "path": "data/country-stats.json",
@@ -2291,8 +2291,8 @@
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR: año 2025: ValueError('respuesta inesperada: \\'\\\\n\\\\n\\\\n\\\\n\\\\n<!DOCTYPE html>\\\\n<html lang=\"es\">\\\\n\\\\n    <head>\\\\n    \\\\n    \\\\t<!-- Google tag (gtag.js) -->\\\\n\\\\t\\\\t<script async src=\"https://w\\'')"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 1
    },
    "status": "error",
@@ -5107,7 +5107,7 @@
     "30 14 * * 1",
     "40 14 * * 3"
    ],
-   "nextRun": "2026-12-02T14:40:00Z",
+   "nextRun": "2026-12-04T22:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5562,14 +5562,14 @@
     },
     {
      "path": "data/series-registry.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:44:52Z"
     },
     {
      "path": "data/watch"
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/product-compare.json",
@@ -5586,26 +5586,26 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-02T14:39:11Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-02T14:39:11Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/products"
     },
     {
      "path": "data/relationships.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:44:52Z"
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-02T14:25:01Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -5629,30 +5629,30 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:44:52Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -5660,7 +5660,7 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-01T16:07:46Z"
+     "lastChange": "2026-12-02T14:47:47Z"
     },
     {
      "path": "data/home-explore.json",
@@ -5668,7 +5668,7 @@
     },
     {
      "path": "data/cap/index.json",
-     "lastChange": "2026-12-01T01:54:27Z"
+     "lastChange": "2026-12-02T14:44:52Z"
     },
     {
      "path": "data/blog/posts.json",
@@ -7400,7 +7400,7 @@
    "crons": [
     "40 14 * * 3"
    ],
-   "nextRun": "2026-12-02T14:40:00Z",
+   "nextRun": "2026-12-09T14:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
