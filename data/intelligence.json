@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-02T14:39:02.973Z",
+  "generatedAt": "2026-12-02T15:11:31.498Z",
   "engine": "Dehesa Intelligence Engine 2.0",
   "methodology": {
     "noSyntheticSeries": true,
@@ -2375,7 +2375,7 @@
       "observationDate": "2026-11-01",
       "periodChangePct": -0.4711307137129195,
       "yoyPct": null,
-      "volatility": 0.042113966057880016,
+      "volatility": 0.04209220323667273,
       "points": 120,
       "coverageStart": "2016-12-01",
       "coverageEnd": "2026-11-01",
@@ -2394,7 +2394,7 @@
       "observationDate": "2026-11-01",
       "periodChangePct": -1.2008234217749214,
       "yoyPct": null,
-      "volatility": 0.03263100992897027,
+      "volatility": 0.0326012474239554,
       "points": 120,
       "coverageStart": "2016-12-01",
       "coverageEnd": "2026-11-01",
