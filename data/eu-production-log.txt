@@ -20,7 +20,7 @@ descartada eu-prod-uk-cereal-soft-wheat-yield: 18 puntos, ultimo 2019
 descartada eu-prod-uk-cereal-triticale-area: 18 puntos, ultimo 2019
 descartada eu-prod-uk-cereal-triticale-production: 18 puntos, ultimo 2019
 descartada eu-prod-uk-cereal-triticale-yield: 18 puntos, ultimo 2019
-cereal: 6237 filas, +608 series
+cereal: 6237 filas, +611 series
 descartada eu-prod-uk-oilseeds-broad-field-beans-area: 20 puntos, ultimo 2019
 descartada eu-prod-uk-oilseeds-broad-field-beans-production: 20 puntos, ultimo 2019
 descartada eu-prod-uk-oilseeds-broad-field-beans-yield: 20 puntos, ultimo 2019
@@ -40,7 +40,7 @@ descartada eu-prod-uk-oilseeds-soybean-yield: 20 puntos, ultimo 2019
 descartada eu-prod-uk-oilseeds-sunflower-seed-area: 20 puntos, ultimo 2019
 descartada eu-prod-uk-oilseeds-sunflower-seed-production: 20 puntos, ultimo 2019
 descartada eu-prod-uk-oilseeds-sunflower-seed-yield: 20 puntos, ultimo 2019
-oilseeds: 5239 filas, +440 series
+oilseeds: 5239 filas, +449 series
 rice: 585 filas, +99 series
 descartada eu-prod-at-sugar-austria-area: 2 puntos, ultimo 2024
 descartada eu-prod-at-sugar-austria-production: 2 puntos, ultimo 2024
@@ -93,4 +93,4 @@ descartada eu-prod-sk-sugar-slovakia-yield: 2 puntos, ultimo 2024
 sugar: 65 filas, +9 series
 descartada eu-prod-cy-olive-oil-monthly: 65 puntos, ultimo 2020-12
 descartada eu-prod-mt-olive-oil-monthly: 18 puntos, ultimo 2015-11
-olive: 666 filas, +7 series
+olive: 670 filas, +7 series
