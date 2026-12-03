@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T14:58:00Z",
+ "generatedAt": "2026-12-03T15:29:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 324,
-  "late": 11,
+  "ok": 323,
+  "late": 12,
   "error": 13,
   "not_run": 2,
   "unknown": 0
@@ -16,8 +16,8 @@
   "build": null,
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-03T14:49:04.831135+00:00",
-  "repoGeneratedAt": "2026-12-03T02:05:48.555923+00:00",
-  "checkedAt": "2026-12-03T14:58:00Z"
+  "repoGeneratedAt": "2026-12-03T14:49:04.831135+00:00",
+  "checkedAt": "2026-12-03T15:29:00Z"
  },
  "pipelines": [
   {
@@ -4031,9 +4031,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-01T02:39:26Z",
-    "durationSec": 644,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46562724413"
+    "startedAt": "2026-12-03T15:08:08Z",
+    "durationSec": 649,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47134875210"
    },
    "recent": {
     "runs": 10,
@@ -5235,7 +5235,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-03T15:17:00Z",
+   "nextRun": "2026-12-03T18:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5561,7 +5561,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-03T15:10:00Z",
+   "nextRun": "2026-12-03T18:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5612,7 +5612,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-03T13:59:03Z"
+     "lastChange": "2026-12-03T15:02:09Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7146,7 +7146,7 @@
    "crons": [
     "25 15 * * 4"
    ],
-   "nextRun": "2026-12-03T15:25:00Z",
+   "nextRun": "2026-12-10T15:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7586,7 +7586,7 @@
    "crons": [
     "20 15 * * 1-5"
    ],
-   "nextRun": "2026-12-03T15:20:00Z",
+   "nextRun": "2026-12-04T15:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7600,7 +7600,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 72.0
   },
   {
