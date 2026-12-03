@@ -43,4 +43,10 @@ async function sync(label, items, title, intro) {
 try {
   await sync('web-alerta', R.problems, `La web necesita atencion: ${R.problems.length} problema(s)`, 'El vigilante de dehesaindex.com ha encontrado algo que afecta a los visitantes:');
   await sync('web-aviso', R.warnings, `Aviso de la web: ${R.warnings.length} punto(s) a vigilar`, 'Nada esta roto todavia, pero conviene mirarlo antes de que lo este:');
+  // Vigilancias semanales que escriben sus propios ficheros (update-actions-watch.yml, update-source-watch.yml)
+  const watch = (f) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch (e) { return null; } };
+  const A = watch('data/actions-watch.json');
+  if (A) await sync('mantenimiento', A.items.map(i => i.text), `Mantenimiento de la automatizacion: ${A.items.length} punto(s)`, `Nada esta roto: son versiones nuevas o fines de soporte de lo que usan los workflows (comprobado el ${A.checkedAt}). Conviene actualizarlo antes de que GitHub retire lo viejo:`);
+  const S = watch('data/source-watch.json');
+  if (S) await sync('fuentes-revisar', S.items.map(i => i.text), `Fuentes a revisar: ${S.items.length} enlace(s) o licencia(s)`, `La vigilancia semanal de las fuentes (comprobado el ${S.checkedAt}) ha encontrado enlaces rotos o paginas de licencia que han cambiado. No se ha tocado nada: hay que revisarlo a mano.`);
 } catch (e) { console.log('::warning::No se pudo actualizar el aviso en GitHub: ' + e.message); }

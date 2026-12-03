@@ -1,0 +1,52 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Dehesa Index - mantenimiento: versiones de acciones, runner, Node y Python usados por los workflows",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "checkedAt",
+  "used",
+  "items",
+  "errors",
+  "note"
+ ],
+ "properties": {
+  "schemaVersion": {
+   "type": "integer"
+  },
+  "checkedAt": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "kind",
+     "name",
+     "severity",
+     "text"
+    ],
+    "properties": {
+     "text": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "note": {
+   "type": "string"
+  },
+  "used": {
+   "type": "object"
+  },
+  "errors": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

@@ -2107,6 +2107,14 @@
    [
     "us_climate_states"
    ]
+  ],
+  "actions-watch.json": [
+   "actions-watch",
+   []
+  ],
+  "source-watch.json": [
+   "source-watch",
+   []
   ]
  },
  "globs": {
@@ -2614,7 +2622,9 @@
  "optional": [
   "italy-land/land.json",
   "es-climate-provinces.json",
-  "eu-region-climate.json"
+  "eu-region-climate.json",
+  "actions-watch.json",
+  "source-watch.json"
  ],
  "uk-tiff-regions.json": [
   "uk-tiff-regions",

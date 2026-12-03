@@ -2486,6 +2486,28 @@ sources:
     check: python3 scripts/validate-data.py --no-report --files data/legal-review.json
     data: [legal-review.json]
     message: Comprobación automática del aviso legal
+  - id: actions-watch
+    name: Maintenance watch of the automation (GitHub actions, runner image, Node and Python versions)
+    cron: ['29 5 * * 1']
+    runner: node
+    script: scripts/check-actions-updates.mjs
+    timeout: 10
+    script_timeout: 5
+    continue: true
+    check: python3 scripts/validate-data.py --no-report --files data/actions-watch.json
+    data: [actions-watch.json]
+    message: Vigilancia de mantenimiento de la automatizacion
+  - id: source-watch
+    name: Watch source websites and licence pages (broken links and licence text changes)
+    cron: ['47 4 * * 3']
+    runner: node
+    script: scripts/check-source-links.mjs
+    timeout: 20
+    script_timeout: 15
+    continue: true
+    check: python3 scripts/validate-data.py --no-report --files data/source-watch.json
+    data: [source-watch.json]
+    message: Vigilancia de enlaces y licencias de las fuentes
   - id: us-states
     name: Update US data by state (USDA NASS Quick Stats and USDA ERS farm income)
     cron: ['40 21 * * 5']

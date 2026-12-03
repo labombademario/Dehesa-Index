@@ -1,0 +1,74 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-12-03",
+ "used": {
+  "actions": {
+   "actions/checkout@v6": 366,
+   "actions/setup-node@v6": 32,
+   "actions/upload-artifact@v6": 1,
+   "actions/setup-python@v6": 15,
+   "actions/cache@v4": 2
+  },
+  "runners": {
+   "24.04": 366
+  },
+  "node": {
+   "22": 32
+  },
+  "python": {
+   "3.12": 15
+  },
+  "npx": {
+   "wrangler@4": 1
+  }
+ },
+ "items": [
+  {
+   "kind": "action",
+   "name": "actions/checkout",
+   "current": "v6",
+   "latest": "v7",
+   "uses": 366,
+   "severity": "update",
+   "text": "actions/checkout: se usa v6 en 366 sitio(s) y ya existe v7 (cambiarlo en scripts/gen-workflows.py y en los workflows escritos a mano, y regenerar)"
+  },
+  {
+   "kind": "action",
+   "name": "actions/setup-node",
+   "current": "v6",
+   "latest": "v7",
+   "uses": 32,
+   "severity": "update",
+   "text": "actions/setup-node: se usa v6 en 32 sitio(s) y ya existe v7 (cambiarlo en scripts/gen-workflows.py y en los workflows escritos a mano, y regenerar)"
+  },
+  {
+   "kind": "action",
+   "name": "actions/upload-artifact",
+   "current": "v6",
+   "latest": "v7",
+   "uses": 1,
+   "severity": "update",
+   "text": "actions/upload-artifact: se usa v6 en 1 sitio(s) y ya existe v7 (cambiarlo en scripts/gen-workflows.py y en los workflows escritos a mano, y regenerar)"
+  },
+  {
+   "kind": "action",
+   "name": "actions/setup-python",
+   "current": "v6",
+   "latest": "v7",
+   "uses": 15,
+   "severity": "update",
+   "text": "actions/setup-python: se usa v6 en 15 sitio(s) y ya existe v7 (cambiarlo en scripts/gen-workflows.py y en los workflows escritos a mano, y regenerar)"
+  },
+  {
+   "kind": "action",
+   "name": "actions/cache",
+   "current": "v4",
+   "latest": "v6",
+   "uses": 2,
+   "severity": "update",
+   "text": "actions/cache: se usa v4 en 2 sitio(s) y ya existe v6 (cambiarlo en scripts/gen-workflows.py y en los workflows escritos a mano, y regenerar)"
+  }
+ ],
+ "errors": [],
+ "note": "Solo informa. Versiones mayores nuevas y fin de soporte (endoflife.date) de lo que usan los workflows. Lo lee monitor-web.yml para el aviso «mantenimiento»."
+}
