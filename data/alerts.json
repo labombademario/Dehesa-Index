@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T15:34:53.876Z",
+  "generatedAt": "2026-12-03T17:24:31.469Z",
   "status": "informational",
   "rules": [
     {
@@ -53,15 +53,6 @@
       "sourceId": "usda_nass",
       "severity": "high",
       "changePct": -11.11,
-      "observationDate": "2026-10-01"
-    },
-    {
-      "type": "period_move",
-      "product": "gas_natural",
-      "region": "eu",
-      "sourceId": "world_bank",
-      "severity": "high",
-      "changePct": 12.12,
       "observationDate": "2026-10-01"
     },
     {
@@ -214,8 +205,8 @@
       "region": "us",
       "sourceId": "eia",
       "severity": "high",
-      "changePct": -14.43,
-      "observationDate": "2026-11-01"
+      "changePct": 20.31,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
