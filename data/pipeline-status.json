@@ -6,7 +6,7 @@
   "ok": 327,
   "late": 7,
   "error": 14,
-  "not_run": 0,
+  "not_run": 2,
   "unknown": 0
  },
  "global": "error",
@@ -20,6 +20,23 @@
   "checkedAt": "2026-12-03T12:25:00Z"
  },
  "pipelines": [
+  {
+   "workflow": "update-actions-watch.yml",
+   "name": "Maintenance watch of the automation (GitHub actions, runner image, Node and Python versions)",
+   "crons": [
+    "29 5 * * 1"
+   ],
+   "nextRun": null,
+   "files": [],
+   "last": null,
+   "recent": {
+    "runs": 0,
+    "success": 0,
+    "failed": 0
+   },
+   "status": "not_run",
+   "expectedEveryHours": 168.0
+  },
   {
    "workflow": "update-alberta-weekly.yml",
    "name": "Dehesa Data — Alberta semanal (Weekly Market Review)",
@@ -6178,6 +6195,23 @@
    },
    "status": "ok",
    "expectedEveryHours": 648.0
+  },
+  {
+   "workflow": "update-source-watch.yml",
+   "name": "Watch source websites and licence pages (broken links and licence text changes)",
+   "crons": [
+    "47 4 * * 3"
+   ],
+   "nextRun": null,
+   "files": [],
+   "last": null,
+   "recent": {
+    "runs": 0,
+    "success": 0,
+    "failed": 0
+   },
+   "status": "not_run",
+   "expectedEveryHours": 168.0
   },
   {
    "workflow": "update-spain-balances.yml",
