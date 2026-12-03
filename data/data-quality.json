@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T18:12:46Z",
+ "generatedAt": "2026-12-03T17:16:35Z",
  "summary": {
   "files": 104,
   "errors": 0,
@@ -15,10 +15,10 @@
    "warnings": [],
    "stats": {
     "series": 215,
-    "points": 21608,
+    "points": 21616,
     "lines": 0
    },
-   "generatedAt": "2026-11-25T23:25:02Z",
+   "generatedAt": "2026-12-03T16:59:08Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -382,7 +382,7 @@
     "points": 4582,
     "lines": 0
    },
-   "generatedAt": "2026-11-25T18:13:09Z",
+   "generatedAt": "2026-12-03T09:29:10Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -400,7 +400,7 @@
     "points": 18251,
     "lines": 0
    },
-   "generatedAt": "2026-11-25T18:14:01Z",
+   "generatedAt": "2026-12-03T09:29:51Z",
    "info": [],
    "nWarnings": 1,
    "nErrors": 0
@@ -524,7 +524,7 @@
     "points": 2708,
     "lines": 0
    },
-   "generatedAt": "2026-11-25T17:32:07Z",
+   "generatedAt": "2026-12-03T08:05:01Z",
    "info": [],
    "nWarnings": 2,
    "nErrors": 0
@@ -921,10 +921,10 @@
    ],
    "stats": {
     "series": 298,
-    "points": 46268,
+    "points": 46284,
     "lines": 0
    },
-   "generatedAt": "2026-11-25T23:17:36Z",
+   "generatedAt": "2026-12-03T16:50:47Z",
    "info": [],
    "nWarnings": 23,
    "nErrors": 0
@@ -1050,7 +1050,7 @@
     "points": 9086,
     "lines": 0
    },
-   "generatedAt": "2026-12-02T03:13:39Z",
+   "generatedAt": "2026-12-03T07:57:31Z",
    "info": [],
    "nWarnings": 11,
    "nErrors": 0
@@ -1159,10 +1159,10 @@
    "warnings": [],
    "stats": {
     "series": 288,
-    "points": 13503,
+    "points": 13557,
     "lines": 0
    },
-   "generatedAt": "2026-11-25T19:19:23Z",
+   "generatedAt": "2026-12-03T11:39:32Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1200,11 +1200,11 @@
     "FI/eu-prod-fi-oilseeds-broad-field-beans-area: salto 2.3 -> 9.43 en 2010 (mediana previa 0.3)"
    ],
    "stats": {
-    "series": 1163,
-    "points": 29326,
+    "series": 1175,
+    "points": 29647,
     "lines": 0
    },
-   "generatedAt": "2026-11-18T18:32:58Z",
+   "generatedAt": "2026-12-03T12:02:20Z",
    "info": [],
    "nWarnings": 59,
    "nErrors": 0
@@ -1252,7 +1252,7 @@
     "points": 798,
     "lines": 0
    },
-   "generatedAt": "2026-11-25T18:12:09Z",
+   "generatedAt": "2026-12-03T09:27:24Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1424,10 +1424,10 @@
    ],
    "stats": {
     "series": 118,
-    "points": 9929,
+    "points": 9931,
     "lines": 0
    },
-   "generatedAt": "2026-11-25T17:25:17Z",
+   "generatedAt": "2026-12-03T07:49:22Z",
    "info": [],
    "nWarnings": 4,
    "nErrors": 0
@@ -1646,7 +1646,7 @@
     "points": 19057,
     "lines": 0
    },
-   "generatedAt": "2026-11-29T18:03:57Z",
+   "generatedAt": "2026-12-03T11:52:25Z",
    "info": [],
    "nWarnings": 1,
    "nErrors": 0
@@ -1707,10 +1707,10 @@
    "warnings": [],
    "stats": {
     "series": 35,
-    "points": 4678,
+    "points": 4679,
     "lines": 0
    },
-   "generatedAt": "2026-12-01T16:06:19Z",
+   "generatedAt": "2026-12-02T18:16:42Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -2132,11 +2132,11 @@
    "errors": [],
    "warnings": [],
    "stats": {
-    "series": 5,
-    "points": 1201,
+    "series": 6,
+    "points": 1647,
     "lines": 0
    },
-   "generatedAt": "2026-12-02T03:36:00Z",
+   "generatedAt": "2026-12-03T08:17:19Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
