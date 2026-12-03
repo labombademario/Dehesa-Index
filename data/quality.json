@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T14:51:37.927Z",
+  "generatedAt": "2026-12-03T15:34:53.232Z",
   "scope": {
     "latestObservations": 209,
-    "historyObservations": 49466,
+    "historyObservations": 49467,
     "verified": 209,
     "pending": 0,
     "stale": 2,
     "freshness": {
-      "FRESH": 77,
-      "LIVE": 128,
+      "FRESH": 76,
+      "LIVE": 129,
       "EXPECTED_DELAY": 1,
       "HISTORICAL": 1,
       "STALE": 2
@@ -3342,13 +3342,13 @@
       "sourceId": "world_bank",
       "status": "verified",
       "comparability": "not_comparable",
-      "observationDate": "2026-10-01",
-      "publicationDate": "2026-11-03",
-      "verifiedAt": "2026-12-02T11:32:58Z",
+      "observationDate": "2026-11-01",
+      "publicationDate": "2026-12-02",
+      "verifiedAt": "2026-12-03T15:34:51Z",
       "frequency": "monthly",
-      "historyPoints": 562,
-      "ageDays": 33,
-      "freshness": "FRESH",
+      "historyPoints": 563,
+      "ageDays": 3,
+      "freshness": "LIVE",
       "stale": false
     },
     {

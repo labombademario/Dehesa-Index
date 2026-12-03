@@ -49447,6 +49447,7 @@ trigo_duro,eu,eu_agrifood,2026-11-01,2026-11-05,2026-11-05,288,EUR,tonelada,week
 trigo_pienso_ab,ca,alberta_ag,2026-11-01,2026-11-06,2026-11-08,246.29,CAD,tonelada,weekly,verified,2026-11-08T00:53:12Z,directional,
 trigo,eu,eu_agrifood,2026-11-01,2026-11-05,2026-11-05,266.8,EUR,tonelada,weekly,verified,2026-11-05T20:58:21.899Z,directional,
 urea_ab,ca,alberta_ag,2026-11-01,2026-11-28,2026-11-28,924.1,CAD,tonelada,monthly,verified,2026-11-28T00:42:53Z,directional,
+urea,eu,world_bank,2026-11-01,2026-12-02,2026-12-03,414.4,USD,tonelada,monthly,verified,2026-12-03T15:34:51Z,not_comparable,
 vaca,eu,eu_agrifood,2026-11-01,2026-11-05,2026-11-05,612.92,EUR,100kg,weekly,verified,2026-11-05T20:58:13.900Z,directional,
 vacas_ni,uk,daera_ni,2026-11-01,2026-11-25,2026-11-25,4.578,GBP,kg,weekly,verified,2026-11-25T02:30:54Z,directional,
 vacas_r3_ni,uk,daera_ni,2026-11-01,2026-11-25,2026-11-25,5.207,GBP,kg,weekly,verified,2026-11-25T02:30:54Z,directional,
