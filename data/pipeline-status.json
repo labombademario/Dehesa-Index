@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T15:29:00Z",
+ "generatedAt": "2026-12-03T15:45:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 323,
-  "late": 12,
+  "ok": 324,
+  "late": 11,
   "error": 13,
   "not_run": 2,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-03T14:49:04.831135+00:00",
   "repoGeneratedAt": "2026-12-03T14:49:04.831135+00:00",
-  "checkedAt": "2026-12-03T15:29:00Z"
+  "checkedAt": "2026-12-03T15:45:00Z"
  },
  "pipelines": [
   {
@@ -1027,7 +1027,7 @@
    "crons": [
     "35 15 * * 1,4"
    ],
-   "nextRun": "2026-12-03T15:35:00Z",
+   "nextRun": "2026-12-07T15:35:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4447,7 +4447,7 @@
    "crons": [
     "30 15 * * 1,4"
    ],
-   "nextRun": "2026-12-03T15:30:00Z",
+   "nextRun": "2026-12-07T15:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5597,11 +5597,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-03T14:53:48Z"
+     "lastChange": "2026-12-03T15:35:06Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-03T14:53:48Z"
+     "lastChange": "2026-12-03T15:35:06Z"
     },
     {
      "path": "data/products"
@@ -5612,7 +5612,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-03T15:02:09Z"
+     "lastChange": "2026-12-03T15:34:16Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8314,16 +8314,16 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-02T11:32:24Z",
-    "durationSec": 60,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46872208247"
+    "startedAt": "2026-12-03T15:34:20Z",
+    "durationSec": 54,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47140149003"
    },
    "recent": {
     "runs": 10,
     "success": 10,
     "failed": 0
    },
-   "status": "late",
+   "status": "ok",
    "expectedEveryHours": 24.0
   }
  ]
