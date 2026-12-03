@@ -3514,6 +3514,9 @@ def france_vigieau(doc, errs, warns, stats):
     fm = doc.get("farm")
     if fm:
         deps = {d["code"]: d for d in doc["departments"]}
+        # sin minimo fijo de departamentos: las restricciones bajan con la temporada (63 -> 48 en noviembre-diciembre de 2026);
+        # lo que no puede pasar es que haya departamentos con restricciones y el bloque agrario venga vacio
+        if not fm["departments"] and any(d["level"] is not None for d in doc["departments"]): errs.append("france-vigieau farm: hay departamentos con restricciones y ningun departamento con zonas"); return
         for k, v in fm["departments"].items():
             if k not in deps: errs.append("france-vigieau farm: departamento %r desconocido" % k); return
             if not (isinstance(v["z"], int) and v["z"] >= 1): errs.append("france-vigieau farm %s: numero de zonas invalido" % k); return

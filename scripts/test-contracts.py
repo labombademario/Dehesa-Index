@@ -322,6 +322,7 @@ CASES = [
  ("france-vigieau.json", "recuento que no cuadra con los departamentos", lambda d: d["counts"].__setitem__("crise", d["counts"]["crise"] + 3)),
  ("france-vigieau.json", "reparto de riego que supera las zonas", lambda d: d["farm"]["departments"][next(iter(d["farm"]["departments"]))].__setitem__("irr", [99, 0, 0])),
  ("france-vigieau.json", "zonas de un departamento que no existe", lambda d: d["farm"]["departments"].__setitem__("99X", {"z": 1, "irr": [0, 0, 0], "wat": [0, 0, 0]})),
+ ("france-vigieau.json", "bloque agrario vacio con departamentos en restriccion", lambda d: d["farm"].__setitem__("departments", {})),
  ("france-vigieau.json", "historial con fechas que no crecen", lambda d: d["history"].append(dict(d["history"][-1]))),
  ("france-cereobs.json", "porcentaje por encima de 100", lambda d: d["national"][-1].__setitem__(1, 140)),
  ("france-cereobs.json", "clases de estado que no suman 100", lambda d: [r for r in d["national"] if all(v is not None for v in r[-5:])][-1].__setitem__(-1, 60)),  # ultima semana con las 5 clases (al final de campana la fuente ya no da estado)

@@ -81,8 +81,7 @@
    ],
    "properties": {
     "departments": {
-     "type": "object",
-     "minProperties": 50
+     "type": "object"
     },
     "guide": {
      "type": "array"
