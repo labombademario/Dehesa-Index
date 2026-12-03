@@ -1,6 +1,6 @@
 cultivos 34001 valores
 explotaciones 8024 valores
-sacrificios 8536 valores
+sacrificios 8556 valores
 indice de precios 63 valores
 fruta 120 valores
 lacteos 1524 valores; sin dato publicado: ['butter', 'condensed', 'milk_powder', 'smp', 'whey_powder']
