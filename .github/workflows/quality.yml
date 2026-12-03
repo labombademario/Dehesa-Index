@@ -409,6 +409,9 @@ jobs:
       - name: Repo growth budget (tamano de ficheros, data/ e historial)
         run: python3 scripts/check-repo-growth.py
 
+      - name: Limites de despliegue de Cloudflare (25 MiB por fichero, 20.000 ficheros)
+        run: node scripts/check-deploy-limits.mjs
+
       - name: Glosario al dia (data/glosario-*.json desde scripts/glosario_entries.py)
         run: python3 scripts/build-glosario.py --check
 

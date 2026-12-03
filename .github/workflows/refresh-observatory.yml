@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-  actions: read
+  actions: write   # para lanzar el despliegue al terminar
 concurrency:
   group: dehesa-observatory
   cancel-in-progress: false
@@ -38,3 +38,10 @@ jobs:
           PUBLISH_DERIVED: data/pipeline-status.json data/observatory.json README.md
           PUBLISH_REGEN: python3 scripts/build-pipeline-status.py && python3 scripts/build-observatory.py && python3 scripts/build-readme-status.py
         run: bash scripts/publish-data.sh "Observatorio y estado de pipelines (tras una publicacion de datos)" data/pipeline-status.json data/observatory.json README.md
+      - name: Desplegar la web con los datos nuevos
+        # Los commits de GITHUB_TOKEN no disparan workflows por push; workflow_dispatch si. La cola de deploy-cloudflare.yml agrupa
+        # las peticiones seguidas (uno en curso y, como mucho, otro pendiente).
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy-cloudflare.yml --ref main && echo "Despliegue lanzado" || echo "::warning::No se pudo lanzar el despliegue; queda el horario de respaldo y el vigilante"

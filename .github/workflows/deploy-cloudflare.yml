@@ -1,7 +1,9 @@
 name: Deploy to Cloudflare Workers
 # Publica la web con `wrangler deploy` desde GitHub, en vez de las compilaciones de Cloudflare (Workers Builds), cuyo cupo gratuito se agoto.
 # - Cambios de codigo o paginas (todo salvo data/): se publican al llegar a main.
-# - Datos (data/): los commits de los pipelines no disparan otros workflows, asi que se publican cada 3 horas.
+# - Datos (data/): los commits de los pipelines no disparan otros workflows por push. Desde el 3-dic-2026 los publica
+#   refresh-observatory.yml (que corre tras cada publicacion de datos) lanzando este workflow; el horario de cada 3 horas
+#   queda de respaldo, porque GitHub se salta muchas ejecuciones programadas. El vigilante (monitor-web.yml) lo relanza si la web se atrasa.
 # - A mano: pestana Actions -> Run workflow.
 # Requiere el secreto de repositorio CLOUDFLARE_API_TOKEN (token con permiso "Edit Cloudflare Workers"). Sin el, el workflow se salta con un aviso.
 on:
@@ -13,7 +15,7 @@ on:
   workflow_dispatch:
 concurrency:
   group: deploy-cloudflare
-  cancel-in-progress: true
+  cancel-in-progress: false   # un despliegue en curso termina; de los pendientes GitHub deja solo el mas reciente
 permissions:
   contents: read
 jobs:
@@ -30,6 +32,9 @@ jobs:
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "::warning::Falta el secreto CLOUDFLARE_API_TOKEN: no se publica."; echo "ok=no" >> "$GITHUB_OUTPUT"; else echo "ok=yes" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v6
         if: steps.tk.outputs.ok == 'yes'
+      - name: Limites de Cloudflare (25 MiB por fichero, 20.000 ficheros)
+        if: steps.tk.outputs.ok == 'yes'
+        run: node scripts/check-deploy-limits.mjs
       - name: Publicar
         if: steps.tk.outputs.ok == 'yes'
         run: npx --yes wrangler@4 deploy

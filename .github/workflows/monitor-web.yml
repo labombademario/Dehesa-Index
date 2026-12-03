@@ -1,0 +1,47 @@
+name: Vigilante de la web
+# Comprueba la web publicada como la ve un visitante (scripts/check-live.mjs): que responde, que la 404 es la nuestra, que los datos
+# servidos no van atrasados respecto a main, que el codigo servido es el de main y los limites de Cloudflare. Si algo falla abre un
+# issue «web-alerta» (GitHub avisa a Mario por correo y en la app) y lo cierra solo al arreglarse; los avisos van a «web-aviso».
+# Corre tras cada despliegue y cada hora. Si encuentra datos sin desplegar, relanza el despliegue una vez.
+on:
+  workflow_run:
+    workflows: ["Deploy to Cloudflare Workers"]
+    types: [completed]
+  schedule:
+    - cron: '43 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  actions: write
+concurrency:
+  group: monitor-web
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - name: Dar tiempo a Cloudflare tras un despliegue
+        if: github.event_name == 'workflow_run'
+        run: sleep 90
+      - name: Comprobar la web publicada
+        id: live
+        run: |
+          node scripts/check-live.mjs --json > live.json && echo "ok=yes" >> "$GITHUB_OUTPUT" || echo "ok=no" >> "$GITHUB_OUTPUT"
+          cat live.json
+          echo "stale=$(node -e "const r=require('./live.json');console.log(r.problems.some(p=>/sin desplegar|no llego/.test(p))?'yes':'no')")" >> "$GITHUB_OUTPUT"
+          # atraso grave: mas de 12 h de datos sin desplegar o mas de 3 h de codigo sin desplegar (el relanzamiento no esta bastando)
+          echo "severe=$(node -e "const i=require('./live.json').info||{};console.log((i.dataLagH||0)>12||(i.codeLagMin||0)>180?'yes':'no')")" >> "$GITHUB_OUTPUT"
+      - name: Relanzar el despliegue si hay cambios sin desplegar
+        if: steps.live.outputs.stale == 'yes' && github.event_name != 'workflow_run'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy-cloudflare.yml --ref main && echo "Despliegue relanzado"
+      - name: Avisar (issue) o cerrar el aviso
+        # Si lo unico que falla es un despliegue pendiente que se acaba de relanzar, no se avisa: lo comprueba la pasada de despues del despliegue.
+        if: github.event_name == 'workflow_run' || steps.live.outputs.stale != 'yes' || steps.live.outputs.severe == 'yes'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/alert-web-issue.mjs live.json
