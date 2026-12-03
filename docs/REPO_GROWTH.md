@@ -59,3 +59,14 @@ No se ha borrado ni reescrito historia ni datos historicos. Todo lo anterior es 
 - `data/` pesa 428 MB (1 oct: 111 MB): el crecimiento viene de los paises y fuentes nuevos (Belgica, Portugal, Paises Bajos, Reino Unido, Canada, USDA). El historial git (pack) ~650 MB; limites del pack: aviso 800, fallo 1000.
 - Mayores: `data/series` 49 MB, `data/app` 36, `data/ams` 31, `data/catalog` 24, `normalized.json` 23 (compactable ~26 %), `history.json` 17, `series-registry.json` 16.
 - Antes de volver a subir: compactar `normalized.json`, particionar `data/ams` por año y revisar `series-registry.json`.
+
+## Medicion del 2026-12-03 (historial 865 MB en GitHub, 1.216 MB en un clon local)
+- Copia completa del historial guardada como bundle (891 MB, 12 refs) en la sesion de trabajo; nada se ha reescrito todavia.
+- Prueba en una copia: recortar a 30 dias deja 475 MB y a 7 dias 229 MB, pero el repositorio crece ~13-18 MB/dia, asi que el recorte solo
+  dura unos 3 meses. Decision de Mario: atacar primero la causa.
+- Causas encontradas y corregidas:
+  1. `build-data-index.mjs` re-sellaba cada dia ~10.400 puntos del historico sin cambio de valor (snapshotDate, publicationDate, verifiedAt),
+     y eso arrastraba normalized.json, history.csv, prices/history y watch. Ahora un punto solo se reescribe si cambia el dato (23 filas/dia en la simulacion).
+  2. Las ~2.900 paginas generadas (datos/, regiones/, precios/, en/, fr/, it/) llevan la fecha de generacion y se reescribian todas en cada
+     reconstruccion. `scripts/stabilize-dates.mjs` devuelve a su version publicada las que solo cambian en la fecha (36 de 2.860 en la simulacion).
+- Pendiente: medir el crecimiento real unas semanas y, con la causa frenada, hacer un solo recorte del historial.
