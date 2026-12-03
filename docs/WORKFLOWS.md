@@ -2,7 +2,7 @@
 
 Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estado, la duracion y la proxima ejecucion de cada uno estan en `data/pipeline-status.json`.
 
-360 workflows (310 generados desde `sources.yml`, 50 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
+363 workflows (312 generados desde `sources.yml`, 51 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
 
 ## Hallazgos a revisar (no son fallos: un script o una salida compartida puede ser intencionado)
 
@@ -274,13 +274,15 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 
 | Workflow | Origen | Frecuencia | Scripts | Salidas | Acciones |
 |---|---|---|---|---|---|
-| deploy-cloudflare.yml | a mano | varias veces al dia | - | - | - |
+| deploy-cloudflare.yml | a mano | varias veces al dia | check-deploy-limits.mjs | - | - |
 | e2e-full.yml | a mano | semanal (1) | e2e-variants.mjs | - | - |
 | fetch-fao-areas.yml | a mano | manual / por evento | - | - | - |
+| monitor-web.yml | a mano | varias veces al dia | alert-web-issue.mjs, check-live.mjs | - | - |
 | refresh-observatory.yml | a mano | manual / por evento | build-observatory.py, build-pipeline-status.py, build-readme-status.py | - | - |
 | release-dispatch.yml | a mano | 2 veces al dia | release-dispatch.py | - | - |
 | send-digest.yml | a mano | semanal (1) | build-digest.py, send-digest.py | - | - |
 | sync-readme.yml | a mano | manual / por evento | build-docs.py, build-readme-status.py | - | - |
+| update-actions-watch.yml | generado | semanal (1) | check-actions-updates.mjs, detect-revisions.py, gen-workflows.py | actions-watch.json | finish, validate-files |
 | update-baltics-national.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-np-baltic.py | baltics-national-stats.json | finish, validate-files |
 | update-belgium.yml | generado | semanal (2,5) | detect-revisions.py, gen-workflows.py, update-belgium.py | belgium-stats.json | finish, validate-files |
 | update-climate.yml | a mano | semanal (2) | update-climate.mjs | climate-history.json, climate.json | finish, validate-files |
@@ -351,6 +353,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-regions-pl.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-poland-regions.py | poland-regions/regions.json | finish, validate-files |
 | update-rivers.yml | generado | varias veces al dia | detect-revisions.py, gen-workflows.py, update-rivers.py | rivers-be.json, rivers-ca.json, rivers-fi.json … | finish, validate-files |
 | update-sk-statdata.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-sk-statdata.py | sk-statdata-stats.json | finish, validate-files |
+| update-source-watch.yml | generado | semanal (3) | check-source-links.mjs, detect-revisions.py, gen-workflows.py | source-watch.json | finish, validate-files |
 | update-spain-balances.yml | generado | semanal (4) | detect-revisions.py, gen-workflows.py, update-spain-balances.py | spain-balances/cereals.json | finish, validate-files |
 | update-spain-crops.yml | generado | semanal (4) | detect-revisions.py, gen-workflows.py, update-spain-crops.py | spain-crops/index.json | finish, validate-files |
 | update-spain-hicp.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-spain-hicp.py | spain-hicp-stats.json | finish, validate-files |
