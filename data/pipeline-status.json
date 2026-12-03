@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T18:56:00Z",
+ "generatedAt": "2026-12-03T19:20:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 330,
-  "late": 5,
+  "ok": 329,
+  "late": 6,
   "error": 13,
   "not_run": 2,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-03T14:49:04.831135+00:00",
   "repoGeneratedAt": "2026-12-03T14:49:04.831135+00:00",
-  "checkedAt": "2026-12-03T18:56:00Z"
+  "checkedAt": "2026-12-03T19:20:00Z"
  },
  "pipelines": [
   {
@@ -5612,7 +5612,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-03T18:41:10Z"
+     "lastChange": "2026-12-03T19:01:36Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5828,7 +5828,7 @@
    "crons": [
     "15 7,10,13,16,19 * * 4,5"
    ],
-   "nextRun": "2026-12-03T19:15:00Z",
+   "nextRun": "2026-12-04T07:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5842,8 +5842,8 @@
     "success": 8,
     "failed": 2
    },
-   "status": "ok",
-   "expectedEveryHours": 12.0
+   "status": "late",
+   "expectedEveryHours": 3.0
   },
   {
    "workflow": "update-poland-eurostat.yml",
@@ -7046,9 +7046,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-26T01:11:10Z",
-    "durationSec": 242,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45734000422"
+    "startedAt": "2026-12-03T19:04:25Z",
+    "durationSec": 345,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47180920699"
    },
    "recent": {
     "runs": 10,
