@@ -152,4 +152,5 @@ await import('./build-home-pages.mjs');  // portadas /en/, /fr/, /it/ con hrefla
 await import('./build-blog-pages.mjs');  // blog semanal: pagina estatica por edicion APROBADA (hoy ninguna)
 await import('./build-crosslinks.mjs');  // enlaces internos entre tipos de pagina (datos, hubs de region, productos, portada)
 await import('./seo-gate.mjs');  // puerta de calidad: noindex y fuera del sitemap las landings con pocos datos
+await import('./stabilize-dates.mjs');  // paginas que solo cambian en la fecha de generacion: se dejan como estaban
 await import('./sitemap-lastmod.mjs');  // lastmod solo cuando cambia el contenido de la pagina
