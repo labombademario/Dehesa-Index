@@ -29,6 +29,7 @@ const latest = {
 };
 
 const historyMap = new Map();
+const seenInSnapshot = new Set();
 
 function periodToDate(period, year) {
   const p = String(period || '').trim().toLowerCase();
@@ -70,7 +71,16 @@ for (const observation of all) {
       verifiedAt: observation.verifiedAt || null,
       comparability: observation.comparability || 'review'
     };
-    if (!previous || String(row.snapshotDate) > String(previous.snapshotDate)) historyMap.set(id, row);
+    // Un snapshot posterior solo sustituye al punto si cambia el dato (valor, unidad o moneda): asi una revision se recoge, pero
+    // repetir el mismo valor no reescribe la fila con fechas nuevas. Antes cada ejecucion re-sellaba ~1.100 puntos sin cambios
+    // (snapshotDate, publicationDate, verifiedAt) y eso, multiplicado por los derivados, era buena parte del crecimiento del repositorio.
+    // snapshotDate/publicationDate/verifiedAt de un punto historico quedan como los del primer snapshot que publico ese valor.
+    // Dentro de un mismo snapshot manda la primera fila de cada id (como antes): las siguientes con el mismo id no cuentan.
+    const snapKey = row.snapshotDate + '|' + id;
+    if (seenInSnapshot.has(snapKey)) continue;
+    seenInSnapshot.add(snapKey);
+    const same = previous && previous.value === row.value && previous.unit === row.unit && previous.currency === row.currency;
+    if (!previous || (!same && String(row.snapshotDate) > String(previous.snapshotDate))) historyMap.set(id, row);
   }
 }
 
