@@ -42237,7 +42237,7 @@ cerdo,us,usda_nass,2023-08-01,2026-08-31,2026-10-21,73.7,USD,cwt,monthly,verifie
 cheddar,us,usda_ams_mars,2023-08-01,2026-11-04,2026-11-04,1.7041,USD,lb,weekly,verified,2026-11-04T03:11:15Z,directional,
 colza_de,eu,eu_agrifood,2023-08-01,2026-11-04,2026-11-04,411.57,EUR,tonelada,weekly,verified,2026-11-04T23:55:20Z,not_comparable,
 colza_fr,eu,eu_agrifood,2023-08-01,2026-11-04,2026-11-04,452,EUR,tonelada,weekly,verified,2026-11-04T23:55:20Z,not_comparable,
-colza_hu,eu,eu_agrifood,2023-08-01,2026-11-28,2026-11-28,387.81,EUR,tonelada,weekly,verified,2026-11-28T01:40:37Z,not_comparable,
+colza_hu,eu,eu_agrifood,2023-08-01,2026-12-03,2026-12-03,418.45,EUR,tonelada,weekly,verified,2026-12-03T19:59:37Z,not_comparable,
 colza_pl,eu,eu_agrifood,2023-08-01,2026-11-04,2026-11-04,447.69,EUR,tonelada,weekly,verified,2026-11-04T23:55:20Z,not_comparable,
 colza,ca,statcan,2023-08-01,2026-10-09,2026-10-25,794.97,CAD,tonelada,monthly,verified,2026-10-25T02:46:24Z,directional,
 colza,eu,eu_agrifood,2023-08-01,2026-10-10,2026-10-10,425.73,EUR,tonelada,weekly,verified,2026-10-10T03:41:25.210Z,directional,
