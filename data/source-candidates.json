@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T18:17:17Z",
+ "generatedAt": "2026-12-03T17:21:39Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -4377,7 +4377,7 @@
    "country": "EU",
    "scope": "integrated",
    "institution": "European Commission — Agri-food Data Portal (DG AGRI)",
-   "dataset": "Ya integrada (5568 series en el catalogo unificado)",
+   "dataset": "Ya integrada (5580 series en el catalogo unificado)",
    "products": [
     "barley",
     "butter",
@@ -4802,7 +4802,7 @@
    "country": "US",
    "scope": "integrated",
    "institution": "Federal Reserve Board (H.15 Selected Interest Rates, effective federal funds rate)",
-   "dataset": "Ya integrada (10 series en el catalogo unificado)",
+   "dataset": "Ya integrada (11 series en el catalogo unificado)",
    "products": [],
    "productsConfirmed": true,
    "metrics": [],
