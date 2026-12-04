@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T09:39:00Z",
+ "generatedAt": "2026-12-04T10:25:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
-  "late": 3,
-  "error": 13,
+  "ok": 333,
+  "late": 4,
+  "error": 11,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T04:10:43.597150+00:00",
   "repoGeneratedAt": "2026-12-04T04:10:43.597150+00:00",
-  "checkedAt": "2026-12-04T09:39:00Z"
+  "checkedAt": "2026-12-04T10:25:00Z"
  },
  "pipelines": [
   {
@@ -937,19 +937,18 @@
    "nextRun": "2026-12-08T08:20:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-04T06:51:33Z",
-    "durationSec": 170,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47284606944",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · /home/runner/work/Dehesa-Index/Dehesa-Index/scripts/update-canada-drought.py:58: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https:/"
+    "startedAt": "2026-12-04T10:14:12Z",
+    "durationSec": 52,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47284606944"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 10,
+    "failed": 0
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 120.0
   },
   {
@@ -1057,15 +1056,15 @@
     }
    ],
    "last": {
-    "conclusion": "cancelled",
-    "event": "schedule",
-    "startedAt": "2026-12-03T22:18:13Z",
-    "durationSec": 126,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47215908713"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-04T10:14:13Z",
+    "durationSec": 39,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47313996898"
    },
    "recent": {
     "runs": 10,
-    "success": 3,
+    "success": 4,
     "failed": 2
    },
    "status": "ok",
@@ -3312,19 +3311,18 @@
    "nextRun": "2026-12-10T06:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-04T06:44:03Z",
-    "durationSec": 230,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47283619852",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · hubo datos invalidos descartados · datos invalidos: se descarta el cambio de data/eu-regions-es.json data/eu-regions-fr.json data/eu-regions-it.json data/eu-regions-de.json data/eu-regions-nl.json data/eu-regions-at.json data/eu-region"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-11-27T02:38:04Z",
+    "durationSec": 104,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45929479969"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 8,
-    "failed": 2
+    "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0
   },
   {
@@ -4209,7 +4207,7 @@
    "crons": [
     "50 9 4,18 * *"
    ],
-   "nextRun": "2026-12-04T09:50:00Z",
+   "nextRun": "2026-12-18T09:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5211,7 +5209,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-04T09:47:00Z",
+   "nextRun": "2026-12-04T12:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5572,18 +5570,18 @@
     },
     {
      "path": "data/series-registry.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/watch"
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/product-compare.json",
-     "lastChange": "2026-12-01T01:54:27Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/catalog"
@@ -5596,26 +5594,26 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-04T08:30:18Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-04T08:30:18Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/products"
     },
     {
      "path": "data/relationships.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-04T09:12:43Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -5639,30 +5637,30 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -5670,11 +5668,11 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-04T01:50:33Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/home-explore.json",
-     "lastChange": "2026-11-28T01:54:38Z"
+     "lastChange": "2026-12-04T09:43:51Z"
     },
     {
      "path": "data/cap/index.json",
@@ -5693,14 +5691,14 @@
    ],
    "last": {
     "conclusion": "success",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-12-04T01:44:49Z",
-    "durationSec": 351,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47246067339"
+    "event": "schedule",
+    "startedAt": "2026-12-04T09:38:10Z",
+    "durationSec": 349,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47308363944"
    },
    "recent": {
-    "runs": 9,
-    "success": 8,
+    "runs": 10,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -5827,7 +5825,7 @@
    "crons": [
     "15 7,10,13,16,19 * * 4,5"
    ],
-   "nextRun": "2026-12-04T10:15:00Z",
+   "nextRun": "2026-12-04T13:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5842,7 +5840,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 3.0
+   "expectedEveryHours": 132.0
   },
   {
    "workflow": "update-poland-eurostat.yml",
@@ -6141,7 +6139,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 8.0
   },
   {
@@ -6255,7 +6253,7 @@
    "crons": [
     "40 9 4,18 * *"
    ],
-   "nextRun": "2026-12-04T09:40:00Z",
+   "nextRun": "2026-12-18T09:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7073,8 +7071,8 @@
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-uruguay.py' has timed out after 45 minutes."
    },
    "recent": {
-    "runs": 10,
-    "success": 7,
+    "runs": 9,
+    "success": 6,
     "failed": 3
    },
    "status": "error",
@@ -8068,7 +8066,7 @@
    "crons": [
     "40 9 4 * *"
    ],
-   "nextRun": "2026-12-04T09:40:00Z",
+   "nextRun": "2027-01-04T09:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
