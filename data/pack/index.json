@@ -18,7 +18,7 @@
  "summary": {
   "files": 209,
   "excluded": 0,
-  "rows": 76719
+  "rows": 76754
  },
  "files": [
   {
@@ -1636,13 +1636,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/aceite_cacahuete.csv",
    "xlsx": "data/pack/eu/aceite_cacahuete.xlsx",
-   "csvBytes": 82611,
-   "xlsxBytes": 26333
+   "csvBytes": 82798,
+   "xlsxBytes": 26377
   },
   {
    "product": "aceite_coco",
@@ -1667,13 +1667,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/aceite_coco.csv",
    "xlsx": "data/pack/eu/aceite_coco.xlsx",
-   "csvBytes": 78053,
-   "xlsxBytes": 26270
+   "csvBytes": 78230,
+   "xlsxBytes": 26312
   },
   {
    "product": "aceite_colza",
@@ -1698,13 +1698,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 297,
+   "rows": 298,
    "first": "2002-02",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/aceite_colza.csv",
    "xlsx": "data/pack/eu/aceite_colza.xlsx",
-   "csvBytes": 53081,
-   "xlsxBytes": 19911
+   "csvBytes": 53260,
+   "xlsxBytes": 19954
   },
   {
    "product": "aceite_girasol",
@@ -1729,13 +1729,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 292,
+   "rows": 293,
    "first": "2002-02",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/aceite_girasol.csv",
    "xlsx": "data/pack/eu/aceite_girasol.xlsx",
-   "csvBytes": 53351,
-   "xlsxBytes": 19715
+   "csvBytes": 53534,
+   "xlsxBytes": 19762
   },
   {
    "product": "oliva",
@@ -1791,13 +1791,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/aceite_palma.csv",
    "xlsx": "data/pack/eu/aceite_palma.xlsx",
-   "csvBytes": 78840,
-   "xlsxBytes": 26228
+   "csvBytes": 79019,
+   "xlsxBytes": 26275
   },
   {
    "product": "aceite_palmiste",
@@ -1822,13 +1822,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 370,
+   "rows": 371,
    "first": "1996-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/aceite_palmiste.csv",
    "xlsx": "data/pack/eu/aceite_palmiste.xlsx",
-   "csvBytes": 68313,
-   "xlsxBytes": 23227
+   "csvBytes": 68498,
+   "xlsxBytes": 23274
   },
   {
    "product": "aceite_soja",
@@ -1853,13 +1853,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/aceite_soja.csv",
    "xlsx": "data/pack/eu/aceite_soja.xlsx",
-   "csvBytes": 77997,
-   "xlsxBytes": 26209
+   "csvBytes": 78174,
+   "xlsxBytes": 26254
   },
   {
    "product": "algodon_a",
@@ -1884,13 +1884,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/algodon_a.csv",
    "xlsx": "data/pack/eu/algodon_a.xlsx",
-   "csvBytes": 77379,
-   "xlsxBytes": 25849
+   "csvBytes": 77554,
+   "xlsxBytes": 25891
   },
   {
    "product": "arroz",
@@ -1946,13 +1946,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 436,
+   "rows": 437,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/arroz_tai_25.csv",
    "xlsx": "data/pack/eu/arroz_tai_25.xlsx",
-   "csvBytes": 81450,
-   "xlsxBytes": 25962
+   "csvBytes": 81636,
+   "xlsxBytes": 26006
   },
   {
    "product": "arroz_tai_5",
@@ -1977,13 +1977,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/arroz_tai_5.csv",
    "xlsx": "data/pack/eu/arroz_tai_5.xlsx",
-   "csvBytes": 81830,
-   "xlsxBytes": 26158
+   "csvBytes": 82014,
+   "xlsxBytes": 26201
   },
   {
    "product": "arroz_tai_a1",
@@ -2008,13 +2008,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/arroz_tai_a1.csv",
    "xlsx": "data/pack/eu/arroz_tai_a1.xlsx",
-   "csvBytes": 82502,
-   "xlsxBytes": 26377
+   "csvBytes": 82689,
+   "xlsxBytes": 26422
   },
   {
    "product": "arroz_viet_5",
@@ -2039,13 +2039,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 264,
+   "rows": 265,
    "first": "2003-12",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/arroz_viet_5.csv",
    "xlsx": "data/pack/eu/arroz_viet_5.xlsx",
-   "csvBytes": 48864,
-   "xlsxBytes": 18630
+   "csvBytes": 49049,
+   "xlsxBytes": 18674
   },
   {
    "product": "avena",
@@ -2132,13 +2132,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/azucar_us.csv",
    "xlsx": "data/pack/eu/azucar_us.xlsx",
-   "csvBytes": 80939,
-   "xlsxBytes": 25050
+   "csvBytes": 81121,
+   "xlsxBytes": 25090
   },
   {
    "product": "azucar_ue",
@@ -2163,13 +2163,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/azucar_ue.csv",
    "xlsx": "data/pack/eu/azucar_ue.xlsx",
-   "csvBytes": 80055,
-   "xlsxBytes": 24906
+   "csvBytes": 80236,
+   "xlsxBytes": 24947
   },
   {
    "product": "azucar_mundo",
@@ -2194,13 +2194,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/azucar_mundo.csv",
    "xlsx": "data/pack/eu/azucar_mundo.xlsx",
-   "csvBytes": 80939,
-   "xlsxBytes": 25219
+   "csvBytes": 81122,
+   "xlsxBytes": 25262
   },
   {
    "product": "banana_us",
@@ -2225,13 +2225,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/banana_us.csv",
    "xlsx": "data/pack/eu/banana_us.xlsx",
-   "csvBytes": 76055,
-   "xlsxBytes": 25570
+   "csvBytes": 76227,
+   "xlsxBytes": 25613
   },
   {
    "product": "banana_ue",
@@ -2256,13 +2256,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 358,
+   "rows": 359,
    "first": "1997-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/banana_ue.csv",
    "xlsx": "data/pack/eu/banana_ue.xlsx",
-   "csvBytes": 61256,
-   "xlsxBytes": 22100
+   "csvBytes": 61427,
+   "xlsxBytes": 22143
   },
   {
    "product": "cacahuete",
@@ -2287,13 +2287,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/cacahuete.csv",
    "xlsx": "data/pack/eu/cacahuete.xlsx",
-   "csvBytes": 75077,
-   "xlsxBytes": 25941
+   "csvBytes": 75247,
+   "xlsxBytes": 25984
   },
   {
    "product": "cacao",
@@ -2318,13 +2318,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/cacao.csv",
    "xlsx": "data/pack/eu/cacao.xlsx",
-   "csvBytes": 68981,
-   "xlsxBytes": 25698
+   "csvBytes": 69137,
+   "xlsxBytes": 25741
   },
   {
    "product": "cafe_arabica",
@@ -2349,13 +2349,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/cafe_arabica.csv",
    "xlsx": "data/pack/eu/cafe_arabica.xlsx",
-   "csvBytes": 76060,
-   "xlsxBytes": 26127
+   "csvBytes": 76232,
+   "xlsxBytes": 26169
   },
   {
    "product": "cafe_robusta",
@@ -2380,13 +2380,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/cafe_robusta.csv",
    "xlsx": "data/pack/eu/cafe_robusta.xlsx",
-   "csvBytes": 75605,
-   "xlsxBytes": 25942
+   "csvBytes": 75776,
+   "xlsxBytes": 25985
   },
   {
    "product": "caucho_rss3",
@@ -2411,13 +2411,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/caucho_rss3.csv",
    "xlsx": "data/pack/eu/caucho_rss3.xlsx",
-   "csvBytes": 74288,
-   "xlsxBytes": 25887
+   "csvBytes": 74456,
+   "xlsxBytes": 25928
   },
   {
    "product": "caucho_tsr20",
@@ -2442,13 +2442,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 334,
+   "rows": 335,
    "first": "1999-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/caucho_tsr20.csv",
    "xlsx": "data/pack/eu/caucho_tsr20.xlsx",
-   "csvBytes": 56832,
-   "xlsxBytes": 21230
+   "csvBytes": 57002,
+   "xlsxBytes": 21273
   },
   {
    "product": "cebada",
@@ -2752,13 +2752,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/cordero_mundo.csv",
    "xlsx": "data/pack/eu/cordero_mundo.xlsx",
-   "csvBytes": 85781,
-   "xlsxBytes": 26028
+   "csvBytes": 85974,
+   "xlsxBytes": 26068
   },
   {
    "product": "gas_natural",
@@ -2845,13 +2845,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/harina_pescado.csv",
    "xlsx": "data/pack/eu/harina_pescado.xlsx",
-   "csvBytes": 80770,
-   "xlsxBytes": 26274
+   "csvBytes": 80953,
+   "xlsxBytes": 26317
   },
   {
    "product": "harina_soja",
@@ -3062,13 +3062,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/naranja.csv",
    "xlsx": "data/pack/eu/naranja.xlsx",
-   "csvBytes": 70770,
-   "xlsxBytes": 25605
+   "csvBytes": 70930,
+   "xlsxBytes": 25647
   },
   {
    "product": "petroleo_brent",
@@ -3155,13 +3155,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/pollo_mundo.csv",
    "xlsx": "data/pack/eu/pollo_mundo.xlsx",
-   "csvBytes": 84047,
-   "xlsxBytes": 25603
+   "csvBytes": 84237,
+   "xlsxBytes": 25645
   },
   {
    "product": "roca_fosforica",
@@ -3186,13 +3186,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/roca_fosforica.csv",
    "xlsx": "data/pack/eu/roca_fosforica.xlsx",
-   "csvBytes": 79855,
-   "xlsxBytes": 25029
+   "csvBytes": 80035,
+   "xlsxBytes": 25071
   },
   {
    "product": "tsp",
@@ -3217,13 +3217,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/tsp.csv",
    "xlsx": "data/pack/eu/tsp.xlsx",
-   "csvBytes": 79694,
-   "xlsxBytes": 25747
+   "csvBytes": 79875,
+   "xlsxBytes": 25791
   },
   {
    "product": "tabaco_us",
@@ -3248,13 +3248,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 439,
+   "rows": 441,
    "first": "1990-01",
-   "last": "2026-07",
+   "last": "2026-09",
    "csv": "data/pack/eu/tabaco_us.csv",
    "xlsx": "data/pack/eu/tabaco_us.xlsx",
-   "csvBytes": 92721,
-   "xlsxBytes": 26607
+   "csvBytes": 93143,
+   "xlsxBytes": 26690
   },
   {
    "product": "trigo",
@@ -3310,13 +3310,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/trigo_srw_us.csv",
    "xlsx": "data/pack/eu/trigo_srw_us.xlsx",
-   "csvBytes": 100316,
-   "xlsxBytes": 26876
+   "csvBytes": 100543,
+   "xlsxBytes": 26919
   },
   {
    "product": "trigo_duro",
@@ -3372,13 +3372,13 @@
    "unit": "tonelada",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/trigo_hrw_us.csv",
    "xlsx": "data/pack/eu/trigo_hrw_us.xlsx",
-   "csvBytes": 99446,
-   "xlsxBytes": 26833
+   "csvBytes": 99669,
+   "xlsxBytes": 26875
   },
   {
    "product": "te_subastas",
@@ -3403,13 +3403,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/te_subastas.csv",
    "xlsx": "data/pack/eu/te_subastas.xlsx",
-   "csvBytes": 80470,
-   "xlsxBytes": 25879
+   "csvBytes": 80652,
+   "xlsxBytes": 25922
   },
   {
    "product": "urea",
@@ -3496,13 +3496,13 @@
    "unit": "kg",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/eu/ternera_mundo.csv",
    "xlsx": "data/pack/eu/ternera_mundo.xlsx",
-   "csvBytes": 85348,
-   "xlsxBytes": 25905
+   "csvBytes": 85541,
+   "xlsxBytes": 25949
   },
   {
    "product": "eurostat_energy_input_index",

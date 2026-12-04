@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T09:43:30Z",
+ "generatedAt": "2026-12-04T20:49:36Z",
  "facts": [
   {
    "id": "eu",
@@ -26,10 +26,10 @@
   {
    "id": "exports",
    "file": "export-sales.json",
-   "date": "2026-11-19",
+   "date": "2026-11-26",
    "commodity": "All Wheat",
    "unit": "Metric Tons",
-   "netSales": 564683
+   "netSales": 836161
   }
  ]
 }
