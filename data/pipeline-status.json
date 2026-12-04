@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T07:31:00Z",
+ "generatedAt": "2026-12-04T07:47:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 331,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T04:10:43.597150+00:00",
   "repoGeneratedAt": "2026-12-04T04:10:43.597150+00:00",
-  "checkedAt": "2026-12-04T07:31:00Z"
+  "checkedAt": "2026-12-04T07:47:00Z"
  },
  "pipelines": [
   {
@@ -543,7 +543,7 @@
    "crons": [
     "40 7 * * *"
    ],
-   "nextRun": "2026-12-04T07:40:00Z",
+   "nextRun": "2026-12-05T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -1716,7 +1716,7 @@
    "crons": [
     "45 7 4,15 * *"
    ],
-   "nextRun": "2026-12-04T07:45:00Z",
+   "nextRun": "2026-12-15T07:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2895,7 +2895,7 @@
    "crons": [
     "40 7 * * *"
    ],
-   "nextRun": "2026-12-04T07:40:00Z",
+   "nextRun": "2026-12-05T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3748,7 +3748,7 @@
    "crons": [
     "40 7 * * 2,5"
    ],
-   "nextRun": "2026-12-04T07:40:00Z",
+   "nextRun": "2026-12-08T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5612,7 +5612,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-04T07:18:19Z"
+     "lastChange": "2026-12-04T07:34:37Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5943,7 +5943,7 @@
    "crons": [
     "40 7 * * 2,5"
    ],
-   "nextRun": "2026-12-04T07:40:00Z",
+   "nextRun": "2026-12-08T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8240,7 +8240,7 @@
    "crons": [
     "40 7 4 * *"
    ],
-   "nextRun": "2026-12-04T07:40:00Z",
+   "nextRun": "2027-01-04T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
