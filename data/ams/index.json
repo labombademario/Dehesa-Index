@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0",
- "generatedAt": "2026-12-03T22:37:49.994Z",
+ "generatedAt": "2026-12-04T11:48:59.041Z",
  "source": "USDA AMS Market News (MARS API)",
  "reports": [
   {
@@ -459,7 +459,7 @@
    "fam": "hay",
    "freq": "w",
    "lastDate": "2026-12-02",
-   "series": 64,
+   "series": 62,
    "kb": 38
   },
   {
@@ -523,7 +523,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 661,
-   "kb": 315
+   "kb": 312
   },
   {
    "id": 1781,
@@ -559,7 +559,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 878,
-   "kb": 504
+   "kb": 502
   },
   {
    "id": 1785,
@@ -757,7 +757,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 749,
-   "kb": 464
+   "kb": 460
   },
   {
    "id": 1823,
@@ -838,7 +838,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 446,
-   "kb": 338
+   "kb": 335
   },
   {
    "id": 1832,
@@ -856,7 +856,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 261,
-   "kb": 89
+   "kb": 88
   },
   {
    "id": 1837,
@@ -865,7 +865,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 188,
-   "kb": 85
+   "kb": 84
   },
   {
    "id": 1838,
@@ -874,16 +874,16 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 256,
-   "kb": 147
+   "kb": 146
   },
   {
    "id": 1841,
    "title": "Missouri (South Central) Weekly Cattle Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-28",
-   "series": 263,
-   "kb": 177
+   "lastDate": "2026-12-05",
+   "series": 264,
+   "kb": 178
   },
   {
    "id": 1842,
@@ -908,9 +908,9 @@
    "title": "Missouri (Southwest) Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-28",
-   "series": 460,
-   "kb": 252
+   "lastDate": "2026-12-05",
+   "series": 465,
+   "kb": 253
   },
   {
    "id": 1847,
@@ -919,7 +919,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 277,
-   "kb": 123
+   "kb": 122
   },
   {
    "id": 1848,
@@ -1108,7 +1108,7 @@
    "freq": "w",
    "lastDate": "2026-11-21",
    "series": 315,
-   "kb": 171
+   "kb": 170
   },
   {
    "id": 1897,
@@ -1180,7 +1180,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 243,
-   "kb": 135
+   "kb": 133
   },
   {
    "id": 1908,
@@ -1234,7 +1234,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 133,
-   "kb": 159
+   "kb": 157
   },
   {
    "id": 1927,
@@ -1711,7 +1711,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 126,
-   "kb": 132
+   "kb": 131
   },
   {
    "id": 2014,
@@ -1882,7 +1882,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 329,
-   "kb": 182
+   "kb": 180
   },
   {
    "id": 2046,
@@ -1972,7 +1972,7 @@
    "freq": "w",
    "lastDate": "2026-11-21",
    "series": 345,
-   "kb": 239
+   "kb": 237
   },
   {
    "id": 2057,
@@ -2206,7 +2206,7 @@
    "freq": "w",
    "lastDate": "2026-11-21",
    "series": 409,
-   "kb": 211
+   "kb": 210
   },
   {
    "id": 2092,
@@ -2638,7 +2638,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 172,
-   "kb": 142
+   "kb": 140
   },
   {
    "id": 2169,
@@ -2800,7 +2800,7 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 746,
-   "kb": 477
+   "kb": 474
   },
   {
    "id": 2194,
@@ -3500,9 +3500,9 @@
    "title": "Fresno Shipping Point Fruit Prices (FR_FV110)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-02",
-   "series": 20,
-   "kb": 8
+   "lastDate": "2026-12-03",
+   "series": 23,
+   "kb": 9
   },
   {
    "id": 2391,
@@ -3599,9 +3599,9 @@
    "title": "Phoenix Shipping Point Vegetables Prices (IX_FV120)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-02",
-   "series": 225,
-   "kb": 124
+   "lastDate": "2026-12-03",
+   "series": 236,
+   "kb": 132
   },
   {
    "id": 2405,
@@ -3851,7 +3851,7 @@
    "title": "USDA Tallow & Protein Report (NW_LS442)",
    "fam": "meat",
    "freq": "d",
-   "lastDate": "2026-12-01",
+   "lastDate": "2026-12-03",
    "series": 14,
    "kb": 5
   },
@@ -3923,7 +3923,7 @@
    "title": "Ohio Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-02",
+   "lastDate": "2026-12-03",
    "series": 53,
    "kb": 88
   },
@@ -4364,9 +4364,9 @@
    "title": "North Carolina Cash Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-02",
+   "lastDate": "2026-12-03",
    "series": 158,
-   "kb": 221
+   "kb": 222
   },
   {
    "id": 3159,
@@ -4625,9 +4625,9 @@
    "title": "Indiana Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-02",
+   "lastDate": "2026-12-03",
    "series": 108,
-   "kb": 175
+   "kb": 177
   },
   {
    "id": 3484,
@@ -4644,7 +4644,7 @@
    "fam": "hay",
    "freq": "w",
    "lastDate": "2026-12-02",
-   "series": 46,
+   "series": 45,
    "kb": 6
   },
   {
