@@ -1,8 +1,8 @@
-Jokioinen 320 meses temp, 322 meses lluvia
-omitida (pocos puntos): fi-fmi-temp-seinajoki 61
+Jokioinen 321 meses temp, 323 meses lluvia
+omitida (pocos puntos): fi-fmi-temp-seinajoki 62
 omitida (pocos puntos): fi-fmi-rain-seinajoki 105
-Seinäjoki 61 meses temp, 105 meses lluvia
-Kuopio 246 meses temp, 202 meses lluvia
-omitida (pocos puntos): fi-fmi-rain-oulu 35
-Oulu 273 meses temp, 35 meses lluvia
-Sodankylä 322 meses temp, 322 meses lluvia
+Seinäjoki 62 meses temp, 105 meses lluvia
+Kuopio 247 meses temp, 203 meses lluvia
+omitida (pocos puntos): fi-fmi-rain-oulu 36
+Oulu 274 meses temp, 36 meses lluvia
+Sodankylä 323 meses temp, 323 meses lluvia
