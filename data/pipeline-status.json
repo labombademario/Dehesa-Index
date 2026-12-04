@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T11:45:00Z",
+ "generatedAt": "2026-12-04T12:03:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T04:10:43.597150+00:00",
   "repoGeneratedAt": "2026-12-04T04:10:43.597150+00:00",
-  "checkedAt": "2026-12-04T11:45:00Z"
+  "checkedAt": "2026-12-04T12:03:00Z"
  },
  "pipelines": [
   {
@@ -97,27 +97,27 @@
     },
     {
      "path": "data/search-index.json",
-     "lastChange": "2026-12-03T22:37:54Z"
+     "lastChange": "2026-12-04T11:49:03Z"
     },
     {
      "path": "data/ams-grain-daily.json",
-     "lastChange": "2026-12-03T22:37:54Z"
+     "lastChange": "2026-12-04T11:49:03Z"
     },
     {
      "path": "data/us-fertilizers.json",
-     "lastChange": "2026-12-03T22:37:54Z"
+     "lastChange": "2026-12-04T11:49:03Z"
     }
    ],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T22:17:53Z",
-    "durationSec": 1212,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47215847852"
+    "startedAt": "2026-12-04T11:40:00Z",
+    "durationSec": 550,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47327246779"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -5610,7 +5610,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-04T11:31:36Z"
+     "lastChange": "2026-12-04T11:49:50Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8103,13 +8103,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T22:20:18Z",
-    "durationSec": 1103,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47216277708"
+    "startedAt": "2026-12-04T11:41:15Z",
+    "durationSec": 512,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47327436772"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
