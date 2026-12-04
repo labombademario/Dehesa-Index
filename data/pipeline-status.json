@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T23:26:00Z",
+ "generatedAt": "2026-12-04T23:44:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 331,
   "late": 2,
-  "error": 14,
+  "error": 15,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T22:29:55.920148+00:00",
   "repoGeneratedAt": "2026-12-04T22:29:55.920148+00:00",
-  "checkedAt": "2026-12-04T23:26:00Z"
+  "checkedAt": "2026-12-04T23:44:00Z"
  },
  "pipelines": [
   {
@@ -961,18 +961,19 @@
    "nextRun": "2026-12-09T16:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-03T18:26:17Z",
-    "durationSec": 49,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47173775967"
+    "startedAt": "2026-12-04T23:29:17Z",
+    "durationSec": 766,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47447118335",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-canada-grain.py' has timed out after 12 minutes."
    },
    "recent": {
     "runs": 10,
-    "success": 10,
-    "failed": 0
+    "success": 9,
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 120.0
   },
   {
@@ -1050,7 +1051,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-04T23:40:00Z",
+   "nextRun": "2026-12-07T23:40:00Z",
    "files": [
     {
      "path": "data/ca"
@@ -1069,7 +1070,7 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 24.0
   },
   {
    "workflow": "update-canada.yml",
@@ -4329,9 +4330,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T18:31:58Z",
-    "durationSec": 126,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47174855762"
+    "startedAt": "2026-12-04T23:35:12Z",
+    "durationSec": 104,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47447927566"
    },
    "recent": {
     "runs": 10,
@@ -5610,7 +5611,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-04T23:13:31Z"
+     "lastChange": "2026-12-04T23:29:55Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5900,9 +5901,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-02T14:10:47Z",
-    "durationSec": 45,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46899607907"
+    "startedAt": "2026-12-04T23:34:40Z",
+    "durationSec": 39,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47447854701"
    },
    "recent": {
     "runs": 10,
@@ -5923,9 +5924,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-02T14:05:24Z",
-    "durationSec": 187,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46898597817"
+    "startedAt": "2026-12-04T23:29:44Z",
+    "durationSec": 149,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47447173736"
    },
    "recent": {
     "runs": 10,
@@ -7121,7 +7122,7 @@
     "15 14 * * 1-5",
     "30 23 * * 1-5"
    ],
-   "nextRun": "2026-12-04T23:30:00Z",
+   "nextRun": "2026-12-07T14:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7136,7 +7137,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 62.8
+   "expectedEveryHours": 14.8
   },
   {
    "workflow": "update-us-cash-receipts.yml",
@@ -7681,9 +7682,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T18:27:39Z",
-    "durationSec": 40,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47174029422"
+    "startedAt": "2026-12-04T23:30:53Z",
+    "durationSec": 36,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47447337872"
    },
    "recent": {
     "runs": 10,
@@ -7722,7 +7723,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-04T23:40:00Z",
+   "nextRun": "2026-12-07T23:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7737,7 +7738,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 24.0
   },
   {
    "workflow": "update-us-ppi.yml",
