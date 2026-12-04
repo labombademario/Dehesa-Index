@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T10:25:00Z",
+ "generatedAt": "2026-12-04T10:53:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 333,
-  "late": 4,
-  "error": 11,
+  "late": 3,
+  "error": 12,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T04:10:43.597150+00:00",
   "repoGeneratedAt": "2026-12-04T04:10:43.597150+00:00",
-  "checkedAt": "2026-12-04T10:25:00Z"
+  "checkedAt": "2026-12-04T10:53:00Z"
  },
  "pipelines": [
   {
@@ -155,18 +155,19 @@
    "nextRun": "2026-12-10T18:10:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-11-28T01:56:21Z",
-    "durationSec": 123,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46095578188"
+    "conclusion": "failure",
+    "event": "schedule",
+    "startedAt": "2026-12-04T10:14:11Z",
+    "durationSec": 1250,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47308161412",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-argentina.py' has timed out after 20 minutes."
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 4,
-    "failed": 5
+    "failed": 6
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0
   },
   {
@@ -1905,16 +1906,16 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T15:56:59Z",
+    "startedAt": "2026-12-04T10:42:05Z",
     "durationSec": 85,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47144704338"
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47318371263"
    },
    "recent": {
     "runs": 10,
     "success": 10,
     "failed": 0
    },
-   "status": "late",
+   "status": "ok",
    "expectedEveryHours": 8.0
   },
   {
@@ -3311,14 +3312,14 @@
    "nextRun": "2026-12-10T06:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-11-27T02:38:04Z",
-    "durationSec": 104,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45929479969"
+    "conclusion": "cancelled",
+    "event": "schedule",
+    "startedAt": "2026-12-04T10:14:14Z",
+    "durationSec": 1217,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47283619852"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 8,
     "failed": 1
    },
@@ -5609,7 +5610,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-04T09:43:51Z"
+     "lastChange": "2026-12-04T10:29:15Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6135,8 +6136,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47146297768"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "late",
@@ -7065,15 +7066,15 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-11-27T05:18:55Z",
-    "durationSec": 2747,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45925231568",
+    "startedAt": "2026-12-04T09:48:32Z",
+    "durationSec": 2742,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47309974813",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-uruguay.py' has timed out after 45 minutes."
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 6,
-    "failed": 3
+    "failed": 4
    },
    "status": "error",
    "expectedEveryHours": 168.0
@@ -7840,9 +7841,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T21:11:12Z",
-    "durationSec": 36,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47203915359"
+    "startedAt": "2026-12-04T10:49:06Z",
+    "durationSec": 33,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47319450708"
    },
    "recent": {
     "runs": 10,
