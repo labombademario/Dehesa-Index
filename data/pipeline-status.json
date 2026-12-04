@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T18:45:00Z",
+ "generatedAt": "2026-12-04T19:36:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 332,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T14:45:43.467725+00:00",
   "repoGeneratedAt": "2026-12-04T14:45:43.467725+00:00",
-  "checkedAt": "2026-12-04T18:45:00Z"
+  "checkedAt": "2026-12-04T19:36:00Z"
  },
  "pipelines": [
   {
@@ -1057,15 +1057,15 @@
     }
    ],
    "last": {
-    "conclusion": "cancelled",
-    "event": "schedule",
-    "startedAt": "2026-12-04T11:40:10Z",
-    "durationSec": 66,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47327272221"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-04T19:25:24Z",
+    "durationSec": 47,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47408143393"
    },
    "recent": {
     "runs": 10,
-    "success": 3,
+    "success": 4,
     "failed": 2
    },
    "status": "ok",
@@ -5210,7 +5210,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-04T18:47:00Z",
+   "nextRun": "2026-12-04T21:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5610,7 +5610,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-04T18:31:30Z"
+     "lastChange": "2026-12-04T18:49:33Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5826,7 +5826,7 @@
    "crons": [
     "15 7,10,13,16,19 * * 4,5"
    ],
-   "nextRun": "2026-12-04T19:15:00Z",
+   "nextRun": "2026-12-10T07:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5841,7 +5841,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 132.0
+   "expectedEveryHours": 3.0
   },
   {
    "workflow": "update-poland-eurostat.yml",
@@ -6259,8 +6259,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-04T18:21:02Z",
-    "durationSec": 39,
+    "startedAt": "2026-12-04T19:25:25Z",
+    "durationSec": 40,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47396768968",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · CP01152 butter 142 meses; ultimo 2026-10"
    },
@@ -7218,8 +7218,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-04T17:11:31Z",
-    "durationSec": 46,
+    "startedAt": "2026-12-04T19:25:26Z",
+    "durationSec": 52,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47384288136",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · sob 2021 condados 2822 capital 136685205293 prima 13719114375 indemnizacion 9610434268"
    },
@@ -8027,10 +8027,10 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-04T15:18:44Z",
-    "durationSec": 58,
+    "startedAt": "2026-12-04T19:25:27Z",
+    "durationSec": 575,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47363411647",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · NASS 2026-11: 35 filas"
+    "reason": "no se pudo publicar tras 10 intentos"
    },
    "recent": {
     "runs": 10,
