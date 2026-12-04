@@ -1,3 +1,16 @@
+fr PAC {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 2}
+fr COR {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 9, 'managers': 2}
+escrito eu-regions-fr.json 273 KB
+it PIE {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it VDA {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it LIG {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it LOM {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it ABR {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it MOL {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it CAM {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it PUG {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it BAS {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
+it CAL {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
 it SIC {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
 it SAR {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 4}
 it TAA {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 23, 'farms': 10, 'managers': 4}
@@ -8,7 +21,7 @@ it TOS {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 23, 'farms': 10, 'managers
 it UMB {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 23, 'farms': 10, 'managers': 4}
 it MAR {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 14, 'farms': 10, 'managers': 4}
 it LAZ {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 23, 'farms': 10, 'managers': 4}
-escrito eu-regions-it.json 445 KB
+escrito eu-regions-it.json 460 KB
 de BW {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
 de BY {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
 de BE {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 9, 'managers': 5}
@@ -25,7 +38,7 @@ de SN {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers'
 de ST {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
 de SH {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
 de TH {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
-escrito eu-regions-de.json 303 KB
+escrito eu-regions-de.json 309 KB
 nl GE R1000 produccion descartada por error evidente de la fuente
 nl FL R1000 produccion descartada por error evidente de la fuente
 nl GR {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
@@ -40,7 +53,7 @@ nl ZH {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 23, 'farms': 10, 'managers'
 nl ZE {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 nl NB {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 nl LI {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
-escrito eu-regions-nl.json 290 KB
+escrito eu-regions-nl.json 294 KB
 at B {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 at NO {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 at W {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 9, 'managers': 5}
@@ -50,7 +63,7 @@ at OO {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers'
 at S {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 at T {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 at V {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
-escrito eu-regions-at.json 238 KB
+escrito eu-regions-at.json 241 KB
 be BRU {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 13, 'farms': 9, 'managers': 5}
 be VAN {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 be VLI {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
@@ -62,13 +75,13 @@ be WHT {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers
 be WLG {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 be WLX {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 be WNA {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
-escrito eu-regions-be.json 184 KB
+escrito eu-regions-be.json 189 KB
 dk HOV {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 18, 'farms': 10, 'managers': 5}
 dk SJA {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 18, 'farms': 10, 'managers': 5}
 dk SYD {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 18, 'farms': 10, 'managers': 5}
 dk MID {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 18, 'farms': 10, 'managers': 5}
 dk NJY {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 18, 'farms': 10, 'managers': 5}
-escrito eu-regions-dk.json 96 KB
+escrito eu-regions-dk.json 98 KB
 pl MA {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 4}
 pl SL {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 4}
 pl WP {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 4}
@@ -85,7 +98,7 @@ pl LU {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers'
 pl PK {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 1}
 pl PD {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 1}
 pl MZ {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 8, 'farms': 10, 'managers': 1}
-escrito eu-regions-pl.json 321 KB
+escrito eu-regions-pl.json 327 KB
 pt NOR {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 pt ALG {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 pt CEN {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 23, 'farms': 10, 'managers': 4}
@@ -97,7 +110,7 @@ escrito eu-regions-pt.json 183 KB
 ie NW {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 10, 'farms': 9, 'managers': 2}
 ie SO {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 10, 'farms': 10, 'managers': 2}
 ie EM {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 10, 'farms': 10, 'managers': 2}
-escrito eu-regions-ie.json 38 KB
+escrito eu-regions-ie.json 39 KB
 ch LEM {'eaa': 31, 'crops': 20, 'animals': 4, 'farms': 9, 'managers': 3}
 ch MIT {'eaa': 31, 'crops': 20, 'animals': 4, 'farms': 10, 'managers': 3}
 ch NWS {'eaa': 31, 'crops': 20, 'animals': 4, 'farms': 9, 'managers': 3}
@@ -105,7 +118,7 @@ ch ZUR {'eaa': 31, 'crops': 20, 'animals': 4, 'farms': 9, 'managers': 3}
 ch OST {'eaa': 31, 'crops': 20, 'animals': 4, 'farms': 10, 'managers': 3}
 ch ZEN {'eaa': 31, 'crops': 20, 'animals': 4, 'farms': 10, 'managers': 3}
 ch TIC {'eaa': 31, 'crops': 20, 'animals': 4, 'farms': 9, 'managers': 3}
-escrito eu-regions-ch.json 126 KB
+escrito eu-regions-ch.json 129 KB
 el ATT {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 19, 'farms': 10, 'managers': 4}
 el NAE {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 19, 'farms': 10, 'managers': 4}
 el SAE {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 19, 'farms': 10, 'managers': 4}
@@ -119,13 +132,13 @@ el ION {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 16, 'farms': 10, 'managers
 el WGR {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 16, 'farms': 10, 'managers': 2}
 el CGR {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 16, 'farms': 10, 'managers': 2}
 el PEL {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 16, 'farms': 10, 'managers': 2}
-escrito eu-regions-el.json 320 KB
+escrito eu-regions-el.json 325 KB
 fi FI19 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 fi FI1B {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 18, 'farms': 10, 'managers': 5}
 fi FI1C {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 18, 'farms': 10, 'managers': 5}
 fi FI1D {'eaa': 31, 'crops': 20, 'animals': 4, 'milk': 18, 'farms': 10, 'managers': 5}
 fi FI20 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 23, 'farms': 10, 'managers': 5}
-escrito eu-regions-fi.json 80 KB
+escrito eu-regions-fi.json 82 KB
 bg BG31 {'crops': 20, 'animals': 6, 'milk': 19, 'farms': 10, 'managers': 4}
 bg BG32 {'crops': 20, 'animals': 6, 'milk': 19, 'farms': 10, 'managers': 4}
 bg BG33 {'crops': 20, 'animals': 6, 'milk': 19, 'farms': 10, 'managers': 4}
@@ -137,15 +150,15 @@ hr HR02 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 13, 'farms': 10, 'manager
 hr HR03 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 25, 'farms': 10, 'managers': 5}
 hr HR05 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 5, 'farms': 10, 'managers': 2}
 hr HR06 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 5, 'farms': 10, 'managers': 2}
-escrito eu-regions-hr.json 50 KB
+escrito eu-regions-hr.json 51 KB
 lt LT01 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 12, 'farms': 10, 'managers': 1}
 lt LT02 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 12, 'farms': 10, 'managers': 1}
-escrito eu-regions-lt.json 18 KB
+escrito eu-regions-lt.json 19 KB
 sk SK01 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 sk SK02 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 sk SK03 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 sk SK04 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
-escrito eu-regions-sk.json 102 KB
+escrito eu-regions-sk.json 104 KB
 cz CZ01 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 20, 'farms': 10, 'managers': 5}
 cz CZ02 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 18, 'farms': 10, 'managers': 5}
 cz CZ03 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
@@ -154,7 +167,7 @@ cz CZ05 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'manager
 cz CZ06 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
 cz CZ07 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
 cz CZ08 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
-escrito eu-regions-cz.json 192 KB
+escrito eu-regions-cz.json 195 KB
 hu HU11 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 6, 'farms': 10, 'managers': 2}
 hu HU12 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 7, 'farms': 10, 'managers': 2}
 hu HU21 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
@@ -163,7 +176,7 @@ hu HU23 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'manager
 hu HU31 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 hu HU32 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
 hu HU33 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 22, 'farms': 10, 'managers': 5}
-escrito eu-regions-hu.json 178 KB
+escrito eu-regions-hu.json 181 KB
 ro RO11 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
 ro RO12 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
 ro RO21 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
@@ -172,7 +185,7 @@ ro RO31 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'manager
 ro RO32 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
 ro RO41 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
 ro RO42 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 21, 'farms': 10, 'managers': 5}
-escrito eu-regions-ro.json 195 KB
+escrito eu-regions-ro.json 199 KB
 se SE11 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
 se SE12 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
 se SE21 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
@@ -181,20 +194,7 @@ se SE23 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'manager
 se SE31 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
 se SE32 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
 se SE33 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 24, 'farms': 10, 'managers': 5}
-escrito eu-regions-se.json 193 KB
+escrito eu-regions-se.json 196 KB
 si SI03 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 18, 'farms': 10, 'managers': 2}
 si SI04 {'eaa': 31, 'crops': 20, 'animals': 6, 'milk': 18, 'farms': 10, 'managers': 2}
-escrito eu-regions-si.json 22 KB
-uk UKC {'crops': 20, 'animals': 6, 'milk': 17}
-uk UKD {'crops': 20, 'animals': 6, 'milk': 18}
-uk UKE {'crops': 20, 'animals': 6, 'milk': 19}
-uk UKF {'crops': 20, 'animals': 6, 'milk': 19}
-uk UKG {'crops': 20, 'animals': 6, 'milk': 18}
-uk UKH {'crops': 20, 'animals': 6, 'milk': 18}
-uk UKI {'crops': 20, 'animals': 6, 'milk': 7}
-uk UKJ {'crops': 20, 'animals': 6, 'milk': 18}
-uk UKK {'crops': 20, 'animals': 6, 'milk': 19}
-uk UKL {'crops': 20, 'animals': 6, 'milk': 19}
-uk UKM {'crops': 20, 'animals': 6, 'milk': 19}
-uk UKN {'crops': 20, 'animals': 6, 'milk': 19}
-escrito eu-regions-uk.json 74 KB
+escrito eu-regions-si.json 24 KB
