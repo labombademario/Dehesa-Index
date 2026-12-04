@@ -46,12 +46,12 @@ def genesis_raw1(table, token, startyear):
             txt = raw.decode('utf-8', 'replace')
             if txt.lstrip('\ufeff').startswith('{'):
                 if '"Code":98' in txt: raise TooBig()
-                raise ValueError('GENESIS respondio con estado: ' + re.sub(r'\s+', ' ', txt)[:200])
+                raise ValueError('GENESIS respondio con estado: ' + re.sub(r'\s+', ' ', txt)[:500])
             return txt
         except TooBig: raise
         except Exception as e:
             last = e; time.sleep(5 * (i + 1))
-    raise RuntimeError('GENESIS %s -> %s' % (table, str(last).replace(token, '<token>')[:160]))
+    raise RuntimeError('GENESIS %s -> %s' % (table, str(last).replace(token, '<token>')[:520]))
 def rows_of(txt):
     """ffcsv -> lista de dicts {time, v1..v4 (codigo de atributo), l1..l4 (etiqueta), var (codigo de la magnitud), value}"""
     rs = list(csv.reader(txt.splitlines(), delimiter=';'))
