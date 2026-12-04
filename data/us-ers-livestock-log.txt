@@ -1,11 +1,11 @@
-ZIP: https://www.ers.usda.gov/media/5539/livestock-domestic-data-machine-readable-files.zip?v=29692
+ZIP: https://www.ers.usda.gov/media/5539/livestock-domestic-data-machine-readable-files.zip?v=99686
 descartada us-erslm-veal-exports-a: 19 puntos, ultimo 1988
 descartada us-erslm-veal-imports-a: 19 puntos, ultimo 1988
 oferta y utilizacion: 70 series
 estadisticas mensuales: 42 series
-descartada us-erslm-lp-cattle-texas-oklahoma-new-mexico-kansas-colorado-slaughter-m: 0 puntos, ultimo -
-descartada us-erslm-lp-hay-national-alfalfa-hay-u-s-average-m: 6 puntos, ultimo 2026-08
-descartada us-erslm-lp-hay-national-grass-hay-u-s-average-m: 6 puntos, ultimo 2026-08
+descartada us-erslm-lp-cattle-texas-oklahoma-new-mexico-kansas-colorado-slaughter-m: 1 puntos, ultimo 2026-10
+descartada us-erslm-lp-hay-national-alfalfa-hay-u-s-average-m: 6 puntos, ultimo 2026-09
+descartada us-erslm-lp-hay-national-grass-hay-u-s-average-m: 6 puntos, ultimo 2026-09
 descartada us-erslm-lp-sheep-and-lamb-san-angelo-tx-ewes-good-m: 237 puntos, ultimo 2019-10
 descartada us-erslm-lp-sheep-and-lamb-san-angelo-tx-feeder-lambs-choice-m: 238 puntos, ultimo 2019-10
 descartada us-erslm-lp-sheep-and-lamb-san-angelo-tx-slaughter-lambs-choice-m: 219 puntos, ultimo 2018-03
