@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-04T18:16:04.641Z",
+  "generatedAt": "2026-12-04T18:20:07.324Z",
   "status": "informational",
   "rules": [
     {
@@ -129,48 +129,102 @@
     },
     {
       "type": "period_move",
-      "product": "aceite_palma",
+      "product": "aceite_coco",
       "region": "eu",
       "sourceId": "world_bank",
       "severity": "watch",
-      "changePct": -5.08,
-      "observationDate": "2026-10-01"
+      "changePct": 5.17,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
-      "product": "azucar_us",
+      "product": "aceite_soja",
       "region": "eu",
       "sourceId": "world_bank",
       "severity": "watch",
-      "changePct": 8.24,
-      "observationDate": "2026-10-01"
+      "changePct": -8.15,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
-      "product": "banana_us",
+      "product": "arroz_tai_25",
       "region": "eu",
       "sourceId": "world_bank",
       "severity": "watch",
-      "changePct": 5.36,
-      "observationDate": "2026-10-01"
+      "changePct": 5.08,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
-      "product": "naranja",
+      "product": "arroz_tai_a1",
       "region": "eu",
       "sourceId": "world_bank",
       "severity": "watch",
-      "changePct": -5.06,
-      "observationDate": "2026-10-01"
+      "changePct": 5.93,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "azucar_mundo",
+      "region": "eu",
+      "sourceId": "world_bank",
+      "severity": "watch",
+      "changePct": -9.3,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "cacao",
+      "region": "eu",
+      "sourceId": "world_bank",
+      "severity": "watch",
+      "changePct": -7.13,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "cafe_robusta",
+      "region": "eu",
+      "sourceId": "world_bank",
+      "severity": "watch",
+      "changePct": -8.54,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "caucho_rss3",
+      "region": "eu",
+      "sourceId": "world_bank",
+      "severity": "watch",
+      "changePct": -5.3,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "pollo_mundo",
+      "region": "eu",
+      "sourceId": "world_bank",
+      "severity": "watch",
+      "changePct": -8.15,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "roca_fosforica",
+      "region": "eu",
+      "sourceId": "world_bank",
+      "severity": "high",
+      "changePct": -23.53,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
       "product": "trigo_hrw_us",
       "region": "eu",
       "sourceId": "world_bank",
-      "severity": "watch",
-      "changePct": -8.65,
-      "observationDate": "2026-10-01"
+      "severity": "high",
+      "changePct": -11.36,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
@@ -178,8 +232,8 @@
       "region": "eu",
       "sourceId": "world_bank",
       "severity": "watch",
-      "changePct": -6.57,
-      "observationDate": "2026-10-01"
+      "changePct": -8.03,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
@@ -201,6 +255,15 @@
     },
     {
       "type": "period_move",
+      "product": "aceite_palmiste",
+      "region": "eu",
+      "sourceId": "world_bank",
+      "severity": "high",
+      "changePct": 15,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
       "product": "gas_natural",
       "region": "us",
       "sourceId": "eia",
@@ -214,8 +277,8 @@
       "region": "eu",
       "sourceId": "world_bank",
       "severity": "watch",
-      "changePct": 5.81,
-      "observationDate": "2026-10-01"
+      "changePct": -5.1,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
@@ -252,6 +315,15 @@
       "severity": "high",
       "changePct": 17.09,
       "observationDate": "2026-09-01"
+    },
+    {
+      "type": "period_move",
+      "product": "arroz_viet_5",
+      "region": "eu",
+      "sourceId": "world_bank",
+      "severity": "watch",
+      "changePct": 5.61,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
