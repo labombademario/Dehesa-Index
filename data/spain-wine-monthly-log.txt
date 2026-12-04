@@ -3,6 +3,7 @@ pagina infovi_2022: GET https://www.mapa.gob.es/es/agricultura/temas/produccione
 pagina infovi_2023: GET https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/vitivini
 pagina infovi_2024: GET https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/vitivini
 AVISO: 2025-12: identidad de existencias con un residuo de 133832 hl
+AVISO: 2026-10: identidad de existencias con un residuo de 390337 hl
 AVISO: 2021-02: existencias finales 53762234 y iniciales de 2021-03 52930730 no encadenan
 AVISO: 2021-07: existencias finales 35936353 y iniciales de 2021-08 35787076 no encadenan
 AVISO: 2021-09: existencias finales 55561124 y iniciales de 2021-10 55853114 no encadenan
@@ -23,4 +24,4 @@ AVISO: 2025-07: existencias finales 28727713 y iniciales de 2025-08 28434291 no 
 AVISO: 2025-09: existencias finales 47487595 y iniciales de 2025-10 47647264 no encadenan
 AVISO: 2025-10: existencias finales 48616550 y iniciales de 2025-11 48790556 no encadenan
 AVISO: 2026-05: existencias finales 33217627 y iniciales de 2026-06 33292893 no encadenan
-OK: 2021-01..2026-09 (69 meses), 0 revisiones
+OK: 2021-01..2026-10 (70 meses), 0 revisiones
