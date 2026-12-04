@@ -1,1 +1,42 @@
-informe sin cambios (egas/informe-base-entregas-de-leche_septiembre.pdf)
+revision del MAPA: 2026-01 ES deliveries 636339.0 -> 636324.0
+revision del MAPA: 2026-02 ES deliveries 589833.0 -> 589818.0
+revision del MAPA: 2026-03 ES deliveries 668347.0 -> 668317.0
+revision del MAPA: 2026-04 ES deliveries 648144.0 -> 648114.0
+revision del MAPA: 2026-05 ES deliveries 660925.0 -> 660909.0
+revision del MAPA: 2026-06 ES deliveries 630096.0 -> 630093.0
+revision del MAPA: 2026-07 ES deliveries 638506.0 -> 638452.0
+revision del MAPA: 2026-08 ES deliveries 625731.0 -> 625945.0
+revision del MAPA: 2026-09 ES deliveries 596601.0 -> 598672.0
+revision del MAPA: 2026-01 ES farmers 8716.0 -> 8715.0
+revision del MAPA: 2026-02 ES farmers 8671.0 -> 8670.0
+revision del MAPA: 2026-03 ES farmers 8646.0 -> 8645.0
+revision del MAPA: 2026-04 ES farmers 8606.0 -> 8605.0
+revision del MAPA: 2026-05 ES farmers 8584.0 -> 8583.0
+revision del MAPA: 2026-07 ES farmers 8491.0 -> 8490.0
+revision del MAPA: 2026-08 ES farmers 8436.0 -> 8437.0
+revision del MAPA: 2026-09 ES farmers 8395.0 -> 8410.0
+revision del MAPA: 2026-07 ES buyers 301.0 -> 302.0
+revision del MAPA: 2026-08 ES buyers 295.0 -> 297.0
+revision del MAPA: 2026-09 ES buyers 291.0 -> 299.0
+revision del MAPA: 2026-01 ES organic 3348.0 -> 3334.0
+revision del MAPA: 2026-02 ES organic 3115.0 -> 3100.0
+revision del MAPA: 2026-03 ES organic 3718.0 -> 3688.0
+revision del MAPA: 2026-04 ES organic 3709.0 -> 3679.0
+revision del MAPA: 2026-05 ES organic 3766.0 -> 3750.0
+revision del MAPA: 2026-06 ES organic 3639.0 -> 3608.0
+revision del MAPA: 2026-07 ES organic 3488.0 -> 3458.0
+revision del MAPA: 2026-08 ES organic 3382.0 -> 3353.0
+revision del MAPA: 2026-09 ES organic 3339.0 -> 3323.0
+revision del MAPA: 2026-09 baleares production 1789.0 -> 1791.0
+revision del MAPA: 2026-09 baleares farmers 81.0 -> 82.0
+revision del MAPA: 2026-06 clm production 23971.0 -> 24000.0
+revision del MAPA: 2026-07 clm production 24038.0 -> 24010.0
+revision del MAPA: 2026-08 clm production 23699.0 -> 23761.0
+revision del MAPA: 2026-09 clm production 21870.0 -> 21970.0
+revision del MAPA: 2026-06 clm farmers 131.0 -> 132.0
+revision del MAPA: 2026-08 clm farmers 128.0 -> 130.0
+revision del MAPA: 2026-09 clm farmers 127.0 -> 129.0
+revision del MAPA: 2026-08 cataluna production 62201.0 -> 62380.0
+revision del MAPA: 2026-09 cataluna production 61011.0 -> 61428.0
+... y 29 revisiones mas
+OK: informe 2026-10; 58 meses (2022-01..2026-10); 69 revisiones
