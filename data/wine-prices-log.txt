@@ -13,5 +13,5 @@ AVISO boletin no leido: 072023boletinpreciosdelvinodel13al19defebrero.pdf sin ci
 AVISO boletin no leido: 082023boletinpreciosdelvinodel20al26defebrero.pdf sin cifras
 AVISO boletin no leido: 092023boletinpreciosdelvinodel27defebreroal5demarzo.pdf sin cifras
 AVISO boletin no leido: 102023boletinpreciosdelvinodel6al12demarzo.pdf sin cifras
-España: 102 semanas (2 nuevas), 121 boletines sin leer
+España: 102 semanas (0 nuevas), 121 boletines sin leer
 ERROR Francia: RuntimeError('FranceAgriMer: sin fichero de precios a granel')
