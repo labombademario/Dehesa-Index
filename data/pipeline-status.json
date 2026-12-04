@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T20:03:00Z",
+ "generatedAt": "2026-12-04T20:45:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 332,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T14:45:43.467725+00:00",
   "repoGeneratedAt": "2026-12-04T14:45:43.467725+00:00",
-  "checkedAt": "2026-12-04T20:03:00Z"
+  "checkedAt": "2026-12-04T20:45:00Z"
  },
  "pipelines": [
   {
@@ -5610,7 +5610,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-04T19:40:38Z"
+     "lastChange": "2026-12-04T20:06:29Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5698,8 +5698,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47308363944"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
@@ -7561,7 +7561,7 @@
    "crons": [
     "30 20 * * 1-5"
    ],
-   "nextRun": "2026-12-04T20:30:00Z",
+   "nextRun": "2026-12-07T20:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7576,7 +7576,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 24.0
   },
   {
    "workflow": "update-us-local-markets.yml",

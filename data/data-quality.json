@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T09:39:44Z",
+ "generatedAt": "2026-12-04T20:45:23Z",
  "summary": {
   "files": 104,
   "errors": 0,
@@ -223,10 +223,10 @@
    "warnings": [],
    "stats": {
     "series": 706,
-    "points": 47988,
+    "points": 48029,
     "lines": 0
    },
-   "generatedAt": "2026-12-02T06:59:14Z",
+   "generatedAt": "2026-12-04T18:04:27Z",
    "info": [
     "UK/uk-egg-exports-eu: salto 1.556 -> 57.111 en 2019-12 (mediana previa 1.86) [KNOWN_VERIFIED_ANOMALY]",
     "UK/uk-egg-exports-products: salto 0.5 -> 10.1 en 2016-12 (mediana previa 0.3) [KNOWN_VERIFIED_ANOMALY]",
@@ -1050,7 +1050,7 @@
     "points": 9086,
     "lines": 0
    },
-   "generatedAt": "2026-12-03T07:57:31Z",
+   "generatedAt": "2026-12-04T15:10:10Z",
    "info": [],
    "nWarnings": 11,
    "nErrors": 0
@@ -1236,7 +1236,7 @@
     "points": 71287,
     "lines": 0
    },
-   "generatedAt": "2026-11-27T17:35:39Z",
+   "generatedAt": "2026-12-04T16:14:24Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1329,10 +1329,10 @@
    "warnings": [],
    "stats": {
     "series": 125,
-    "points": 14091,
+    "points": 14092,
     "lines": 0
    },
-   "generatedAt": "2026-11-19T19:37:44Z",
+   "generatedAt": "2026-12-04T19:53:02Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1348,7 +1348,7 @@
     "points": 426,
     "lines": 0
    },
-   "generatedAt": "2026-11-18T18:24:46Z",
+   "generatedAt": "2026-12-04T18:24:14Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1478,10 +1478,10 @@
    ],
    "stats": {
     "series": 232,
-    "points": 48022,
+    "points": 48046,
     "lines": 0
    },
-   "generatedAt": "2026-12-02T04:58:45Z",
+   "generatedAt": "2026-12-04T16:24:23Z",
    "info": [],
    "nWarnings": 5,
    "nErrors": 0
@@ -1723,10 +1723,10 @@
    "warnings": [],
    "stats": {
     "series": 18,
-    "points": 7722,
+    "points": 7740,
     "lines": 0
    },
-   "generatedAt": "2026-11-04T06:32:59Z",
+   "generatedAt": "2026-12-04T14:04:17Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -2136,7 +2136,7 @@
     "points": 1647,
     "lines": 0
    },
-   "generatedAt": "2026-12-03T08:17:19Z",
+   "generatedAt": "2026-12-04T15:23:03Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -2152,7 +2152,7 @@
     "points": 0,
     "lines": 2186
    },
-   "generatedAt": "2026-12-02T05:49:04Z",
+   "generatedAt": "2026-12-04T17:01:43Z",
    "nWarnings": 0,
    "nErrors": 0
   },
