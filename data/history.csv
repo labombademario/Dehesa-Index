@@ -49410,6 +49410,7 @@ jamon_cerdo,us,usda_ams_lmr,2026-11-01,2026-11-04,2026-11-04,64.43,USD,cwt,daily
 leche_polvo,eu,eu_agrifood,2026-11-01,2026-11-05,2026-11-05,342.7,EUR,100kg,weekly,verified,2026-11-05T20:58:38.335Z,directional,
 leche_polvo,us,usda_ams_mars,2026-11-01,2026-11-20,2026-11-28,2.155,USD,lb,weekly,verified,2026-11-28T04:02:35.975Z,directional,
 leche_ternero_ab,ca,alberta_ag,2026-11-01,2026-11-28,2026-11-28,6875.5,CAD,tonelada,monthly,verified,2026-11-28T00:42:53Z,directional,
+leche,eu,european_commission,2026-11-01,2026-12-04,2026-12-04,46.99,EUR,100kg,monthly,verified,2026-12-04T08:30:09.117Z,directional,
 lenteja_laird_ab,ca,alberta_ag,2026-11-01,2026-11-06,2026-11-08,650.36,CAD,tonelada,weekly,verified,2026-11-08T00:53:12Z,directional,
 lomo_cerdo,us,usda_ams_lmr,2026-11-01,2026-11-04,2026-11-04,75.65,USD,cwt,daily,verified,2026-11-04T03:11:15Z,directional,
 maiz,eu,eu_agrifood,2026-11-01,2026-11-05,2026-11-05,257,EUR,tonelada,weekly,verified,2026-11-05T20:58:19.605Z,directional,
