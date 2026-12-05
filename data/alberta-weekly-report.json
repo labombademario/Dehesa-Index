@@ -1,67 +1,67 @@
 {
- "generatedAt": "2026-11-29T02:32:13Z",
+ "generatedAt": "2026-12-05T03:01:32Z",
  "products": {
   "canola_elevador": {
-   "points": 97,
+   "points": 98,
    "last": [
-    "2026-11-27",
-    740.72
+    "2026-12-04",
+    732.3
    ]
   },
   "trigo_pienso_ab": {
-   "points": 97,
+   "points": 98,
    "last": [
-    "2026-11-27",
+    "2026-12-04",
     246.29
    ]
   },
   "cebada_pienso_ab": {
-   "points": 97,
+   "points": 98,
    "last": [
-    "2026-11-27",
-    244.44
+    "2026-12-04",
+    244.27
    ]
   },
   "avena_pienso_ab": {
-   "points": 88,
+   "points": 89,
    "last": [
-    "2026-11-27",
+    "2026-12-04",
     259.2
    ]
   },
   "trigo_cwrs_ab": {
-   "points": 96,
+   "points": 97,
    "last": [
-    "2026-11-27",
-    320.91
+    "2026-12-04",
+    323.03
    ]
   },
   "lenteja_laird_ab": {
-   "points": 97,
+   "points": 98,
    "last": [
-    "2026-11-27",
-    641.21
+    "2026-12-04",
+    650.36
    ]
   },
   "guisante_verde_ab": {
-   "points": 97,
+   "points": 98,
    "last": [
-    "2026-11-27",
-    360.64
+    "2026-12-04",
+    369.83
    ]
   },
   "novillo_ab": {
-   "points": 94,
+   "points": 95,
    "last": [
-    "2026-11-27",
-    287.54
+    "2026-12-04",
+    287.47
    ]
   },
   "cerdo_ab": {
-   "points": 91,
+   "points": 92,
    "last": [
-    "2026-11-27",
-    1.626
+    "2026-12-04",
+    1.587
    ]
   }
  }
