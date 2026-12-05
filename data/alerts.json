@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-04T22:32:04.783Z",
+  "generatedAt": "2026-12-05T00:15:13.032Z",
   "status": "informational",
   "rules": [
     {
@@ -421,8 +421,8 @@
       "region": "ca",
       "sourceId": "statcan",
       "severity": "watch",
-      "changePct": -5.43,
-      "observationDate": "2026-09-01"
+      "changePct": 7.81,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -430,8 +430,17 @@
       "region": "ca",
       "sourceId": "statcan",
       "severity": "high",
-      "changePct": -23.54,
-      "observationDate": "2026-09-01"
+      "changePct": 15.18,
+      "observationDate": "2026-10-01"
+    },
+    {
+      "type": "period_move",
+      "product": "pollo_entero_ca",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "high",
+      "changePct": 16.89,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -439,8 +448,17 @@
       "region": "ca",
       "sourceId": "statcan",
       "severity": "watch",
-      "changePct": 5.98,
-      "observationDate": "2026-09-01"
+      "changePct": -6,
+      "observationDate": "2026-10-01"
+    },
+    {
+      "type": "period_move",
+      "product": "ternera_lomo_ca",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "high",
+      "changePct": -10.8,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -448,8 +466,8 @@
       "region": "ca",
       "sourceId": "statcan",
       "severity": "high",
-      "changePct": 15.43,
-      "observationDate": "2026-09-01"
+      "changePct": -18.66,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
