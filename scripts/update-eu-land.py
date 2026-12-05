@@ -30,6 +30,7 @@ def get(u, tries=3, t=180):
             last = e; time.sleep(4 * (k + 1))
     raise RuntimeError("%s: %s" % (u[:90], str(last)[:120]))
 def q(params): return "&".join("%s=%s" % (k, urllib.parse.quote(str(x))) for k, v in params for x in (v if isinstance(v, list) else [v]))
+CODE_ALIAS = {"ARA_IB": "ARAIB"}  # Eurostat renombro en apri_lprc (24-nov-2026) ARAIB -> ARA_IB, mismos valores; se conserva el codigo publicado
 def jsonstat(raw):
     """JSON-stat de Eurostat -> (filas [(dict de dimensiones, valor)], etiquetas {dim: {codigo: texto}})."""
     d = json.loads(raw) if isinstance(raw, (bytes, str)) else raw
@@ -41,7 +42,7 @@ def jsonstat(raw):
     rows = []
     for k, v in d.get("value", {}).items():
         k = int(k); r = {}
-        for dm, n in reversed(list(zip(ids, size))): r[dm] = cats[dm][k % n]; k //= n
+        for dm, n in reversed(list(zip(ids, size))): r[dm] = CODE_ALIAS.get(cats[dm][k % n], cats[dm][k % n]); k //= n
         rows.append((r, v))
     return rows, labs
 def fetch(ds, params, name, local):

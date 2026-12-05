@@ -36,6 +36,7 @@ def parse(j):
         out.setdefault(rec["coicop18"], {})[rec["time"]] = float(v)
     return out
 LAND = [("apri_lprc", "EUR_HA", {"ARA": "arable land", "ARAIB": "irrigable arable land", "ARAXIB": "non-irrigable arable land", "J0000": "permanent grassland"}, "land-price", "Agricultural land price", 10)]  # el alquiler (apri_lrnt) se retiro el 13-oct-2026: Eurostat da +54 % en 2024 y el MAPA +4 % (data/spain-land); el canon sale solo del MAPA
+CODE_ALIAS = {"ARA_IB": "ARAIB"}  # Eurostat renombro en apri_lprc (24-nov-2026) ARAIB -> ARA_IB, mismos valores; se conserva el codigo y el id de serie publicados
 def parse_any(j, geo="ES"):
     """JSON-stat 2.0 de Eurostat -> {(dimension, codigo)...: {periodo: valor}}; solo celdas de geo pedido y con valor."""
     ids, sizes = j["id"], j["size"]; cat = {k: list(v["category"]["index"]) for k, v in j["dimension"].items()}; out = {}
@@ -43,7 +44,7 @@ def parse_any(j, geo="ES"):
         if v is None: continue
         pos = int(p); d = []
         for s in reversed(sizes): d.append(pos % s); pos //= s
-        d.reverse(); rec = {ids[i]: cat[ids[i]][d[i]] for i in range(len(ids))}
+        d.reverse(); rec = {ids[i]: CODE_ALIAS.get(cat[ids[i]][d[i]], cat[ids[i]][d[i]]) for i in range(len(ids))}
         if rec["geo"] != geo: raise ValueError("celda fuera de lo pedido: %s" % rec)
         key = tuple((k, rec[k]) for k in ids if k not in ("freq", "geo", "time"))
         out.setdefault(key, {})[rec["time"]] = float(v)
