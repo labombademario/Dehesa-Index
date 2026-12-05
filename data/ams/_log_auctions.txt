@@ -1,46 +1,46 @@
 1234 SIN SERIES (filas 0, secciones sin precio {})
 1235 SIN SERIES (filas 0, secciones sin precio {})
-1236 SIN SERIES (filas 0, secciones sin precio {})
-1237 OK 11 series, 326 filas, ultimo 2026-11-24, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=50
-1245 OK 9 series, 1880 filas, ultimo 2026-11-23, 2 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=182
-1248 OK 9 series, 291 filas, ultimo 2026-11-19, 3 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=42
-1249 OK 11 series, 1667 filas, ultimo 2026-11-24, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=249
-1254 OK 5 series, 304 filas, ultimo 2026-11-27, 2 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=52
-1255 OK 16 series, 2066 filas, ultimo 2026-11-25, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=306
-1280 OK 14 series, 2680 filas, ultimo 2026-11-23, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=317
-1281 OK 12 series, 3107 filas, ultimo 2026-11-17, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=343
-1290 SIN SERIES (filas 66, secciones sin precio {})
-1418 OK 12 series, 865 filas, ultimo 2026-11-16, 6 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=69
-1419 OK 6 series, 1163 filas, ultimo 2026-11-10, 5 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=62
-1420 OK 8 series, 917 filas, ultimo 2026-11-17, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=74
+1236 SIN SERIES (filas 14, secciones sin precio {})
+1237 OK 10 series, 326 filas, ultimo 2026-11-24, 3 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=50
+1245 OK 9 series, 1949 filas, ultimo 2026-11-30, 2 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=187
+1248 OK 10 series, 337 filas, ultimo 2026-12-03, 3 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=47
+1249 OK 13 series, 1701 filas, ultimo 2026-12-01, 4 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=253
+1254 OK 6 series, 345 filas, ultimo 2026-12-02, 2 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=59
+1255 OK 14 series, 2083 filas, ultimo 2026-12-02, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=309
+1280 OK 12 series, 2792 filas, ultimo 2026-11-30, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=329
+1281 OK 12 series, 3137 filas, ultimo 2026-12-01, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=348
+1290 SIN SERIES (filas 84, secciones sin precio {})
+1418 OK 12 series, 863 filas, ultimo 2026-11-30, 6 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=70
+1419 OK 7 series, 1141 filas, ultimo 2026-12-01, 5 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=61
+1420 OK 9 series, 933 filas, ultimo 2026-12-01, 5 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=75
 1421 SIN SERIES (filas 0, secciones sin precio {})
-1422 OK 7 series, 988 filas, ultimo 2026-11-18, 5 KB, dims=commodity,class,dressing,frame,quality_grade_name descartados_por_ambiguedad=52
+1422 OK 7 series, 985 filas, ultimo 2026-12-02, 5 KB, dims=commodity,class,dressing,frame,quality_grade_name descartados_por_ambiguedad=52
 1423 SIN SERIES (filas 0, secciones sin precio {})
 1424 SIN SERIES (filas 0, secciones sin precio {})
 1510 SIN SERIES (filas 0, secciones sin precio {})
 1512 SIN SERIES (filas 0, secciones sin precio {})
-1607 OK 17 series, 1362 filas, ultimo 2026-11-10, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=77
-1608 OK 13 series, 1610 filas, ultimo 2026-11-16, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=84
-1609 OK 7 series, 855 filas, ultimo 2026-11-16, 4 KB, dims=commodity,class,dressing,frame,quality_grade_name descartados_por_ambiguedad=50
-1622 OK 28 series, 1085 filas, ultimo 2026-11-18, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=126
-1651 OK 49 series, 959 filas, ultimo 2026-11-25, 33 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=3
-1683 SIN SERIES (filas 66, secciones sin precio {})
+1607 OK 18 series, 1420 filas, ultimo 2026-12-01, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=79
+1608 OK 13 series, 1692 filas, ultimo 2026-11-30, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=89
+1609 OK 7 series, 889 filas, ultimo 2026-11-30, 4 KB, dims=commodity,class,dressing,frame,quality_grade_name descartados_por_ambiguedad=52
+1622 OK 29 series, 1127 filas, ultimo 2026-12-02, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=133
+1651 OK 48 series, 952 filas, ultimo 2026-12-02, 33 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=3
+1683 SIN SERIES (filas 84, secciones sin precio {})
 1684 SIN SERIES (filas 0, secciones sin precio {})
-1703 OK 22 series, 4975 filas, ultimo 2026-11-18, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=251
-1704 OK 21 series, 2428 filas, ultimo 2026-11-21, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=111
-1772 OK 21 series, 769 filas, ultimo 2026-11-02, 5 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=190
-1773 OK 49 series, 1189 filas, ultimo 2026-11-24, 22 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=116
-1774 OK 85 series, 1721 filas, ultimo 2026-11-25, 37 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=167
-1775 OK 47 series, 591 filas, ultimo 2026-11-23, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=53
+1703 OK 24 series, 5054 filas, ultimo 2026-12-02, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=256
+1704 OK 23 series, 2475 filas, ultimo 2026-12-05, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=114
+1772 OK 19 series, 896 filas, ultimo 2026-11-30, 5 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=220
+1773 OK 53 series, 1219 filas, ultimo 2026-12-01, 23 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=120
+1774 OK 85 series, 1714 filas, ultimo 2026-12-02, 37 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=162
+1775 OK 53 series, 638 filas, ultimo 2026-11-30, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=55
 1776 OK 26 series, 580 filas, ultimo 2026-11-20, 6 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=75
-1777 OK 47 series, 1811 filas, ultimo 2026-11-19, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=247
+1777 OK 37 series, 1822 filas, ultimo 2026-12-03, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=254
 1779 SIN SERIES (filas 0, secciones sin precio {})
 1780 SIN SERIES (filas 0, secciones sin precio {})
-1781 OK 193 series, 5272 filas, ultimo 2026-11-18, 79 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=643
-1782 OK 144 series, 4448 filas, ultimo 2026-11-23, 55 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=592
-1783 OK 86 series, 3418 filas, ultimo 2026-11-20, 41 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=375
-1788 OK 40 series, 700 filas, ultimo 2026-11-23, 24 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=25
-1789 OK 20 series, 201 filas, ultimo 2026-11-24, 7 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
+1781 OK 200 series, 5399 filas, ultimo 2026-12-02, 82 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=661
+1782 OK 152 series, 4501 filas, ultimo 2026-11-30, 58 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=597
+1783 OK 88 series, 3410 filas, ultimo 2026-12-04, 41 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=375
+1788 OK 42 series, 728 filas, ultimo 2026-11-30, 25 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=26
+1789 OK 20 series, 217 filas, ultimo 2026-12-01, 8 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
 1790 SIN SERIES (filas 3, secciones sin precio {})
 1791 SIN SERIES (filas 0, secciones sin precio {})
 1792 SIN SERIES (filas 3, secciones sin precio {})
@@ -48,373 +48,373 @@
 1794 SIN SERIES (filas 6, secciones sin precio {})
 1795 SIN SERIES (filas 0, secciones sin precio {})
 1796 SIN SERIES (filas 0, secciones sin precio {})
-1797 OK 70 series, 943 filas, ultimo 2026-11-25, 34 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=26
+1797 OK 73 series, 950 filas, ultimo 2026-12-02, 35 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=26
 1798 OK 21 series, 190 filas, ultimo 2026-11-05, 5 KB, dims=class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=18
 1799 OK 25 series, 174 filas, ultimo 2026-11-21, 6 KB, dims=class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=13
-1800 OK 12 series, 103 filas, ultimo 2026-11-05, 3 KB, dims=class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=3
+1800 OK 19 series, 132 filas, ultimo 2026-12-03, 5 KB, dims=class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=6
 1801 SIN SERIES (filas 0, secciones sin precio {})
 1802 SIN SERIES (filas 0, secciones sin precio {})
 1803 OK 2 series, 178 filas, ultimo 2026-11-20, 1 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=48
-1804 OK 9 series, 420 filas, ultimo 2026-11-24, 2 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=109
-1805 OK 25 series, 1175 filas, ultimo 2026-11-19, 7 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=303
+1804 OK 6 series, 354 filas, ultimo 2026-11-24, 2 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=91
+1805 OK 30 series, 1262 filas, ultimo 2026-12-03, 8 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=324
 1806 OK 18 series, 832 filas, ultimo 2026-11-14, 5 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=205
 1807 OK 2 series, 208 filas, ultimo 2026-11-12, 1 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=57
 1808 SIN SERIES (filas 0, secciones sin precio {})
 1809 SIN SERIES (filas 0, secciones sin precio {})
-1810 OK 37 series, 1336 filas, ultimo 2026-11-20, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=144
-1811 OK 24 series, 799 filas, ultimo 2026-11-19, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=103
-1812 OK 23 series, 1018 filas, ultimo 2026-11-18, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=123
-1813 OK 23 series, 604 filas, ultimo 2026-11-24, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=64
-1814 OK 29 series, 863 filas, ultimo 2026-11-17, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=110
-1815 OK 31 series, 1506 filas, ultimo 2026-11-24, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=182
-1816 OK 8 series, 479 filas, ultimo 2026-11-24, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=89
-1817 OK 29 series, 879 filas, ultimo 2026-11-18, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=126
+1810 OK 40 series, 1353 filas, ultimo 2026-12-04, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=146
+1811 OK 24 series, 832 filas, ultimo 2026-12-03, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=108
+1812 OK 22 series, 1074 filas, ultimo 2026-12-02, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=129
+1813 OK 24 series, 655 filas, ultimo 2026-12-01, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=71
+1814 OK 29 series, 937 filas, ultimo 2026-12-01, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=122
+1815 OK 33 series, 1528 filas, ultimo 2026-12-01, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=186
+1816 OK 9 series, 493 filas, ultimo 2026-12-01, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=89
+1817 OK 31 series, 953 filas, ultimo 2026-12-02, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=136
 1818 SIN SERIES (filas 0, secciones sin precio {})
-1819 OK 35 series, 1386 filas, ultimo 2026-11-23, 15 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=154
+1819 OK 36 series, 1453 filas, ultimo 2026-11-30, 16 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=160
 1820 SIN SERIES (filas 0, secciones sin precio {})
-1822 SIN SERIES (filas 51, secciones sin precio {})
-1823 OK 55 series, 850 filas, ultimo 2026-11-24, 25 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=68
-1824 OK 41 series, 745 filas, ultimo 2026-11-24, 25 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=11
-1825 OK 70 series, 1140 filas, ultimo 2026-11-16, 33 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=128
-1826 OK 5 series, 321 filas, ultimo 2026-11-19, 1 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=81
-1827 OK 26 series, 2060 filas, ultimo 2026-11-17, 18 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=134
-1828 OK 4 series, 1459 filas, ultimo 2026-11-19, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=218
-1829 OK 39 series, 2119 filas, ultimo 2026-11-19, 22 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=241
-1830 OK 2 series, 3536 filas, ultimo 2026-11-18, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=434
-1832 OK 59 series, 3685 filas, ultimo 2026-11-23, 27 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=434
+1822 SIN SERIES (filas 103, secciones sin precio {})
+1823 OK 54 series, 881 filas, ultimo 2026-12-01, 26 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=70
+1824 OK 41 series, 749 filas, ultimo 2026-12-01, 25 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=11
+1825 OK 67 series, 1190 filas, ultimo 2026-11-30, 33 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=133
+1826 OK 6 series, 345 filas, ultimo 2026-12-03, 1 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=87
+1827 OK 27 series, 2147 filas, ultimo 2026-12-01, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=139
+1828 OK 5 series, 1469 filas, ultimo 2026-12-03, 1 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=221
+1829 OK 38 series, 2148 filas, ultimo 2026-12-03, 23 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=243
+1830 OK 2 series, 3573 filas, ultimo 2026-12-02, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=434
+1832 OK 60 series, 3828 filas, ultimo 2026-11-30, 28 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=452
 1834 SIN SERIES (filas 23, secciones sin precio {})
 1835 SIN SERIES (filas 0, secciones sin precio {})
 1836 SIN SERIES (filas 9, secciones sin precio {})
 1839 SIN SERIES (filas 36, secciones sin precio {})
 1840 SIN SERIES (filas 0, secciones sin precio {})
-1843 OK 62 series, 1081 filas, ultimo 2026-11-19, 39 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade
+1843 OK 62 series, 1085 filas, ultimo 2026-12-03, 39 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade
 1844 SIN SERIES (filas 0, secciones sin precio {})
-1848 OK 8 series, 588 filas, ultimo 2026-11-18, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=102
-1849 OK 7 series, 388 filas, ultimo 2026-11-20, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=87
-1850 OK 3 series, 556 filas, ultimo 2026-11-19, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=84
+1848 OK 7 series, 599 filas, ultimo 2026-12-02, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=106
+1849 OK 8 series, 423 filas, ultimo 2026-12-04, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=93
+1850 OK 4 series, 598 filas, ultimo 2026-12-03, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=92
 1851 OK 5 series, 372 filas, ultimo 2026-11-27, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=59
-1852 OK 2 series, 429 filas, ultimo 2026-10-14, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=79
-1853 OK 9 series, 431 filas, ultimo 2026-11-21, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=82
+1852 OK 1 series, 435 filas, ultimo 2026-12-02, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=82
+1853 OK 10 series, 467 filas, ultimo 2026-11-28, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=87
 1854 OK 1 series, 123 filas, ultimo 2026-10-09, 0 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=20
 1855 SIN SERIES (filas 0, secciones sin precio {})
-1856 OK 1 series, 459 filas, ultimo 2026-11-12, 0 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=80
-1857 OK 3 series, 419 filas, ultimo 2026-11-13, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=60
+1856 SIN SERIES (filas 458, secciones sin precio {})
+1857 OK 1 series, 430 filas, ultimo 2026-12-04, 0 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=65
 1858 SIN SERIES (filas 71, secciones sin precio {})
 1859 SIN SERIES (filas 0, secciones sin precio {})
 1861 SIN SERIES (filas 47, secciones sin precio {})
 1863 SIN SERIES (filas 0, secciones sin precio {})
 1864 SIN SERIES (filas 0, secciones sin precio {})
-1865 OK 4 series, 200 filas, ultimo 2026-10-28, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,pregnancy_stage descartados_por_ambiguedad=49
+1865 OK 5 series, 204 filas, ultimo 2026-12-02, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,pregnancy_stage descartados_por_ambiguedad=49
 1866 SIN SERIES (filas 2, secciones sin precio {})
 1867 SIN SERIES (filas 0, secciones sin precio {})
 1868 SIN SERIES (filas 0, secciones sin precio {})
 1869 SIN SERIES (filas 8, secciones sin precio {})
 1870 SIN SERIES (filas 0, secciones sin precio {})
 1871 SIN SERIES (filas 0, secciones sin precio {})
-1872 OK 18 series, 452 filas, ultimo 2026-10-28, 6 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=57
+1872 OK 19 series, 461 filas, ultimo 2026-11-18, 6 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=57
 1874 SIN SERIES (filas 59, secciones sin precio {})
-1876 OK 14 series, 545 filas, ultimo 2026-10-30, 5 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=73
-1878 OK 16 series, 857 filas, ultimo 2026-11-28, 5 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=128
-1879 OK 14 series, 567 filas, ultimo 2026-11-14, 5 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=61
-1880 OK 42 series, 2219 filas, ultimo 2026-11-14, 18 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=194
+1876 OK 14 series, 550 filas, ultimo 2026-12-04, 5 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=74
+1878 OK 16 series, 792 filas, ultimo 2026-11-28, 5 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=118
+1879 OK 17 series, 628 filas, ultimo 2026-11-21, 6 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=68
+1880 OK 47 series, 2263 filas, ultimo 2026-11-21, 20 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=199
 1882 SIN SERIES (filas 0, secciones sin precio {})
 1883 SIN SERIES (filas 0, secciones sin precio {})
-1884 SIN SERIES (filas 200, secciones sin precio {})
+1884 SIN SERIES (filas 246, secciones sin precio {})
 1886 SIN SERIES (filas 441, secciones sin precio {})
 1887 SIN SERIES (filas 0, secciones sin precio {})
 1888 SIN SERIES (filas 0, secciones sin precio {})
-1889 OK 61 series, 1644 filas, ultimo 2026-11-18, 27 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=157
-1891 OK 36 series, 1438 filas, ultimo 2026-11-19, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=157
-1892 OK 7 series, 851 filas, ultimo 2026-11-12, 2 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=133
+1889 OK 58 series, 1685 filas, ultimo 2026-12-02, 27 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=162
+1891 OK 36 series, 1485 filas, ultimo 2026-12-03, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=160
+1892 OK 7 series, 929 filas, ultimo 2026-12-03, 2 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=146
 1893 OK 14 series, 115 filas, ultimo 2026-11-17, 3 KB, dims=class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect
-1894 SIN SERIES (filas 116, secciones sin precio {})
+1894 SIN SERIES (filas 153, secciones sin precio {})
 1896 SIN SERIES (filas 90, secciones sin precio {})
-1897 OK 47 series, 356 filas, ultimo 2026-11-21, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=34
+1897 OK 48 series, 399 filas, ultimo 2026-12-03, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=36
 1898 SIN SERIES (filas 293, secciones sin precio {})
-1899 OK 9 series, 1934 filas, ultimo 2026-11-18, 4 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=417
-1900 OK 1 series, 403 filas, ultimo 2026-11-11, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=71
-1901 OK 60 series, 834 filas, ultimo 2026-11-24, 18 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=99
+1899 OK 11 series, 1940 filas, ultimo 2026-12-02, 4 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=420
+1900 OK 2 series, 476 filas, ultimo 2026-12-02, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=83
+1901 OK 64 series, 978 filas, ultimo 2026-12-01, 20 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=119
 1902 OK 1 series, 534 filas, ultimo 2026-11-16, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=89
-1903 OK 13 series, 918 filas, ultimo 2026-11-25, 3 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=141
+1903 OK 14 series, 1017 filas, ultimo 2026-12-02, 3 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=158
 1906 OK 2 series, 389 filas, ultimo 2026-11-13, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=75
-1908 OK 69 series, 2071 filas, ultimo 2026-11-23, 34 KB, dims=commodity,class,dressing,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=256
-1909 OK 41 series, 1379 filas, ultimo 2026-11-19, 18 KB, dims=commodity,class,dressing,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=191
+1908 OK 69 series, 2106 filas, ultimo 2026-11-30, 35 KB, dims=commodity,class,dressing,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=259
+1909 OK 43 series, 1452 filas, ultimo 2026-12-03, 19 KB, dims=commodity,class,dressing,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=203
 1910 SIN SERIES (filas 0, secciones sin precio {})
 1911 SIN SERIES (filas 0, secciones sin precio {})
 1912 SIN SERIES (filas 0, secciones sin precio {})
 1913 OK 21 series, 2498 filas, ultimo 2026-11-23, 6 KB, dims=commodity,class,category,dressing,lot_desc,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=552
 1916 SIN SERIES (filas 0, secciones sin precio {})
-1917 OK 43 series, 1563 filas, ultimo 2026-11-23, 25 KB, dims=commodity,class,dressing,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=235
-1918 OK 36 series, 1225 filas, ultimo 2026-11-24, 18 KB, dims=commodity,class,dressing,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=186
+1917 OK 43 series, 1571 filas, ultimo 2026-11-30, 25 KB, dims=commodity,class,dressing,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=237
+1918 OK 37 series, 1223 filas, ultimo 2026-12-01, 18 KB, dims=commodity,class,dressing,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=186
 1920 SIN SERIES (filas 0, secciones sin precio {})
 1922 SIN SERIES (filas 0, secciones sin precio {})
 1923 SIN SERIES (filas 0, secciones sin precio {})
 1924 SIN SERIES (filas 0, secciones sin precio {})
 1925 SIN SERIES (filas 0, secciones sin precio {})
-1927 OK 4 series, 266 filas, ultimo 2026-10-31, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,pregnancy_stage descartados_por_ambiguedad=58
-1928 OK 53 series, 9471 filas, ultimo 2026-11-18, 42 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=256
+1927 OK 4 series, 262 filas, ultimo 2026-10-31, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,pregnancy_stage descartados_por_ambiguedad=57
+1928 OK 52 series, 9478 filas, ultimo 2026-12-02, 41 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=258
 1929 SIN SERIES (filas 0, secciones sin precio {})
-1930 OK 33 series, 1760 filas, ultimo 2026-11-16, 15 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=72
+1930 OK 33 series, 1738 filas, ultimo 2026-11-30, 15 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=72
 1931 SIN SERIES (filas 0, secciones sin precio {})
-1932 OK 10 series, 370 filas, ultimo 2026-11-09, 2 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=24
-1933 OK 53 series, 3831 filas, ultimo 2026-11-21, 38 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=103
-1934 OK 28 series, 1816 filas, ultimo 2026-11-17, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=75
-1935 OK 33 series, 2585 filas, ultimo 2026-11-17, 22 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=81
-1937 OK 22 series, 1839 filas, ultimo 2026-11-17, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=78
-1938 OK 21 series, 1408 filas, ultimo 2026-11-17, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=75
-1939 OK 28 series, 2201 filas, ultimo 2026-11-18, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=79
-1940 OK 30 series, 2093 filas, ultimo 2026-11-18, 18 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=100
-1941 OK 25 series, 1711 filas, ultimo 2026-11-16, 14 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=75
-1942 OK 19 series, 1377 filas, ultimo 2026-11-18, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=68
+1932 OK 11 series, 412 filas, ultimo 2026-11-30, 3 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=27
+1933 OK 52 series, 3830 filas, ultimo 2026-12-05, 38 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=105
+1934 OK 28 series, 1829 filas, ultimo 2026-12-01, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=75
+1935 OK 32 series, 2582 filas, ultimo 2026-12-01, 22 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=81
+1937 OK 21 series, 1861 filas, ultimo 2026-12-01, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=78
+1938 OK 21 series, 1436 filas, ultimo 2026-12-01, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=75
+1939 OK 28 series, 2198 filas, ultimo 2026-12-02, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=79
+1940 OK 28 series, 2111 filas, ultimo 2026-12-02, 18 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=104
+1941 OK 25 series, 1725 filas, ultimo 2026-11-30, 14 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=75
+1942 OK 20 series, 1358 filas, ultimo 2026-12-02, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=69
 1943 SIN SERIES (filas 0, secciones sin precio {})
-1944 OK 21 series, 1415 filas, ultimo 2026-11-17, 10 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=69
-1946 OK 36 series, 2020 filas, ultimo 2026-11-17, 18 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=148
+1944 OK 21 series, 1509 filas, ultimo 2026-12-01, 10 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=72
+1946 OK 34 series, 2086 filas, ultimo 2026-12-01, 18 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=158
 1947 SIN SERIES (filas 123, secciones sin precio {})
-1948 OK 26 series, 2004 filas, ultimo 2026-11-16, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=81
-1949 OK 22 series, 1997 filas, ultimo 2026-11-16, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=77
+1948 OK 26 series, 2087 filas, ultimo 2026-11-30, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=85
+1949 OK 21 series, 2021 filas, ultimo 2026-11-30, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=77
 1950 OK 1 series, 102 filas, ultimo 2026-11-03, 0 KB, dims=class,lot_desc descartados_por_ambiguedad=30
-1953 OK 38 series, 1364 filas, ultimo 2026-11-19, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=183
-1954 OK 26 series, 942 filas, ultimo 2026-11-19, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=151
-1955 OK 110 series, 5307 filas, ultimo 2026-11-21, 55 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=413
-1956 OK 69 series, 3149 filas, ultimo 2026-11-17, 26 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=513
-1958 OK 50 series, 2555 filas, ultimo 2026-11-16, 19 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=291
-1959 OK 63 series, 2379 filas, ultimo 2026-11-18, 23 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=375
-1961 OK 26 series, 1704 filas, ultimo 2026-11-16, 10 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=186
+1953 OK 39 series, 1439 filas, ultimo 2026-12-03, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=192
+1954 OK 25 series, 959 filas, ultimo 2026-12-03, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=154
+1955 OK 116 series, 5411 filas, ultimo 2026-12-05, 56 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=426
+1956 OK 72 series, 3192 filas, ultimo 2026-12-01, 27 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=517
+1958 OK 52 series, 2672 filas, ultimo 2026-11-30, 20 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=302
+1959 OK 67 series, 2411 filas, ultimo 2026-12-02, 25 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=378
+1961 OK 21 series, 1714 filas, ultimo 2026-11-30, 9 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=188
 1962 SIN SERIES (filas 0, secciones sin precio {})
-1963 OK 122 series, 7715 filas, ultimo 2026-11-21, 46 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=1265
-1964 OK 62 series, 1725 filas, ultimo 2026-11-18, 23 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=257
+1963 OK 122 series, 7836 filas, ultimo 2026-12-05, 46 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=1287
+1964 OK 62 series, 1761 filas, ultimo 2026-12-02, 23 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=265
 1965 SIN SERIES (filas 0, secciones sin precio {})
 1966 SIN SERIES (filas 0, secciones sin precio {})
 1967 SIN SERIES (filas 0, secciones sin precio {})
 1968 SIN SERIES (filas 101, secciones sin precio {})
 1969 SIN SERIES (filas 0, secciones sin precio {})
-1970 OK 54 series, 1960 filas, ultimo 2026-11-25, 28 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=285
+1970 OK 59 series, 1970 filas, ultimo 2026-12-02, 29 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=285
 1971 SIN SERIES (filas 0, secciones sin precio {})
 1973 OK 6 series, 220 filas, ultimo 2026-11-14, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=12
-1974 OK 51 series, 1486 filas, ultimo 2026-11-18, 28 KB, dims=commodity,class,dressing,frame,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=191
+1974 OK 50 series, 1474 filas, ultimo 2026-11-25, 27 KB, dims=commodity,class,dressing,frame,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=191
 1975 SIN SERIES (filas 0, secciones sin precio {})
-1976 OK 59 series, 2507 filas, ultimo 2026-11-28, 31 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=376
+1976 OK 59 series, 2401 filas, ultimo 2026-11-28, 30 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=361
 1977 SIN SERIES (filas 0, secciones sin precio {})
 1978 SIN SERIES (filas 0, secciones sin precio {})
-1979 OK 2 series, 70 filas, ultimo 2026-11-03, 1 KB, dims=class,muscle_grade descartados_por_ambiguedad=18
-1980 OK 8 series, 606 filas, ultimo 2026-10-31, 3 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=36
+1979 OK 2 series, 73 filas, ultimo 2026-12-01, 1 KB, dims=class,muscle_grade descartados_por_ambiguedad=19
+1980 OK 7 series, 606 filas, ultimo 2026-10-31, 3 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=36
 1981 SIN SERIES (filas 0, secciones sin precio {})
 1982 SIN SERIES (filas 0, secciones sin precio {})
 1983 SIN SERIES (filas 1, secciones sin precio {})
-1984 OK 13 series, 764 filas, ultimo 2026-11-18, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=70
-1985 OK 21 series, 1363 filas, ultimo 2026-11-17, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=69
-1986 OK 18 series, 1115 filas, ultimo 2026-11-16, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=66
-1987 OK 24 series, 1751 filas, ultimo 2026-11-18, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=74
-1988 OK 19 series, 1764 filas, ultimo 2026-11-10, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=71
-1989 OK 16 series, 1153 filas, ultimo 2026-11-17, 7 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=69
+1984 OK 13 series, 787 filas, ultimo 2026-12-02, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=73
+1985 OK 19 series, 1392 filas, ultimo 2026-12-01, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=71
+1986 OK 19 series, 1165 filas, ultimo 2026-11-30, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=69
+1987 OK 23 series, 1747 filas, ultimo 2026-12-02, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=74
+1988 OK 20 series, 1772 filas, ultimo 2026-12-01, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=73
+1989 OK 16 series, 1178 filas, ultimo 2026-12-01, 7 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=69
 1990 SIN SERIES (filas 16, secciones sin precio {})
-1991 OK 19 series, 1675 filas, ultimo 2026-11-17, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=74
-1992 OK 64 series, 9313 filas, ultimo 2026-11-18, 43 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=257
-1995 OK 20 series, 1358 filas, ultimo 2026-11-17, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=68
-1996 OK 25 series, 1757 filas, ultimo 2026-11-16, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=65
-1997 OK 27 series, 1985 filas, ultimo 2026-11-16, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=69
-1998 OK 22 series, 1177 filas, ultimo 2026-11-18, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=73
-1999 OK 30 series, 2176 filas, ultimo 2026-11-18, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=77
-2000 OK 25 series, 1857 filas, ultimo 2026-11-18, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=75
-2001 OK 23 series, 1278 filas, ultimo 2026-11-10, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=77
-2003 OK 22 series, 1186 filas, ultimo 2026-11-09, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=64
+1991 OK 18 series, 1706 filas, ultimo 2026-12-01, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=74
+1992 OK 68 series, 9485 filas, ultimo 2026-12-02, 45 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=266
+1995 OK 20 series, 1380 filas, ultimo 2026-12-01, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=68
+1996 OK 27 series, 1838 filas, ultimo 2026-11-30, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=68
+1997 OK 27 series, 2082 filas, ultimo 2026-11-30, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=72
+1998 OK 22 series, 1190 filas, ultimo 2026-12-02, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=73
+1999 OK 28 series, 2184 filas, ultimo 2026-12-02, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=78
+2000 OK 26 series, 1869 filas, ultimo 2026-12-02, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=75
+2001 OK 22 series, 1290 filas, ultimo 2026-12-01, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=78
+2003 OK 22 series, 1228 filas, ultimo 2026-11-30, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=67
 2005 SIN SERIES (filas 89, secciones sin precio {})
-2006 OK 63 series, 3926 filas, ultimo 2026-11-21, 38 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=116
-2007 OK 19 series, 1208 filas, ultimo 2026-11-16, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=67
+2006 OK 67 series, 3963 filas, ultimo 2026-12-05, 40 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=121
+2007 OK 19 series, 1263 filas, ultimo 2026-11-30, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=70
 2008 SIN SERIES (filas 89, secciones sin precio {})
-2009 SIN SERIES (filas 69, secciones sin precio {})
+2009 SIN SERIES (filas 37, secciones sin precio {})
 2010 SIN SERIES (filas 22, secciones sin precio {})
 2012 SIN SERIES (filas 63, secciones sin precio {})
 2013 SIN SERIES (filas 0, secciones sin precio {})
-2014 OK 12 series, 1868 filas, ultimo 2026-11-17, 4 KB, dims=commodity,class,category,dressing,quality_grade_name,yield_grade descartados_por_ambiguedad=431
-2015 OK 31 series, 2054 filas, ultimo 2026-11-19, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=148
-2016 OK 48 series, 2126 filas, ultimo 2026-11-24, 19 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=453
-2017 OK 19 series, 530 filas, ultimo 2026-11-19, 7 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=89
+2014 OK 12 series, 1876 filas, ultimo 2026-12-01, 4 KB, dims=commodity,class,category,dressing,quality_grade_name,yield_grade descartados_por_ambiguedad=432
+2015 OK 30 series, 2101 filas, ultimo 2026-12-03, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=148
+2016 OK 49 series, 2154 filas, ultimo 2026-12-02, 20 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=453
+2017 OK 19 series, 533 filas, ultimo 2026-12-03, 7 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=90
 2018 SIN SERIES (filas 119, secciones sin precio {})
-2019 OK 5 series, 511 filas, ultimo 2026-11-20, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=78
-2020 OK 5 series, 570 filas, ultimo 2026-11-18, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=98
-2021 OK 7 series, 591 filas, ultimo 2026-11-20, 2 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=97
-2022 OK 3 series, 414 filas, ultimo 2026-11-19, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=77
-2023 OK 4 series, 317 filas, ultimo 2026-11-17, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=61
-2024 OK 2 series, 329 filas, ultimo 2026-11-20, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=64
-2025 OK 1 series, 214 filas, ultimo 2026-11-19, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=40
-2026 OK 12 series, 807 filas, ultimo 2026-11-23, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=144
-2027 OK 32 series, 2069 filas, ultimo 2026-11-21, 13 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=284
-2029 SIN SERIES (filas 3, secciones sin precio {})
+2019 OK 5 series, 548 filas, ultimo 2026-12-04, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=85
+2020 OK 6 series, 625 filas, ultimo 2026-12-05, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=107
+2021 OK 7 series, 595 filas, ultimo 2026-12-04, 2 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=97
+2022 OK 3 series, 454 filas, ultimo 2026-12-03, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=84
+2023 OK 6 series, 352 filas, ultimo 2026-12-01, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=69
+2024 OK 2 series, 358 filas, ultimo 2026-11-20, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=70
+2025 OK 2 series, 246 filas, ultimo 2026-12-03, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=46
+2026 OK 11 series, 857 filas, ultimo 2026-11-23, 3 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=155
+2027 OK 31 series, 2032 filas, ultimo 2026-11-21, 12 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=280
+2029 SIN SERIES (filas 8, secciones sin precio {})
 2031 SIN SERIES (filas 0, secciones sin precio {})
 2032 SIN SERIES (filas 5, secciones sin precio {})
 2033 SIN SERIES (filas 0, secciones sin precio {})
 2034 OK 1 series, 10 filas, ultimo 2026-10-21, 0 KB, dims=class descartados_por_ambiguedad=1
-2036 OK 45 series, 2086 filas, ultimo 2026-11-19, 17 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=319
-2037 OK 42 series, 2079 filas, ultimo 2026-11-24, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=194
+2036 OK 47 series, 2093 filas, ultimo 2026-12-03, 18 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=319
+2037 OK 42 series, 2111 filas, ultimo 2026-12-01, 20 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=200
 2038 SIN SERIES (filas 0, secciones sin precio {})
 2040 SIN SERIES (filas 0, secciones sin precio {})
 2042 SIN SERIES (filas 0, secciones sin precio {})
-2043 SIN SERIES (filas 195, secciones sin precio {})
+2043 SIN SERIES (filas 248, secciones sin precio {})
 2044 SIN SERIES (filas 71, secciones sin precio {})
 2045 SIN SERIES (filas 0, secciones sin precio {})
-2046 OK 23 series, 320 filas, ultimo 2026-11-18, 9 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
-2047 OK 19 series, 255 filas, ultimo 2026-11-18, 7 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
-2048 OK 3 series, 498 filas, ultimo 2026-11-19, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=42
-2049 OK 36 series, 639 filas, ultimo 2026-11-24, 21 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
-2050 OK 40 series, 1763 filas, ultimo 2026-11-18, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=133
-2051 OK 37 series, 1720 filas, ultimo 2026-11-19, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=141
-2052 OK 41 series, 2506 filas, ultimo 2026-11-17, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=221
-2053 OK 48 series, 1954 filas, ultimo 2026-11-19, 20 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=159
+2046 OK 25 series, 325 filas, ultimo 2026-12-02, 10 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
+2047 OK 20 series, 263 filas, ultimo 2026-12-02, 8 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
+2048 OK 3 series, 532 filas, ultimo 2026-12-01, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=42
+2049 OK 36 series, 643 filas, ultimo 2026-12-01, 21 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
+2050 OK 40 series, 1779 filas, ultimo 2026-12-02, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=136
+2051 OK 35 series, 1736 filas, ultimo 2026-12-03, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=144
+2052 OK 42 series, 2552 filas, ultimo 2026-12-01, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=224
+2053 OK 49 series, 1971 filas, ultimo 2026-12-03, 21 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=160
 2054 SIN SERIES (filas 0, secciones sin precio {})
-2055 OK 44 series, 2120 filas, ultimo 2026-11-16, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=183
-2057 OK 36 series, 1277 filas, ultimo 2026-11-18, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=117
-2058 OK 31 series, 1622 filas, ultimo 2026-11-19, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=98
-2059 OK 31 series, 1809 filas, ultimo 2026-11-13, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=157
-2060 OK 43 series, 2853 filas, ultimo 2026-11-17, 20 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=402
-2061 OK 41 series, 1925 filas, ultimo 2026-11-21, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=170
+2055 OK 44 series, 2114 filas, ultimo 2026-11-30, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=184
+2057 OK 35 series, 1295 filas, ultimo 2026-12-02, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=120
+2058 OK 31 series, 1619 filas, ultimo 2026-12-03, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=98
+2059 OK 28 series, 1856 filas, ultimo 2026-12-04, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=160
+2060 OK 45 series, 2874 filas, ultimo 2026-12-01, 21 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=405
+2061 OK 44 series, 1930 filas, ultimo 2026-12-05, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=170
 2062 OK 18 series, 1495 filas, ultimo 2026-11-21, 11 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name descartados_por_ambiguedad=183
-2063 OK 175 series, 8874 filas, ultimo 2026-11-21, 74 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=886
-2064 OK 45 series, 2691 filas, ultimo 2026-11-16, 20 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=189
-2065 OK 26 series, 1254 filas, ultimo 2026-11-17, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=101
-2066 OK 59 series, 2132 filas, ultimo 2026-11-17, 25 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=192
-2067 OK 31 series, 918 filas, ultimo 2026-11-18, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=106
-2068 OK 42 series, 2208 filas, ultimo 2026-11-18, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=145
-2069 OK 26 series, 1831 filas, ultimo 2026-11-23, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=89
-2070 OK 40 series, 1444 filas, ultimo 2026-11-21, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=155
-2071 OK 16 series, 833 filas, ultimo 2026-11-18, 6 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=93
-2072 SIN SERIES (filas 132, secciones sin precio {})
+2063 OK 171 series, 8549 filas, ultimo 2026-11-21, 71 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=861
+2064 OK 46 series, 2793 filas, ultimo 2026-11-30, 21 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=196
+2065 OK 26 series, 1248 filas, ultimo 2026-12-01, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=101
+2066 OK 57 series, 2095 filas, ultimo 2026-12-01, 24 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=190
+2067 OK 32 series, 951 filas, ultimo 2026-12-02, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=106
+2068 OK 48 series, 2243 filas, ultimo 2026-12-02, 18 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=147
+2069 OK 26 series, 1899 filas, ultimo 2026-11-30, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=94
+2070 OK 42 series, 1443 filas, ultimo 2026-12-05, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect descartados_por_ambiguedad=158
+2071 OK 16 series, 904 filas, ultimo 2026-12-02, 6 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=101
+2072 SIN SERIES (filas 160, secciones sin precio {})
 2073 SIN SERIES (filas 298, secciones sin precio {})
 2075 SIN SERIES (filas 77, secciones sin precio {})
 2077 SIN SERIES (filas 25, secciones sin precio {})
 2078 SIN SERIES (filas 40, secciones sin precio {})
 2079 OK 1 series, 427 filas, ultimo 2026-10-28, 0 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=32
-2080 OK 41 series, 1769 filas, ultimo 2026-11-17, 18 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=117
+2080 OK 41 series, 1769 filas, ultimo 2026-12-01, 18 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=118
 2081 OK 25 series, 1123 filas, ultimo 2026-11-23, 7 KB, dims=commodity,class,category,dressing,frame,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=277
 2083 SIN SERIES (filas 198, secciones sin precio {})
-2084 OK 8 series, 362 filas, ultimo 2026-11-18, 2 KB, dims=commodity,class,category,quality_grade_name,yield_grade descartados_por_ambiguedad=79
+2084 OK 10 series, 405 filas, ultimo 2026-12-02, 2 KB, dims=commodity,class,category,quality_grade_name,yield_grade descartados_por_ambiguedad=89
 2086 SIN SERIES (filas 108, secciones sin precio {})
-2087 OK 24 series, 2562 filas, ultimo 2026-11-20, 13 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=270
-2088 OK 21 series, 2677 filas, ultimo 2026-11-16, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=119
-2089 OK 24 series, 1510 filas, ultimo 2026-11-18, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=113
-2090 OK 36 series, 1789 filas, ultimo 2026-11-16, 16 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=138
-2092 OK 22 series, 1959 filas, ultimo 2026-11-17, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=89
-2093 OK 17 series, 2542 filas, ultimo 2026-11-18, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=109
-2094 OK 21 series, 1700 filas, ultimo 2026-11-19, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=160
-2095 OK 15 series, 1158 filas, ultimo 2026-11-23, 8 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=135
+2087 OK 22 series, 2551 filas, ultimo 2026-12-04, 12 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=266
+2088 OK 21 series, 2690 filas, ultimo 2026-11-30, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=120
+2089 OK 22 series, 1531 filas, ultimo 2026-12-02, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=116
+2090 OK 36 series, 1860 filas, ultimo 2026-11-30, 16 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=145
+2092 OK 23 series, 1991 filas, ultimo 2026-12-01, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=89
+2093 OK 17 series, 2584 filas, ultimo 2026-12-02, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=111
+2094 OK 21 series, 1714 filas, ultimo 2026-12-03, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=160
+2095 OK 17 series, 1218 filas, ultimo 2026-11-30, 9 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=139
 2096 SIN SERIES (filas 0, secciones sin precio {})
-2097 OK 2 series, 239 filas, ultimo 2026-11-18, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=39
-2098 OK 2 series, 227 filas, ultimo 2026-11-19, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=36
-2099 OK 3 series, 363 filas, ultimo 2026-11-12, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=55
+2097 OK 2 series, 283 filas, ultimo 2026-12-02, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=46
+2098 OK 2 series, 262 filas, ultimo 2026-12-03, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=42
+2099 OK 6 series, 407 filas, ultimo 2026-12-03, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=62
 2100 OK 2 series, 397 filas, ultimo 2026-11-21, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=57
-2101 OK 11 series, 219 filas, ultimo 2026-11-20, 7 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=7
-2103 OK 3 series, 430 filas, ultimo 2026-11-18, 1 KB, dims=commodity,class,age,frame,lot_desc,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=46
-2104 OK 13 series, 435 filas, ultimo 2026-11-24, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=56
+2101 OK 11 series, 217 filas, ultimo 2026-12-04, 7 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=7
+2103 OK 3 series, 435 filas, ultimo 2026-12-02, 1 KB, dims=commodity,class,age,frame,lot_desc,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=46
+2104 OK 2 series, 431 filas, ultimo 2026-12-01, 1 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=56
 2105 OK 5 series, 96 filas, ultimo 2026-11-23, 1 KB, dims=commodity,class,age,lot_desc,muscle_grade,pregnancy_stage descartados_por_ambiguedad=8
 2110 SIN SERIES (filas 321, secciones sin precio {})
-2111 OK 142 series, 11364 filas, ultimo 2026-11-18, 80 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=704
-2112 OK 22 series, 1590 filas, ultimo 2026-11-16, 10 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=123
-2113 OK 42 series, 2173 filas, ultimo 2026-11-16, 18 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=152
-2114 OK 16 series, 1124 filas, ultimo 2026-11-16, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=119
-2115 OK 149 series, 6443 filas, ultimo 2026-11-21, 72 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=419
-2116 OK 25 series, 1376 filas, ultimo 2026-11-17, 10 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=101
-2117 OK 28 series, 1957 filas, ultimo 2026-11-17, 13 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=134
-2118 OK 30 series, 1934 filas, ultimo 2026-11-17, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=110
-2119 OK 15 series, 721 filas, ultimo 2026-11-17, 5 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=90
-2120 OK 23 series, 1708 filas, ultimo 2026-11-18, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=133
-2122 OK 29 series, 1509 filas, ultimo 2026-11-16, 12 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=94
-2123 OK 12 series, 685 filas, ultimo 2026-11-16, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=109
-2124 OK 11 series, 954 filas, ultimo 2026-11-16, 5 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=105
-2125 OK 61 series, 2704 filas, ultimo 2026-11-16, 30 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=135
-2126 OK 20 series, 1597 filas, ultimo 2026-11-18, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=118
-2127 OK 46 series, 2448 filas, ultimo 2026-11-23, 18 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=297
-2128 OK 34 series, 1941 filas, ultimo 2026-11-24, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=275
-2129 OK 23 series, 152 filas, ultimo 2026-11-18, 6 KB, dims=class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage
-2130 SIN SERIES (filas 59, secciones sin precio {})
+2111 OK 149 series, 11443 filas, ultimo 2026-12-02, 82 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=717
+2112 OK 22 series, 1598 filas, ultimo 2026-11-30, 9 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=124
+2113 OK 42 series, 2168 filas, ultimo 2026-11-30, 19 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=150
+2114 OK 15 series, 1121 filas, ultimo 2026-11-30, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=119
+2115 OK 145 series, 6466 filas, ultimo 2026-12-05, 70 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=426
+2116 OK 23 series, 1395 filas, ultimo 2026-12-01, 10 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=101
+2117 OK 29 series, 1965 filas, ultimo 2026-12-01, 13 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=137
+2118 OK 31 series, 1958 filas, ultimo 2026-12-01, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=112
+2119 OK 16 series, 778 filas, ultimo 2026-12-01, 5 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=96
+2120 OK 23 series, 1734 filas, ultimo 2026-12-02, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=136
+2122 OK 27 series, 1510 filas, ultimo 2026-11-30, 12 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=93
+2123 OK 12 series, 749 filas, ultimo 2026-11-30, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=118
+2124 OK 10 series, 962 filas, ultimo 2026-11-30, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=107
+2125 OK 63 series, 2702 filas, ultimo 2026-11-30, 30 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=135
+2126 OK 21 series, 1622 filas, ultimo 2026-12-02, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=118
+2127 OK 46 series, 2542 filas, ultimo 2026-11-30, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=308
+2128 OK 33 series, 1941 filas, ultimo 2026-12-01, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=274
+2129 OK 21 series, 130 filas, ultimo 2026-11-18, 5 KB, dims=class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage
+2130 SIN SERIES (filas 96, secciones sin precio {})
 2131 SIN SERIES (filas 0, secciones sin precio {})
-2132 OK 47 series, 852 filas, ultimo 2026-11-19, 18 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=103
+2132 OK 44 series, 866 filas, ultimo 2026-12-03, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=107
 2133 SIN SERIES (filas 0, secciones sin precio {})
 2134 SIN SERIES (filas 0, secciones sin precio {})
 2135 SIN SERIES (filas 0, secciones sin precio {})
-2136 SIN SERIES (filas 5, secciones sin precio {})
+2136 SIN SERIES (filas 6, secciones sin precio {})
 2137 SIN SERIES (filas 2, secciones sin precio {})
 2139 SIN SERIES (filas 0, secciones sin precio {})
 2140 SIN SERIES (filas 28, secciones sin precio {})
 2142 OK 2 series, 57 filas, ultimo 2026-10-22, 1 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=14
-2144 SIN SERIES (filas 0, secciones sin precio {})
-2145 SIN SERIES (filas 42, secciones sin precio {})
-2146 OK 3 series, 47 filas, ultimo 2026-11-17, 1 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=5
+2144 SIN SERIES (filas 31, secciones sin precio {})
+2145 SIN SERIES (filas 53, secciones sin precio {})
+2146 OK 3 series, 51 filas, ultimo 2026-12-01, 1 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=6
 2147 SIN SERIES (filas 0, secciones sin precio {})
 2148 OK 3 series, 198 filas, ultimo 2026-11-21, 1 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=41
 2149 SIN SERIES (filas 37, secciones sin precio {})
-2150 OK 3 series, 271 filas, ultimo 2026-11-19, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=46
+2150 OK 4 series, 302 filas, ultimo 2026-12-03, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=50
 2151 SIN SERIES (filas 87, secciones sin precio {})
 2152 SIN SERIES (filas 133, secciones sin precio {})
-2153 OK 49 series, 3389 filas, ultimo 2026-11-25, 15 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=823
-2154 OK 29 series, 271 filas, ultimo 2026-11-05, 10 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
-2155 OK 6 series, 383 filas, ultimo 2026-11-20, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,pregnancy_stage descartados_por_ambiguedad=66
+2153 OK 49 series, 3438 filas, ultimo 2026-12-02, 15 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=833
+2154 OK 27 series, 251 filas, ultimo 2026-11-05, 9 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
+2155 OK 6 series, 400 filas, ultimo 2026-12-04, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,pregnancy_stage descartados_por_ambiguedad=68
 2156 SIN SERIES (filas 88, secciones sin precio {})
 2157 SIN SERIES (filas 138, secciones sin precio {})
-2158 SIN SERIES (filas 286, secciones sin precio {})
-2159 OK 2 series, 490 filas, ultimo 2026-11-23, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=71
-2160 SIN SERIES (filas 170, secciones sin precio {})
+2158 SIN SERIES (filas 345, secciones sin precio {})
+2159 OK 2 series, 540 filas, ultimo 2026-11-23, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=78
+2160 SIN SERIES (filas 203, secciones sin precio {})
 2161 SIN SERIES (filas 0, secciones sin precio {})
-2162 OK 4 series, 279 filas, ultimo 2026-11-18, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=49
+2162 OK 4 series, 331 filas, ultimo 2026-12-02, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=57
 2163 SIN SERIES (filas 0, secciones sin precio {})
-2164 OK 18 series, 201 filas, ultimo 2026-11-24, 7 KB, dims=class,lot_desc,quality_grade_name,yield_grade
-2165 OK 26 series, 453 filas, ultimo 2026-11-25, 15 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
-2166 SIN SERIES (filas 348, secciones sin precio {})
-2168 SIN SERIES (filas 266, secciones sin precio {})
+2164 OK 15 series, 215 filas, ultimo 2026-12-01, 6 KB, dims=class,lot_desc,quality_grade_name,yield_grade
+2165 OK 24 series, 433 filas, ultimo 2026-11-25, 15 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
+2166 SIN SERIES (filas 380, secciones sin precio {})
+2168 SIN SERIES (filas 285, secciones sin precio {})
 2169 OK 2 series, 782 filas, ultimo 2026-10-17, 1 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=69
 2170 SIN SERIES (filas 77, secciones sin precio {})
-2171 OK 8 series, 50 filas, ultimo 2026-11-12, 2 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
+2171 OK 8 series, 43 filas, ultimo 2026-11-12, 2 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
 2172 OK 3 series, 19 filas, ultimo 2026-11-17, 1 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
 2173 OK 2 series, 380 filas, ultimo 2026-11-17, 1 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage descartados_por_ambiguedad=48
-2174 OK 3 series, 276 filas, ultimo 2026-11-06, 1 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=37
-2175 OK 8 series, 2174 filas, ultimo 2026-11-23, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=114
-2176 OK 1 series, 435 filas, ultimo 2026-11-05, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=53
+2174 OK 1 series, 276 filas, ultimo 2026-11-06, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=37
+2175 OK 6 series, 2170 filas, ultimo 2026-11-23, 2 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect descartados_por_ambiguedad=114
+2176 OK 1 series, 512 filas, ultimo 2026-11-05, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=58
 2177 OK 1 series, 391 filas, ultimo 2026-11-12, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=69
 2178 SIN SERIES (filas 0, secciones sin precio {})
 2180 SIN SERIES (filas 23, secciones sin precio {})
 2181 SIN SERIES (filas 63, secciones sin precio {})
-2182 OK 15 series, 1099 filas, ultimo 2026-11-17, 4 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=165
-2183 OK 3 series, 1045 filas, ultimo 2026-11-04, 1 KB, dims=class,frame descartados_por_ambiguedad=112
-2184 SIN SERIES (filas 1486, secciones sin precio {})
+2182 OK 16 series, 1155 filas, ultimo 2026-12-01, 4 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=172
+2183 OK 2 series, 1068 filas, ultimo 2026-11-04, 1 KB, dims=class,frame descartados_por_ambiguedad=114
+2184 SIN SERIES (filas 1495, secciones sin precio {})
 2185 SIN SERIES (filas 0, secciones sin precio {})
 2186 SIN SERIES (filas 950, secciones sin precio {})
-2188 OK 23 series, 737 filas, ultimo 2026-11-17, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=128
-2189 OK 36 series, 2237 filas, ultimo 2026-11-18, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=304
-2190 OK 26 series, 1170 filas, ultimo 2026-11-23, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=162
-2191 OK 29 series, 2386 filas, ultimo 2026-11-19, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=270
+2188 OK 24 series, 716 filas, ultimo 2026-12-01, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=125
+2189 OK 40 series, 2275 filas, ultimo 2026-12-02, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=307
+2190 OK 25 series, 1214 filas, ultimo 2026-11-30, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=167
+2191 OK 27 series, 2436 filas, ultimo 2026-12-03, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=271
 2192 OK 37 series, 1637 filas, ultimo 2026-11-21, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=201
-2194 OK 59 series, 2749 filas, ultimo 2026-11-21, 25 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=302
-2195 OK 22 series, 1768 filas, ultimo 2026-11-24, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=253
-2196 OK 51 series, 1904 filas, ultimo 2026-11-17, 21 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=217
+2194 OK 56 series, 2736 filas, ultimo 2026-11-28, 24 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=302
+2195 OK 23 series, 1768 filas, ultimo 2026-12-01, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=250
+2196 OK 50 series, 1919 filas, ultimo 2026-12-01, 21 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=216
 2197 SIN SERIES (filas 0, secciones sin precio {})
-2198 OK 91 series, 2552 filas, ultimo 2026-11-23, 47 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=220
-2199 OK 96 series, 1742 filas, ultimo 2026-11-24, 46 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=112
-2200 OK 13 series, 342 filas, ultimo 2026-11-18, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=58
-2201 OK 26 series, 1043 filas, ultimo 2026-11-16, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=147
-2202 OK 52 series, 1934 filas, ultimo 2026-11-18, 21 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=260
-2203 OK 37 series, 1703 filas, ultimo 2026-11-25, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=229
-2204 OK 33 series, 3208 filas, ultimo 2026-11-19, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=321
-2206 OK 67 series, 2129 filas, ultimo 2026-11-19, 29 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=204
-2207 OK 29 series, 2018 filas, ultimo 2026-11-23, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=223
-2208 OK 54 series, 2165 filas, ultimo 2026-11-18, 20 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=260
-2209 OK 28 series, 2304 filas, ultimo 2026-11-17, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=267
-2210 OK 40 series, 1742 filas, ultimo 2026-11-20, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=263
-2211 OK 55 series, 1799 filas, ultimo 2026-11-17, 24 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=203
-2212 OK 38 series, 2024 filas, ultimo 2026-11-18, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=271
-2213 OK 37 series, 1212 filas, ultimo 2026-11-23, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=143
+2198 OK 88 series, 2639 filas, ultimo 2026-11-30, 47 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=226
+2199 OK 96 series, 1750 filas, ultimo 2026-12-01, 46 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=112
+2200 OK 13 series, 362 filas, ultimo 2026-12-02, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=63
+2201 OK 24 series, 1088 filas, ultimo 2026-11-30, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=153
+2202 OK 51 series, 1951 filas, ultimo 2026-12-02, 21 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=262
+2203 OK 35 series, 1715 filas, ultimo 2026-12-02, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=228
+2204 OK 34 series, 3217 filas, ultimo 2026-12-03, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=318
+2206 OK 62 series, 2134 filas, ultimo 2026-12-03, 28 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=205
+2207 OK 29 series, 2101 filas, ultimo 2026-11-30, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=234
+2208 OK 55 series, 2202 filas, ultimo 2026-12-02, 21 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=261
+2209 OK 29 series, 2315 filas, ultimo 2026-12-01, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=268
+2210 OK 44 series, 1837 filas, ultimo 2026-12-04, 17 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=271
+2211 OK 55 series, 1804 filas, ultimo 2026-12-01, 24 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=207
+2212 OK 38 series, 2072 filas, ultimo 2026-12-02, 16 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=273
+2213 OK 37 series, 1254 filas, ultimo 2026-11-30, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=149
 2214 SIN SERIES (filas 0, secciones sin precio {})
-2215 OK 18 series, 714 filas, ultimo 2026-11-12, 5 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=169
-2216 OK 7 series, 149 filas, ultimo 2026-10-19, 2 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=36
-2217 OK 20 series, 544 filas, ultimo 2026-11-09, 5 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=139
-2218 OK 13 series, 521 filas, ultimo 2026-11-03, 3 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=123
+2215 OK 18 series, 653 filas, ultimo 2026-11-12, 5 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=155
+2216 OK 11 series, 189 filas, ultimo 2026-11-16, 3 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=48
+2217 OK 22 series, 556 filas, ultimo 2026-11-23, 6 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=143
+2218 OK 14 series, 608 filas, ultimo 2026-12-01, 4 KB, dims=commodity,class,category,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=146
 2219 SIN SERIES (filas 142, secciones sin precio {})
-2220 SIN SERIES (filas 0, secciones sin precio {})
+2220 SIN SERIES (filas 30, secciones sin precio {})
 2221 SIN SERIES (filas 102, secciones sin precio {})
 2222 SIN SERIES (filas 20, secciones sin precio {})
 2223 SIN SERIES (filas 0, secciones sin precio {})
 2224 SIN SERIES (filas 38, secciones sin precio {})
 2225 SIN SERIES (filas 0, secciones sin precio {})
 2227 SIN SERIES (filas 0, secciones sin precio {})
-2228 OK 1 series, 8 filas, ultimo 2026-11-18, 0 KB, dims=
+2228 OK 1 series, 8 filas, ultimo 2026-12-02, 0 KB, dims=weight_collect
 2229 OK 3 series, 527 filas, ultimo 2026-11-12, 1 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=91
 2230 OK 1 series, 292 filas, ultimo 2026-11-17, 0 KB, dims=class,frame,lot_desc,muscle_grade descartados_por_ambiguedad=64
 2234 SIN SERIES (filas 0, secciones sin precio {})
@@ -431,31 +431,31 @@
 2262 SIN SERIES (filas 0, secciones sin precio {})
 2378 SIN SERIES (filas 0, secciones sin precio {})
 2379 SIN SERIES (filas 0, secciones sin precio {})
-2383 OK 39 series, 1175 filas, ultimo 2026-11-18, 14 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=123
+2383 OK 38 series, 1189 filas, ultimo 2026-12-02, 14 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=123
 2415 SIN SERIES (filas 0, secciones sin precio {})
-2528 OK 30 series, 574 filas, ultimo 2026-11-19, 19 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
-2713 OK 26 series, 3722 filas, ultimo 2026-11-19, 7 KB, dims=commodity,class,age,frame,lot_desc,muscle_Grade,offspring_weight_est,pregnancy,region_name,state_code descartados_por_ambiguedad=415 sin_precio={"Report Receipts":24}
+2528 OK 30 series, 574 filas, ultimo 2026-12-03, 19 KB, dims=class,dressing,lot_desc,quality_grade_name,yield_grade
+2713 OK 25 series, 3710 filas, ultimo 2026-12-03, 6 KB, dims=commodity,class,age,frame,lot_desc,muscle_Grade,offspring_weight_est,pregnancy,region_name,state_code descartados_por_ambiguedad=414 sin_precio={"Report Receipts":24}
 2772 SIN SERIES (filas 808, secciones sin precio {"Report Details":2,"Report Receipts":8})
-2894 OK 1 series, 150 filas, ultimo 2026-10-28, 0 KB, dims=class descartados_por_ambiguedad=41 sin_precio={"Report Receipts":24}
-2895 OK 1 series, 10 filas, ultimo 2026-11-02, 0 KB, dims= sin_precio={"Report Receipts":5}
+2894 OK 1 series, 149 filas, ultimo 2026-12-02, 0 KB, dims=class descartados_por_ambiguedad=40 sin_precio={"Report Receipts":24}
+2895 OK 1 series, 14 filas, ultimo 2026-11-30, 0 KB, dims=class,frame,muscle_Grade descartados_por_ambiguedad=1 sin_precio={"Report Receipts":6}
 2896 SIN SERIES (filas 8, secciones sin precio {"Report Receipts":4})
 2897 OK 1 series, 83 filas, ultimo 2026-11-10, 1 KB, dims=commodity,class,age,frame,muscle_Grade,pregnancy,region_name,state_code descartados_por_ambiguedad=15 sin_precio={"Report Details":6,"Report Receipts":15}
 2922 OK 2 series, 58 filas, ultimo 2026-11-19, 1 KB, dims=commodity,class,age,dressing,frame,muscle_Grade,pregnancy,quality_grade_name,yield_grade,region_name,state_code descartados_por_ambiguedad=1 sin_precio={"Report Details":18,"Report Receipts":23}
-2934 SIN SERIES (filas 98, secciones sin precio {"Report Receipts":3})
+2934 SIN SERIES (filas 112, secciones sin precio {"Report Receipts":4})
 2937 SIN SERIES (filas 2, secciones sin precio {"Report Receipts":1})
 2938 SIN SERIES (filas 34, secciones sin precio {"Report Receipts":3})
-3087 SIN SERIES (filas 13, secciones sin precio {"Report Receipts":5})
-3090 OK 31 series, 550 filas, ultimo 2026-11-19, 10 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=48
-3102 OK 4 series, 134 filas, ultimo 2026-11-18, 1 KB, dims=class,lot_desc,muscle_Grade descartados_por_ambiguedad=26 sin_precio={"Report Receipts":25}
+3087 OK 2 series, 13 filas, ultimo 2026-12-03, 1 KB, dims=class,frame,muscle_Grade sin_precio={"Report Receipts":5}
+3090 OK 31 series, 609 filas, ultimo 2026-12-03, 11 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=54
+3102 OK 4 series, 139 filas, ultimo 2026-12-02, 1 KB, dims=class,lot_desc,muscle_Grade descartados_por_ambiguedad=27 sin_precio={"Report Receipts":25}
 3103 SIN SERIES (filas 0, secciones sin precio {})
 3104 SIN SERIES (filas 0, secciones sin precio {})
 3161 OK 1 series, 244 filas, ultimo 2026-11-17, 1 KB, dims=class,frame,lot_desc,muscle_Grade,region_name,state_code descartados_por_ambiguedad=62 sin_precio={"Report Receipts":12}
-3241 OK 1 series, 359 filas, ultimo 2026-11-16, 1 KB, dims=commodity,class,age,lot_desc,muscle_Grade,offspring_weight_est,pregnancy,region_name,state_code descartados_por_ambiguedad=35 sin_precio={"Report Details":20,"Report Receipts":25}
-3242 OK 2 series, 873 filas, ultimo 2026-11-06, 1 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_Grade,offspring_weight_est,pregnancy,quality_grade_name,yield_grade,region_name,state_code descartados_por_ambiguedad=100 sin_precio={"Report Details":4,"Report Receipts":15}
-3338 OK 2 series, 34 filas, ultimo 2026-11-19, 1 KB, dims=class,region_name,state_code descartados_por_ambiguedad=2 sin_precio={"Report Receipts":15}
+3241 OK 1 series, 352 filas, ultimo 2026-11-16, 1 KB, dims=commodity,class,age,lot_desc,muscle_Grade,offspring_weight_est,pregnancy,region_name,state_code descartados_por_ambiguedad=34 sin_precio={"Report Details":18,"Report Receipts":23}
+3242 OK 2 series, 983 filas, ultimo 2026-12-02, 1 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_Grade,offspring_weight_est,pregnancy,quality_grade_name,yield_grade,region_name,state_code descartados_por_ambiguedad=115 sin_precio={"Report Details":4,"Report Receipts":17}
+3338 OK 2 series, 35 filas, ultimo 2026-11-19, 1 KB, dims=class,region_name,state_code descartados_por_ambiguedad=3 sin_precio={"Report Receipts":15}
 3339 SIN SERIES (filas 4, secciones sin precio {"Report Receipts":2})
-3340 SIN SERIES (filas 52, secciones sin precio {"Report Receipts":7})
-3365 OK 42 series, 1505 filas, ultimo 2026-11-17, 18 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=211
+3340 SIN SERIES (filas 54, secciones sin precio {"Report Receipts":8})
+3365 OK 47 series, 1550 filas, ultimo 2026-12-01, 20 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=215
 3368 SIN SERIES (filas 31, secciones sin precio {"Report Receipts":1})
 3369 SIN SERIES (filas 0, secciones sin precio {})
 3370 SIN SERIES (filas 0, secciones sin precio {})
@@ -465,8 +465,8 @@
 3411 SIN SERIES (filas 0, secciones sin precio {})
 3412 SIN SERIES (filas 15, secciones sin precio {"Report Receipts":6})
 3414 SIN SERIES (filas 0, secciones sin precio {})
-3415 OK 29 series, 802 filas, ultimo 2026-11-24, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=114
-3416 OK 4 series, 209 filas, ultimo 2026-11-24, 2 KB, dims=commodity,class,age,lot_desc,muscle_Grade,pregnancy,region_name,state_code descartados_por_ambiguedad=32 sin_precio={"Report Details":28,"Report Receipts":44}
+3415 OK 31 series, 818 filas, ultimo 2026-12-01, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=116
+3416 OK 4 series, 201 filas, ultimo 2026-11-24, 2 KB, dims=commodity,class,age,lot_desc,muscle_Grade,pregnancy,region_name,state_code descartados_por_ambiguedad=31 sin_precio={"Report Details":26,"Report Receipts":42}
 3417 SIN SERIES (filas 0, secciones sin precio {})
 3418 SIN SERIES (filas 0, secciones sin precio {})
 3429 SIN SERIES (filas 4, secciones sin precio {})
@@ -475,17 +475,17 @@
 3456 OK 2 series, 34 filas, ultimo 2026-11-17, 1 KB, dims=class,region_name,state_code descartados_por_ambiguedad=2 sin_precio={"Report Receipts":14}
 3459 SIN SERIES (filas 0, secciones sin precio {})
 3460 SIN SERIES (filas 0, secciones sin precio {})
-3467 SIN SERIES (filas 102, secciones sin precio {"Report Receipts":13})
+3467 SIN SERIES (filas 109, secciones sin precio {"Report Receipts":14})
 3468 SIN SERIES (filas 0, secciones sin precio {})
 3470 SIN SERIES (filas 0, secciones sin precio {})
 3473 SIN SERIES (filas 0, secciones sin precio {})
 3474 SIN SERIES (filas 0, secciones sin precio {})
-3475 SIN SERIES (filas 266, secciones sin precio {})
+3475 SIN SERIES (filas 168, secciones sin precio {})
 3476 SIN SERIES (filas 100, secciones sin precio {})
 3477 SIN SERIES (filas 0, secciones sin precio {})
 3479 SIN SERIES (filas 20, secciones sin precio {"Report Receipts":6})
 3483 SIN SERIES (filas 0, secciones sin precio {})
-3484 OK 21 series, 976 filas, ultimo 2026-11-17, 10 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=116
+3484 OK 21 series, 1036 filas, ultimo 2026-12-01, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=122
 3485 SIN SERIES (filas 0, secciones sin precio {})
 3488 SIN SERIES (filas 0, secciones sin precio {})
 3490 SIN SERIES (filas 3, secciones sin precio {})
@@ -493,19 +493,19 @@
 3615 SIN SERIES (filas 0, secciones sin precio {})
 3620 SIN SERIES (filas 0, secciones sin precio {})
 3622 SIN SERIES (filas 0, secciones sin precio {})
-3623 SIN SERIES (filas 64, secciones sin precio {})
+3623 SIN SERIES (filas 75, secciones sin precio {})
 3624 OK 2 series, 179 filas, ultimo 2026-11-11, 1 KB, dims=commodity,class,category,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=44
 3626 SIN SERIES (filas 2, secciones sin precio {"Report Receipts":1})
-3628 OK 1 series, 22 filas, ultimo 2026-11-19, 1 KB, dims=class,region_name,state_code descartados_por_ambiguedad=1 sin_precio={"Report Receipts":9}
+3628 OK 1 series, 25 filas, ultimo 2026-11-19, 1 KB, dims=class,region_name,state_code descartados_por_ambiguedad=2 sin_precio={"Report Receipts":10}
 3631 SIN SERIES (filas 0, secciones sin precio {})
-3632 OK 11 series, 839 filas, ultimo 2026-11-24, 3 KB, dims=commodity,class,category,lot_desc,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=203
-3633 OK 2 series, 162 filas, ultimo 2026-11-24, 1 KB, dims=class,dressing,lot_desc,weight_collect,yield_grade descartados_por_ambiguedad=57
-3634 OK 8 series, 1452 filas, ultimo 2026-11-23, 2 KB, dims=commodity,class,category,dressing,lot_desc,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=301
-3635 OK 30 series, 1002 filas, ultimo 2026-11-23, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=157
+3632 OK 11 series, 840 filas, ultimo 2026-12-01, 3 KB, dims=commodity,class,category,lot_desc,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=204
+3633 OK 2 series, 163 filas, ultimo 2026-12-01, 1 KB, dims=class,dressing,lot_desc,weight_collect,yield_grade descartados_por_ambiguedad=58
+3634 OK 9 series, 1460 filas, ultimo 2026-11-30, 3 KB, dims=commodity,class,category,dressing,lot_desc,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=302
+3635 OK 30 series, 1066 filas, ultimo 2026-11-30, 13 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=166
 3648 OK 4 series, 52 filas, ultimo 2026-11-27, 1 KB, dims=class,age,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,weight_collect
-3653 SIN SERIES (filas 180, secciones sin precio {})
-3654 OK 45 series, 1902 filas, ultimo 2026-11-19, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=193
-3659 SIN SERIES (filas 217, secciones sin precio {})
+3653 SIN SERIES (filas 212, secciones sin precio {})
+3654 OK 43 series, 1916 filas, ultimo 2026-12-03, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=199
+3659 SIN SERIES (filas 155, secciones sin precio {})
 3662 SIN SERIES (filas 91, secciones sin precio {})
 3665 SIN SERIES (filas 11, secciones sin precio {"Report Receipts":4})
 3666 SIN SERIES (filas 6, secciones sin precio {"Report Receipts":2})
@@ -515,19 +515,19 @@
 3673 SIN SERIES (filas 0, secciones sin precio {})
 3675 OK 11 series, 318 filas, ultimo 2026-11-16, 3 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=58
 3676 SIN SERIES (filas 0, secciones sin precio {})
-3677 OK 17 series, 1489 filas, ultimo 2026-11-17, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=84
+3677 OK 18 series, 1499 filas, ultimo 2026-12-01, 11 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=84
 3678 SIN SERIES (filas 7, secciones sin precio {})
 3686 SIN SERIES (filas 2, secciones sin precio {"Report Receipts":1})
-3692 OK 40 series, 1313 filas, ultimo 2026-11-19, 18 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=212
-3724 OK 57 series, 2742 filas, ultimo 2026-11-16, 32 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=155
-3775 OK 39 series, 1719 filas, ultimo 2026-11-16, 12 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=326
+3692 OK 40 series, 1269 filas, ultimo 2026-11-19, 18 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_grade,quality_grade_name,yield_grade descartados_por_ambiguedad=205
+3724 OK 54 series, 2770 filas, ultimo 2026-11-30, 31 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=157
+3775 OK 40 series, 1709 filas, ultimo 2026-11-30, 12 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=323
 3777 OK 8 series, 503 filas, ultimo 2026-11-21, 2 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=121
-3785 OK 20 series, 1036 filas, ultimo 2026-11-18, 8 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=107
-3790 OK 73 series, 3298 filas, ultimo 2026-11-16, 28 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=371
-3791 OK 10 series, 492 filas, ultimo 2026-11-17, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_Grade,pregnancy,quality_grade_name,yield_grade,region_name,state_code descartados_por_ambiguedad=36 sin_precio={"Report Details":44,"Report Receipts":69}
+3785 OK 21 series, 1079 filas, ultimo 2026-12-02, 9 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=112
+3790 OK 78 series, 3446 filas, ultimo 2026-11-30, 30 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=385
+3791 OK 10 series, 490 filas, ultimo 2026-12-01, 4 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_Grade,pregnancy,quality_grade_name,yield_grade,region_name,state_code descartados_por_ambiguedad=36 sin_precio={"Report Details":44,"Report Receipts":69}
 3792 SIN SERIES (filas 180, secciones sin precio {})
-3794 OK 4 series, 2710 filas, ultimo 2026-11-17, 1 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=310
-3795 OK 75 series, 1339 filas, ultimo 2026-11-16, 39 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=133
+3794 OK 5 series, 2727 filas, ultimo 2026-12-01, 1 KB, dims=class,lot_desc,muscle_grade descartados_por_ambiguedad=310
+3795 OK 75 series, 1326 filas, ultimo 2026-11-30, 39 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=134
 3801 SIN SERIES (filas 0, secciones sin precio {})
 3873 SIN SERIES (filas 27, secciones sin precio {})
 3874 SIN SERIES (filas 8, secciones sin precio {})
@@ -537,19 +537,19 @@
 3891 SIN SERIES (filas 7, secciones sin precio {"Report Receipts":3})
 3892 OK 5 series, 631 filas, ultimo 2026-11-12, 1 KB, dims=commodity,class,age,category,frame,lot_desc,muscle_Grade,offspring_weight_est,pregnancy,region_name,state_code descartados_por_ambiguedad=105 sin_precio={"Report Details":10,"Report Receipts":17}
 3893 SIN SERIES (filas 20, secciones sin precio {})
-3894 SIN SERIES (filas 48, secciones sin precio {"Report Receipts":6})
-3900 OK 27 series, 970 filas, ultimo 2026-11-18, 10 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=99
-3902 SIN SERIES (filas 0, secciones sin precio {})
-3903 OK 36 series, 993 filas, ultimo 2026-11-11, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=84
-3904 OK 1 series, 83 filas, ultimo 2026-11-04, 0 KB, dims=commodity,class,category,dressing,frame,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=15
+3894 SIN SERIES (filas 53, secciones sin precio {"Report Receipts":7})
+3900 OK 28 series, 1004 filas, ultimo 2026-12-02, 10 KB, dims=commodity,class,age,dressing,frame,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=99
+3902 SIN SERIES (filas 36, secciones sin precio {})
+3903 OK 38 series, 1007 filas, ultimo 2026-12-02, 12 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name descartados_por_ambiguedad=86
+3904 OK 1 series, 95 filas, ultimo 2026-12-02, 0 KB, dims=commodity,class,category,dressing,frame,lot_desc,quality_grade_name,yield_grade descartados_por_ambiguedad=17
 3906 OK 2 series, 20 filas, ultimo 2026-11-02, 1 KB, dims=class,dressing,quality_grade_name,yield_grade
 3907 OK 2 series, 308 filas, ultimo 2026-11-12, 1 KB, dims=class,frame,lot_desc,muscle_Grade,region_name,state_code descartados_por_ambiguedad=60 sin_precio={"Report Receipts":6}
-3909 OK 1 series, 39 filas, ultimo 2026-10-05, 1 KB, dims=commodity,class,dressing,frame,lot_desc,muscle_Grade,quality_grade_name,yield_grade,region_name,state_code descartados_por_ambiguedad=4 sin_precio={"Report Details":2,"Report Receipts":10}
-3916 OK 59 series, 2228 filas, ultimo 2026-11-20, 24 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=214
-3917 OK 44 series, 1893 filas, ultimo 2026-11-19, 19 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=199
-3919 OK 28 series, 1795 filas, ultimo 2026-11-16, 14 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=195
+3909 SIN SERIES (filas 39, secciones sin precio {"Report Details":2,"Report Receipts":10})
+3916 OK 61 series, 2324 filas, ultimo 2026-12-01, 25 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=219
+3917 OK 47 series, 1929 filas, ultimo 2026-12-03, 20 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=204
+3919 OK 28 series, 1878 filas, ultimo 2026-11-30, 15 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=203
 3920 SIN SERIES (filas 0, secciones sin precio {})
 3921 OK 7 series, 434 filas, ultimo 2026-11-16, 2 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=102
-3922 OK 16 series, 813 filas, ultimo 2026-11-18, 4 KB, dims=class,frame,lot_desc,muscle_Grade,region_name,state_code descartados_por_ambiguedad=176 sin_precio={"Report Receipts":12}
+3922 OK 15 series, 748 filas, ultimo 2026-11-18, 4 KB, dims=class,frame,lot_desc,muscle_Grade,region_name,state_code descartados_por_ambiguedad=162 sin_precio={"Report Receipts":11}
 3923 SIN SERIES (filas 10, secciones sin precio {"Report Receipts":4})
-OK 323 / fallos 231
+OK 322 / fallos 232

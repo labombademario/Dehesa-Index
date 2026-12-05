@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0",
- "generatedAt": "2026-12-05T21:31:22.898Z",
+ "generatedAt": "2026-12-05T22:24:16.319Z",
  "source": "USDA AMS Market News (MARS API)",
  "reports": [
   {
@@ -252,15 +252,15 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-24",
-   "series": 11,
-   "kb": 4
+   "series": 10,
+   "kb": 3
   },
   {
    "id": 1245,
    "title": "Joplin Regional Stockyards Feeder Cattle - Carthage, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
+   "lastDate": "2026-11-30",
    "series": 9,
    "kb": 2
   },
@@ -269,8 +269,8 @@
    "title": "New Cambria Livestock Market - New Cambria, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 9,
+   "lastDate": "2026-12-03",
+   "series": 10,
    "kb": 3
   },
   {
@@ -278,17 +278,17 @@
    "title": "Ozarks Regional Stockyards Feeder Cattle - West Plains, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 11,
-   "kb": 3
+   "lastDate": "2026-12-01",
+   "series": 13,
+   "kb": 4
   },
   {
    "id": 1254,
    "title": "Green City Livestock Auction - Green City, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-27",
-   "series": 5,
+   "lastDate": "2026-12-02",
+   "series": 6,
    "kb": 2
   },
   {
@@ -296,8 +296,8 @@
    "title": "Springfield Livestock Marketing Center Feeder Cattle - Springfield, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-25",
-   "series": 16,
+   "lastDate": "2026-12-02",
+   "series": 14,
    "kb": 3
   },
   {
@@ -305,8 +305,8 @@
    "title": "Oklahoma National Stockyards Feeder Cattle - Oklahoma City, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 14,
+   "lastDate": "2026-11-30",
+   "series": 12,
    "kb": 3
   },
   {
@@ -314,7 +314,7 @@
    "title": "OKC West Livestock Auction  - El Reno, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 12,
    "kb": 3
   },
@@ -323,7 +323,7 @@
    "title": "Columbia Livestock Auction - Lake City, FL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 12,
    "kb": 6
   },
@@ -332,8 +332,8 @@
    "title": "Okeechobee Livestock Auction - Okeechobee, FL (Tue)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-10",
-   "series": 6,
+   "lastDate": "2026-12-01",
+   "series": 7,
    "kb": 5
   },
   {
@@ -341,16 +341,16 @@
    "title": "Townsend Livestock Auction - Madison, FL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 8,
-   "kb": 4
+   "lastDate": "2026-12-01",
+   "series": 9,
+   "kb": 5
   },
   {
    "id": 1422,
    "title": "Arcadia Livestock Auction - Arcadia, FL (Wed)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 7,
    "kb": 5
   },
@@ -359,25 +359,25 @@
    "title": "Cattlemen's Livestock Auction - Lakeland, FL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-10",
-   "series": 17,
-   "kb": 8
+   "lastDate": "2026-12-01",
+   "series": 18,
+   "kb": 9
   },
   {
    "id": 1608,
    "title": "Okeechobee Livestock Auction - Okeechobee, FL (Mon)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 13,
-   "kb": 8
+   "kb": 9
   },
   {
    "id": 1609,
    "title": "Arcadia Livestock Auction - Arcadia, FL (Mon)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 7,
    "kb": 4
   },
@@ -386,8 +386,8 @@
    "title": "Windsor Livestock Auction - Windsor, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 28,
+   "lastDate": "2026-12-02",
+   "series": 29,
    "kb": 11
   },
   {
@@ -413,8 +413,8 @@
    "title": "Ozarks Regional Stockyards Slaughter / Replacement Cattle - West Plains, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-25",
-   "series": 49,
+   "lastDate": "2026-12-02",
+   "series": 48,
    "kb": 33
   },
   {
@@ -431,8 +431,8 @@
    "title": "Florida Daily Livestock Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 22,
+   "lastDate": "2026-12-02",
+   "series": 24,
    "kb": 16
   },
   {
@@ -440,9 +440,9 @@
    "title": "Florida Weekly Livestock Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 21,
-   "kb": 14
+   "lastDate": "2026-12-05",
+   "series": 23,
+   "kb": 15
   },
   {
    "id": 1716,
@@ -467,8 +467,8 @@
    "title": "Public Auction Yards Sheep & Goat Auction - Billings, MT",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-02",
-   "series": 21,
+   "lastDate": "2026-11-30",
+   "series": 19,
    "kb": 5
   },
   {
@@ -476,16 +476,16 @@
    "title": "Miles City Livestock Commission Auction - Miles City, MT",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 49,
-   "kb": 22
+   "lastDate": "2026-12-01",
+   "series": 53,
+   "kb": 23
   },
   {
    "id": 1774,
    "title": "Public Auction Yards Livestock Cattle Auction - Billings, MT (Wed)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-25",
+   "lastDate": "2026-12-02",
    "series": 85,
    "kb": 37
   },
@@ -494,9 +494,9 @@
    "title": "Billings Livestock Commission Cattle Auction - Billings, MT (Mon)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 47,
-   "kb": 14
+   "lastDate": "2026-11-30",
+   "series": 53,
+   "kb": 16
   },
   {
    "id": 1776,
@@ -512,9 +512,9 @@
    "title": "Billings Livestock Commission Cattle Auction - Billings, MT (Thu)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 47,
-   "kb": 17
+   "lastDate": "2026-12-03",
+   "series": 37,
+   "kb": 13
   },
   {
    "id": 1778,
@@ -530,26 +530,26 @@
    "title": "Clovis Livestock Auction - Clovis, NM",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 193,
-   "kb": 79
+   "lastDate": "2026-12-02",
+   "series": 200,
+   "kb": 82
   },
   {
    "id": 1782,
    "title": "Roswell Livestock Auction - Roswell, NM",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 144,
-   "kb": 55
+   "lastDate": "2026-11-30",
+   "series": 152,
+   "kb": 58
   },
   {
    "id": 1783,
    "title": "Cattlemen's Livestock Auction - Belen, NM",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
-   "series": 86,
+   "lastDate": "2026-12-04",
+   "series": 88,
    "kb": 41
   },
   {
@@ -575,27 +575,27 @@
    "title": "Springfield Livestock Marketing Center Slaughter/Replacement Cattle - Springfield, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 40,
-   "kb": 24
+   "lastDate": "2026-11-30",
+   "series": 42,
+   "kb": 25
   },
   {
    "id": 1789,
    "title": "F and T Livestock Market Slaughter Cattle - Palmyra, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
+   "lastDate": "2026-12-01",
    "series": 20,
-   "kb": 7
+   "kb": 8
   },
   {
    "id": 1797,
    "title": "Joplin Regional Stockyards Slaughter/Replacement Cattle- Carthage, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-25",
-   "series": 70,
-   "kb": 34
+   "lastDate": "2026-12-02",
+   "series": 73,
+   "kb": 35
   },
   {
    "id": 1798,
@@ -620,9 +620,9 @@
    "title": "Callaway Livestock Center Replacement Cattle Special - Kingdom City, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-05",
-   "series": 12,
-   "kb": 3
+   "lastDate": "2026-12-03",
+   "series": 19,
+   "kb": 5
   },
   {
    "id": 1803,
@@ -639,7 +639,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-24",
-   "series": 9,
+   "series": 6,
    "kb": 2
   },
   {
@@ -647,9 +647,9 @@
    "title": "TS White Sheep/Goat - Diamond, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 25,
-   "kb": 7
+   "lastDate": "2026-12-03",
+   "series": 30,
+   "kb": 8
   },
   {
    "id": 1806,
@@ -674,8 +674,8 @@
    "title": "Eastern MO Commission Company - Bowling Green, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
-   "series": 37,
+   "lastDate": "2026-12-04",
+   "series": 40,
    "kb": 19
   },
   {
@@ -683,7 +683,7 @@
    "title": "MO-Kan Livestock Market - Butler, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 24,
    "kb": 9
   },
@@ -692,8 +692,8 @@
    "title": "Farmington Regional Stockyards - Farmington, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 23,
+   "lastDate": "2026-12-02",
+   "series": 22,
    "kb": 10
   },
   {
@@ -701,16 +701,16 @@
    "title": "Lolli Brothers Livestock Market - Macon, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 23,
-   "kb": 8
+   "lastDate": "2026-12-01",
+   "series": 24,
+   "kb": 9
   },
   {
    "id": 1814,
    "title": "Interstate Regional Stockyards - Cuba, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 29,
    "kb": 10
   },
@@ -719,8 +719,8 @@
    "title": "Kingsville Livestock Auction - Kingsville, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 31,
+   "lastDate": "2026-12-01",
+   "series": 33,
    "kb": 14
   },
   {
@@ -728,8 +728,8 @@
    "title": "F and T Livestock Market Feeder/Replacement Cattle - Palmyra, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 8,
+   "lastDate": "2026-12-01",
+   "series": 9,
    "kb": 2
   },
   {
@@ -737,18 +737,18 @@
    "title": "South Central Regional Stockyards - Vienna, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 29,
-   "kb": 9
+   "lastDate": "2026-12-02",
+   "series": 31,
+   "kb": 10
   },
   {
    "id": 1819,
    "title": "Callaway Livestock Center - Kingdom City, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 35,
-   "kb": 15
+   "lastDate": "2026-11-30",
+   "series": 36,
+   "kb": 16
   },
   {
    "id": 1821,
@@ -764,16 +764,16 @@
    "title": "Oklahoma National Stockyards Slaughter/Replacement Cattle - Oklahoma City, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 55,
-   "kb": 25
+   "lastDate": "2026-12-01",
+   "series": 54,
+   "kb": 26
   },
   {
    "id": 1824,
    "title": "Woodward Livestock Auction Slaughter/Replacement Cattle  - Woodward, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
+   "lastDate": "2026-12-01",
    "series": 41,
    "kb": 25
   },
@@ -782,8 +782,8 @@
    "title": "OKC West Livestock Auction Slaughter/Replacement Cattle - El Reno, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 70,
+   "lastDate": "2026-11-30",
+   "series": 67,
    "kb": 33
   },
   {
@@ -791,8 +791,8 @@
    "title": "Pawnee Sale Barn Sheep/Goat – Pawnee, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 5,
+   "lastDate": "2026-12-03",
+   "series": 6,
    "kb": 1
   },
   {
@@ -800,17 +800,17 @@
    "title": "McAlester Union Livestock Auction - McAlester, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 26,
-   "kb": 18
+   "lastDate": "2026-12-01",
+   "series": 27,
+   "kb": 19
   },
   {
    "id": 1828,
    "title": "Woodward Livestock Auction Feeder Cattle - Woodward, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 4,
+   "lastDate": "2026-12-03",
+   "series": 5,
    "kb": 1
   },
   {
@@ -818,16 +818,16 @@
    "title": "Apache Livestock Auction - Apache, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 39,
-   "kb": 22
+   "lastDate": "2026-12-03",
+   "series": 38,
+   "kb": 23
   },
   {
    "id": 1830,
    "title": "Southern Oklahoma Livestock Auction Feeder Cattle- Ada, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 2,
    "kb": 1
   },
@@ -845,9 +845,9 @@
    "title": "Tulsa Livestock Auction - Tulsa, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 59,
-   "kb": 27
+   "lastDate": "2026-11-30",
+   "series": 60,
+   "kb": 28
   },
   {
    "id": 1833,
@@ -899,7 +899,7 @@
    "title": "Southern Oklahoma Livestock Auction Slaughter/Replacement Cattle - Ada, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 62,
    "kb": 39
   },
@@ -926,8 +926,8 @@
    "title": "Huss Livestock Market - Kearney, NE",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 8,
+   "lastDate": "2026-12-02",
+   "series": 7,
    "kb": 2
   },
   {
@@ -935,8 +935,8 @@
    "title": "Lexington Livestock Market - Lexington, NE",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
-   "series": 7,
+   "lastDate": "2026-12-04",
+   "series": 8,
    "kb": 2
   },
   {
@@ -944,8 +944,8 @@
    "title": "Ogallala Livestock Auction - Ogallala, NE",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 3,
+   "lastDate": "2026-12-03",
+   "series": 4,
    "kb": 1
   },
   {
@@ -962,17 +962,17 @@
    "title": "Bassett Livestock Auction - Bassett, NE",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-10-14",
-   "series": 2,
-   "kb": 1
+   "lastDate": "2026-12-02",
+   "series": 1,
+   "kb": 0
   },
   {
    "id": 1853,
    "title": "Ericson Livestock Market - Ericson, NE",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 9,
+   "lastDate": "2026-11-28",
+   "series": 10,
    "kb": 2
   },
   {
@@ -998,9 +998,9 @@
    "title": "Crawford Livestock Market - Crawford, NE",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-13",
-   "series": 3,
-   "kb": 1
+   "lastDate": "2026-12-04",
+   "series": 1,
+   "kb": 0
   },
   {
    "id": 1860,
@@ -1016,8 +1016,8 @@
    "title": "Northeast Georgia Livestock Board Sales - Athens, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-10-28",
-   "series": 4,
+   "lastDate": "2026-12-02",
+   "series": 5,
    "kb": 1
   },
   {
@@ -1025,8 +1025,8 @@
    "title": "Buckhannon Stockyards Livestock Auction - Buckhannon, WV",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-10-28",
-   "series": 18,
+   "lastDate": "2026-11-18",
+   "series": 19,
    "kb": 6
   },
   {
@@ -1034,7 +1034,7 @@
    "title": "Preston Farmers Market - Terra Alta, WV",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-10-30",
+   "lastDate": "2026-12-04",
    "series": 14,
    "kb": 5
   },
@@ -1052,26 +1052,26 @@
    "title": "Weston Livestock Marketing - Weston, WV",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-14",
-   "series": 14,
-   "kb": 5
+   "lastDate": "2026-11-21",
+   "series": 17,
+   "kb": 6
   },
   {
    "id": 1880,
    "title": "Jackson County Regional Livestock Market - Ripley, WV",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-14",
-   "series": 42,
-   "kb": 18
+   "lastDate": "2026-11-21",
+   "series": 47,
+   "kb": 20
   },
   {
    "id": 1889,
    "title": "Winter Livestock - Dodge City, KS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 61,
+   "lastDate": "2026-12-02",
+   "series": 58,
    "kb": 27
   },
   {
@@ -1079,7 +1079,7 @@
    "title": "Winter Livestock - Pratt, KS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 36,
    "kb": 16
   },
@@ -1088,7 +1088,7 @@
    "title": "Farmers and Ranchers Livestock Commission Co. - Salina, KS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-12",
+   "lastDate": "2026-12-03",
    "series": 7,
    "kb": 2
   },
@@ -1115,17 +1115,17 @@
    "title": "La Junta Livestock Stock Cow and Pair Special - La Junta, CO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 47,
-   "kb": 13
+   "lastDate": "2026-12-03",
+   "series": 48,
+   "kb": 14
   },
   {
    "id": 1899,
    "title": "Centennial Livestock Sheep and Goat Auction - Fort Collins, CO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 9,
+   "lastDate": "2026-12-02",
+   "series": 11,
    "kb": 4
   },
   {
@@ -1133,18 +1133,18 @@
    "title": "Sterling Livestock Commission - Sterling, CO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-11",
-   "series": 1,
-   "kb": 0
+   "lastDate": "2026-12-02",
+   "series": 2,
+   "kb": 1
   },
   {
    "id": 1901,
    "title": "Winter Livestock (Tuesday) - La Junta, CO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 60,
-   "kb": 18
+   "lastDate": "2026-12-01",
+   "series": 64,
+   "kb": 20
   },
   {
    "id": 1902,
@@ -1160,8 +1160,8 @@
    "title": "La Junta Livestock Commision - La Junta, CO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-25",
-   "series": 13,
+   "lastDate": "2026-12-02",
+   "series": 14,
    "kb": 3
   },
   {
@@ -1187,18 +1187,18 @@
    "title": "New Holland Livestock Cattle Auction (Monday) - New Holland, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
+   "lastDate": "2026-11-30",
    "series": 69,
-   "kb": 34
+   "kb": 35
   },
   {
    "id": 1909,
    "title": "New Holland Livestock Cattle Auction (Thursday) - New Holland, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 41,
-   "kb": 18
+   "lastDate": "2026-12-03",
+   "series": 43,
+   "kb": 19
   },
   {
    "id": 1913,
@@ -1214,7 +1214,7 @@
    "title": "Greencastle Livestock Auction (Monday) - Greencastle, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
+   "lastDate": "2026-11-30",
    "series": 43,
    "kb": 25
   },
@@ -1223,8 +1223,8 @@
    "title": "Middleburg Livestock Auction - Middleburg, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 36,
+   "lastDate": "2026-12-01",
+   "series": 37,
    "kb": 18
   },
   {
@@ -1250,16 +1250,16 @@
    "title": "Georgia Daily Livestock Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 53,
-   "kb": 42
+   "lastDate": "2026-12-02",
+   "series": 52,
+   "kb": 41
   },
   {
    "id": 1930,
    "title": "Eastanollee Livestock - Eastanollee, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 33,
    "kb": 15
   },
@@ -1268,17 +1268,17 @@
    "title": "Upson County Livestock - Thomaston, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-09",
-   "series": 10,
-   "kb": 2
+   "lastDate": "2026-11-30",
+   "series": 11,
+   "kb": 3
   },
   {
    "id": 1933,
    "title": "Georgia Weekly Livestock Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 53,
+   "lastDate": "2026-12-05",
+   "series": 52,
    "kb": 38
   },
   {
@@ -1286,7 +1286,7 @@
    "title": "Southern Livestock - Oak Park, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 28,
    "kb": 16
   },
@@ -1295,8 +1295,8 @@
    "title": "Franklin County Livestock - Carnesville, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 33,
+   "lastDate": "2026-12-01",
+   "series": 32,
    "kb": 22
   },
   {
@@ -1304,8 +1304,8 @@
    "title": "Pulaski County Stockyard - Hawkinsville, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 22,
+   "lastDate": "2026-12-01",
+   "series": 21,
    "kb": 11
   },
   {
@@ -1313,7 +1313,7 @@
    "title": "Thomasville Stockyard - Thomasville, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 21,
    "kb": 12
   },
@@ -1322,7 +1322,7 @@
    "title": "Turner County Stockyard - Ashburn, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 28,
    "kb": 16
   },
@@ -1331,8 +1331,8 @@
    "title": "Northeast Georgia Livestock - Athens, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 30,
+   "lastDate": "2026-12-02",
+   "series": 28,
    "kb": 18
   },
   {
@@ -1340,7 +1340,7 @@
    "title": "Seminole Livestock Exchange - Donalsonville, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 25,
    "kb": 14
   },
@@ -1349,16 +1349,16 @@
    "title": "Jackson Regional Stockyard - Jackson, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 19,
-   "kb": 8
+   "lastDate": "2026-12-02",
+   "series": 20,
+   "kb": 9
   },
   {
    "id": 1944,
    "title": "Wilkes County Stockyard - Washington, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 21,
    "kb": 10
   },
@@ -1367,8 +1367,8 @@
    "title": "Calhoun Stockyard - Calhoun, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 36,
+   "lastDate": "2026-12-01",
+   "series": 34,
    "kb": 18
   },
   {
@@ -1385,17 +1385,17 @@
    "title": "Duvall Livestock - Greensboro, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 26,
-   "kb": 15
+   "kb": 16
   },
   {
    "id": 1949,
    "title": "Carroll County Livestock - Carrollton, GA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 22,
+   "lastDate": "2026-11-30",
+   "series": 21,
    "kb": 12
   },
   {
@@ -1412,8 +1412,8 @@
    "title": "Cattlemen's Livestock Auction - Dalhart, TX",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 38,
+   "lastDate": "2026-12-03",
+   "series": 39,
    "kb": 14
   },
   {
@@ -1421,8 +1421,8 @@
    "title": "Tulia Livestock Auction - Tulia, TX",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 26,
+   "lastDate": "2026-12-03",
+   "series": 25,
    "kb": 9
   },
   {
@@ -1430,52 +1430,52 @@
    "title": "Texas Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 110,
-   "kb": 55
+   "lastDate": "2026-12-05",
+   "series": 116,
+   "kb": 56
   },
   {
    "id": 1956,
    "title": "Low Country Livestock Exchange - Darlington, SC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 69,
-   "kb": 26
+   "lastDate": "2026-12-01",
+   "series": 72,
+   "kb": 27
   },
   {
    "id": 1958,
    "title": "Upstate Livestock Exchange - Williamston, SC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 50,
-   "kb": 19
+   "lastDate": "2026-11-30",
+   "series": 52,
+   "kb": 20
   },
   {
    "id": 1959,
    "title": "Laurens Livestock Exchange - Laurens, SC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 63,
-   "kb": 23
+   "lastDate": "2026-12-02",
+   "series": 67,
+   "kb": 25
   },
   {
    "id": 1961,
    "title": "Saluda Stockyards - Saluda, SC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 26,
-   "kb": 10
+   "lastDate": "2026-11-30",
+   "series": 21,
+   "kb": 9
   },
   {
    "id": 1963,
    "title": "South Carolina Weekly Livestock Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
+   "lastDate": "2026-12-05",
    "series": 122,
    "kb": 46
   },
@@ -1484,7 +1484,7 @@
    "title": "Orangeburg Stockyards - Orangeburg, SC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 62,
    "kb": 23
   },
@@ -1493,9 +1493,9 @@
    "title": "Shipshewana Livestock Auction - Shipshewana, IN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-25",
-   "series": 54,
-   "kb": 28
+   "lastDate": "2026-12-02",
+   "series": 59,
+   "kb": 29
   },
   {
    "id": 1973,
@@ -1511,9 +1511,9 @@
    "title": "Canandaigua Stockyards Livestock Auction - Canandaigua, NY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 51,
-   "kb": 28
+   "lastDate": "2026-11-25",
+   "series": 50,
+   "kb": 27
   },
   {
    "id": 1976,
@@ -1522,14 +1522,14 @@
    "freq": "w",
    "lastDate": "2026-11-28",
    "series": 59,
-   "kb": 31
+   "kb": 30
   },
   {
    "id": 1979,
    "title": "Arab Livestock Market Feeder Cattle Board Sale - Arab, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-03",
+   "lastDate": "2026-12-01",
    "series": 2,
    "kb": 1
   },
@@ -1539,7 +1539,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-10-31",
-   "series": 8,
+   "series": 7,
    "kb": 3
   },
   {
@@ -1547,7 +1547,7 @@
    "title": "Frisco City Stockyard - Frisco City, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 13,
    "kb": 4
   },
@@ -1556,17 +1556,17 @@
    "title": "Opp Livestock - Opp, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 21,
-   "kb": 9
+   "lastDate": "2026-12-01",
+   "series": 19,
+   "kb": 8
   },
   {
    "id": 1986,
    "title": "Coffee County Stockyards - New Brockton, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 18,
+   "lastDate": "2026-11-30",
+   "series": 19,
    "kb": 8
   },
   {
@@ -1574,8 +1574,8 @@
    "title": "Valley Livestock - Moulton, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 24,
+   "lastDate": "2026-12-02",
+   "series": 23,
    "kb": 15
   },
   {
@@ -1583,16 +1583,16 @@
    "title": "Mid State Stockyards LLP - Letohatchee, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-10",
-   "series": 19,
-   "kb": 10
+   "lastDate": "2026-12-01",
+   "series": 20,
+   "kb": 11
   },
   {
    "id": 1989,
    "title": "Clay County Livestock Auction - Lineville, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 16,
    "kb": 7
   },
@@ -1601,25 +1601,25 @@
    "title": "Arab Livestock Market - Arab, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 19,
-   "kb": 12
+   "lastDate": "2026-12-01",
+   "series": 18,
+   "kb": 11
   },
   {
    "id": 1992,
    "title": "Alabama Daily Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 64,
-   "kb": 43
+   "lastDate": "2026-12-02",
+   "series": 68,
+   "kb": 45
   },
   {
    "id": 1995,
    "title": "Alabama Livestock Auction - Uniontown, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 20,
    "kb": 11
   },
@@ -1628,16 +1628,16 @@
    "title": "Dothan Livestock Co. - Dothan, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 25,
-   "kb": 13
+   "lastDate": "2026-11-30",
+   "series": 27,
+   "kb": 14
   },
   {
    "id": 1997,
    "title": "Tennessee Valley Livestock - Florence, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 27,
    "kb": 16
   },
@@ -1646,7 +1646,7 @@
    "title": "Sand Mountain Stockyards Inc. - Kilpatrick, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 22,
    "kb": 11
   },
@@ -1655,8 +1655,8 @@
    "title": "Roanoke Stockyards - Roanoke, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 30,
+   "lastDate": "2026-12-02",
+   "series": 28,
    "kb": 17
   },
   {
@@ -1664,8 +1664,8 @@
    "title": "South Alabama Stockyards - Brundidge, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 25,
+   "lastDate": "2026-12-02",
+   "series": 26,
    "kb": 14
   },
   {
@@ -1673,8 +1673,8 @@
    "title": "Cullman Stockyard Cattle Auction - Cullman, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-10",
-   "series": 23,
+   "lastDate": "2026-12-01",
+   "series": 22,
    "kb": 13
   },
   {
@@ -1682,7 +1682,7 @@
    "title": "Ashville Stockyard - Ashville, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-09",
+   "lastDate": "2026-11-30",
    "series": 22,
    "kb": 10
   },
@@ -1691,16 +1691,16 @@
    "title": "Alabama Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 63,
-   "kb": 38
+   "lastDate": "2026-12-05",
+   "series": 67,
+   "kb": 40
   },
   {
    "id": 2007,
    "title": "Northwest Alabama Livestock Cattle Sale - Russellville, AL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 19,
    "kb": 11
   },
@@ -1718,7 +1718,7 @@
    "title": "Producers Livestock Sheep and Goat Auction - San Angelo, TX",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 12,
    "kb": 4
   },
@@ -1727,8 +1727,8 @@
    "title": "Producers Livestock Cattle Auction - San Angelo, TX",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 31,
+   "lastDate": "2026-12-03",
+   "series": 30,
    "kb": 15
   },
   {
@@ -1736,16 +1736,16 @@
    "title": "Sioux Falls Regional Livestock Auction - Worthing, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 48,
-   "kb": 19
+   "lastDate": "2026-12-02",
+   "series": 49,
+   "kb": 20
   },
   {
    "id": 2017,
    "title": "St. Onge-Newell Sheep Yards Auction - Newell, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 19,
    "kb": 7
   },
@@ -1754,7 +1754,7 @@
    "title": "St. Onge Livestock Auction - St. Onge, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
+   "lastDate": "2026-12-04",
    "series": 5,
    "kb": 1
   },
@@ -1763,8 +1763,8 @@
    "title": "Hub City Livestock Auction - Aberdeen, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 5,
+   "lastDate": "2026-12-05",
+   "series": 6,
    "kb": 1
   },
   {
@@ -1772,7 +1772,7 @@
    "title": "Ft. Pierre Livestock Auction (Friday) - Ft. Pierre, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
+   "lastDate": "2026-12-04",
    "series": 7,
    "kb": 2
   },
@@ -1781,7 +1781,7 @@
    "title": "Mitchell Livestock Auction - Mitchell, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 3,
    "kb": 1
   },
@@ -1790,8 +1790,8 @@
    "title": "Philip Livestock Auction - Philip, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 4,
+   "lastDate": "2026-12-01",
+   "series": 6,
    "kb": 1
   },
   {
@@ -1808,9 +1808,9 @@
    "title": "Mobridge Livestock Exchange (Thursday) - Mobridge, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 1,
-   "kb": 0
+   "lastDate": "2026-12-03",
+   "series": 2,
+   "kb": 1
   },
   {
    "id": 2026,
@@ -1818,7 +1818,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-23",
-   "series": 12,
+   "series": 11,
    "kb": 3
   },
   {
@@ -1827,8 +1827,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-21",
-   "series": 32,
-   "kb": 13
+   "series": 31,
+   "kb": 12
   },
   {
    "id": 2029,
@@ -1853,18 +1853,18 @@
    "title": "Cedar Livestock Auction - Cedar, UT",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 45,
-   "kb": 17
+   "lastDate": "2026-12-03",
+   "series": 47,
+   "kb": 18
   },
   {
    "id": 2037,
    "title": "Producers Livestock Auction - Salina, UT",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
+   "lastDate": "2026-12-01",
    "series": 42,
-   "kb": 19
+   "kb": 20
   },
   {
    "id": 2039,
@@ -1889,25 +1889,25 @@
    "title": "Greenville Livestock Cattle Auction - Greenville, IL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 23,
-   "kb": 9
+   "lastDate": "2026-12-02",
+   "series": 25,
+   "kb": 10
   },
   {
    "id": 2047,
    "title": "Walnut Auction Sales Slaughter Cattle - Walnut, IL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 19,
-   "kb": 7
+   "lastDate": "2026-12-02",
+   "series": 20,
+   "kb": 8
   },
   {
    "id": 2048,
    "title": "Fairview Sale Barn Cattle Special - Fairview, IL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-01",
    "series": 3,
    "kb": 1
   },
@@ -1916,7 +1916,7 @@
    "title": "Fairview Sale Barn Slaughter Cattle - Fairview, IL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
+   "lastDate": "2026-12-01",
    "series": 36,
    "kb": 21
   },
@@ -1925,7 +1925,7 @@
    "title": "Green Forest Stockyards - Green Forest, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 40,
    "kb": 19
   },
@@ -1934,8 +1934,8 @@
    "title": "Benton County Sale Barn - Siloam Springs, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 37,
+   "lastDate": "2026-12-03",
+   "series": 35,
    "kb": 17
   },
   {
@@ -1943,8 +1943,8 @@
    "title": "Arkansas Cattle Auction LLC - Searcy, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 41,
+   "lastDate": "2026-12-01",
+   "series": 42,
    "kb": 19
   },
   {
@@ -1952,16 +1952,16 @@
    "title": "I-40 Livestock - Ozark, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 48,
-   "kb": 20
+   "lastDate": "2026-12-03",
+   "series": 49,
+   "kb": 21
   },
   {
    "id": 2055,
    "title": "Cleburne County Livestock Auction - Heber Springs, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 44,
    "kb": 16
   },
@@ -1979,8 +1979,8 @@
    "title": "County Line Sale - Ratcliff, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 36,
+   "lastDate": "2026-12-02",
+   "series": 35,
    "kb": 14
   },
   {
@@ -1988,7 +1988,7 @@
    "title": "Hope Livestock Auction - Hope, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 31,
    "kb": 16
   },
@@ -1997,26 +1997,26 @@
    "title": "Ash Flat Livestock Auction - Ash Flat, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-13",
-   "series": 31,
-   "kb": 15
+   "lastDate": "2026-12-04",
+   "series": 28,
+   "kb": 14
   },
   {
    "id": 2060,
    "title": "Athens Regional Stockyard - Athens, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 43,
-   "kb": 20
+   "lastDate": "2026-12-01",
+   "series": 45,
+   "kb": 21
   },
   {
    "id": 2061,
    "title": "Crossville Stockyard - Crossville, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 41,
+   "lastDate": "2026-12-05",
+   "series": 44,
    "kb": 19
   },
   {
@@ -2034,24 +2034,24 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-21",
-   "series": 175,
-   "kb": 74
+   "series": 171,
+   "kb": 71
   },
   {
    "id": 2064,
    "title": "Dickson Regional Livestock Center - Dickson, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 45,
-   "kb": 20
+   "lastDate": "2026-11-30",
+   "series": 46,
+   "kb": 21
   },
   {
    "id": 2065,
    "title": "Dickson Regional Livestock West - Huntingdon, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 26,
    "kb": 10
   },
@@ -2060,17 +2060,17 @@
    "title": "Knoxville Livestock Center - Knoxville, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 59,
-   "kb": 25
+   "lastDate": "2026-12-01",
+   "series": 57,
+   "kb": 24
   },
   {
    "id": 2067,
    "title": "East Tennessee Livestock Center - Sweetwater, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 31,
+   "lastDate": "2026-12-02",
+   "series": 32,
    "kb": 12
   },
   {
@@ -2078,26 +2078,26 @@
    "title": "Hardin County Stockyard - Savannah, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 42,
-   "kb": 17
+   "lastDate": "2026-12-02",
+   "series": 48,
+   "kb": 18
   },
   {
    "id": 2069,
    "title": "Mid-South Livestock Regional Center LLC - Unionville, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
+   "lastDate": "2026-11-30",
    "series": 26,
-   "kb": 14
+   "kb": 15
   },
   {
    "id": 2070,
    "title": "Volunteer Stockyards - Greeneville, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 40,
+   "lastDate": "2026-12-05",
+   "series": 42,
    "kb": 16
   },
   {
@@ -2105,7 +2105,7 @@
    "title": "Browning Livestock Market - Lafayette, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 16,
    "kb": 6
   },
@@ -2132,7 +2132,7 @@
    "title": "Pulaski Stockyard - Pulaski, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 41,
    "kb": 18
   },
@@ -2159,8 +2159,8 @@
    "title": "Powell Livestock Sheep and Goat Auction - Smithfield, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 8,
+   "lastDate": "2026-12-02",
+   "series": 10,
    "kb": 2
   },
   {
@@ -2168,16 +2168,16 @@
    "title": "Carolina Stockyards Livestock Auction (Friday) - Siler City, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
-   "series": 24,
-   "kb": 13
+   "lastDate": "2026-12-04",
+   "series": 22,
+   "kb": 12
   },
   {
    "id": 2088,
    "title": "Harward Brothers Livestock Market - Turnersburg, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 21,
    "kb": 14
   },
@@ -2186,8 +2186,8 @@
    "title": "Wilkes Livestock Exchange - North Wilkesboro, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 24,
+   "lastDate": "2026-12-02",
+   "series": 22,
    "kb": 10
   },
   {
@@ -2195,7 +2195,7 @@
    "title": "WNC Regional Livestock Center - Canton, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 36,
    "kb": 16
   },
@@ -2213,8 +2213,8 @@
    "title": "Cleveland County Agriculture & Livestock Exchange - Shelby, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 22,
+   "lastDate": "2026-12-01",
+   "series": 23,
    "kb": 13
   },
   {
@@ -2222,7 +2222,7 @@
    "title": "Stanly County Livestock Market - Norwood, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 17,
    "kb": 12
   },
@@ -2231,7 +2231,7 @@
    "title": "Powell Livestock Market - Smithfield, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 21,
    "kb": 9
   },
@@ -2240,16 +2240,16 @@
    "title": "Carolina Stockyards Livestock Auction (Monday) - Siler City, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 15,
-   "kb": 8
+   "lastDate": "2026-11-30",
+   "series": 17,
+   "kb": 9
   },
   {
    "id": 2097,
    "title": "Kist Livestock Auction - Mandan, ND",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 2,
    "kb": 1
   },
@@ -2258,7 +2258,7 @@
    "title": "Napoleon Livestock Auction - Napoleon, ND",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 2,
    "kb": 1
   },
@@ -2267,8 +2267,8 @@
    "title": "Stockmen's Livestock Exchange - Dickinson, ND",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-12",
-   "series": 3,
+   "lastDate": "2026-12-03",
+   "series": 6,
    "kb": 1
   },
   {
@@ -2285,7 +2285,7 @@
    "title": "Torrington Livestock Auction - Torrington, WY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
+   "lastDate": "2026-12-04",
    "series": 11,
    "kb": 7
   },
@@ -2294,7 +2294,7 @@
    "title": "Torrington Livestock Feeder Cattle Auction - Torrington, WY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 3,
    "kb": 1
   },
@@ -2303,9 +2303,9 @@
    "title": "Winter Livestock Auction - Riverton, WY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 13,
-   "kb": 4
+   "lastDate": "2026-12-01",
+   "series": 2,
+   "kb": 1
   },
   {
    "id": 2105,
@@ -2339,53 +2339,53 @@
    "title": "Mississippi Daily Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 142,
-   "kb": 80
+   "lastDate": "2026-12-02",
+   "series": 149,
+   "kb": 82
   },
   {
    "id": 2112,
    "title": "Meridian Stockyard - Meridian, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 22,
-   "kb": 10
+   "kb": 9
   },
   {
    "id": 2113,
    "title": "Southeast Mississippi Livestock - Hattiesburg, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 42,
-   "kb": 18
+   "kb": 19
   },
   {
    "id": 2114,
    "title": "Tadlock Stockyards - Forest, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 16,
-   "kb": 10
+   "lastDate": "2026-11-30",
+   "series": 15,
+   "kb": 9
   },
   {
    "id": 2115,
    "title": "Mississippi Weekly Livestock Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 149,
-   "kb": 72
+   "lastDate": "2026-12-05",
+   "series": 145,
+   "kb": 70
   },
   {
    "id": 2116,
    "title": "Philadelphia Stockyard -Philadelphia, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 25,
+   "lastDate": "2026-12-01",
+   "series": 23,
    "kb": 10
   },
   {
@@ -2393,8 +2393,8 @@
    "title": "Brookhaven Stockyard - Brookhaven, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 28,
+   "lastDate": "2026-12-01",
+   "series": 29,
    "kb": 13
   },
   {
@@ -2402,8 +2402,8 @@
    "title": "Tylertown Stockyard - Tylertown, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 30,
+   "lastDate": "2026-12-01",
+   "series": 31,
    "kb": 14
   },
   {
@@ -2411,8 +2411,8 @@
    "title": "Winona Stockyard - Winona, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 15,
+   "lastDate": "2026-12-01",
+   "series": 16,
    "kb": 5
   },
   {
@@ -2420,7 +2420,7 @@
    "title": "Lucedale Stockyard - Lucedale, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 23,
    "kb": 12
   },
@@ -2429,8 +2429,8 @@
    "title": "Macon Stockyard - Macon, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 29,
+   "lastDate": "2026-11-30",
+   "series": 27,
    "kb": 12
   },
   {
@@ -2438,7 +2438,7 @@
    "title": "Peoples Livestock Auction - Houston, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 12,
    "kb": 4
   },
@@ -2447,17 +2447,17 @@
    "title": "Grenada Stockyard - Grenada, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 11,
-   "kb": 5
+   "lastDate": "2026-11-30",
+   "series": 10,
+   "kb": 4
   },
   {
    "id": 2125,
    "title": "Cattlemens Livestock - West Point, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 61,
+   "lastDate": "2026-11-30",
+   "series": 63,
    "kb": 30
   },
   {
@@ -2465,8 +2465,8 @@
    "title": "Lipscomb Brother's Livestock Market, Inc.- Como, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 20,
+   "lastDate": "2026-12-02",
+   "series": 21,
    "kb": 8
   },
   {
@@ -2474,18 +2474,18 @@
    "title": "Blue Grass Stockyards (Monday) - Lexington, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
+   "lastDate": "2026-11-30",
    "series": 46,
-   "kb": 18
+   "kb": 19
   },
   {
    "id": 2128,
    "title": "Blue Grass Stockyards (Tuesday) - Lexington, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 34,
-   "kb": 14
+   "lastDate": "2026-12-01",
+   "series": 33,
+   "kb": 13
   },
   {
    "id": 2129,
@@ -2493,17 +2493,17 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-18",
-   "series": 23,
-   "kb": 6
+   "series": 21,
+   "kb": 5
   },
   {
    "id": 2132,
    "title": "Toppenish Livestock Auction - Toppenish, WA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 47,
-   "kb": 18
+   "lastDate": "2026-12-03",
+   "series": 44,
+   "kb": 17
   },
   {
    "id": 2142,
@@ -2519,7 +2519,7 @@
    "title": "Virginia Cattle Company Feeder Cattle Board Sale - Radiant, VA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 3,
    "kb": 1
   },
@@ -2537,8 +2537,8 @@
    "title": "Denison Livestock Feeder Cattle - Denison, IA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 3,
+   "lastDate": "2026-12-03",
+   "series": 4,
    "kb": 1
   },
   {
@@ -2546,7 +2546,7 @@
    "title": "Kalona Sheep and Goat Auction - Kalona, IA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-25",
+   "lastDate": "2026-12-02",
    "series": 49,
    "kb": 15
   },
@@ -2556,17 +2556,17 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-05",
-   "series": 29,
-   "kb": 10
+   "series": 27,
+   "kb": 9
   },
   {
    "id": 2155,
    "title": "Dunlap Livestock Feeder Cattle - Dunlap, IA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
+   "lastDate": "2026-12-04",
    "series": 6,
-   "kb": 1
+   "kb": 2
   },
   {
    "id": 2157,
@@ -2600,7 +2600,7 @@
    "title": "Bloomfield Livestock Feeder Cattle - Bloomfield, IA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 4,
    "kb": 1
   },
@@ -2609,9 +2609,9 @@
    "title": "Dunlap Livestock Slaughter Cattle - Dunlap, IA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 18,
-   "kb": 7
+   "lastDate": "2026-12-01",
+   "series": 15,
+   "kb": 6
   },
   {
    "id": 2165,
@@ -2619,7 +2619,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-25",
-   "series": 26,
+   "series": 24,
    "kb": 15
   },
   {
@@ -2691,8 +2691,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-06",
-   "series": 3,
-   "kb": 1
+   "series": 1,
+   "kb": 0
   },
   {
    "id": 2175,
@@ -2700,7 +2700,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-23",
-   "series": 8,
+   "series": 6,
    "kb": 2
   },
   {
@@ -2726,8 +2726,8 @@
    "title": "Virginia Cattle Company Graded Feeder Cattle Sale - Radiant, VA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 15,
+   "lastDate": "2026-12-01",
+   "series": 16,
    "kb": 4
   },
   {
@@ -2736,7 +2736,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-04",
-   "series": 3,
+   "series": 2,
    "kb": 1
   },
   {
@@ -2753,8 +2753,8 @@
    "title": "United Producers Inc. - Bowling Green, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 23,
+   "lastDate": "2026-12-01",
+   "series": 24,
    "kb": 8
   },
   {
@@ -2762,17 +2762,17 @@
    "title": "Blue Grass Stockyards - Albany, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 36,
-   "kb": 16
+   "lastDate": "2026-12-02",
+   "series": 40,
+   "kb": 17
   },
   {
    "id": 2190,
    "title": "Blue Grass South Stockyards (Monday) - Stanford, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 26,
+   "lastDate": "2026-11-30",
+   "series": 25,
    "kb": 11
   },
   {
@@ -2780,8 +2780,8 @@
    "title": "Blue Grass South Stockyards (Thursday) - Stanford, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 29,
+   "lastDate": "2026-12-03",
+   "series": 27,
    "kb": 15
   },
   {
@@ -2807,17 +2807,17 @@
    "title": "Lake Cumberland Livestock - Somerset, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 59,
-   "kb": 25
+   "lastDate": "2026-11-28",
+   "series": 56,
+   "kb": 24
   },
   {
    "id": 2195,
    "title": "Farmers Stockyards - Flemingsburg, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 22,
+   "lastDate": "2026-12-01",
+   "series": 23,
    "kb": 10
   },
   {
@@ -2825,8 +2825,8 @@
    "title": "Livingston Co. Livestock Market - Ledbetter, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 51,
+   "lastDate": "2026-12-01",
+   "series": 50,
    "kb": 21
   },
   {
@@ -2834,8 +2834,8 @@
    "title": "Farmers Regional Livestock Market - Glasgow, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 91,
+   "lastDate": "2026-11-30",
+   "series": 88,
    "kb": 47
   },
   {
@@ -2843,7 +2843,7 @@
    "title": "Farmers Regional Livestock Auction of Glasgow Dairy Auction - Smiths Grove, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
+   "lastDate": "2026-12-01",
    "series": 96,
    "kb": 46
   },
@@ -2852,7 +2852,7 @@
    "title": "Christian Co. Livestock - Hopkinsville, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 13,
    "kb": 4
   },
@@ -2861,8 +2861,8 @@
    "title": "Kentuckiana Livestock Market - Owensboro, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 26,
+   "lastDate": "2026-11-30",
+   "series": 24,
    "kb": 11
   },
   {
@@ -2870,8 +2870,8 @@
    "title": "Bluegrass Stockyard - Mt. Sterling, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 52,
+   "lastDate": "2026-12-02",
+   "series": 51,
    "kb": 21
   },
   {
@@ -2879,8 +2879,8 @@
    "title": "United Producers, Inc. - Owenton, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-25",
-   "series": 37,
+   "lastDate": "2026-12-02",
+   "series": 35,
    "kb": 14
   },
   {
@@ -2888,8 +2888,8 @@
    "title": "Paris Stockyards - Paris, KY (Thursday)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 33,
+   "lastDate": "2026-12-03",
+   "series": 34,
    "kb": 19
   },
   {
@@ -2897,16 +2897,16 @@
    "title": "KY-TN Livestock Market - Guthrie, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 67,
-   "kb": 29
+   "lastDate": "2026-12-03",
+   "series": 62,
+   "kb": 28
   },
   {
    "id": 2207,
    "title": "United Producers Inc. - Harned, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
+   "lastDate": "2026-11-30",
    "series": 29,
    "kb": 14
   },
@@ -2915,17 +2915,17 @@
    "title": "Russell Co. Stockyard - Russell Springs, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 54,
-   "kb": 20
+   "lastDate": "2026-12-02",
+   "series": 55,
+   "kb": 21
   },
   {
    "id": 2209,
    "title": "Washington Co. Cattle Sale - Springfield, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 28,
+   "lastDate": "2026-12-01",
+   "series": 29,
    "kb": 13
   },
   {
@@ -2933,16 +2933,16 @@
    "title": "Blue Grass Stockyards - Richmond, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
-   "series": 40,
-   "kb": 16
+   "lastDate": "2026-12-04",
+   "series": 44,
+   "kb": 17
   },
   {
    "id": 2211,
    "title": "Mid-Kentucky Livestock Market - Upton, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 55,
    "kb": 24
   },
@@ -2951,16 +2951,16 @@
    "title": "Blue Grass Stockyards (Wednesday) - Campbellsville, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 38,
-   "kb": 15
+   "kb": 16
   },
   {
    "id": 2213,
    "title": "Cattleman's Livestock - Bowling Green, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
+   "lastDate": "2026-11-30",
    "series": 37,
    "kb": 14
   },
@@ -2978,27 +2978,27 @@
    "title": "West Kentucky Auction Barn Graded Sheep/Goat Sale - Mayfield, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-10-19",
-   "series": 7,
-   "kb": 2
+   "lastDate": "2026-11-16",
+   "series": 11,
+   "kb": 3
   },
   {
    "id": 2217,
    "title": "Blue Grass Stockyards of Richmond Graded Sheep/Goat Sale - Richmond, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-09",
-   "series": 20,
-   "kb": 5
+   "lastDate": "2026-11-23",
+   "series": 22,
+   "kb": 6
   },
   {
    "id": 2218,
    "title": "Paris Stockyards Graded Sheep/Goat Sale - Paris, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-03",
-   "series": 13,
-   "kb": 3
+   "lastDate": "2026-12-01",
+   "series": 14,
+   "kb": 4
   },
   {
    "id": 2219,
@@ -3014,7 +3014,7 @@
    "title": "East Tennessee Livestock Center Video/Board Sale - Sweetwater, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 1,
    "kb": 0
   },
@@ -3455,8 +3455,8 @@
    "title": "'R' Livestock Connection - Monroe, UT",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 39,
+   "lastDate": "2026-12-02",
+   "series": 38,
    "kb": 14
   },
   {
@@ -3644,7 +3644,7 @@
    "title": "Kalona Livestock Slaughter Cattle Auction - Kalona, IA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 30,
    "kb": 19
   },
@@ -3698,9 +3698,9 @@
    "title": "Superior Livestock Video/Internet Auction - Fort Worth, TX",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 26,
-   "kb": 7
+   "lastDate": "2026-12-03",
+   "series": 25,
+   "kb": 6
   },
   {
    "id": 2714,
@@ -3995,7 +3995,7 @@
    "title": "Bluegrass Stockyards Livestock Video/Internet Auction – Albany, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-10-28",
+   "lastDate": "2026-12-02",
    "series": 1,
    "kb": 0
   },
@@ -4004,7 +4004,7 @@
    "title": "Farmers Region Livestock Video/Internet Auction – Glasgow, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-02",
+   "lastDate": "2026-11-30",
    "series": 1,
    "kb": 0
   },
@@ -4247,7 +4247,7 @@
    "title": "Toppenish Livestock Video/Internet Auction - Toppenish, WA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-09-24",
+   "lastDate": "2026-12-03",
    "series": 2,
    "kb": 1
   },
@@ -4265,9 +4265,9 @@
    "title": "Livestock Exchange Cattle Auction (Thursday) - Brush, CO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
+   "lastDate": "2026-12-03",
    "series": 31,
-   "kb": 10
+   "kb": 11
   },
   {
    "id": 3091,
@@ -4328,7 +4328,7 @@
    "title": "Apache Livestock Video/Internet Auction - Apache, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
+   "lastDate": "2026-12-02",
    "series": 4,
    "kb": 1
   },
@@ -4517,7 +4517,7 @@
    "title": "Western Video Market Livestock Video/Internet Auction - Cottonwood, CA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-06",
+   "lastDate": "2026-12-02",
    "series": 2,
    "kb": 1
   },
@@ -4553,9 +4553,9 @@
    "title": "Lonestar Stockyards - Wildorado, TX",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 42,
-   "kb": 18
+   "lastDate": "2026-12-01",
+   "series": 47,
+   "kb": 20
   },
   {
    "id": 3412,
@@ -4571,8 +4571,8 @@
    "title": "Topeka Livestock Auction - Topeka, IN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
-   "series": 29,
+   "lastDate": "2026-12-01",
+   "series": 31,
    "kb": 13
   },
   {
@@ -4634,9 +4634,9 @@
    "title": "SEMO Livestock Sales Cattle Auction - Jackson, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 21,
-   "kb": 10
+   "kb": 11
   },
   {
    "id": 3489,
@@ -4733,7 +4733,7 @@
    "title": "Middleburg Livestock Auction Sheep and Goat Sale - Middleburg, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
+   "lastDate": "2026-12-01",
    "series": 11,
    "kb": 3
   },
@@ -4742,7 +4742,7 @@
    "title": "Middleburg Livestock Auction Slaughter Hog Sale - Middleburg, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-24",
+   "lastDate": "2026-12-01",
    "series": 2,
    "kb": 1
   },
@@ -4751,16 +4751,16 @@
    "title": "Greencastle Livestock Auction Sheep and Goat Sale (Monday) - Greencastle, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
-   "series": 8,
-   "kb": 2
+   "lastDate": "2026-11-30",
+   "series": 9,
+   "kb": 3
   },
   {
    "id": 3635,
    "title": "Tina Livestock Market Cattle Auction - Tina, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-23",
+   "lastDate": "2026-11-30",
    "series": 30,
    "kb": 13
   },
@@ -4841,8 +4841,8 @@
    "title": "Mid Missouri Stockyards Cattle Auction - Phillipsburg, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 45,
+   "lastDate": "2026-12-03",
+   "series": 43,
    "kb": 19
   },
   {
@@ -4913,8 +4913,8 @@
    "title": "United Producers Inc - Fayetteville, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 17,
+   "lastDate": "2026-12-01",
+   "series": 18,
    "kb": 11
   },
   {
@@ -4931,9 +4931,9 @@
    "title": "Giddings Livestock Auction - Giddings, TX",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 57,
-   "kb": 32
+   "lastDate": "2026-11-30",
+   "series": 54,
+   "kb": 31
   },
   {
    "id": 3731,
@@ -4949,8 +4949,8 @@
    "title": "Southeastern Auction Co Inc – Chadbourn, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 39,
+   "lastDate": "2026-11-30",
+   "series": 40,
    "kb": 12
   },
   {
@@ -4985,25 +4985,25 @@
    "title": "Columbia Livestock Center (UPI) - Columbia TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 20,
-   "kb": 8
+   "lastDate": "2026-12-02",
+   "series": 21,
+   "kb": 9
   },
   {
    "id": 3790,
    "title": "Saluda Livestock Exchange - Saluda, SC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 73,
-   "kb": 28
+   "lastDate": "2026-11-30",
+   "series": 78,
+   "kb": 30
   },
   {
    "id": 3791,
    "title": "Cattle Drive Livestock Video/Internet Auction - Salina, UT",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
+   "lastDate": "2026-12-01",
    "series": 10,
    "kb": 4
   },
@@ -5030,8 +5030,8 @@
    "title": "Beaver Livestock Auction Feeder Cattle - Beaver, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-17",
-   "series": 4,
+   "lastDate": "2026-12-01",
+   "series": 5,
    "kb": 1
   },
   {
@@ -5039,7 +5039,7 @@
    "title": "Beaver Livestock Auction Slaughter/Replacement Cattle - Beaver, OK",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 75,
    "kb": 39
   },
@@ -5138,8 +5138,8 @@
    "title": "Johnson Stockyard - Kosciusko, Mississippi",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 27,
+   "lastDate": "2026-12-02",
+   "series": 28,
    "kb": 10
   },
   {
@@ -5147,8 +5147,8 @@
    "title": "Trenton Regional Stockyards - Trenton, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-11",
-   "series": 36,
+   "lastDate": "2026-12-02",
+   "series": 38,
    "kb": 12
   },
   {
@@ -5156,7 +5156,7 @@
    "title": "Trenton Regional Stockyards Sheep and Goat Auction - Trenton TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-04",
+   "lastDate": "2026-12-02",
    "series": 1,
    "kb": 0
   },
@@ -5228,27 +5228,27 @@
    "title": "Four State Stockyards – Cattle Auction - Exeter, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-20",
-   "series": 59,
-   "kb": 24
+   "lastDate": "2026-12-01",
+   "series": 61,
+   "kb": 25
   },
   {
    "id": 3917,
    "title": "Wheeler Livestock Auction - Cattle Auction - Osceola, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-19",
-   "series": 44,
-   "kb": 19
+   "lastDate": "2026-12-03",
+   "series": 47,
+   "kb": 20
   },
   {
    "id": 3919,
    "title": "Paris Stockyards - Paris, KY (Monday)",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
+   "lastDate": "2026-11-30",
    "series": 28,
-   "kb": 14
+   "kb": 15
   },
   {
    "id": 3921,
@@ -5265,7 +5265,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-18",
-   "series": 16,
+   "series": 15,
    "kb": 4
   },
   {
