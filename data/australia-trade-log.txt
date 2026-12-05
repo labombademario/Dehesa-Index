@@ -1,4 +1,4 @@
-12:16:46 mensual 49
-12:16:48 columnas STRUCTURE,STRUCTURE_ID,STRUCTURE_NAME,ACTION,COMMODITY_SITC,Commodity by SITC,COUNTRY_DEST,Country of Destination,STATE_ORIGIN,State of Origin,FREQ,Frequency,TIME_PERIOD,Time Period,OBS_VALUE,Observation Value,UNIT_MEASURE,Unit of Measure,UNIT_MULT,Unit of Multiplier,OBS_STATUS,Observation Status,OBS_COMMENT,Observation Comment
-12:18:00 socios 20
-12:18:00 series 69 productos 19
+19:26:02 mensual 49
+19:26:04 columnas STRUCTURE,STRUCTURE_ID,STRUCTURE_NAME,ACTION,COMMODITY_SITC,Commodity by SITC,COUNTRY_DEST,Country of Destination,STATE_ORIGIN,State of Origin,FREQ,Frequency,TIME_PERIOD,Time Period,OBS_VALUE,Observation Value,UNIT_MEASURE,Unit of Measure,UNIT_MULT,Unit of Multiplier,OBS_STATUS,Observation Status,OBS_COMMENT,Observation Comment
+19:26:55 socios 20
+19:26:55 series 69 productos 19
