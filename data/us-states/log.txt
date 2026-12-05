@@ -14,20 +14,20 @@ sl_sheep_hd STATE 3872 filas, 2897 puntos
 sl_sheep_hd NATIONAL 88 filas, 82 puntos
 sl_sheep_lb STATE 3872 filas, 2897 puntos
 sl_sheep_lb NATIONAL 88 filas, 82 puntos
-sl_chick_hd STATE 2634 filas, 1856 puntos
-sl_chick_hd NATIONAL 87 filas, 81 puntos
-sl_chick_lb STATE 2634 filas, 1856 puntos
-sl_chick_lb NATIONAL 87 filas, 81 puntos
-sl_turkey_hd STATE 1672 filas, 976 puntos
-sl_turkey_hd NATIONAL 87 filas, 81 puntos
-sl_turkey_lb STATE 1672 filas, 1019 puntos
-sl_turkey_lb NATIONAL 87 filas, 81 puntos
-sl_chick_all_hd NATIONAL 87 filas, 81 puntos
-sl_turkey_all_hd NATIONAL 87 filas, 81 puntos
-dw_cattle NATIONAL 446 filas, 82 puntos
-dw_hogs NATIONAL 446 filas, 82 puntos
-dw_sheep NATIONAL 446 filas, 82 puntos
-dw_calves NATIONAL 446 filas, 82 puntos
+sl_chick_hd STATE 2655 filas, 1877 puntos
+sl_chick_hd NATIONAL 88 filas, 82 puntos
+sl_chick_lb STATE 2655 filas, 1877 puntos
+sl_chick_lb NATIONAL 88 filas, 82 puntos
+sl_turkey_hd STATE 1683 filas, 988 puntos
+sl_turkey_hd NATIONAL 88 filas, 82 puntos
+sl_turkey_lb STATE 1683 filas, 1031 puntos
+sl_turkey_lb NATIONAL 88 filas, 82 puntos
+sl_chick_all_hd NATIONAL 88 filas, 82 puntos
+sl_turkey_all_hd NATIONAL 88 filas, 82 puntos
+dw_cattle NATIONAL 448 filas, 82 puntos
+dw_hogs NATIONAL 448 filas, 82 puntos
+dw_sheep NATIONAL 448 filas, 82 puntos
+dw_calves NATIONAL 448 filas, 82 puntos
 st_corn STATE 1188 filas, 432 puntos
 st_corn NATIONAL 27 filas, 27 puntos
 st_corn_on STATE 1134 filas, 432 puntos
@@ -70,36 +70,36 @@ mk_cow STATE 2247 filas, 1968 puntos
 mk_cow NATIONAL 115 filas, 82 puntos
 mk_cows STATE 314 filas, 312 puntos
 mk_cows NATIONAL 13 filas, 13 puntos
-eg_prod STATE 2490 filas, 2202 puntos
-eg_prod NATIONAL 87 filas, 81 puntos
+eg_prod STATE 2516 filas, 2227 puntos
+eg_prod NATIONAL 88 filas, 82 puntos
 eg_layers STATE 207 filas, 201 puntos
-eg_layers NATIONAL 82 filas, 82 puntos
-pr_corn STATE 1992 filas, 1458 puntos
-pr_corn NATIONAL 93 filas, 81 puntos
-pr_soy STATE 1636 filas, 1406 puntos
-pr_soy NATIONAL 93 filas, 81 puntos
-pr_wheat STATE 1949 filas, 1445 puntos
-pr_wheat NATIONAL 93 filas, 81 puntos
-pr_oats STATE 1164 filas, 516 puntos
-pr_oats NATIONAL 93 filas, 81 puntos
-pr_barley STATE 777 filas, 391 puntos
-pr_barley NATIONAL 93 filas, 81 puntos
-pr_sorghum STATE 397 filas, 296 puntos
-pr_sorghum NATIONAL 93 filas, 81 puntos
-pr_hay STATE 2481 filas, 2187 puntos
-pr_hay NATIONAL 93 filas, 81 puntos
-pr_alfalfa STATE 2445 filas, 2187 puntos
-pr_alfalfa NATIONAL 87 filas, 81 puntos
-pr_hay_other STATE 2481 filas, 2187 puntos
-pr_hay_other NATIONAL 87 filas, 81 puntos
-pr_cotton STATE 918 filas, 319 puntos
-pr_cotton NATIONAL 93 filas, 81 puntos
-pr_peanuts STATE 963 filas, 776 puntos
-pr_peanuts NATIONAL 452 filas, 81 puntos
-pr_canola STATE 371 filas, 144 puntos
-pr_canola NATIONAL 87 filas, 81 puntos
-pr_milk STATE 2223 filas, 1944 puntos
-pr_milk NATIONAL 93 filas, 81 puntos
+eg_layers NATIONAL 83 filas, 83 puntos
+pr_corn STATE 2010 filas, 1476 puntos
+pr_corn NATIONAL 94 filas, 82 puntos
+pr_soy STATE 1654 filas, 1424 puntos
+pr_soy NATIONAL 94 filas, 82 puntos
+pr_wheat STATE 1971 filas, 1463 puntos
+pr_wheat NATIONAL 94 filas, 82 puntos
+pr_oats STATE 1176 filas, 524 puntos
+pr_oats NATIONAL 94 filas, 82 puntos
+pr_barley STATE 784 filas, 395 puntos
+pr_barley NATIONAL 94 filas, 82 puntos
+pr_sorghum STATE 401 filas, 299 puntos
+pr_sorghum NATIONAL 94 filas, 82 puntos
+pr_hay STATE 2508 filas, 2214 puntos
+pr_hay NATIONAL 94 filas, 82 puntos
+pr_alfalfa STATE 2472 filas, 2214 puntos
+pr_alfalfa NATIONAL 88 filas, 82 puntos
+pr_hay_other STATE 2508 filas, 2214 puntos
+pr_hay_other NATIONAL 88 filas, 82 puntos
+pr_cotton STATE 928 filas, 323 puntos
+pr_cotton NATIONAL 94 filas, 82 puntos
+pr_peanuts STATE 974 filas, 787 puntos
+pr_peanuts NATIONAL 455 filas, 82 puntos
+pr_canola STATE 375 filas, 147 puntos
+pr_canola NATIONAL 88 filas, 82 puntos
+pr_milk STATE 2247 filas, 1968 puntos
+pr_milk NATIONAL 94 filas, 82 puntos
 censo ce_farms NATIONAL 1 filas, 1 valores
 censo ce_farms STATE 50 filas, 50 valores
 censo ce_farms COUNTY 3078 filas, 3078 valores
@@ -154,8 +154,8 @@ censo ce_layers COUNTY 3045 filas, 2697 valores
 rentas condado rt_crop_dry 9498 filas, 9323 valores
 rentas condado rt_crop_irr 2733 filas, 2556 valores
 rentas condado rt_pasture 7503 filas, 7325 valores
-ERS ultima publicacion 2026-09-03 https://www.ers.usda.gov/media/29517/september-3-2026-release.zip
-ERS ficheros ['FarmIncome_WealthStatisticsData_September2026.csv']
-ERS columnas FarmIncome_WealthStatisticsData_September2026.csv ['Year', 'State', 'artificialKey', 'VariableDescriptionTotal', 'VariableDescriptionPart1', 'VariableDescriptionPart2', 'Amount', 'unit_desc', 'PublicationDate', 'Source', 'ChainType_GDP_Deflator']
+ERS ultima publicacion 2026-12-02 https://www.ers.usda.gov/media/30472/december-2-2026-release.zip
+ERS ficheros ['December-2-2026-release.csv']
+ERS columnas December-2-2026-release.csv ['Year', 'State', 'artificialKey', 'VariableDescriptionTotal', 'VariableDescriptionPart1', 'VariableDescriptionPart2', 'Amount', 'unit_desc', 'PublicationDate', 'Source', 'ChainType_GDP_Deflator']
 ERS valores 39082 por variable: {'cash_receipts': 51, 'cr_crops': 51, 'cr_animals': 51, 'govt': 51, 'expenses': 51, 'gross_income': 51, 'net_cash': 51, 'net_income': 51, 'fert_expense': 51}
 ERS descripciones de totales disponibles: ['average net cash income, $1,000,000 or more gross sales', 'average net cash income, $100,000 - 249,999 gross sales', 'average net cash income, $250,000 - 499,999 gross sales', 'average net cash income, $5000,000 - 999,999 gross sales', 'average net cash income, all farms', 'average net cash income, basin and range', 'average net cash income, cattle and calves', 'average net cash income, commercial farms', 'average net cash income, corn', 'average net cash income, cotton', 'average net cash income, dairy', 'average net cash income, eastern uplands', 'average net cash income, family farms', 'average net cash income, farm businesses', 'average net cash income, fruitful rim', 'average net cash income, heartland', 'average net cash income, hogs', 'average net cash income, intermediate farms', 'average net cash income, less than $100,000 gross sales', 'average net cash income, mississippi portal', 'average net cash income, northern cresent', 'average net cash income, northern great plains', 'average net cash income, other crops', 'average net cash income, other livestock', 'average net cash income, poultry', 'average net cash income, praire gateway', 'average net cash income, residence farms', 'average net cash income, southern seaboard', 'average net cash income, soybeans', 'average net cash income, specialty crops', 'average net cash income, wheat', 'dec. 31 value of purchased inputs inventory, production expenses', 'gross cash income', 'gross farm income', 'gross noncash income, returns to operators', 'net cash income', 'net farm income', 'net farm income ratio', 'net government transactions', 'production expenses, all, excl. operator dwellings', 'production expenses, all, incl. operator dwellings', 'production expenses, cash production expenses, excl. operator dwellings', 'production expenses, cash production expenses, net rent, nonoperator landlords', 'production expenses, operating expenses, excl. operator dwellings', 'production expenses, operating expenses, incl. operator dwellings', 'value of government payments, total']
