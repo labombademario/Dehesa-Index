@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T11:14:00Z",
+ "generatedAt": "2026-12-05T11:50:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-05T07:39:12.686704+00:00",
   "repoGeneratedAt": "2026-12-05T07:39:12.686704+00:00",
-  "checkedAt": "2026-12-05T11:14:00Z"
+  "checkedAt": "2026-12-05T11:50:00Z"
  },
  "pipelines": [
   {
@@ -406,7 +406,7 @@
    "crons": [
     "35 11 5 * *"
    ],
-   "nextRun": "2026-12-05T11:35:00Z",
+   "nextRun": "2027-01-05T11:35:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -429,7 +429,7 @@
    "crons": [
     "25 11 5 * *"
    ],
-   "nextRun": "2026-12-05T11:25:00Z",
+   "nextRun": "2027-01-05T11:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2500,7 +2500,7 @@
    "crons": [
     "20 11 * * *"
    ],
-   "nextRun": "2026-12-05T11:20:00Z",
+   "nextRun": "2026-12-06T11:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5565,7 +5565,7 @@
      "path": "data/us-weekly-stats.json",
      "valid": "ok",
      "series": 35,
-     "points": 4703,
+     "points": 4705,
      "lines": 0,
      "lastChange": "2026-12-05T02:58:55Z"
     },
@@ -5610,7 +5610,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-05T10:50:11Z"
+     "lastChange": "2026-12-05T11:17:37Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5698,8 +5698,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47470088698"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
