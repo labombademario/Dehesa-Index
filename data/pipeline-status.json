@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T00:38:00Z",
+ "generatedAt": "2026-12-05T01:04:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 331,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T22:29:55.920148+00:00",
   "repoGeneratedAt": "2026-12-04T22:29:55.920148+00:00",
-  "checkedAt": "2026-12-05T00:38:00Z"
+  "checkedAt": "2026-12-05T01:04:00Z"
  },
  "pipelines": [
   {
@@ -3522,9 +3522,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-02T15:02:11Z",
-    "durationSec": 306,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46909667653"
+    "startedAt": "2026-12-05T00:50:57Z",
+    "durationSec": 191,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47457316607"
    },
    "recent": {
     "runs": 10,
@@ -5211,7 +5211,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-05T00:47:00Z",
+   "nextRun": "2026-12-05T03:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5596,11 +5596,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-05T00:15:23Z"
+     "lastChange": "2026-12-05T01:00:04Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-05T00:15:23Z"
+     "lastChange": "2026-12-05T01:00:04Z"
     },
     {
      "path": "data/products"
@@ -5611,7 +5611,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-05T00:24:21Z"
+     "lastChange": "2026-12-05T00:40:54Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6907,9 +6907,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-02T15:07:59Z",
-    "durationSec": 244,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46910844016"
+    "startedAt": "2026-12-05T00:59:16Z",
+    "durationSec": 58,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47458280352"
    },
    "recent": {
     "runs": 10,
