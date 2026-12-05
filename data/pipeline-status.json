@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T01:39:00Z",
+ "generatedAt": "2026-12-05T02:47:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 331,
+  "ok": 333,
   "late": 2,
-  "error": 15,
+  "error": 13,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-04T22:29:55.920148+00:00",
   "repoGeneratedAt": "2026-12-04T22:29:55.920148+00:00",
-  "checkedAt": "2026-12-05T01:39:00Z"
+  "checkedAt": "2026-12-05T02:47:00Z"
  },
  "pipelines": [
   {
@@ -963,14 +963,14 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-04T23:29:17Z",
-    "durationSec": 766,
+    "startedAt": "2026-12-05T02:03:28Z",
+    "durationSec": 768,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47447118335",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-canada-grain.py' has timed out after 12 minutes."
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 1
    },
    "status": "error",
@@ -3914,8 +3914,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-04T22:05:00Z",
-    "durationSec": 36,
+    "startedAt": "2026-12-05T02:03:29Z",
+    "durationSec": 42,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47434771144",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · recurso HISTORIQUE_ÉTAT DES CULTURES_CÉRÉ'OBS_MAÏS 2026-11-19T13:11:52.047890+00:00 · recurso HISTORIQUE_ÉTAT DES CULTURES_CÉRÉ'OBS_MAÏS 2026-11-19T13:11:52.047890+00:00 | FALLO: BadZipFile File is not a zip file"
    },
@@ -4283,8 +4283,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-04T22:26:30Z",
-    "durationSec": 41,
+    "startedAt": "2026-12-05T02:03:30Z",
+    "durationSec": 35,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47438160854",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · cereales ficheros []"
    },
@@ -5611,7 +5611,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-05T01:25:02Z"
+     "lastChange": "2026-12-05T01:42:25Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6258,19 +6258,18 @@
    "nextRun": "2026-12-18T09:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-04T19:25:25Z",
-    "durationSec": 40,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47396768968",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · CP01152 butter 142 meses; ultimo 2026-10"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-05T02:47:07Z",
+    "durationSec": 32,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47469557088"
    },
    "recent": {
-    "runs": 8,
-    "success": 7,
+    "runs": 9,
+    "success": 8,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 408.0
   },
   {
@@ -7567,9 +7566,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T20:40:53Z",
-    "durationSec": 132,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47198521654"
+    "startedAt": "2026-12-05T02:36:09Z",
+    "durationSec": 42,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47468512621"
    },
    "recent": {
     "runs": 10,
@@ -7931,7 +7930,7 @@
    "crons": [
     "30 2 * * *"
    ],
-   "nextRun": "2026-12-05T02:30:00Z",
+   "nextRun": "2026-12-06T02:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8026,19 +8025,18 @@
    "nextRun": "2026-12-07T06:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-04T19:25:27Z",
-    "durationSec": 575,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47363411647",
-    "reason": "no se pudo publicar tras 10 intentos"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-05T02:47:10Z",
+    "durationSec": 34,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47469561896"
    },
    "recent": {
     "runs": 10,
     "success": 8,
     "failed": 2
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 24.0
   },
   {
