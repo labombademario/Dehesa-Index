@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T03:01:34.735Z",
+  "generatedAt": "2026-12-05T03:42:56.310Z",
   "region": "us",
   "base": {
     "period": "2024-10",
     "value": 100
   },
   "lastPeriod": "2026-10",
-  "value": 99.67,
+  "value": 99.81,
   "changeMoMPct": -1.28,
-  "changeYoYPct": 10.54,
+  "changeYoYPct": 10.56,
   "weights": {
     "cereales": 27.78,
     "ganaderia": 27.78,
@@ -50,7 +50,7 @@
     {
       "id": "pienso",
       "weightPct": 16.67,
-      "value": 112.75,
+      "value": 113.58,
       "members": [
         "harina_soja"
       ]
@@ -154,7 +154,7 @@
       "unit": "ton_corta",
       "currency": "USD",
       "basePeriod": "2024-10",
-      "baseValue": 321.95,
+      "baseValue": 319.6,
       "gapFilledMonths": []
     },
     {
@@ -220,265 +220,265 @@
     },
     {
       "period": "2024-11",
-      "value": 99.58,
+      "value": 99.7,
       "groups": {
         "cereales": 100.99,
         "ganaderia": 105.22,
         "lacteos": 96.41,
-        "pienso": 93.37,
+        "pienso": 94.06,
         "energia": 96.03
       }
     },
     {
       "period": "2024-12",
-      "value": 103.12,
+      "value": 103.23,
       "groups": {
         "cereales": 102.35,
         "ganaderia": 117.77,
         "lacteos": 92.83,
-        "pienso": 86.93,
+        "pienso": 87.57,
         "energia": 108.18
       }
     },
     {
       "period": "2025-01",
-      "value": 112,
+      "value": 112.1,
       "groups": {
         "cereales": 104.82,
         "ganaderia": 136.75,
         "lacteos": 96.02,
-        "pienso": 88.23,
+        "pienso": 88.88,
         "energia": 127.66
       }
     },
     {
       "period": "2025-02",
-      "value": 114.17,
+      "value": 114.28,
       "groups": {
         "cereales": 106.33,
         "ganaderia": 146.39,
         "lacteos": 94.02,
-        "pienso": 83.3,
+        "pienso": 83.91,
         "energia": 129.78
       }
     },
     {
       "period": "2025-03",
-      "value": 109.41,
+      "value": 109.51,
       "groups": {
         "cereales": 106.31,
         "ganaderia": 133.65,
         "lacteos": 87.65,
-        "pienso": 85.49,
+        "pienso": 86.12,
         "energia": 125.06
       }
     },
     {
       "period": "2025-04",
-      "value": 102.08,
+      "value": 102.18,
       "groups": {
         "cereales": 105.45,
         "ganaderia": 114.6,
         "lacteos": 84.06,
-        "pienso": 85.63,
+        "pienso": 86.26,
         "energia": 114.03
       }
     },
     {
       "period": "2025-05",
-      "value": 101.13,
+      "value": 101.23,
       "groups": {
         "cereales": 104.31,
         "ganaderia": 114.39,
         "lacteos": 85.26,
-        "pienso": 85.85,
+        "pienso": 86.48,
         "energia": 106.73
       }
     },
     {
       "period": "2025-06",
-      "value": 100.08,
+      "value": 100.19,
       "groups": {
         "cereales": 102.4,
         "ganaderia": 113.97,
         "lacteos": 84.86,
-        "pienso": 82.2,
+        "pienso": 82.81,
         "energia": 109.24
       }
     },
     {
       "period": "2025-07",
-      "value": 98.07,
+      "value": 98.16,
       "groups": {
         "cereales": 97.71,
         "ganaderia": 114.51,
         "lacteos": 82.87,
-        "pienso": 75.97,
+        "pienso": 76.52,
         "energia": 113.83
       }
     },
     {
       "period": "2025-08",
-      "value": 95.06,
+      "value": 95.16,
       "groups": {
         "cereales": 93.67,
         "ganaderia": 105.69,
         "lacteos": 83.27,
-        "pienso": 82.81,
+        "pienso": 83.42,
         "energia": 108.01
       }
     },
     {
       "period": "2025-09",
-      "value": 94.93,
+      "value": 95.05,
       "groups": {
         "cereales": 91.51,
         "ganaderia": 101.44,
         "lacteos": 81.27,
-        "pienso": 94.81,
+        "pienso": 95.51,
         "energia": 107.88
       }
     },
     {
       "period": "2025-10",
-      "value": 90.17,
+      "value": 90.28,
       "groups": {
         "cereales": 89.4,
         "ganaderia": 92.09,
         "lacteos": 79.28,
-        "pienso": 86.73,
+        "pienso": 87.37,
         "energia": 108.8
       }
     },
     {
       "period": "2025-11",
-      "value": 93.61,
+      "value": 93.72,
       "groups": {
         "cereales": 90.4,
         "ganaderia": 94.95,
         "lacteos": 78.09,
-        "pienso": 95.04,
+        "pienso": 95.73,
         "energia": 119.38
       }
     },
     {
       "period": "2025-12",
-      "value": 92.59,
+      "value": 92.7,
       "groups": {
         "cereales": 94.88,
         "ganaderia": 89.66,
         "lacteos": 75.7,
-        "pienso": 91.2,
+        "pienso": 91.87,
         "energia": 121.64
       }
     },
     {
       "period": "2026-01",
-      "value": 95.16,
+      "value": 95.27,
       "groups": {
         "cereales": 95.07,
         "ganaderia": 85.76,
         "lacteos": 69.72,
-        "pienso": 89.39,
+        "pienso": 90.05,
         "energia": 165.74
       }
     },
     {
       "period": "2026-02",
-      "value": 91.27,
+      "value": 91.38,
       "groups": {
         "cereales": 92.42,
         "ganaderia": 89.23,
         "lacteos": 72.91,
-        "pienso": 93.95,
+        "pienso": 94.64,
         "energia": 116.99
       }
     },
     {
       "period": "2026-03",
-      "value": 96.06,
+      "value": 96.18,
       "groups": {
         "cereales": 95.04,
         "ganaderia": 92.84,
         "lacteos": 78.49,
-        "pienso": 96.69,
+        "pienso": 97.4,
         "energia": 132.09
       }
     },
     {
       "period": "2026-04",
-      "value": 96.63,
+      "value": 96.75,
       "groups": {
         "cereales": 96.24,
         "ganaderia": 87.05,
         "lacteos": 82.87,
-        "pienso": 99.26,
+        "pienso": 99.99,
         "energia": 138.22
       }
     },
     {
       "period": "2026-05",
-      "value": 99.29,
+      "value": 99.42,
       "groups": {
         "cereales": 98.54,
         "ganaderia": 89.8,
         "lacteos": 84.86,
-        "pienso": 102.48,
+        "pienso": 103.24,
         "energia": 141.75
       }
     },
     {
       "period": "2026-06",
-      "value": 96.44,
+      "value": 96.56,
       "groups": {
         "cereales": 96.67,
         "ganaderia": 89.8,
         "lacteos": 84.06,
-        "pienso": 95.71,
+        "pienso": 96.42,
         "energia": 132.13
       }
     },
     {
       "period": "2026-07",
-      "value": 96.51,
+      "value": 96.63,
       "groups": {
         "cereales": 98.69,
         "ganaderia": 90.18,
         "lacteos": 80.88,
-        "pienso": 99.63,
+        "pienso": 100.36,
         "energia": 125.67
       }
     },
     {
       "period": "2026-08",
-      "value": 97.57,
+      "value": 97.69,
       "groups": {
         "cereales": 103.78,
         "ganaderia": 87.57,
         "lacteos": 78.88,
-        "pienso": 100.92,
+        "pienso": 101.66,
         "energia": 130.07
       }
     },
     {
       "period": "2026-09",
-      "value": 100.96,
+      "value": 101.1,
       "groups": {
         "cereales": 106.99,
         "ganaderia": 83.18,
         "lacteos": 77.69,
-        "pienso": 113.91,
+        "pienso": 114.75,
         "energia": 145.78
       }
     },
     {
       "period": "2026-10",
-      "value": 99.67,
+      "value": 99.81,
       "groups": {
         "cereales": 103.68,
         "ganaderia": 80.13,
         "lacteos": 79.68,
-        "pienso": 112.75,
+        "pienso": 113.58,
         "energia": 148.88
       }
     }

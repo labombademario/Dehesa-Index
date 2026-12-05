@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T03:01:32.985Z",
-  "observationCount": 662,
+  "generatedAt": "2026-12-05T03:42:53.863Z",
+  "observationCount": 664,
   "products": [
     "aceite_cacahuete",
     "aceite_coco",
@@ -1819,16 +1819,16 @@
       "product": "harina_soja",
       "region": "us",
       "sourceId": "usda_ams_mars",
-      "observationDate": "2026-11-20",
+      "observationDate": "2026-12-04",
       "unit": "ton_corta",
       "currency": "USD",
       "frequency": "weekly",
       "status": "verified",
-      "verifiedAt": "2026-12-01T02:54:42.564Z",
+      "verifiedAt": "2026-12-05T03:42:53.124Z",
       "comparability": "directional",
-      "points": 26,
+      "points": 27,
       "coverageStart": "2024-10-01",
-      "coverageEnd": "2026-11-01"
+      "coverageEnd": "2026-12-01"
     },
     {
       "product": "heno_ab",
@@ -2029,16 +2029,16 @@
       "product": "leche_polvo",
       "region": "us",
       "sourceId": "usda_ams_mars",
-      "observationDate": "2026-11-27",
+      "observationDate": "2026-12-04",
       "unit": "lb",
       "currency": "USD",
       "frequency": "weekly",
       "status": "verified",
-      "verifiedAt": "2026-12-01T02:54:42.643Z",
+      "verifiedAt": "2026-12-05T03:42:53.194Z",
       "comparability": "directional",
-      "points": 25,
+      "points": 26,
       "coverageStart": "2024-11-01",
-      "coverageEnd": "2026-11-01"
+      "coverageEnd": "2026-12-01"
     },
     {
       "product": "leche_ternero_ab",

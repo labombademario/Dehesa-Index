@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T03:01:34.771Z",
+  "generatedAt": "2026-12-05T03:42:56.352Z",
   "status": "informational",
   "rules": [
     {
@@ -537,9 +537,9 @@
       "product": "harina_soja",
       "region": "us",
       "sourceId": "usda_ams_mars",
-      "severity": "watch",
-      "changePct": -8.94,
-      "observationDate": "2026-11-01"
+      "severity": "high",
+      "changePct": 11.63,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
