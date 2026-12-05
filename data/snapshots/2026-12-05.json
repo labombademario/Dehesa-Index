@@ -2422,7 +2422,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T03:01:32Z",
       "comparability": "directional",
-      "methodology": "Alberta Agriculture and Irrigation, Weekly Market Review (Open Government Licence - Alberta): Cerdo, precio al contado de Alberta, \u00edndice 100, por kg de canal. Cifra tomada del informe semanal en PDF de la fecha indicada; las ofertas de elevador y de compradores son precios ofrecidos, no operaciones cerradas.",
+      "methodology": "Alberta Agriculture and Irrigation, Weekly Market Review (Open Government Licence - Alberta): Cerdo, precio al contado de Alberta, índice 100, por kg de canal. Cifra tomada del informe semanal en PDF de la fecha indicada; las ofertas de elevador y de compradores son precios ofrecidos, no operaciones cerradas.",
       "value": 1.587,
       "currency": "CAD",
       "unit": "kg",
@@ -10508,7 +10508,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T00:15:09Z",
       "comparability": "directional",
-      "methodology": "Statistics Canada (Open Government Licence - Canada): Di\u00e9sel en surtidor (autoservicio) en Calgary; la fuente da c\u00e9ntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
+      "methodology": "Statistics Canada (Open Government Licence - Canada): Diésel en surtidor (autoservicio) en Calgary; la fuente da céntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
       "value": 2.313,
       "currency": "CAD",
       "unit": "litro",
@@ -12738,7 +12738,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T00:15:09Z",
       "comparability": "directional",
-      "methodology": "Statistics Canada (Open Government Licence - Canada): Di\u00e9sel en surtidor (autoservicio) en Edmonton; la fuente da c\u00e9ntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
+      "methodology": "Statistics Canada (Open Government Licence - Canada): Diésel en surtidor (autoservicio) en Edmonton; la fuente da céntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
       "value": 2.287,
       "currency": "CAD",
       "unit": "litro",
@@ -14968,13 +14968,13 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T00:15:09Z",
       "comparability": "directional",
-      "methodology": "Statistics Canada (Open Government Licence - Canada): Di\u00e9sel en surtidor (autoservicio) en Montr\u00e9al; la fuente da c\u00e9ntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
+      "methodology": "Statistics Canada (Open Government Licence - Canada): Diésel en surtidor (autoservicio) en Montréal; la fuente da céntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
       "value": 2.929,
       "currency": "CAD",
       "unit": "litro",
       "frequency": "monthly",
       "changePct": 2.0202,
-      "province": "Montr\u00e9al",
+      "province": "Montréal",
       "history": [
         {
           "period": "01",
@@ -17198,7 +17198,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T00:15:09Z",
       "comparability": "directional",
-      "methodology": "Statistics Canada (Open Government Licence - Canada): Di\u00e9sel en surtidor (autoservicio) en Regina; la fuente da c\u00e9ntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
+      "methodology": "Statistics Canada (Open Government Licence - Canada): Diésel en surtidor (autoservicio) en Regina; la fuente da céntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
       "value": 2.491,
       "currency": "CAD",
       "unit": "litro",
@@ -19428,7 +19428,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T00:15:09Z",
       "comparability": "directional",
-      "methodology": "Statistics Canada (Open Government Licence - Canada): Di\u00e9sel en surtidor (autoservicio) en Saskatoon; la fuente da c\u00e9ntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
+      "methodology": "Statistics Canada (Open Government Licence - Canada): Diésel en surtidor (autoservicio) en Saskatoon; la fuente da céntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
       "value": 2.459,
       "currency": "CAD",
       "unit": "litro",
@@ -21598,7 +21598,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T00:15:09Z",
       "comparability": "directional",
-      "methodology": "Statistics Canada (Open Government Licence - Canada): Di\u00e9sel en surtidor (autoservicio) en Toronto; la fuente da c\u00e9ntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
+      "methodology": "Statistics Canada (Open Government Licence - Canada): Diésel en surtidor (autoservicio) en Toronto; la fuente da céntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
       "value": 2.555,
       "currency": "CAD",
       "unit": "litro",
@@ -26448,7 +26448,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T00:15:09Z",
       "comparability": "directional",
-      "methodology": "Statistics Canada (Open Government Licence - Canada): Di\u00e9sel en surtidor (autoservicio) en Vancouver; la fuente da c\u00e9ntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
+      "methodology": "Statistics Canada (Open Government Licence - Canada): Diésel en surtidor (autoservicio) en Vancouver; la fuente da céntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
       "value": 2.859,
       "currency": "CAD",
       "unit": "litro",
@@ -28678,7 +28678,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T00:15:09Z",
       "comparability": "directional",
-      "methodology": "Statistics Canada (Open Government Licence - Canada): Di\u00e9sel en surtidor (autoservicio) en Winnipeg; la fuente da c\u00e9ntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
+      "methodology": "Statistics Canada (Open Government Licence - Canada): Diésel en surtidor (autoservicio) en Winnipeg; la fuente da céntimos por litro. Serie mensual en dolares canadienses. Cambio de unidad hecho por Dehesa Index con aritmetica exacta, sin estimar nada.",
       "value": 2.493,
       "currency": "CAD",
       "unit": "litro",
@@ -35538,7 +35538,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T03:01:32Z",
       "comparability": "directional",
-      "methodology": "Alberta Agriculture and Irrigation, Weekly Market Review (Open Government Licence - Alberta): Guisante verde n.\u00ba 2 o mejor, oferta al contado (Alberta). Cifra tomada del informe semanal en PDF de la fecha indicada; las ofertas de elevador y de compradores son precios ofrecidos, no operaciones cerradas.",
+      "methodology": "Alberta Agriculture and Irrigation, Weekly Market Review (Open Government Licence - Alberta): Guisante verde n.º 2 o mejor, oferta al contado (Alberta). Cifra tomada del informe semanal en PDF de la fecha indicada; las ofertas de elevador y de compradores son precios ofrecidos, no operaciones cerradas.",
       "value": 369.83,
       "currency": "CAD",
       "unit": "tonelada",
@@ -36048,7 +36048,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T03:42:53.124Z",
       "comparability": "directional",
-      "methodology": "USDA AMS Market News (API MARS, informe 3511 \u00abNational Grain and Oilseed Processor Feedstuff Report\u00bb, semanal): precio medio semanal de la harina de soja de 46,5-48 % de prote\u00edna en Iowa, FOB, cotizaci\u00f3n de venta (ask), en USD por tonelada. El informe solo indica \u00ab$ Per Ton\u00bb; se trata como tonelada corta (2.000 lb) porque el precio se expresa como base sobre el futuro de harina de soja de CBOT, que cotiza en toneladas cortas. Es un mercado regional, no un futuro ni la media nacional, y no es exactamente el mismo producto que la referencia europea (Espa\u00f1a, 40-50 % de prote\u00edna, salida de f\u00e1brica, EUR/t).",
+      "methodology": "USDA AMS Market News (API MARS, informe 3511 «National Grain and Oilseed Processor Feedstuff Report», semanal): precio medio semanal de la harina de soja de 46,5-48 % de proteína en Iowa, FOB, cotización de venta (ask), en USD por tonelada. El informe solo indica «$ Per Ton»; se trata como tonelada corta (2.000 lb) porque el precio se expresa como base sobre el futuro de harina de soja de CBOT, que cotiza en toneladas cortas. Es un mercado regional, no un futuro ni la media nacional, y no es exactamente el mismo producto que la referencia europea (España, 40-50 % de proteína, salida de fábrica, EUR/t).",
       "value": 370.06,
       "currency": "USD",
       "unit": "ton_corta",
@@ -40627,7 +40627,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T03:42:53.194Z",
       "comparability": "directional",
-      "methodology": "USDA AMS Market News (API MARS, informe 1049 \u00abNonfat Dry Milk - East and Central U.S.\u00bb, semanal): leche desnatada en polvo de calor bajo y medio, en USD por libra. El informe publica un rango semanal (m\u00ednimo y m\u00e1ximo) y el valor mostrado es el punto medio de ese rango, calculado por Dehesa Index. Es un mercado regional (Este y Centro de EE. UU.), no un futuro; el producto es equivalente en tipo al SMP europeo, pero no es id\u00e9ntico.",
+      "methodology": "USDA AMS Market News (API MARS, informe 1049 «Nonfat Dry Milk - East and Central U.S.», semanal): leche desnatada en polvo de calor bajo y medio, en USD por libra. El informe publica un rango semanal (mínimo y máximo) y el valor mostrado es el punto medio de ese rango, calculado por Dehesa Index. Es un mercado regional (Este y Centro de EE. UU.), no un futuro; el producto es equivalente en tipo al SMP europeo, pero no es idéntico.",
       "value": 2.065,
       "currency": "USD",
       "unit": "lb",
@@ -41276,7 +41276,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T03:01:32Z",
       "comparability": "directional",
-      "methodology": "Alberta Agriculture and Irrigation, Weekly Market Review (Open Government Licence - Alberta): Lenteja Laird n.\u00ba 1, oferta al contado (Alberta). Cifra tomada del informe semanal en PDF de la fecha indicada; las ofertas de elevador y de compradores son precios ofrecidos, no operaciones cerradas.",
+      "methodology": "Alberta Agriculture and Irrigation, Weekly Market Review (Open Government Licence - Alberta): Lenteja Laird n.º 1, oferta al contado (Alberta). Cifra tomada del informe semanal en PDF de la fecha indicada; las ofertas de elevador y de compradores son precios ofrecidos, no operaciones cerradas.",
       "value": 650.36,
       "currency": "CAD",
       "unit": "tonelada",
@@ -55951,7 +55951,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T03:01:32Z",
       "comparability": "directional",
-      "methodology": "Alberta Agriculture and Irrigation, Weekly Market Review (Open Government Licence - Alberta): Trigo CWRS n.\u00ba 1/2, oferta media de elevador (Alberta). Cifra tomada del informe semanal en PDF de la fecha indicada; las ofertas de elevador y de compradores son precios ofrecidos, no operaciones cerradas.",
+      "methodology": "Alberta Agriculture and Irrigation, Weekly Market Review (Open Government Licence - Alberta): Trigo CWRS n.º 1/2, oferta media de elevador (Alberta). Cifra tomada del informe semanal en PDF de la fecha indicada; las ofertas de elevador y de compradores son precios ofrecidos, no operaciones cerradas.",
       "value": 323.03,
       "currency": "CAD",
       "unit": "tonelada",
@@ -68508,7 +68508,7 @@
         {
           "period": "03",
           "year": 2006,
-          "value": 2.0
+          "value": 2
         },
         {
           "period": "04",
@@ -69792,7 +69792,7 @@
         {
           "period": "03",
           "year": 2001,
-          "value": 100.0
+          "value": 100
         },
         {
           "period": "04",
@@ -69837,7 +69837,7 @@
         {
           "period": "12",
           "year": 2001,
-          "value": 87.0
+          "value": 87
         },
         {
           "period": "01",
@@ -69902,7 +69902,7 @@
         {
           "period": "01",
           "year": 2003,
-          "value": 91.0
+          "value": 91
         },
         {
           "period": "02",
@@ -70022,7 +70022,7 @@
         {
           "period": "01",
           "year": 2005,
-          "value": 71.0
+          "value": 71
         },
         {
           "period": "02",
@@ -70102,7 +70102,7 @@
         {
           "period": "05",
           "year": 2006,
-          "value": 92.0
+          "value": 92
         },
         {
           "period": "06",
@@ -70112,12 +70112,12 @@
         {
           "period": "07",
           "year": 2006,
-          "value": 80.0
+          "value": 80
         },
         {
           "period": "08",
           "year": 2006,
-          "value": 77.0
+          "value": 77
         },
         {
           "period": "09",
@@ -70162,12 +70162,12 @@
         {
           "period": "05",
           "year": 2007,
-          "value": 107.0
+          "value": 107
         },
         {
           "period": "06",
           "year": 2007,
-          "value": 108.0
+          "value": 108
         },
         {
           "period": "07",
@@ -70202,12 +70202,12 @@
         {
           "period": "01",
           "year": 2008,
-          "value": 170.0
+          "value": 170
         },
         {
           "period": "02",
           "year": 2008,
-          "value": 166.0
+          "value": 166
         },
         {
           "period": "03",
@@ -70307,7 +70307,7 @@
         {
           "period": "10",
           "year": 2009,
-          "value": 122.0
+          "value": 122
         },
         {
           "period": "11",
@@ -70337,7 +70337,7 @@
         {
           "period": "04",
           "year": 2010,
-          "value": 106.0
+          "value": 106
         },
         {
           "period": "05",
@@ -70417,7 +70417,7 @@
         {
           "period": "08",
           "year": 2011,
-          "value": 207.0
+          "value": 207
         },
         {
           "period": "09",
@@ -70447,7 +70447,7 @@
         {
           "period": "02",
           "year": 2012,
-          "value": 203.0
+          "value": 203
         },
         {
           "period": "03",
@@ -70487,12 +70487,12 @@
         {
           "period": "10",
           "year": 2012,
-          "value": 278.0
+          "value": 278
         },
         {
           "period": "11",
           "year": 2012,
-          "value": 259.0
+          "value": 259
         },
         {
           "period": "12",
@@ -70522,7 +70522,7 @@
         {
           "period": "05",
           "year": 2013,
-          "value": 229.0
+          "value": 229
         },
         {
           "period": "06",
@@ -70562,7 +70562,7 @@
         {
           "period": "01",
           "year": 2014,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "02",
@@ -70572,7 +70572,7 @@
         {
           "period": "03",
           "year": 2014,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": "04",
@@ -70592,7 +70592,7 @@
         {
           "period": "07",
           "year": 2014,
-          "value": 148.0
+          "value": 148
         },
         {
           "period": "08",
@@ -70602,12 +70602,12 @@
         {
           "period": "09",
           "year": 2014,
-          "value": 123.0
+          "value": 123
         },
         {
           "period": "10",
           "year": 2014,
-          "value": 96.0
+          "value": 96
         },
         {
           "period": "11",
@@ -70637,7 +70637,7 @@
         {
           "period": "04",
           "year": 2015,
-          "value": 191.0
+          "value": 191
         },
         {
           "period": "05",
@@ -70777,7 +70777,7 @@
         {
           "period": "08",
           "year": 2017,
-          "value": 110.0
+          "value": 110
         },
         {
           "period": "09",
@@ -70837,7 +70837,7 @@
         {
           "period": "08",
           "year": 2018,
-          "value": 144.0
+          "value": 144
         },
         {
           "period": "09",
@@ -70857,7 +70857,7 @@
         {
           "period": "12",
           "year": 2018,
-          "value": 147.0
+          "value": 147
         },
         {
           "period": "01",
@@ -70897,12 +70897,12 @@
         {
           "period": "08",
           "year": 2019,
-          "value": 137.0
+          "value": 137
         },
         {
           "period": "09",
           "year": 2019,
-          "value": 141.0
+          "value": 141
         },
         {
           "period": "10",
@@ -70932,7 +70932,7 @@
         {
           "period": "03",
           "year": 2020,
-          "value": 174.0
+          "value": 174
         },
         {
           "period": "04",
@@ -70947,12 +70947,12 @@
         {
           "period": "06",
           "year": 2020,
-          "value": 149.0
+          "value": 149
         },
         {
           "period": "07",
           "year": 2020,
-          "value": 155.0
+          "value": 155
         },
         {
           "period": "08",
@@ -70982,7 +70982,7 @@
         {
           "period": "01",
           "year": 2021,
-          "value": 220.0
+          "value": 220
         },
         {
           "period": "02",
@@ -71017,12 +71017,12 @@
         {
           "period": "08",
           "year": 2021,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "09",
           "year": 2021,
-          "value": 195.0
+          "value": 195
         },
         {
           "period": "10",
@@ -71292,7 +71292,7 @@
         {
           "period": "03",
           "year": 2026,
-          "value": 198.0
+          "value": 198
         },
         {
           "period": "04",
@@ -71376,7 +71376,7 @@
         {
           "period": "01",
           "year": 1997,
-          "value": 1.0
+          "value": 1
         },
         {
           "period": "02",
@@ -71396,7 +71396,7 @@
         {
           "period": "05",
           "year": 1997,
-          "value": 1.0
+          "value": 1
         },
         {
           "period": "06",
@@ -72376,7 +72376,7 @@
         {
           "period": "09",
           "year": 2013,
-          "value": 2.0
+          "value": 2
         },
         {
           "period": "10",
@@ -73815,7 +73815,7 @@
         {
           "period": "06-02",
           "year": 2025,
-          "value": 366.0
+          "value": 366
         },
         {
           "period": "06-03",
@@ -74960,7 +74960,7 @@
         {
           "period": "04-24",
           "year": 2026,
-          "value": 387.0
+          "value": 387
         },
         {
           "period": "04-27",
@@ -75610,7 +75610,7 @@
         {
           "period": "10-28",
           "year": 2026,
-          "value": 369.0
+          "value": 369
         },
         {
           "period": "10-29",
@@ -75784,7 +75784,7 @@
         {
           "period": "12-02",
           "year": 2024,
-          "value": 277.0
+          "value": 277
         },
         {
           "period": "12-03",
@@ -76329,7 +76329,7 @@
         {
           "period": "05-07",
           "year": 2025,
-          "value": 334.0
+          "value": 334
         },
         {
           "period": "05-08",
@@ -76599,7 +76599,7 @@
         {
           "period": "07-24",
           "year": 2025,
-          "value": 347.0
+          "value": 347
         },
         {
           "period": "07-25",
@@ -76729,7 +76729,7 @@
         {
           "period": "08-29",
           "year": 2025,
-          "value": 390.0
+          "value": 390
         },
         {
           "period": "09-02",
@@ -76934,7 +76934,7 @@
         {
           "period": "10-28",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "10-29",
@@ -77629,7 +77629,7 @@
         {
           "period": "05-14",
           "year": 2026,
-          "value": 389.0
+          "value": 389
         },
         {
           "period": "05-15",
@@ -77659,7 +77659,7 @@
         {
           "period": "05-22",
           "year": 2026,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "05-26",
@@ -78304,7 +78304,7 @@
         {
           "period": "11-24",
           "year": 2026,
-          "value": 346.0
+          "value": 346
         },
         {
           "period": "11-25",
@@ -78373,7 +78373,7 @@
         {
           "period": "11-27",
           "year": 2024,
-          "value": 187.0
+          "value": 187
         },
         {
           "period": "11-29",
@@ -78388,17 +78388,17 @@
         {
           "period": "12-03",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-04",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-05",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-06",
@@ -78423,7 +78423,7 @@
         {
           "period": "12-12",
           "year": 2024,
-          "value": 194.0
+          "value": 194
         },
         {
           "period": "12-13",
@@ -78478,12 +78478,12 @@
         {
           "period": "12-31",
           "year": 2024,
-          "value": 192.0
+          "value": 192
         },
         {
           "period": "01-02",
           "year": 2025,
-          "value": 197.0
+          "value": 197
         },
         {
           "period": "01-03",
@@ -78498,7 +78498,7 @@
         {
           "period": "01-07",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "01-08",
@@ -78508,7 +78508,7 @@
         {
           "period": "01-09",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "01-10",
@@ -78548,7 +78548,7 @@
         {
           "period": "01-21",
           "year": 2025,
-          "value": 201.0
+          "value": 201
         },
         {
           "period": "01-22",
@@ -78573,7 +78573,7 @@
         {
           "period": "01-28",
           "year": 2025,
-          "value": 203.0
+          "value": 203
         },
         {
           "period": "01-30",
@@ -78608,7 +78608,7 @@
         {
           "period": "02-11",
           "year": 2025,
-          "value": 204.0
+          "value": 204
         },
         {
           "period": "02-12",
@@ -78633,7 +78633,7 @@
         {
           "period": "02-20",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "02-21",
@@ -78648,12 +78648,12 @@
         {
           "period": "02-27",
           "year": 2025,
-          "value": 197.0
+          "value": 197
         },
         {
           "period": "02-28",
           "year": 2025,
-          "value": 198.0
+          "value": 198
         },
         {
           "period": "03-03",
@@ -78663,7 +78663,7 @@
         {
           "period": "03-05",
           "year": 2025,
-          "value": 195.0
+          "value": 195
         },
         {
           "period": "03-06",
@@ -78688,7 +78688,7 @@
         {
           "period": "03-20",
           "year": 2025,
-          "value": 202.0
+          "value": 202
         },
         {
           "period": "03-21",
@@ -78703,12 +78703,12 @@
         {
           "period": "03-26",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "03-27",
           "year": 2025,
-          "value": 213.0
+          "value": 213
         },
         {
           "period": "03-28",
@@ -78723,7 +78723,7 @@
         {
           "period": "04-03",
           "year": 2025,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": "04-04",
@@ -78743,7 +78743,7 @@
         {
           "period": "04-09",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "04-10",
@@ -78763,7 +78763,7 @@
         {
           "period": "04-17",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "04-18",
@@ -78793,7 +78793,7 @@
         {
           "period": "04-30",
           "year": 2025,
-          "value": 214.0
+          "value": 214
         },
         {
           "period": "05-01",
@@ -78838,7 +78838,7 @@
         {
           "period": "05-13",
           "year": 2025,
-          "value": 225.0
+          "value": 225
         },
         {
           "period": "05-15",
@@ -78858,7 +78858,7 @@
         {
           "period": "05-20",
           "year": 2025,
-          "value": 219.0
+          "value": 219
         },
         {
           "period": "05-22",
@@ -78898,12 +78898,12 @@
         {
           "period": "06-03",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "06-04",
           "year": 2025,
-          "value": 236.0
+          "value": 236
         },
         {
           "period": "06-05",
@@ -78993,12 +78993,12 @@
         {
           "period": "07-01",
           "year": 2025,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "07-02",
           "year": 2025,
-          "value": 223.0
+          "value": 223
         },
         {
           "period": "07-03",
@@ -79048,7 +79048,7 @@
         {
           "period": "07-22",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "07-24",
@@ -79068,12 +79068,12 @@
         {
           "period": "07-30",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "07-31",
           "year": 2025,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "08-01",
@@ -79088,22 +79088,22 @@
         {
           "period": "08-05",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "08-06",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "08-07",
           "year": 2025,
-          "value": 237.0
+          "value": 237
         },
         {
           "period": "08-08",
           "year": 2025,
-          "value": 237.0
+          "value": 237
         },
         {
           "period": "08-11",
@@ -79113,7 +79113,7 @@
         {
           "period": "08-13",
           "year": 2025,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "08-14",
@@ -79133,7 +79133,7 @@
         {
           "period": "08-20",
           "year": 2025,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": "08-21",
@@ -79153,12 +79153,12 @@
         {
           "period": "08-26",
           "year": 2025,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": "08-27",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "08-28",
@@ -79178,7 +79178,7 @@
         {
           "period": "09-03",
           "year": 2025,
-          "value": 242.0
+          "value": 242
         },
         {
           "period": "09-04",
@@ -79218,7 +79218,7 @@
         {
           "period": "09-17",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "09-18",
@@ -79248,12 +79248,12 @@
         {
           "period": "10-01",
           "year": 2025,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "10-02",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "10-03",
@@ -79268,12 +79268,12 @@
         {
           "period": "10-08",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "10-09",
           "year": 2025,
-          "value": 231.0
+          "value": 231
         },
         {
           "period": "10-10",
@@ -79288,7 +79288,7 @@
         {
           "period": "10-14",
           "year": 2025,
-          "value": 236.0
+          "value": 236
         },
         {
           "period": "10-17",
@@ -79328,7 +79328,7 @@
         {
           "period": "10-30",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "10-31",
@@ -79343,7 +79343,7 @@
         {
           "period": "11-05",
           "year": 2025,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "11-06",
@@ -79363,12 +79363,12 @@
         {
           "period": "11-11",
           "year": 2025,
-          "value": 228.0
+          "value": 228
         },
         {
           "period": "11-12",
           "year": 2025,
-          "value": 227.0
+          "value": 227
         },
         {
           "period": "11-13",
@@ -79388,12 +79388,12 @@
         {
           "period": "11-18",
           "year": 2025,
-          "value": 221.0
+          "value": 221
         },
         {
           "period": "11-19",
           "year": 2025,
-          "value": 220.0
+          "value": 220
         },
         {
           "period": "11-20",
@@ -79413,7 +79413,7 @@
         {
           "period": "11-25",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "11-26",
@@ -79433,12 +79433,12 @@
         {
           "period": "12-02",
           "year": 2025,
-          "value": 215.0
+          "value": 215
         },
         {
           "period": "12-04",
           "year": 2025,
-          "value": 217.0
+          "value": 217
         },
         {
           "period": "12-05",
@@ -79453,7 +79453,7 @@
         {
           "period": "12-09",
           "year": 2025,
-          "value": 222.0
+          "value": 222
         },
         {
           "period": "12-11",
@@ -79473,12 +79473,12 @@
         {
           "period": "12-17",
           "year": 2025,
-          "value": 229.0
+          "value": 229
         },
         {
           "period": "12-18",
           "year": 2025,
-          "value": 228.0
+          "value": 228
         },
         {
           "period": "12-19",
@@ -79488,12 +79488,12 @@
         {
           "period": "12-22",
           "year": 2025,
-          "value": 228.0
+          "value": 228
         },
         {
           "period": "12-23",
           "year": 2025,
-          "value": 229.0
+          "value": 229
         },
         {
           "period": "12-24",
@@ -79528,17 +79528,17 @@
         {
           "period": "01-06",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "01-07",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "01-08",
           "year": 2026,
-          "value": 228.0
+          "value": 228
         },
         {
           "period": "01-09",
@@ -79553,12 +79553,12 @@
         {
           "period": "01-13",
           "year": 2026,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "01-15",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "01-16",
@@ -79578,7 +79578,7 @@
         {
           "period": "01-22",
           "year": 2026,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "01-23",
@@ -79593,12 +79593,12 @@
         {
           "period": "01-27",
           "year": 2026,
-          "value": 234.0
+          "value": 234
         },
         {
           "period": "01-29",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "01-30",
@@ -79613,7 +79613,7 @@
         {
           "period": "02-05",
           "year": 2026,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "02-06",
@@ -79628,7 +79628,7 @@
         {
           "period": "02-13",
           "year": 2026,
-          "value": 241.0
+          "value": 241
         },
         {
           "period": "02-16",
@@ -79648,7 +79648,7 @@
         {
           "period": "02-26",
           "year": 2026,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": "02-27",
@@ -79663,7 +79663,7 @@
         {
           "period": "03-06",
           "year": 2026,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "03-09",
@@ -79673,7 +79673,7 @@
         {
           "period": "03-11",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "03-12",
@@ -79703,7 +79703,7 @@
         {
           "period": "03-24",
           "year": 2026,
-          "value": 236.0
+          "value": 236
         },
         {
           "period": "03-26",
@@ -79723,7 +79723,7 @@
         {
           "period": "04-01",
           "year": 2026,
-          "value": 238.0
+          "value": 238
         },
         {
           "period": "04-03",
@@ -79758,12 +79758,12 @@
         {
           "period": "04-15",
           "year": 2026,
-          "value": 248.0
+          "value": 248
         },
         {
           "period": "04-16",
           "year": 2026,
-          "value": 248.0
+          "value": 248
         },
         {
           "period": "04-17",
@@ -79778,7 +79778,7 @@
         {
           "period": "04-21",
           "year": 2026,
-          "value": 246.0
+          "value": 246
         },
         {
           "period": "04-22",
@@ -79818,17 +79818,17 @@
         {
           "period": "05-04",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "05-05",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "05-07",
           "year": 2026,
-          "value": 256.0
+          "value": 256
         },
         {
           "period": "05-08",
@@ -79893,7 +79893,7 @@
         {
           "period": "05-27",
           "year": 2026,
-          "value": 256.0
+          "value": 256
         },
         {
           "period": "06-01",
@@ -79903,7 +79903,7 @@
         {
           "period": "06-02",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "06-03",
@@ -79948,17 +79948,17 @@
         {
           "period": "06-23",
           "year": 2026,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": "06-24",
           "year": 2026,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": "06-25",
           "year": 2026,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": "06-29",
@@ -79978,12 +79978,12 @@
         {
           "period": "07-09",
           "year": 2026,
-          "value": 248.0
+          "value": 248
         },
         {
           "period": "07-10",
           "year": 2026,
-          "value": 248.0
+          "value": 248
         },
         {
           "period": "07-13",
@@ -80018,7 +80018,7 @@
         {
           "period": "07-22",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "07-23",
@@ -80038,7 +80038,7 @@
         {
           "period": "07-28",
           "year": 2026,
-          "value": 229.0
+          "value": 229
         },
         {
           "period": "07-31",
@@ -80053,12 +80053,12 @@
         {
           "period": "08-04",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "08-05",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "08-06",
@@ -80078,7 +80078,7 @@
         {
           "period": "08-11",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "08-13",
@@ -80118,7 +80118,7 @@
         {
           "period": "08-25",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "08-26",
@@ -80143,7 +80143,7 @@
         {
           "period": "09-01",
           "year": 2026,
-          "value": 220.0
+          "value": 220
         },
         {
           "period": "09-02",
@@ -80158,7 +80158,7 @@
         {
           "period": "09-04",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "09-07",
@@ -80168,7 +80168,7 @@
         {
           "period": "09-11",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "09-14",
@@ -80193,7 +80193,7 @@
         {
           "period": "09-22",
           "year": 2026,
-          "value": 222.0
+          "value": 222
         },
         {
           "period": "09-24",
@@ -80253,12 +80253,12 @@
         {
           "period": "10-27",
           "year": 2026,
-          "value": 222.0
+          "value": 222
         },
         {
           "period": "10-28",
           "year": 2026,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "10-29",
@@ -80328,7 +80328,7 @@
         {
           "period": "11-25",
           "year": 2026,
-          "value": 223.0
+          "value": 223
         },
         {
           "period": "11-27",
@@ -80343,7 +80343,7 @@
         {
           "period": "12-02",
           "year": 2026,
-          "value": 217.0
+          "value": 217
         },
         {
           "period": "12-03",
@@ -80402,7 +80402,7 @@
         {
           "period": "12-10",
           "year": 2024,
-          "value": 295.0
+          "value": 295
         },
         {
           "period": "12-12",
@@ -80417,17 +80417,17 @@
         {
           "period": "12-16",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-18",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-19",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-20",
@@ -80442,7 +80442,7 @@
         {
           "period": "12-27",
           "year": 2024,
-          "value": 302.0
+          "value": 302
         },
         {
           "period": "12-30",
@@ -80472,12 +80472,12 @@
         {
           "period": "01-14",
           "year": 2025,
-          "value": 320.0
+          "value": 320
         },
         {
           "period": "01-16",
           "year": 2025,
-          "value": 320.0
+          "value": 320
         },
         {
           "period": "01-17",
@@ -80492,12 +80492,12 @@
         {
           "period": "01-22",
           "year": 2025,
-          "value": 320.0
+          "value": 320
         },
         {
           "period": "01-23",
           "year": 2025,
-          "value": 322.0
+          "value": 322
         },
         {
           "period": "01-24",
@@ -80522,7 +80522,7 @@
         {
           "period": "02-04",
           "year": 2025,
-          "value": 325.0
+          "value": 325
         },
         {
           "period": "02-05",
@@ -80582,12 +80582,12 @@
         {
           "period": "03-04",
           "year": 2025,
-          "value": 310.0
+          "value": 310
         },
         {
           "period": "03-07",
           "year": 2025,
-          "value": 315.0
+          "value": 315
         },
         {
           "period": "03-10",
@@ -80602,7 +80602,7 @@
         {
           "period": "03-21",
           "year": 2025,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "03-24",
@@ -80617,7 +80617,7 @@
         {
           "period": "03-28",
           "year": 2025,
-          "value": 335.0
+          "value": 335
         },
         {
           "period": "03-31",
@@ -80662,7 +80662,7 @@
         {
           "period": "04-17",
           "year": 2025,
-          "value": 328.0
+          "value": 328
         },
         {
           "period": "04-18",
@@ -80672,7 +80672,7 @@
         {
           "period": "04-21",
           "year": 2025,
-          "value": 335.0
+          "value": 335
         },
         {
           "period": "04-28",
@@ -80682,7 +80682,7 @@
         {
           "period": "04-30",
           "year": 2025,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "05-01",
@@ -80732,7 +80732,7 @@
         {
           "period": "05-21",
           "year": 2025,
-          "value": 354.0
+          "value": 354
         },
         {
           "period": "05-22",
@@ -80762,7 +80762,7 @@
         {
           "period": "06-05",
           "year": 2025,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "06-06",
@@ -80777,7 +80777,7 @@
         {
           "period": "06-12",
           "year": 2025,
-          "value": 382.0
+          "value": 382
         },
         {
           "period": "06-13",
@@ -80792,12 +80792,12 @@
         {
           "period": "06-17",
           "year": 2025,
-          "value": 382.0
+          "value": 382
         },
         {
           "period": "06-18",
           "year": 2025,
-          "value": 376.0
+          "value": 376
         },
         {
           "period": "06-19",
@@ -80842,7 +80842,7 @@
         {
           "period": "07-09",
           "year": 2025,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "07-11",
@@ -80857,7 +80857,7 @@
         {
           "period": "07-15",
           "year": 2025,
-          "value": 373.0
+          "value": 373
         },
         {
           "period": "07-16",
@@ -80892,7 +80892,7 @@
         {
           "period": "08-08",
           "year": 2025,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": "08-11",
@@ -80902,12 +80902,12 @@
         {
           "period": "08-13",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-14",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-15",
@@ -80922,7 +80922,7 @@
         {
           "period": "08-20",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-21",
@@ -80952,7 +80952,7 @@
         {
           "period": "09-04",
           "year": 2025,
-          "value": 383.0
+          "value": 383
         },
         {
           "period": "09-05",
@@ -80972,7 +80972,7 @@
         {
           "period": "09-11",
           "year": 2025,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "09-12",
@@ -81002,22 +81002,22 @@
         {
           "period": "09-26",
           "year": 2025,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "09-29",
           "year": 2025,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "09-30",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "10-01",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "10-02",
@@ -81057,7 +81057,7 @@
         {
           "period": "10-21",
           "year": 2025,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "10-23",
@@ -81092,17 +81092,17 @@
         {
           "period": "10-31",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "11-03",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "11-05",
           "year": 2025,
-          "value": 358.0
+          "value": 358
         },
         {
           "period": "11-06",
@@ -81112,7 +81112,7 @@
         {
           "period": "11-07",
           "year": 2025,
-          "value": 355.0
+          "value": 355
         },
         {
           "period": "11-13",
@@ -81142,7 +81142,7 @@
         {
           "period": "11-24",
           "year": 2025,
-          "value": 338.0
+          "value": 338
         },
         {
           "period": "11-26",
@@ -81152,7 +81152,7 @@
         {
           "period": "11-28",
           "year": 2025,
-          "value": 328.0
+          "value": 328
         },
         {
           "period": "12-05",
@@ -81162,7 +81162,7 @@
         {
           "period": "12-08",
           "year": 2025,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "12-11",
@@ -81177,7 +81177,7 @@
         {
           "period": "12-15",
           "year": 2025,
-          "value": 355.0
+          "value": 355
         },
         {
           "period": "12-19",
@@ -81202,12 +81202,12 @@
         {
           "period": "12-29",
           "year": 2025,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "01-02",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "01-05",
@@ -81217,12 +81217,12 @@
         {
           "period": "01-06",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "01-07",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "01-09",
@@ -81237,7 +81237,7 @@
         {
           "period": "01-13",
           "year": 2026,
-          "value": 362.0
+          "value": 362
         },
         {
           "period": "01-19",
@@ -81247,12 +81247,12 @@
         {
           "period": "01-22",
           "year": 2026,
-          "value": 363.0
+          "value": 363
         },
         {
           "period": "01-23",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "01-26",
@@ -81262,17 +81262,17 @@
         {
           "period": "01-27",
           "year": 2026,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "01-28",
           "year": 2026,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "01-29",
           "year": 2026,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "01-30",
@@ -81287,12 +81287,12 @@
         {
           "period": "02-06",
           "year": 2026,
-          "value": 378.0
+          "value": 378
         },
         {
           "period": "02-09",
           "year": 2026,
-          "value": 378.0
+          "value": 378
         },
         {
           "period": "02-16",
@@ -81302,7 +81302,7 @@
         {
           "period": "02-20",
           "year": 2026,
-          "value": 382.0
+          "value": 382
         },
         {
           "period": "02-23",
@@ -81342,17 +81342,17 @@
         {
           "period": "03-13",
           "year": 2026,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "03-16",
           "year": 2026,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "03-20",
           "year": 2026,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "03-23",
@@ -81362,7 +81362,7 @@
         {
           "period": "03-26",
           "year": 2026,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "03-27",
@@ -81382,7 +81382,7 @@
         {
           "period": "04-06",
           "year": 2026,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "04-13",
@@ -81392,7 +81392,7 @@
         {
           "period": "04-16",
           "year": 2026,
-          "value": 388.0
+          "value": 388
         },
         {
           "period": "04-17",
@@ -81407,22 +81407,22 @@
         {
           "period": "04-22",
           "year": 2026,
-          "value": 386.0
+          "value": 386
         },
         {
           "period": "04-23",
           "year": 2026,
-          "value": 386.0
+          "value": 386
         },
         {
           "period": "04-24",
           "year": 2026,
-          "value": 386.0
+          "value": 386
         },
         {
           "period": "04-27",
           "year": 2026,
-          "value": 386.0
+          "value": 386
         },
         {
           "period": "04-29",
@@ -81432,27 +81432,27 @@
         {
           "period": "04-30",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-01",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-04",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-05",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-06",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-08",
@@ -81467,12 +81467,12 @@
         {
           "period": "05-12",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-13",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-14",
@@ -81492,12 +81492,12 @@
         {
           "period": "05-20",
           "year": 2026,
-          "value": 410.0
+          "value": 410
         },
         {
           "period": "05-21",
           "year": 2026,
-          "value": 414.0
+          "value": 414
         },
         {
           "period": "05-22",
@@ -81527,7 +81527,7 @@
         {
           "period": "06-08",
           "year": 2026,
-          "value": 407.0
+          "value": 407
         },
         {
           "period": "06-09",
@@ -81537,7 +81537,7 @@
         {
           "period": "06-11",
           "year": 2026,
-          "value": 402.0
+          "value": 402
         },
         {
           "period": "06-15",
@@ -81547,12 +81547,12 @@
         {
           "period": "06-18",
           "year": 2026,
-          "value": 410.0
+          "value": 410
         },
         {
           "period": "06-19",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "06-22",
@@ -81562,17 +81562,17 @@
         {
           "period": "06-24",
           "year": 2026,
-          "value": 408.0
+          "value": 408
         },
         {
           "period": "06-25",
           "year": 2026,
-          "value": 408.0
+          "value": 408
         },
         {
           "period": "06-26",
           "year": 2026,
-          "value": 408.0
+          "value": 408
         },
         {
           "period": "06-29",
@@ -81592,12 +81592,12 @@
         {
           "period": "07-08",
           "year": 2026,
-          "value": 395.0
+          "value": 395
         },
         {
           "period": "07-09",
           "year": 2026,
-          "value": 393.0
+          "value": 393
         },
         {
           "period": "07-10",
@@ -81632,7 +81632,7 @@
         {
           "period": "07-22",
           "year": 2026,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "07-23",
@@ -81652,17 +81652,17 @@
         {
           "period": "07-28",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-29",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-30",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-31",
@@ -81677,7 +81677,7 @@
         {
           "period": "08-05",
           "year": 2026,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "08-06",
@@ -81692,12 +81692,12 @@
         {
           "period": "08-10",
           "year": 2026,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "08-12",
           "year": 2026,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": "08-13",
@@ -81717,7 +81717,7 @@
         {
           "period": "08-19",
           "year": 2026,
-          "value": 359.0
+          "value": 359
         },
         {
           "period": "08-20",
@@ -81737,7 +81737,7 @@
         {
           "period": "08-25",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "08-26",
@@ -81752,7 +81752,7 @@
         {
           "period": "08-28",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "08-31",
@@ -81762,7 +81762,7 @@
         {
           "period": "09-01",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "09-02",
@@ -81797,7 +81797,7 @@
         {
           "period": "09-16",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-17",
@@ -81817,7 +81817,7 @@
         {
           "period": "09-23",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-24",
@@ -81832,12 +81832,12 @@
         {
           "period": "09-28",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "09-29",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-30",
@@ -81857,7 +81857,7 @@
         {
           "period": "10-05",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "10-09",
@@ -81887,7 +81887,7 @@
         {
           "period": "10-28",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "10-29",
@@ -81902,7 +81902,7 @@
         {
           "period": "11-02",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "11-04",
@@ -81927,7 +81927,7 @@
         {
           "period": "11-12",
           "year": 2026,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "11-13",
@@ -81952,7 +81952,7 @@
         {
           "period": "11-25",
           "year": 2026,
-          "value": 355.0
+          "value": 355
         },
         {
           "period": "11-27",
@@ -82006,12 +82006,12 @@
         {
           "period": "12-02",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-03",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-05",
@@ -82031,7 +82031,7 @@
         {
           "period": "12-10",
           "year": 2024,
-          "value": 191.0
+          "value": 191
         },
         {
           "period": "12-11",
@@ -82076,12 +82076,12 @@
         {
           "period": "12-26",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-27",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-30",
@@ -82091,7 +82091,7 @@
         {
           "period": "12-31",
           "year": 2024,
-          "value": 192.0
+          "value": 192
         },
         {
           "period": "01-02",
@@ -82111,7 +82111,7 @@
         {
           "period": "01-09",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "01-10",
@@ -82126,7 +82126,7 @@
         {
           "period": "01-14",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "01-16",
@@ -82146,7 +82146,7 @@
         {
           "period": "01-22",
           "year": 2025,
-          "value": 201.0
+          "value": 201
         },
         {
           "period": "01-23",
@@ -82166,12 +82166,12 @@
         {
           "period": "01-29",
           "year": 2025,
-          "value": 202.0
+          "value": 202
         },
         {
           "period": "01-30",
           "year": 2025,
-          "value": 205.0
+          "value": 205
         },
         {
           "period": "01-31",
@@ -82196,12 +82196,12 @@
         {
           "period": "02-10",
           "year": 2025,
-          "value": 204.0
+          "value": 204
         },
         {
           "period": "02-12",
           "year": 2025,
-          "value": 203.0
+          "value": 203
         },
         {
           "period": "02-13",
@@ -82221,7 +82221,7 @@
         {
           "period": "02-19",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "02-21",
@@ -82236,12 +82236,12 @@
         {
           "period": "02-27",
           "year": 2025,
-          "value": 197.0
+          "value": 197
         },
         {
           "period": "02-28",
           "year": 2025,
-          "value": 198.0
+          "value": 198
         },
         {
           "period": "03-03",
@@ -82271,7 +82271,7 @@
         {
           "period": "03-13",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "03-17",
@@ -82281,7 +82281,7 @@
         {
           "period": "03-21",
           "year": 2025,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": "03-24",
@@ -82291,7 +82291,7 @@
         {
           "period": "03-27",
           "year": 2025,
-          "value": 213.0
+          "value": 213
         },
         {
           "period": "03-28",
@@ -82306,7 +82306,7 @@
         {
           "period": "04-03",
           "year": 2025,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": "04-04",
@@ -82321,7 +82321,7 @@
         {
           "period": "04-08",
           "year": 2025,
-          "value": 204.0
+          "value": 204
         },
         {
           "period": "04-09",
@@ -82346,12 +82346,12 @@
         {
           "period": "04-15",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "04-17",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "04-18",
@@ -82366,17 +82366,17 @@
         {
           "period": "04-23",
           "year": 2025,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": "04-24",
           "year": 2025,
-          "value": 213.0
+          "value": 213
         },
         {
           "period": "04-25",
           "year": 2025,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": "04-28",
@@ -82446,12 +82446,12 @@
         {
           "period": "05-20",
           "year": 2025,
-          "value": 219.0
+          "value": 219
         },
         {
           "period": "05-21",
           "year": 2025,
-          "value": 219.0
+          "value": 219
         },
         {
           "period": "05-22",
@@ -82501,7 +82501,7 @@
         {
           "period": "06-11",
           "year": 2025,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "06-12",
@@ -82566,7 +82566,7 @@
         {
           "period": "07-09",
           "year": 2025,
-          "value": 225.0
+          "value": 225
         },
         {
           "period": "07-11",
@@ -82601,12 +82601,12 @@
         {
           "period": "07-22",
           "year": 2025,
-          "value": 238.0
+          "value": 238
         },
         {
           "period": "07-24",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "07-25",
@@ -82636,7 +82636,7 @@
         {
           "period": "08-07",
           "year": 2025,
-          "value": 237.0
+          "value": 237
         },
         {
           "period": "08-08",
@@ -82651,7 +82651,7 @@
         {
           "period": "08-13",
           "year": 2025,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": "08-14",
@@ -82691,7 +82691,7 @@
         {
           "period": "08-27",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "08-29",
@@ -82766,7 +82766,7 @@
         {
           "period": "10-01",
           "year": 2025,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "10-02",
@@ -82786,7 +82786,7 @@
         {
           "period": "10-08",
           "year": 2025,
-          "value": 228.0
+          "value": 228
         },
         {
           "period": "10-10",
@@ -82801,7 +82801,7 @@
         {
           "period": "10-14",
           "year": 2025,
-          "value": 236.0
+          "value": 236
         },
         {
           "period": "10-17",
@@ -82871,7 +82871,7 @@
         {
           "period": "11-12",
           "year": 2025,
-          "value": 227.0
+          "value": 227
         },
         {
           "period": "11-13",
@@ -82891,7 +82891,7 @@
         {
           "period": "11-19",
           "year": 2025,
-          "value": 220.0
+          "value": 220
         },
         {
           "period": "11-20",
@@ -82921,7 +82921,7 @@
         {
           "period": "11-28",
           "year": 2025,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": "12-01",
@@ -82956,12 +82956,12 @@
         {
           "period": "12-17",
           "year": 2025,
-          "value": 229.0
+          "value": 229
         },
         {
           "period": "12-18",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "12-19",
@@ -82976,7 +82976,7 @@
         {
           "period": "12-23",
           "year": 2025,
-          "value": 229.0
+          "value": 229
         },
         {
           "period": "12-24",
@@ -82996,7 +82996,7 @@
         {
           "period": "12-31",
           "year": 2025,
-          "value": 229.0
+          "value": 229
         },
         {
           "period": "01-02",
@@ -83011,7 +83011,7 @@
         {
           "period": "01-07",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "01-09",
@@ -83026,12 +83026,12 @@
         {
           "period": "01-13",
           "year": 2026,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "01-16",
           "year": 2026,
-          "value": 234.0
+          "value": 234
         },
         {
           "period": "01-19",
@@ -83041,17 +83041,17 @@
         {
           "period": "01-21",
           "year": 2026,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "01-22",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "01-23",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "01-26",
@@ -83071,7 +83071,7 @@
         {
           "period": "02-05",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "02-06",
@@ -83086,7 +83086,7 @@
         {
           "period": "02-12",
           "year": 2026,
-          "value": 243.0
+          "value": 243
         },
         {
           "period": "02-16",
@@ -83096,7 +83096,7 @@
         {
           "period": "02-19",
           "year": 2026,
-          "value": 249.0
+          "value": 249
         },
         {
           "period": "02-23",
@@ -83146,7 +83146,7 @@
         {
           "period": "03-26",
           "year": 2026,
-          "value": 234.0
+          "value": 234
         },
         {
           "period": "03-27",
@@ -83171,7 +83171,7 @@
         {
           "period": "04-09",
           "year": 2026,
-          "value": 246.0
+          "value": 246
         },
         {
           "period": "04-10",
@@ -83186,7 +83186,7 @@
         {
           "period": "04-16",
           "year": 2026,
-          "value": 248.0
+          "value": 248
         },
         {
           "period": "04-17",
@@ -83201,17 +83201,17 @@
         {
           "period": "04-21",
           "year": 2026,
-          "value": 246.0
+          "value": 246
         },
         {
           "period": "04-22",
           "year": 2026,
-          "value": 246.0
+          "value": 246
         },
         {
           "period": "04-23",
           "year": 2026,
-          "value": 246.0
+          "value": 246
         },
         {
           "period": "04-24",
@@ -83236,7 +83236,7 @@
         {
           "period": "05-01",
           "year": 2026,
-          "value": 256.0
+          "value": 256
         },
         {
           "period": "05-04",
@@ -83246,12 +83246,12 @@
         {
           "period": "05-05",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "05-06",
           "year": 2026,
-          "value": 256.0
+          "value": 256
         },
         {
           "period": "05-07",
@@ -83271,7 +83271,7 @@
         {
           "period": "05-12",
           "year": 2026,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": "05-13",
@@ -83296,7 +83296,7 @@
         {
           "period": "05-20",
           "year": 2026,
-          "value": 264.0
+          "value": 264
         },
         {
           "period": "05-21",
@@ -83341,7 +83341,7 @@
         {
           "period": "06-12",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "06-15",
@@ -83356,7 +83356,7 @@
         {
           "period": "06-23",
           "year": 2026,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": "06-29",
@@ -83366,7 +83366,7 @@
         {
           "period": "07-01",
           "year": 2026,
-          "value": 256.0
+          "value": 256
         },
         {
           "period": "07-02",
@@ -83406,7 +83406,7 @@
         {
           "period": "07-20",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "07-23",
@@ -83416,7 +83416,7 @@
         {
           "period": "07-24",
           "year": 2026,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "07-27",
@@ -83426,12 +83426,12 @@
         {
           "period": "07-28",
           "year": 2026,
-          "value": 228.0
+          "value": 228
         },
         {
           "period": "07-30",
           "year": 2026,
-          "value": 231.0
+          "value": 231
         },
         {
           "period": "07-31",
@@ -83446,12 +83446,12 @@
         {
           "period": "08-04",
           "year": 2026,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "08-05",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "08-06",
@@ -83486,7 +83486,7 @@
         {
           "period": "08-19",
           "year": 2026,
-          "value": 226.0
+          "value": 226
         },
         {
           "period": "08-20",
@@ -83506,7 +83506,7 @@
         {
           "period": "08-25",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "08-26",
@@ -83521,7 +83521,7 @@
         {
           "period": "08-28",
           "year": 2026,
-          "value": 220.0
+          "value": 220
         },
         {
           "period": "08-31",
@@ -83531,7 +83531,7 @@
         {
           "period": "09-02",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "09-03",
@@ -83541,7 +83541,7 @@
         {
           "period": "09-04",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "09-07",
@@ -83551,7 +83551,7 @@
         {
           "period": "09-10",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "09-14",
@@ -83561,7 +83561,7 @@
         {
           "period": "09-17",
           "year": 2026,
-          "value": 223.0
+          "value": 223
         },
         {
           "period": "09-18",
@@ -83576,7 +83576,7 @@
         {
           "period": "09-24",
           "year": 2026,
-          "value": 220.0
+          "value": 220
         },
         {
           "period": "09-25",
@@ -83606,7 +83606,7 @@
         {
           "period": "10-08",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "10-09",
@@ -83676,7 +83676,7 @@
         {
           "period": "11-19",
           "year": 2026,
-          "value": 215.0
+          "value": 215
         },
         {
           "period": "11-20",
@@ -83740,7 +83740,7 @@
         {
           "period": "12-09",
           "year": 2024,
-          "value": 298.0
+          "value": 298
         },
         {
           "period": "12-12",
@@ -83750,27 +83750,27 @@
         {
           "period": "12-13",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-18",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-19",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-20",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-23",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-30",
@@ -83790,12 +83790,12 @@
         {
           "period": "01-10",
           "year": 2025,
-          "value": 320.0
+          "value": 320
         },
         {
           "period": "01-16",
           "year": 2025,
-          "value": 325.0
+          "value": 325
         },
         {
           "period": "01-17",
@@ -83815,7 +83815,7 @@
         {
           "period": "01-30",
           "year": 2025,
-          "value": 325.0
+          "value": 325
         },
         {
           "period": "01-31",
@@ -83825,17 +83825,17 @@
         {
           "period": "02-03",
           "year": 2025,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "02-04",
           "year": 2025,
-          "value": 325.0
+          "value": 325
         },
         {
           "period": "02-06",
           "year": 2025,
-          "value": 328.0
+          "value": 328
         },
         {
           "period": "02-07",
@@ -83855,7 +83855,7 @@
         {
           "period": "02-21",
           "year": 2025,
-          "value": 315.0
+          "value": 315
         },
         {
           "period": "02-24",
@@ -83865,7 +83865,7 @@
         {
           "period": "02-28",
           "year": 2025,
-          "value": 313.0
+          "value": 313
         },
         {
           "period": "03-03",
@@ -83895,12 +83895,12 @@
         {
           "period": "03-26",
           "year": 2025,
-          "value": 334.0
+          "value": 334
         },
         {
           "period": "03-28",
           "year": 2025,
-          "value": 332.0
+          "value": 332
         },
         {
           "period": "03-31",
@@ -83920,7 +83920,7 @@
         {
           "period": "04-09",
           "year": 2025,
-          "value": 328.0
+          "value": 328
         },
         {
           "period": "04-10",
@@ -83930,12 +83930,12 @@
         {
           "period": "04-11",
           "year": 2025,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "04-14",
           "year": 2025,
-          "value": 325.0
+          "value": 325
         },
         {
           "period": "04-18",
@@ -83945,7 +83945,7 @@
         {
           "period": "04-21",
           "year": 2025,
-          "value": 335.0
+          "value": 335
         },
         {
           "period": "04-28",
@@ -83955,7 +83955,7 @@
         {
           "period": "04-30",
           "year": 2025,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "05-01",
@@ -83970,7 +83970,7 @@
         {
           "period": "05-08",
           "year": 2025,
-          "value": 352.0
+          "value": 352
         },
         {
           "period": "05-09",
@@ -83980,7 +83980,7 @@
         {
           "period": "05-15",
           "year": 2025,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "05-16",
@@ -83990,7 +83990,7 @@
         {
           "period": "05-19",
           "year": 2025,
-          "value": 358.0
+          "value": 358
         },
         {
           "period": "05-22",
@@ -84020,7 +84020,7 @@
         {
           "period": "06-05",
           "year": 2025,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "06-06",
@@ -84030,12 +84030,12 @@
         {
           "period": "06-09",
           "year": 2025,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": "06-12",
           "year": 2025,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "06-13",
@@ -84050,7 +84050,7 @@
         {
           "period": "06-18",
           "year": 2025,
-          "value": 376.0
+          "value": 376
         },
         {
           "period": "06-19",
@@ -84060,12 +84060,12 @@
         {
           "period": "06-20",
           "year": 2025,
-          "value": 376.0
+          "value": 376
         },
         {
           "period": "06-23",
           "year": 2025,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "06-27",
@@ -84080,17 +84080,17 @@
         {
           "period": "07-03",
           "year": 2025,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "07-07",
           "year": 2025,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "07-10",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-11",
@@ -84135,12 +84135,12 @@
         {
           "period": "08-13",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-14",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-15",
@@ -84155,7 +84155,7 @@
         {
           "period": "08-20",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-21",
@@ -84195,12 +84195,12 @@
         {
           "period": "09-11",
           "year": 2025,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "09-12",
           "year": 2025,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "09-15",
@@ -84215,12 +84215,12 @@
         {
           "period": "09-22",
           "year": 2025,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "09-25",
           "year": 2025,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "09-26",
@@ -84230,22 +84230,22 @@
         {
           "period": "09-29",
           "year": 2025,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "10-01",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "10-02",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "10-03",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "10-06",
@@ -84255,7 +84255,7 @@
         {
           "period": "10-10",
           "year": 2025,
-          "value": 358.0
+          "value": 358
         },
         {
           "period": "10-13",
@@ -84270,12 +84270,12 @@
         {
           "period": "10-20",
           "year": 2025,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "10-23",
           "year": 2025,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "10-24",
@@ -84305,12 +84305,12 @@
         {
           "period": "11-07",
           "year": 2025,
-          "value": 357.0
+          "value": 357
         },
         {
           "period": "11-13",
           "year": 2025,
-          "value": 357.0
+          "value": 357
         },
         {
           "period": "11-14",
@@ -84320,7 +84320,7 @@
         {
           "period": "11-17",
           "year": 2025,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "11-20",
@@ -84330,17 +84330,17 @@
         {
           "period": "11-21",
           "year": 2025,
-          "value": 342.0
+          "value": 342
         },
         {
           "period": "11-26",
           "year": 2025,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "11-28",
           "year": 2025,
-          "value": 328.0
+          "value": 328
         },
         {
           "period": "12-05",
@@ -84390,7 +84390,7 @@
         {
           "period": "01-12",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "01-19",
@@ -84405,7 +84405,7 @@
         {
           "period": "01-30",
           "year": 2026,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "02-02",
@@ -84415,7 +84415,7 @@
         {
           "period": "02-06",
           "year": 2026,
-          "value": 378.0
+          "value": 378
         },
         {
           "period": "02-09",
@@ -84440,32 +84440,32 @@
         {
           "period": "03-02",
           "year": 2026,
-          "value": 382.0
+          "value": 382
         },
         {
           "period": "03-05",
           "year": 2026,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": "03-09",
           "year": 2026,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": "03-11",
           "year": 2026,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "03-12",
           "year": 2026,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "03-20",
           "year": 2026,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "03-23",
@@ -84495,7 +84495,7 @@
         {
           "period": "04-16",
           "year": 2026,
-          "value": 388.0
+          "value": 388
         },
         {
           "period": "04-17",
@@ -84510,7 +84510,7 @@
         {
           "period": "04-23",
           "year": 2026,
-          "value": 386.0
+          "value": 386
         },
         {
           "period": "04-24",
@@ -84525,22 +84525,22 @@
         {
           "period": "04-30",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-01",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-04",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-07",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-08",
@@ -84565,12 +84565,12 @@
         {
           "period": "05-15",
           "year": 2026,
-          "value": 415.0
+          "value": 415
         },
         {
           "period": "05-21",
           "year": 2026,
-          "value": 415.0
+          "value": 415
         },
         {
           "period": "05-22",
@@ -84585,12 +84585,12 @@
         {
           "period": "05-28",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "05-29",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "06-01",
@@ -84600,7 +84600,7 @@
         {
           "period": "06-04",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "06-05",
@@ -84615,12 +84615,12 @@
         {
           "period": "06-09",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "06-10",
           "year": 2026,
-          "value": 403.0
+          "value": 403
         },
         {
           "period": "06-15",
@@ -84630,7 +84630,7 @@
         {
           "period": "06-18",
           "year": 2026,
-          "value": 407.0
+          "value": 407
         },
         {
           "period": "06-22",
@@ -84650,12 +84650,12 @@
         {
           "period": "07-06",
           "year": 2026,
-          "value": 403.0
+          "value": 403
         },
         {
           "period": "07-09",
           "year": 2026,
-          "value": 393.0
+          "value": 393
         },
         {
           "period": "07-10",
@@ -84685,7 +84685,7 @@
         {
           "period": "07-20",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "07-23",
@@ -84695,27 +84695,27 @@
         {
           "period": "07-24",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "07-28",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-29",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-30",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-31",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "08-03",
@@ -84725,7 +84725,7 @@
         {
           "period": "08-05",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "08-06",
@@ -84740,7 +84740,7 @@
         {
           "period": "08-10",
           "year": 2026,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "08-13",
@@ -84760,7 +84760,7 @@
         {
           "period": "08-19",
           "year": 2026,
-          "value": 359.0
+          "value": 359
         },
         {
           "period": "08-20",
@@ -84785,12 +84785,12 @@
         {
           "period": "08-27",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "08-31",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-02",
@@ -84800,7 +84800,7 @@
         {
           "period": "09-03",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "09-04",
@@ -84825,12 +84825,12 @@
         {
           "period": "09-23",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-24",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-25",
@@ -84845,7 +84845,7 @@
         {
           "period": "09-29",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-30",
@@ -84880,7 +84880,7 @@
         {
           "period": "10-12",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "10-16",
@@ -84905,12 +84905,12 @@
         {
           "period": "10-30",
           "year": 2026,
-          "value": 348.0
+          "value": 348
         },
         {
           "period": "11-02",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "11-04",
@@ -84925,17 +84925,17 @@
         {
           "period": "11-09",
           "year": 2026,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "11-12",
           "year": 2026,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "11-13",
           "year": 2026,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "11-16",
@@ -85009,17 +85009,17 @@
         {
           "period": "12-02",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-03",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-04",
           "year": 2024,
-          "value": 190.0
+          "value": 190
         },
         {
           "period": "12-05",
@@ -85104,7 +85104,7 @@
         {
           "period": "12-31",
           "year": 2024,
-          "value": 192.0
+          "value": 192
         },
         {
           "period": "01-02",
@@ -85174,7 +85174,7 @@
         {
           "period": "01-21",
           "year": 2025,
-          "value": 201.0
+          "value": 201
         },
         {
           "period": "01-22",
@@ -85199,12 +85199,12 @@
         {
           "period": "01-28",
           "year": 2025,
-          "value": 203.0
+          "value": 203
         },
         {
           "period": "01-29",
           "year": 2025,
-          "value": 202.0
+          "value": 202
         },
         {
           "period": "01-30",
@@ -85224,7 +85224,7 @@
         {
           "period": "02-04",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "02-06",
@@ -85244,7 +85244,7 @@
         {
           "period": "02-11",
           "year": 2025,
-          "value": 204.0
+          "value": 204
         },
         {
           "period": "02-12",
@@ -85269,17 +85269,17 @@
         {
           "period": "02-18",
           "year": 2025,
-          "value": 203.0
+          "value": 203
         },
         {
           "period": "02-19",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "02-20",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "02-21",
@@ -85294,12 +85294,12 @@
         {
           "period": "02-27",
           "year": 2025,
-          "value": 197.0
+          "value": 197
         },
         {
           "period": "02-28",
           "year": 2025,
-          "value": 198.0
+          "value": 198
         },
         {
           "period": "03-03",
@@ -85309,7 +85309,7 @@
         {
           "period": "03-04",
           "year": 2025,
-          "value": 195.0
+          "value": 195
         },
         {
           "period": "03-05",
@@ -85339,7 +85339,7 @@
         {
           "period": "03-14",
           "year": 2025,
-          "value": 200.0
+          "value": 200
         },
         {
           "period": "03-17",
@@ -85349,7 +85349,7 @@
         {
           "period": "03-20",
           "year": 2025,
-          "value": 202.0
+          "value": 202
         },
         {
           "period": "03-21",
@@ -85384,12 +85384,12 @@
         {
           "period": "04-01",
           "year": 2025,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": "04-03",
           "year": 2025,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": "04-04",
@@ -85429,12 +85429,12 @@
         {
           "period": "04-15",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "04-17",
           "year": 2025,
-          "value": 208.0
+          "value": 208
         },
         {
           "period": "04-18",
@@ -85514,7 +85514,7 @@
         {
           "period": "05-13",
           "year": 2025,
-          "value": 225.0
+          "value": 225
         },
         {
           "period": "05-15",
@@ -85534,17 +85534,17 @@
         {
           "period": "05-20",
           "year": 2025,
-          "value": 219.0
+          "value": 219
         },
         {
           "period": "05-21",
           "year": 2025,
-          "value": 219.0
+          "value": 219
         },
         {
           "period": "05-22",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "05-23",
@@ -85579,12 +85579,12 @@
         {
           "period": "06-03",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "06-04",
           "year": 2025,
-          "value": 236.0
+          "value": 236
         },
         {
           "period": "06-05",
@@ -85709,7 +85709,7 @@
         {
           "period": "07-15",
           "year": 2025,
-          "value": 234.0
+          "value": 234
         },
         {
           "period": "07-16",
@@ -85754,12 +85754,12 @@
         {
           "period": "07-29",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "07-30",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "07-31",
@@ -85779,17 +85779,17 @@
         {
           "period": "08-05",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "08-06",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "08-07",
           "year": 2025,
-          "value": 237.0
+          "value": 237
         },
         {
           "period": "08-08",
@@ -85844,12 +85844,12 @@
         {
           "period": "08-26",
           "year": 2025,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": "08-27",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "08-28",
@@ -85869,7 +85869,7 @@
         {
           "period": "09-03",
           "year": 2025,
-          "value": 242.0
+          "value": 242
         },
         {
           "period": "09-04",
@@ -85909,7 +85909,7 @@
         {
           "period": "09-17",
           "year": 2025,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "09-18",
@@ -85929,12 +85929,12 @@
         {
           "period": "09-23",
           "year": 2025,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "09-25",
           "year": 2025,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "09-26",
@@ -85949,7 +85949,7 @@
         {
           "period": "10-01",
           "year": 2025,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "10-02",
@@ -85974,7 +85974,7 @@
         {
           "period": "10-09",
           "year": 2025,
-          "value": 231.0
+          "value": 231
         },
         {
           "period": "10-10",
@@ -85989,7 +85989,7 @@
         {
           "period": "10-14",
           "year": 2025,
-          "value": 236.0
+          "value": 236
         },
         {
           "period": "10-17",
@@ -86029,7 +86029,7 @@
         {
           "period": "10-30",
           "year": 2025,
-          "value": 230.0
+          "value": 230
         },
         {
           "period": "10-31",
@@ -86089,12 +86089,12 @@
         {
           "period": "11-18",
           "year": 2025,
-          "value": 221.0
+          "value": 221
         },
         {
           "period": "11-19",
           "year": 2025,
-          "value": 220.0
+          "value": 220
         },
         {
           "period": "11-20",
@@ -86134,7 +86134,7 @@
         {
           "period": "12-02",
           "year": 2025,
-          "value": 215.0
+          "value": 215
         },
         {
           "period": "12-04",
@@ -86154,7 +86154,7 @@
         {
           "period": "12-09",
           "year": 2025,
-          "value": 222.0
+          "value": 222
         },
         {
           "period": "12-11",
@@ -86174,12 +86174,12 @@
         {
           "period": "12-16",
           "year": 2025,
-          "value": 228.0
+          "value": 228
         },
         {
           "period": "12-17",
           "year": 2025,
-          "value": 229.0
+          "value": 229
         },
         {
           "period": "12-18",
@@ -86234,12 +86234,12 @@
         {
           "period": "01-06",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "01-07",
           "year": 2026,
-          "value": 232.0
+          "value": 232
         },
         {
           "period": "01-08",
@@ -86259,7 +86259,7 @@
         {
           "period": "01-13",
           "year": 2026,
-          "value": 233.0
+          "value": 233
         },
         {
           "period": "01-15",
@@ -86299,17 +86299,17 @@
         {
           "period": "01-27",
           "year": 2026,
-          "value": 234.0
+          "value": 234
         },
         {
           "period": "01-28",
           "year": 2026,
-          "value": 236.0
+          "value": 236
         },
         {
           "period": "01-29",
           "year": 2026,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": "01-30",
@@ -86339,7 +86339,7 @@
         {
           "period": "02-12",
           "year": 2026,
-          "value": 243.0
+          "value": 243
         },
         {
           "period": "02-13",
@@ -86354,7 +86354,7 @@
         {
           "period": "02-19",
           "year": 2026,
-          "value": 249.0
+          "value": 249
         },
         {
           "period": "02-20",
@@ -86384,7 +86384,7 @@
         {
           "period": "03-06",
           "year": 2026,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": "03-09",
@@ -86424,7 +86424,7 @@
         {
           "period": "03-24",
           "year": 2026,
-          "value": 236.0
+          "value": 236
         },
         {
           "period": "03-26",
@@ -86444,7 +86444,7 @@
         {
           "period": "04-01",
           "year": 2026,
-          "value": 238.0
+          "value": 238
         },
         {
           "period": "04-03",
@@ -86479,12 +86479,12 @@
         {
           "period": "04-15",
           "year": 2026,
-          "value": 248.0
+          "value": 248
         },
         {
           "period": "04-16",
           "year": 2026,
-          "value": 248.0
+          "value": 248
         },
         {
           "period": "04-17",
@@ -86499,7 +86499,7 @@
         {
           "period": "04-21",
           "year": 2026,
-          "value": 246.0
+          "value": 246
         },
         {
           "period": "04-22",
@@ -86509,12 +86509,12 @@
         {
           "period": "04-23",
           "year": 2026,
-          "value": 246.0
+          "value": 246
         },
         {
           "period": "04-24",
           "year": 2026,
-          "value": 246.0
+          "value": 246
         },
         {
           "period": "04-27",
@@ -86544,12 +86544,12 @@
         {
           "period": "05-05",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "05-06",
           "year": 2026,
-          "value": 256.0
+          "value": 256
         },
         {
           "period": "05-07",
@@ -86624,7 +86624,7 @@
         {
           "period": "05-29",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "06-01",
@@ -86634,7 +86634,7 @@
         {
           "period": "06-02",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "06-03",
@@ -86669,7 +86669,7 @@
         {
           "period": "06-12",
           "year": 2026,
-          "value": 255.0
+          "value": 255
         },
         {
           "period": "06-15",
@@ -86679,12 +86679,12 @@
         {
           "period": "06-16",
           "year": 2026,
-          "value": 254.0
+          "value": 254
         },
         {
           "period": "06-19",
           "year": 2026,
-          "value": 253.0
+          "value": 253
         },
         {
           "period": "06-22",
@@ -86694,12 +86694,12 @@
         {
           "period": "06-23",
           "year": 2026,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": "06-24",
           "year": 2026,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": "06-25",
@@ -86709,7 +86709,7 @@
         {
           "period": "06-26",
           "year": 2026,
-          "value": 258.0
+          "value": 258
         },
         {
           "period": "06-29",
@@ -86719,12 +86719,12 @@
         {
           "period": "06-30",
           "year": 2026,
-          "value": 253.0
+          "value": 253
         },
         {
           "period": "07-01",
           "year": 2026,
-          "value": 256.0
+          "value": 256
         },
         {
           "period": "07-02",
@@ -86744,7 +86744,7 @@
         {
           "period": "07-10",
           "year": 2026,
-          "value": 248.0
+          "value": 248
         },
         {
           "period": "07-13",
@@ -86804,12 +86804,12 @@
         {
           "period": "07-29",
           "year": 2026,
-          "value": 228.0
+          "value": 228
         },
         {
           "period": "07-30",
           "year": 2026,
-          "value": 231.0
+          "value": 231
         },
         {
           "period": "07-31",
@@ -86889,7 +86889,7 @@
         {
           "period": "08-25",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "08-26",
@@ -86914,7 +86914,7 @@
         {
           "period": "09-01",
           "year": 2026,
-          "value": 220.0
+          "value": 220
         },
         {
           "period": "09-02",
@@ -86924,7 +86924,7 @@
         {
           "period": "09-03",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "09-04",
@@ -86939,12 +86939,12 @@
         {
           "period": "09-10",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "09-11",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "09-14",
@@ -86969,7 +86969,7 @@
         {
           "period": "09-22",
           "year": 2026,
-          "value": 222.0
+          "value": 222
         },
         {
           "period": "09-24",
@@ -87004,7 +87004,7 @@
         {
           "period": "10-08",
           "year": 2026,
-          "value": 218.0
+          "value": 218
         },
         {
           "period": "10-09",
@@ -87034,7 +87034,7 @@
         {
           "period": "10-27",
           "year": 2026,
-          "value": 222.0
+          "value": 222
         },
         {
           "period": "10-28",
@@ -87049,7 +87049,7 @@
         {
           "period": "10-30",
           "year": 2026,
-          "value": 224.0
+          "value": 224
         },
         {
           "period": "11-02",
@@ -87094,7 +87094,7 @@
         {
           "period": "11-17",
           "year": 2026,
-          "value": 212.0
+          "value": 212
         },
         {
           "period": "11-19",
@@ -87129,7 +87129,7 @@
         {
           "period": "12-02",
           "year": 2026,
-          "value": 217.0
+          "value": 217
         },
         {
           "period": "12-03",
@@ -87193,7 +87193,7 @@
         {
           "period": "12-10",
           "year": 2024,
-          "value": 295.0
+          "value": 295
         },
         {
           "period": "12-12",
@@ -87208,17 +87208,17 @@
         {
           "period": "12-16",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-18",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-19",
           "year": 2024,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": "12-20",
@@ -87263,7 +87263,7 @@
         {
           "period": "01-14",
           "year": 2025,
-          "value": 320.0
+          "value": 320
         },
         {
           "period": "01-16",
@@ -87283,12 +87283,12 @@
         {
           "period": "01-22",
           "year": 2025,
-          "value": 320.0
+          "value": 320
         },
         {
           "period": "01-23",
           "year": 2025,
-          "value": 322.0
+          "value": 322
         },
         {
           "period": "01-24",
@@ -87303,7 +87303,7 @@
         {
           "period": "01-30",
           "year": 2025,
-          "value": 325.0
+          "value": 325
         },
         {
           "period": "01-31",
@@ -87318,7 +87318,7 @@
         {
           "period": "02-04",
           "year": 2025,
-          "value": 325.0
+          "value": 325
         },
         {
           "period": "02-05",
@@ -87358,7 +87358,7 @@
         {
           "period": "02-20",
           "year": 2025,
-          "value": 315.0
+          "value": 315
         },
         {
           "period": "02-21",
@@ -87403,7 +87403,7 @@
         {
           "period": "03-21",
           "year": 2025,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "03-24",
@@ -87453,7 +87453,7 @@
         {
           "period": "04-11",
           "year": 2025,
-          "value": 328.0
+          "value": 328
         },
         {
           "period": "04-14",
@@ -87463,7 +87463,7 @@
         {
           "period": "04-17",
           "year": 2025,
-          "value": 328.0
+          "value": 328
         },
         {
           "period": "04-18",
@@ -87473,7 +87473,7 @@
         {
           "period": "04-21",
           "year": 2025,
-          "value": 335.0
+          "value": 335
         },
         {
           "period": "04-28",
@@ -87483,7 +87483,7 @@
         {
           "period": "04-30",
           "year": 2025,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "05-01",
@@ -87533,7 +87533,7 @@
         {
           "period": "05-21",
           "year": 2025,
-          "value": 354.0
+          "value": 354
         },
         {
           "period": "05-22",
@@ -87593,12 +87593,12 @@
         {
           "period": "06-17",
           "year": 2025,
-          "value": 382.0
+          "value": 382
         },
         {
           "period": "06-18",
           "year": 2025,
-          "value": 376.0
+          "value": 376
         },
         {
           "period": "06-19",
@@ -87643,12 +87643,12 @@
         {
           "period": "07-09",
           "year": 2025,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "07-10",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-11",
@@ -87663,7 +87663,7 @@
         {
           "period": "07-15",
           "year": 2025,
-          "value": 373.0
+          "value": 373
         },
         {
           "period": "07-16",
@@ -87708,7 +87708,7 @@
         {
           "period": "08-08",
           "year": 2025,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": "08-11",
@@ -87718,12 +87718,12 @@
         {
           "period": "08-13",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-14",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-15",
@@ -87738,7 +87738,7 @@
         {
           "period": "08-20",
           "year": 2025,
-          "value": 385.0
+          "value": 385
         },
         {
           "period": "08-21",
@@ -87788,7 +87788,7 @@
         {
           "period": "09-11",
           "year": 2025,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "09-12",
@@ -87828,12 +87828,12 @@
         {
           "period": "09-30",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "10-01",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "10-02",
@@ -87873,7 +87873,7 @@
         {
           "period": "10-21",
           "year": 2025,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "10-23",
@@ -87908,7 +87908,7 @@
         {
           "period": "10-31",
           "year": 2025,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "11-03",
@@ -87918,7 +87918,7 @@
         {
           "period": "11-05",
           "year": 2025,
-          "value": 358.0
+          "value": 358
         },
         {
           "period": "11-06",
@@ -87958,7 +87958,7 @@
         {
           "period": "11-24",
           "year": 2025,
-          "value": 338.0
+          "value": 338
         },
         {
           "period": "11-26",
@@ -87973,7 +87973,7 @@
         {
           "period": "12-03",
           "year": 2025,
-          "value": 343.0
+          "value": 343
         },
         {
           "period": "12-05",
@@ -87998,7 +87998,7 @@
         {
           "period": "12-15",
           "year": 2025,
-          "value": 355.0
+          "value": 355
         },
         {
           "period": "12-19",
@@ -88028,7 +88028,7 @@
         {
           "period": "01-02",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "01-05",
@@ -88038,12 +88038,12 @@
         {
           "period": "01-06",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "01-07",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "01-09",
@@ -88058,12 +88058,12 @@
         {
           "period": "01-13",
           "year": 2026,
-          "value": 362.0
+          "value": 362
         },
         {
           "period": "01-16",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "01-19",
@@ -88073,17 +88073,17 @@
         {
           "period": "01-21",
           "year": 2026,
-          "value": 363.0
+          "value": 363
         },
         {
           "period": "01-22",
           "year": 2026,
-          "value": 363.0
+          "value": 363
         },
         {
           "period": "01-23",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "01-26",
@@ -88093,12 +88093,12 @@
         {
           "period": "01-27",
           "year": 2026,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "01-28",
           "year": 2026,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": "01-29",
@@ -88128,7 +88128,7 @@
         {
           "period": "02-13",
           "year": 2026,
-          "value": 378.0
+          "value": 378
         },
         {
           "period": "02-16",
@@ -88138,7 +88138,7 @@
         {
           "period": "02-20",
           "year": 2026,
-          "value": 382.0
+          "value": 382
         },
         {
           "period": "02-23",
@@ -88158,7 +88158,7 @@
         {
           "period": "03-05",
           "year": 2026,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": "03-06",
@@ -88183,17 +88183,17 @@
         {
           "period": "03-13",
           "year": 2026,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "03-16",
           "year": 2026,
-          "value": 372.0
+          "value": 372
         },
         {
           "period": "03-20",
           "year": 2026,
-          "value": 370.0
+          "value": 370
         },
         {
           "period": "03-23",
@@ -88233,12 +88233,12 @@
         {
           "period": "04-14",
           "year": 2026,
-          "value": 388.0
+          "value": 388
         },
         {
           "period": "04-16",
           "year": 2026,
-          "value": 388.0
+          "value": 388
         },
         {
           "period": "04-17",
@@ -88253,12 +88253,12 @@
         {
           "period": "04-22",
           "year": 2026,
-          "value": 386.0
+          "value": 386
         },
         {
           "period": "04-23",
           "year": 2026,
-          "value": 386.0
+          "value": 386
         },
         {
           "period": "04-24",
@@ -88268,7 +88268,7 @@
         {
           "period": "04-27",
           "year": 2026,
-          "value": 386.0
+          "value": 386
         },
         {
           "period": "04-29",
@@ -88278,22 +88278,22 @@
         {
           "period": "04-30",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-01",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-04",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-05",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-06",
@@ -88303,7 +88303,7 @@
         {
           "period": "05-07",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-08",
@@ -88323,7 +88323,7 @@
         {
           "period": "05-13",
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": "05-14",
@@ -88343,12 +88343,12 @@
         {
           "period": "05-19",
           "year": 2026,
-          "value": 408.0
+          "value": 408
         },
         {
           "period": "05-20",
           "year": 2026,
-          "value": 410.0
+          "value": 410
         },
         {
           "period": "05-21",
@@ -88368,12 +88368,12 @@
         {
           "period": "05-28",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "05-29",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "06-01",
@@ -88383,7 +88383,7 @@
         {
           "period": "06-03",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "06-04",
@@ -88413,7 +88413,7 @@
         {
           "period": "06-11",
           "year": 2026,
-          "value": 402.0
+          "value": 402
         },
         {
           "period": "06-15",
@@ -88428,7 +88428,7 @@
         {
           "period": "06-19",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "06-22",
@@ -88438,7 +88438,7 @@
         {
           "period": "06-23",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "06-24",
@@ -88448,12 +88448,12 @@
         {
           "period": "06-25",
           "year": 2026,
-          "value": 408.0
+          "value": 408
         },
         {
           "period": "06-26",
           "year": 2026,
-          "value": 408.0
+          "value": 408
         },
         {
           "period": "06-29",
@@ -88463,7 +88463,7 @@
         {
           "period": "06-30",
           "year": 2026,
-          "value": 405.0
+          "value": 405
         },
         {
           "period": "07-02",
@@ -88478,12 +88478,12 @@
         {
           "period": "07-08",
           "year": 2026,
-          "value": 395.0
+          "value": 395
         },
         {
           "period": "07-09",
           "year": 2026,
-          "value": 393.0
+          "value": 393
         },
         {
           "period": "07-10",
@@ -88518,7 +88518,7 @@
         {
           "period": "07-22",
           "year": 2026,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": "07-23",
@@ -88538,12 +88538,12 @@
         {
           "period": "07-28",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-29",
           "year": 2026,
-          "value": 360.0
+          "value": 360
         },
         {
           "period": "07-30",
@@ -88583,7 +88583,7 @@
         {
           "period": "08-12",
           "year": 2026,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": "08-13",
@@ -88603,7 +88603,7 @@
         {
           "period": "08-19",
           "year": 2026,
-          "value": 359.0
+          "value": 359
         },
         {
           "period": "08-20",
@@ -88623,7 +88623,7 @@
         {
           "period": "08-25",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "08-26",
@@ -88648,7 +88648,7 @@
         {
           "period": "09-01",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "09-02",
@@ -88683,7 +88683,7 @@
         {
           "period": "09-16",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-17",
@@ -88703,7 +88703,7 @@
         {
           "period": "09-23",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-24",
@@ -88723,7 +88723,7 @@
         {
           "period": "09-29",
           "year": 2026,
-          "value": 350.0
+          "value": 350
         },
         {
           "period": "09-30",
@@ -88753,7 +88753,7 @@
         {
           "period": "10-08",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "10-09",
@@ -88783,7 +88783,7 @@
         {
           "period": "10-28",
           "year": 2026,
-          "value": 365.0
+          "value": 365
         },
         {
           "period": "10-29",
@@ -88798,7 +88798,7 @@
         {
           "period": "11-02",
           "year": 2026,
-          "value": 345.0
+          "value": 345
         },
         {
           "period": "11-04",
@@ -88823,7 +88823,7 @@
         {
           "period": "11-12",
           "year": 2026,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": "11-13",
@@ -88838,7 +88838,7 @@
         {
           "period": "11-18",
           "year": 2026,
-          "value": 335.0
+          "value": 335
         },
         {
           "period": "11-20",
@@ -89147,7 +89147,7 @@
         {
           "period": "02-07",
           "year": 2025,
-          "value": 97.0
+          "value": 97
         },
         {
           "period": "02-10",
@@ -89397,7 +89397,7 @@
         {
           "period": "04-18",
           "year": 2025,
-          "value": 97.0
+          "value": 97
         },
         {
           "period": "04-21",
@@ -89752,12 +89752,12 @@
         {
           "period": "07-30",
           "year": 2025,
-          "value": 116.0
+          "value": 116
         },
         {
           "period": "07-31",
           "year": 2025,
-          "value": 114.0
+          "value": 114
         },
         {
           "period": "08-01",
@@ -90407,7 +90407,7 @@
         {
           "period": "02-04",
           "year": 2026,
-          "value": 93.0
+          "value": 93
         },
         {
           "period": "02-05",
@@ -91571,7 +91571,7 @@
         {
           "period": "12-17",
           "year": 2024,
-          "value": 82.0
+          "value": 82
         },
         {
           "period": "12-18",
@@ -93431,7 +93431,7 @@
         {
           "period": "06-04",
           "year": 2026,
-          "value": 92.0
+          "value": 92
         },
         {
           "period": "06-05",
@@ -93841,7 +93841,7 @@
         {
           "period": "09-30",
           "year": 2026,
-          "value": 83.0
+          "value": 83
         },
         {
           "period": "10-01",
@@ -94380,7 +94380,7 @@
         {
           "period": "02-18",
           "year": 2025,
-          "value": 108.0
+          "value": 108
         },
         {
           "period": "02-19",
@@ -94395,7 +94395,7 @@
         {
           "period": "02-21",
           "year": 2025,
-          "value": 109.0
+          "value": 109
         },
         {
           "period": "02-24",
@@ -95720,7 +95720,7 @@
         {
           "period": "03-09",
           "year": 2026,
-          "value": 117.0
+          "value": 117
         },
         {
           "period": "03-10",
@@ -95765,7 +95765,7 @@
         {
           "period": "03-20",
           "year": 2026,
-          "value": 119.0
+          "value": 119
         },
         {
           "period": "03-23",
@@ -97279,7 +97279,7 @@
         {
           "period": "05-13",
           "year": 2025,
-          "value": 71.0
+          "value": 71
         },
         {
           "period": "05-14",
@@ -98049,7 +98049,7 @@
         {
           "period": "12-19",
           "year": 2025,
-          "value": 84.0
+          "value": 84
         },
         {
           "period": "12-22",
@@ -98644,7 +98644,7 @@
         {
           "period": "06-09",
           "year": 2026,
-          "value": 78.0
+          "value": 78
         },
         {
           "period": "06-10",
@@ -98769,7 +98769,7 @@
         {
           "period": "07-15",
           "year": 2026,
-          "value": 70.0
+          "value": 70
         },
         {
           "period": "07-16",
@@ -101228,7 +101228,7 @@
         {
           "period": "06-04",
           "year": 2026,
-          "value": 174.0
+          "value": 174
         },
         {
           "period": "06-05",
@@ -101882,7 +101882,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T04:42:20Z",
       "comparability": "directional",
-      "methodology": "USDA AMS, Livestock Mandatory Reporting (LMR): Jam\u00f3n de cerdo (pieza fresca), FOB planta (informe LM_PK602). Serie diaria en dolares de EE. UU. por 100 libras (cwt); sin cambio de unidad.",
+      "methodology": "USDA AMS, Livestock Mandatory Reporting (LMR): Jamón de cerdo (pieza fresca), FOB planta (informe LM_PK602). Serie diaria en dolares de EE. UU. por 100 libras (cwt); sin cambio de unidad.",
       "value": 63.82,
       "currency": "USD",
       "unit": "cwt",
@@ -102277,7 +102277,7 @@
         {
           "period": "03-18",
           "year": 2025,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": "03-19",
@@ -102347,7 +102347,7 @@
         {
           "period": "04-07",
           "year": 2025,
-          "value": 89.0
+          "value": 89
         },
         {
           "period": "04-08",
@@ -102712,7 +102712,7 @@
         {
           "period": "07-21",
           "year": 2025,
-          "value": 115.0
+          "value": 115
         },
         {
           "period": "07-22",
@@ -104881,7 +104881,7 @@
         {
           "period": "03-19",
           "year": 2025,
-          "value": 135.0
+          "value": 135
         },
         {
           "period": "03-20",
@@ -105291,7 +105291,7 @@
         {
           "period": "07-15",
           "year": 2025,
-          "value": 180.0
+          "value": 180
         },
         {
           "period": "07-16",
@@ -105506,7 +105506,7 @@
         {
           "period": "09-15",
           "year": 2025,
-          "value": 174.0
+          "value": 174
         },
         {
           "period": "09-16",
@@ -105676,7 +105676,7 @@
         {
           "period": "10-31",
           "year": 2025,
-          "value": 145.0
+          "value": 145
         },
         {
           "period": "11-03",
@@ -107080,7 +107080,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T04:42:20Z",
       "comparability": "directional",
-      "methodology": "USDA AMS, Livestock Mandatory Reporting (LMR): Cerdos sacrificados el d\u00eda anterior, precio base de la canal, compra directa (informe LM_HG201). Serie diaria en dolares de EE. UU. por 100 libras (cwt); sin cambio de unidad.",
+      "methodology": "USDA AMS, Livestock Mandatory Reporting (LMR): Cerdos sacrificados el día anterior, precio base de la canal, compra directa (informe LM_HG201). Serie diaria en dolares de EE. UU. por 100 libras (cwt); sin cambio de unidad.",
       "value": 57.36,
       "currency": "USD",
       "unit": "cwt",
@@ -107770,7 +107770,7 @@
         {
           "period": "06-10",
           "year": 2025,
-          "value": 98.0
+          "value": 98
         },
         {
           "period": "06-11",
@@ -107980,7 +107980,7 @@
         {
           "period": "08-08",
           "year": 2025,
-          "value": 105.0
+          "value": 105
         },
         {
           "period": "08-11",
@@ -108140,7 +108140,7 @@
         {
           "period": "09-24",
           "year": 2025,
-          "value": 100.0
+          "value": 100
         },
         {
           "period": "09-25",
@@ -108260,7 +108260,7 @@
         {
           "period": "10-28",
           "year": 2025,
-          "value": 89.0
+          "value": 89
         },
         {
           "period": "10-29",
@@ -109335,7 +109335,7 @@
         {
           "period": "09-01",
           "year": 2026,
-          "value": 88.0
+          "value": 88
         },
         {
           "period": "09-02",
@@ -109679,7 +109679,7 @@
       "status": "verified",
       "verifiedAt": "2026-12-05T04:42:20Z",
       "comparability": "directional",
-      "methodology": "USDA AMS, Livestock Mandatory Reporting (LMR): Cerdos sacrificados el d\u00eda anterior, precio neto de la canal, compra directa (informe LM_HG201). Serie diaria en dolares de EE. UU. por 100 libras (cwt); sin cambio de unidad.",
+      "methodology": "USDA AMS, Livestock Mandatory Reporting (LMR): Cerdos sacrificados el día anterior, precio neto de la canal, compra directa (informe LM_HG201). Serie diaria en dolares de EE. UU. por 100 libras (cwt); sin cambio de unidad.",
       "value": 58.16,
       "currency": "USD",
       "unit": "cwt",
@@ -109774,7 +109774,7 @@
         {
           "period": "12-19",
           "year": 2024,
-          "value": 84.0
+          "value": 84
         },
         {
           "period": "12-20",
@@ -109844,7 +109844,7 @@
         {
           "period": "01-13",
           "year": 2025,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": "01-14",
@@ -111859,7 +111859,7 @@
         {
           "period": "08-11",
           "year": 2026,
-          "value": 96.0
+          "value": 96
         },
         {
           "period": "08-12",
@@ -111929,12 +111929,12 @@
         {
           "period": "08-31",
           "year": 2026,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": "09-01",
           "year": 2026,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": "09-02",
@@ -111974,7 +111974,7 @@
         {
           "period": "09-14",
           "year": 2026,
-          "value": 87.0
+          "value": 87
         },
         {
           "period": "09-15",
@@ -112029,7 +112029,7 @@
         {
           "period": "09-29",
           "year": 2026,
-          "value": 82.0
+          "value": 82
         },
         {
           "period": "09-30",
@@ -113051,7 +113051,7 @@
         {
           "period": "06",
           "year": 1994,
-          "value": 94.0
+          "value": 94
         },
         {
           "period": "07",
@@ -113131,7 +113131,7 @@
         {
           "period": "10",
           "year": 1995,
-          "value": 98.0
+          "value": 98
         },
         {
           "period": "11",
@@ -113171,7 +113171,7 @@
         {
           "period": "06",
           "year": 1996,
-          "value": 108.0
+          "value": 108
         },
         {
           "period": "07",
@@ -113181,7 +113181,7 @@
         {
           "period": "08",
           "year": 1996,
-          "value": 116.0
+          "value": 116
         },
         {
           "period": "09",
@@ -113206,7 +113206,7 @@
         {
           "period": "01",
           "year": 1997,
-          "value": 97.0
+          "value": 97
         },
         {
           "period": "02",
@@ -113231,7 +113231,7 @@
         {
           "period": "06",
           "year": 1997,
-          "value": 91.0
+          "value": 91
         },
         {
           "period": "07",
@@ -113246,7 +113246,7 @@
         {
           "period": "09",
           "year": 1997,
-          "value": 97.0
+          "value": 97
         },
         {
           "period": "10",
@@ -113276,7 +113276,7 @@
         {
           "period": "03",
           "year": 1998,
-          "value": 103.0
+          "value": 103
         },
         {
           "period": "04",
@@ -113381,7 +113381,7 @@
         {
           "period": "12",
           "year": 1999,
-          "value": 91.0
+          "value": 91
         },
         {
           "period": "01",
@@ -113406,7 +113406,7 @@
         {
           "period": "05",
           "year": 2000,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": "06",
@@ -113496,7 +113496,7 @@
         {
           "period": "11",
           "year": 2001,
-          "value": 108.0
+          "value": 108
         },
         {
           "period": "12",
@@ -113511,7 +113511,7 @@
         {
           "period": "02",
           "year": 2002,
-          "value": 98.0
+          "value": 98
         },
         {
           "period": "03",
@@ -113586,12 +113586,12 @@
         {
           "period": "05",
           "year": 2003,
-          "value": 83.0
+          "value": 83
         },
         {
           "period": "06",
           "year": 2003,
-          "value": 83.0
+          "value": 83
         },
         {
           "period": "07",
@@ -113601,7 +113601,7 @@
         {
           "period": "08",
           "year": 2003,
-          "value": 99.0
+          "value": 99
         },
         {
           "period": "09",
@@ -113671,7 +113671,7 @@
         {
           "period": "10",
           "year": 2004,
-          "value": 116.0
+          "value": 116
         },
         {
           "period": "11",
@@ -113686,7 +113686,7 @@
         {
           "period": "01",
           "year": 2005,
-          "value": 119.0
+          "value": 119
         },
         {
           "period": "02",
@@ -113751,7 +113751,7 @@
         {
           "period": "02",
           "year": 2006,
-          "value": 101.0
+          "value": 101
         },
         {
           "period": "03",
@@ -113791,7 +113791,7 @@
         {
           "period": "10",
           "year": 2006,
-          "value": 101.0
+          "value": 101
         },
         {
           "period": "11",
@@ -113876,7 +113876,7 @@
         {
           "period": "03",
           "year": 2008,
-          "value": 135.0
+          "value": 135
         },
         {
           "period": "04",
@@ -113886,7 +113886,7 @@
         {
           "period": "05",
           "year": 2008,
-          "value": 138.0
+          "value": 138
         },
         {
           "period": "06",
@@ -113991,7 +113991,7 @@
         {
           "period": "02",
           "year": 2010,
-          "value": 119.0
+          "value": 119
         },
         {
           "period": "03",
@@ -114006,7 +114006,7 @@
         {
           "period": "05",
           "year": 2010,
-          "value": 113.0
+          "value": 113
         },
         {
           "period": "06",
@@ -114101,12 +114101,12 @@
         {
           "period": "12",
           "year": 2011,
-          "value": 148.0
+          "value": 148
         },
         {
           "period": "01",
           "year": 2012,
-          "value": 142.0
+          "value": 142
         },
         {
           "period": "02",
@@ -114196,7 +114196,7 @@
         {
           "period": "07",
           "year": 2013,
-          "value": 142.0
+          "value": 142
         },
         {
           "period": "08",
@@ -114386,7 +114386,7 @@
         {
           "period": "09",
           "year": 2016,
-          "value": 132.0
+          "value": 132
         },
         {
           "period": "10",
@@ -114416,7 +114416,7 @@
         {
           "period": "03",
           "year": 2017,
-          "value": 132.0
+          "value": 132
         },
         {
           "period": "04",
@@ -114431,12 +114431,12 @@
         {
           "period": "06",
           "year": 2017,
-          "value": 132.0
+          "value": 132
         },
         {
           "period": "07",
           "year": 2017,
-          "value": 132.0
+          "value": 132
         },
         {
           "period": "08",
@@ -114476,7 +114476,7 @@
         {
           "period": "03",
           "year": 2018,
-          "value": 119.0
+          "value": 119
         },
         {
           "period": "04",
@@ -114541,7 +114541,7 @@
         {
           "period": "04",
           "year": 2019,
-          "value": 135.0
+          "value": 135
         },
         {
           "period": "05",
@@ -115015,7 +115015,7 @@
         {
           "period": "01",
           "year": 1994,
-          "value": 118.0
+          "value": 118
         },
         {
           "period": "02",
@@ -115110,7 +115110,7 @@
         {
           "period": "08",
           "year": 1995,
-          "value": 114.0
+          "value": 114
         },
         {
           "period": "09",
@@ -115200,7 +115200,7 @@
         {
           "period": "02",
           "year": 1997,
-          "value": 111.0
+          "value": 111
         },
         {
           "period": "03",
@@ -115280,12 +115280,12 @@
         {
           "period": "06",
           "year": 1998,
-          "value": 94.0
+          "value": 94
         },
         {
           "period": "07",
           "year": 1998,
-          "value": 92.0
+          "value": 92
         },
         {
           "period": "08",
@@ -115315,7 +115315,7 @@
         {
           "period": "01",
           "year": 1999,
-          "value": 87.0
+          "value": 87
         },
         {
           "period": "02",
@@ -115370,7 +115370,7 @@
         {
           "period": "12",
           "year": 1999,
-          "value": 74.0
+          "value": 74
         },
         {
           "period": "01",
@@ -115405,7 +115405,7 @@
         {
           "period": "07",
           "year": 2000,
-          "value": 71.0
+          "value": 71
         },
         {
           "period": "08",
@@ -115445,7 +115445,7 @@
         {
           "period": "03",
           "year": 2001,
-          "value": 84.0
+          "value": 84
         },
         {
           "period": "04",
@@ -115465,7 +115465,7 @@
         {
           "period": "07",
           "year": 2001,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": "08",
@@ -115525,7 +115525,7 @@
         {
           "period": "07",
           "year": 2002,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": "08",
@@ -115710,7 +115710,7 @@
         {
           "period": "08",
           "year": 2005,
-          "value": 83.0
+          "value": 83
         },
         {
           "period": "09",
@@ -115800,7 +115800,7 @@
         {
           "period": "02",
           "year": 2007,
-          "value": 149.0
+          "value": 149
         },
         {
           "period": "03",
@@ -115820,7 +115820,7 @@
         {
           "period": "06",
           "year": 2007,
-          "value": 151.0
+          "value": 151
         },
         {
           "period": "07",
@@ -116030,7 +116030,7 @@
         {
           "period": "12",
           "year": 2010,
-          "value": 216.0
+          "value": 216
         },
         {
           "period": "01",
@@ -116055,7 +116055,7 @@
         {
           "period": "05",
           "year": 2011,
-          "value": 266.0
+          "value": 266
         },
         {
           "period": "06",
@@ -116185,7 +116185,7 @@
         {
           "period": "07",
           "year": 2013,
-          "value": 257.0
+          "value": 257
         },
         {
           "period": "08",
@@ -116210,7 +116210,7 @@
         {
           "period": "12",
           "year": 2013,
-          "value": 179.0
+          "value": 179
         },
         {
           "period": "01",
@@ -116230,7 +116230,7 @@
         {
           "period": "04",
           "year": 2014,
-          "value": 203.0
+          "value": 203
         },
         {
           "period": "05",
@@ -116305,7 +116305,7 @@
         {
           "period": "07",
           "year": 2015,
-          "value": 165.0
+          "value": 165
         },
         {
           "period": "08",
@@ -116325,7 +116325,7 @@
         {
           "period": "11",
           "year": 2015,
-          "value": 141.0
+          "value": 141
         },
         {
           "period": "12",
@@ -116395,7 +116395,7 @@
         {
           "period": "01",
           "year": 2017,
-          "value": 133.0
+          "value": 133
         },
         {
           "period": "02",
@@ -116445,7 +116445,7 @@
         {
           "period": "11",
           "year": 2017,
-          "value": 129.0
+          "value": 129
         },
         {
           "period": "12",
@@ -116480,7 +116480,7 @@
         {
           "period": "06",
           "year": 2018,
-          "value": 151.0
+          "value": 151
         },
         {
           "period": "07",
@@ -116510,7 +116510,7 @@
         {
           "period": "12",
           "year": 2018,
-          "value": 148.0
+          "value": 148
         },
         {
           "period": "01",
@@ -116545,7 +116545,7 @@
         {
           "period": "07",
           "year": 2019,
-          "value": 168.0
+          "value": 168
         },
         {
           "period": "08",
@@ -117022,47 +117022,47 @@
         {
           "period": 5,
           "year": 1980,
-          "value": 205.0
+          "value": 205
         },
         {
           "period": 6,
           "year": 1980,
-          "value": 205.0
+          "value": 205
         },
         {
           "period": 7,
           "year": 1980,
-          "value": 205.0
+          "value": 205
         },
         {
           "period": 8,
           "year": 1980,
-          "value": 205.0
+          "value": 205
         },
         {
           "period": 9,
           "year": 1980,
-          "value": 207.0
+          "value": 207
         },
         {
           "period": 10,
           "year": 1980,
-          "value": 207.0
+          "value": 207
         },
         {
           "period": 11,
           "year": 1980,
-          "value": 207.0
+          "value": 207
         },
         {
           "period": 12,
           "year": 1980,
-          "value": 207.0
+          "value": 207
         },
         {
           "period": 1,
           "year": 1981,
-          "value": 207.0
+          "value": 207
         },
         {
           "period": 2,
@@ -117077,37 +117077,37 @@
         {
           "period": 4,
           "year": 1981,
-          "value": 135.0
+          "value": 135
         },
         {
           "period": 5,
           "year": 1981,
-          "value": 215.0
+          "value": 215
         },
         {
           "period": 6,
           "year": 1981,
-          "value": 215.0
+          "value": 215
         },
         {
           "period": 7,
           "year": 1981,
-          "value": 180.0
+          "value": 180
         },
         {
           "period": 8,
           "year": 1981,
-          "value": 160.0
+          "value": 160
         },
         {
           "period": 9,
           "year": 1981,
-          "value": 160.0
+          "value": 160
         },
         {
           "period": 10,
           "year": 1981,
-          "value": 160.0
+          "value": 160
         },
         {
           "period": 11,
@@ -117127,12 +117127,12 @@
         {
           "period": 2,
           "year": 1982,
-          "value": 130.0
+          "value": 130
         },
         {
           "period": 3,
           "year": 1982,
-          "value": 130.0
+          "value": 130
         },
         {
           "period": 4,
@@ -117157,12 +117157,12 @@
         {
           "period": 8,
           "year": 1982,
-          "value": 125.0
+          "value": 125
         },
         {
           "period": 9,
           "year": 1982,
-          "value": 125.0
+          "value": 125
         },
         {
           "period": 10,
@@ -117177,7 +117177,7 @@
         {
           "period": 12,
           "year": 1982,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 1,
@@ -117192,12 +117192,12 @@
         {
           "period": 3,
           "year": 1983,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 4,
           "year": 1983,
-          "value": 109.0
+          "value": 109
         },
         {
           "period": 5,
@@ -117207,12 +117207,12 @@
         {
           "period": 6,
           "year": 1983,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 7,
           "year": 1983,
-          "value": 109.0
+          "value": 109
         },
         {
           "period": 8,
@@ -117227,7 +117227,7 @@
         {
           "period": 10,
           "year": 1983,
-          "value": 114.0
+          "value": 114
         },
         {
           "period": 11,
@@ -117247,12 +117247,12 @@
         {
           "period": 2,
           "year": 1984,
-          "value": 118.0
+          "value": 118
         },
         {
           "period": 3,
           "year": 1984,
-          "value": 141.0
+          "value": 141
         },
         {
           "period": 4,
@@ -117267,7 +117267,7 @@
         {
           "period": 6,
           "year": 1984,
-          "value": 155.0
+          "value": 155
         },
         {
           "period": 7,
@@ -117277,27 +117277,27 @@
         {
           "period": 8,
           "year": 1984,
-          "value": 165.0
+          "value": 165
         },
         {
           "period": 9,
           "year": 1984,
-          "value": 165.0
+          "value": 165
         },
         {
           "period": 10,
           "year": 1984,
-          "value": 172.0
+          "value": 172
         },
         {
           "period": 11,
           "year": 1984,
-          "value": 166.0
+          "value": 166
         },
         {
           "period": 12,
           "year": 1984,
-          "value": 166.0
+          "value": 166
         },
         {
           "period": 1,
@@ -117312,7 +117312,7 @@
         {
           "period": 3,
           "year": 1985,
-          "value": 105.0
+          "value": 105
         },
         {
           "period": 4,
@@ -117367,12 +117367,12 @@
         {
           "period": 2,
           "year": 1986,
-          "value": 77.0
+          "value": 77
         },
         {
           "period": 3,
           "year": 1986,
-          "value": 77.0
+          "value": 77
         },
         {
           "period": 4,
@@ -117397,12 +117397,12 @@
         {
           "period": 8,
           "year": 1986,
-          "value": 71.0
+          "value": 71
         },
         {
           "period": 9,
           "year": 1986,
-          "value": 65.0
+          "value": 65
         },
         {
           "period": 10,
@@ -117422,12 +117422,12 @@
         {
           "period": 1,
           "year": 1987,
-          "value": 64.0
+          "value": 64
         },
         {
           "period": 2,
           "year": 1987,
-          "value": 68.0
+          "value": 68
         },
         {
           "period": 3,
@@ -117457,12 +117457,12 @@
         {
           "period": 8,
           "year": 1987,
-          "value": 85.0
+          "value": 85
         },
         {
           "period": 9,
           "year": 1987,
-          "value": 85.0
+          "value": 85
         },
         {
           "period": 10,
@@ -117492,7 +117492,7 @@
         {
           "period": 3,
           "year": 1988,
-          "value": 105.0
+          "value": 105
         },
         {
           "period": 4,
@@ -117502,57 +117502,57 @@
         {
           "period": 5,
           "year": 1988,
-          "value": 110.0
+          "value": 110
         },
         {
           "period": 6,
           "year": 1988,
-          "value": 110.0
+          "value": 110
         },
         {
           "period": 7,
           "year": 1988,
-          "value": 110.0
+          "value": 110
         },
         {
           "period": 8,
           "year": 1988,
-          "value": 130.0
+          "value": 130
         },
         {
           "period": 9,
           "year": 1988,
-          "value": 130.0
+          "value": 130
         },
         {
           "period": 10,
           "year": 1988,
-          "value": 130.0
+          "value": 130
         },
         {
           "period": 11,
           "year": 1988,
-          "value": 130.0
+          "value": 130
         },
         {
           "period": 12,
           "year": 1988,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 1,
           "year": 1989,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 2,
           "year": 1989,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 3,
           "year": 1989,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 4,
@@ -117592,12 +117592,12 @@
         {
           "period": 11,
           "year": 1989,
-          "value": 86.0
+          "value": 86
         },
         {
           "period": 12,
           "year": 1989,
-          "value": 98.0
+          "value": 98
         },
         {
           "period": 1,
@@ -117612,27 +117612,27 @@
         {
           "period": 3,
           "year": 1990,
-          "value": 111.0
+          "value": 111
         },
         {
           "period": 4,
           "year": 1990,
-          "value": 111.0
+          "value": 111
         },
         {
           "period": 5,
           "year": 1990,
-          "value": 107.0
+          "value": 107
         },
         {
           "period": 6,
           "year": 1990,
-          "value": 107.0
+          "value": 107
         },
         {
           "period": 7,
           "year": 1990,
-          "value": 107.0
+          "value": 107
         },
         {
           "period": 8,
@@ -117662,17 +117662,17 @@
         {
           "period": 1,
           "year": 1991,
-          "value": 151.0
+          "value": 151
         },
         {
           "period": 2,
           "year": 1991,
-          "value": 151.0
+          "value": 151
         },
         {
           "period": 3,
           "year": 1991,
-          "value": 145.0
+          "value": 145
         },
         {
           "period": 4,
@@ -117732,37 +117732,37 @@
         {
           "period": 3,
           "year": 1992,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 4,
           "year": 1992,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 5,
           "year": 1992,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 6,
           "year": 1992,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 7,
           "year": 1992,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 8,
           "year": 1992,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 9,
           "year": 1992,
-          "value": 120.0
+          "value": 120
         },
         {
           "period": 10,
@@ -117797,37 +117797,37 @@
         {
           "period": 4,
           "year": 1993,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": 5,
           "year": 1993,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": 6,
           "year": 1993,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": 7,
           "year": 1993,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": 8,
           "year": 1993,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": 9,
           "year": 1993,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": 10,
           "year": 1993,
-          "value": 81.0
+          "value": 81
         },
         {
           "period": 11,
@@ -117877,27 +117877,27 @@
         {
           "period": 8,
           "year": 1994,
-          "value": 88.0
+          "value": 88
         },
         {
           "period": 9,
           "year": 1994,
-          "value": 88.0
+          "value": 88
         },
         {
           "period": 10,
           "year": 1994,
-          "value": 88.0
+          "value": 88
         },
         {
           "period": 11,
           "year": 1994,
-          "value": 88.0
+          "value": 88
         },
         {
           "period": 12,
           "year": 1994,
-          "value": 88.0
+          "value": 88
         },
         {
           "period": 1,
@@ -117917,62 +117917,62 @@
         {
           "period": 4,
           "year": 1995,
-          "value": 205.0
+          "value": 205
         },
         {
           "period": 5,
           "year": 1995,
-          "value": 159.0
+          "value": 159
         },
         {
           "period": 6,
           "year": 1995,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 7,
           "year": 1995,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 8,
           "year": 1995,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 9,
           "year": 1995,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 10,
           "year": 1995,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 11,
           "year": 1995,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 12,
           "year": 1995,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 1,
           "year": 1996,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 2,
           "year": 1996,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 3,
           "year": 1996,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 4,
@@ -117997,7 +117997,7 @@
         {
           "period": 8,
           "year": 1996,
-          "value": 187.0
+          "value": 187
         },
         {
           "period": 9,
@@ -118032,12 +118032,12 @@
         {
           "period": 3,
           "year": 1997,
-          "value": 148.0
+          "value": 148
         },
         {
           "period": 4,
           "year": 1997,
-          "value": 135.0
+          "value": 135
         },
         {
           "period": 5,
@@ -118077,7 +118077,7 @@
         {
           "period": 12,
           "year": 1997,
-          "value": 90.0
+          "value": 90
         },
         {
           "period": 1,
@@ -118097,12 +118097,12 @@
         {
           "period": 4,
           "year": 1998,
-          "value": 100.0
+          "value": 100
         },
         {
           "period": 5,
           "year": 1998,
-          "value": 95.0
+          "value": 95
         },
         {
           "period": 6,
@@ -118112,7 +118112,7 @@
         {
           "period": 7,
           "year": 1998,
-          "value": 86.0
+          "value": 86
         },
         {
           "period": 8,
@@ -118147,7 +118147,7 @@
         {
           "period": 2,
           "year": 1999,
-          "value": 64.0
+          "value": 64
         },
         {
           "period": 3,
@@ -118192,7 +118192,7 @@
         {
           "period": 11,
           "year": 1999,
-          "value": 66.0
+          "value": 66
         },
         {
           "period": 12,
@@ -118222,7 +118222,7 @@
         {
           "period": 5,
           "year": 2000,
-          "value": 91.0
+          "value": 91
         },
         {
           "period": 6,
@@ -118257,12 +118257,12 @@
         {
           "period": 12,
           "year": 2000,
-          "value": 96.0
+          "value": 96
         },
         {
           "period": 1,
           "year": 2001,
-          "value": 121.0
+          "value": 121
         },
         {
           "period": 2,
@@ -118282,7 +118282,7 @@
         {
           "period": 5,
           "year": 2001,
-          "value": 85.0
+          "value": 85
         },
         {
           "period": 6,
@@ -118357,12 +118357,12 @@
         {
           "period": 8,
           "year": 2002,
-          "value": 105.0
+          "value": 105
         },
         {
           "period": 9,
           "year": 2002,
-          "value": 93.0
+          "value": 93
         },
         {
           "period": 10,
@@ -118382,7 +118382,7 @@
         {
           "period": 1,
           "year": 2003,
-          "value": 112.0
+          "value": 112
         },
         {
           "period": 2,
@@ -118472,7 +118472,7 @@
         {
           "period": 7,
           "year": 2004,
-          "value": 185.0
+          "value": 185
         },
         {
           "period": 8,
@@ -118522,7 +118522,7 @@
         {
           "period": 5,
           "year": 2005,
-          "value": 256.0
+          "value": 256
         },
         {
           "period": 6,
@@ -118552,7 +118552,7 @@
         {
           "period": 11,
           "year": 2005,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": 12,
@@ -118587,7 +118587,7 @@
         {
           "period": 6,
           "year": 2006,
-          "value": 210.0
+          "value": 210
         },
         {
           "period": 7,
@@ -118622,7 +118622,7 @@
         {
           "period": 1,
           "year": 2007,
-          "value": 265.0
+          "value": 265
         },
         {
           "period": 2,
@@ -118637,7 +118637,7 @@
         {
           "period": 4,
           "year": 2007,
-          "value": 291.0
+          "value": 291
         },
         {
           "period": 5,
@@ -118662,7 +118662,7 @@
         {
           "period": 9,
           "year": 2007,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": 10,
@@ -118692,7 +118692,7 @@
         {
           "period": 3,
           "year": 2008,
-          "value": 371.0
+          "value": 371
         },
         {
           "period": 4,
@@ -118707,7 +118707,7 @@
         {
           "period": 6,
           "year": 2008,
-          "value": 642.0
+          "value": 642
         },
         {
           "period": 7,
@@ -118717,7 +118717,7 @@
         {
           "period": 8,
           "year": 2008,
-          "value": 785.0
+          "value": 785
         },
         {
           "period": 9,
@@ -118727,7 +118727,7 @@
         {
           "period": 10,
           "year": 2008,
-          "value": 575.0
+          "value": 575
         },
         {
           "period": 11,
@@ -118737,7 +118737,7 @@
         {
           "period": 12,
           "year": 2008,
-          "value": 240.0
+          "value": 240
         },
         {
           "period": 1,
@@ -118797,7 +118797,7 @@
         {
           "period": 12,
           "year": 2009,
-          "value": 262.0
+          "value": 262
         },
         {
           "period": 1,
@@ -118822,7 +118822,7 @@
         {
           "period": 5,
           "year": 2010,
-          "value": 234.0
+          "value": 234
         },
         {
           "period": 6,
@@ -118882,7 +118882,7 @@
         {
           "period": 5,
           "year": 2011,
-          "value": 234.0
+          "value": 234
         },
         {
           "period": 6,
@@ -118922,12 +118922,12 @@
         {
           "period": 1,
           "year": 2012,
-          "value": 368.0
+          "value": 368
         },
         {
           "period": 2,
           "year": 2012,
-          "value": 375.0
+          "value": 375
         },
         {
           "period": 3,
@@ -118967,7 +118967,7 @@
         {
           "period": 10,
           "year": 2012,
-          "value": 349.0
+          "value": 349
         },
         {
           "period": 11,
@@ -118982,7 +118982,7 @@
         {
           "period": 1,
           "year": 2013,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": 2,
@@ -119022,7 +119022,7 @@
         {
           "period": 9,
           "year": 2013,
-          "value": 301.0
+          "value": 301
         },
         {
           "period": 10,
@@ -119032,17 +119032,17 @@
         {
           "period": 11,
           "year": 2013,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": 12,
           "year": 2013,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": 1,
           "year": 2014,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": 2,
@@ -119057,12 +119057,12 @@
         {
           "period": 4,
           "year": 2014,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": 5,
           "year": 2014,
-          "value": 265.0
+          "value": 265
         },
         {
           "period": 6,
@@ -119072,7 +119072,7 @@
         {
           "period": 7,
           "year": 2014,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": 8,
@@ -119102,12 +119102,12 @@
         {
           "period": 1,
           "year": 2015,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": 2,
           "year": 2015,
-          "value": 305.0
+          "value": 305
         },
         {
           "period": 3,
@@ -119117,12 +119117,12 @@
         {
           "period": 4,
           "year": 2015,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": 5,
           "year": 2015,
-          "value": 265.0
+          "value": 265
         },
         {
           "period": 6,
@@ -119157,7 +119157,7 @@
         {
           "period": 12,
           "year": 2015,
-          "value": 264.0
+          "value": 264
         },
         {
           "period": 1,
@@ -119192,7 +119192,7 @@
         {
           "period": 7,
           "year": 2016,
-          "value": 181.0
+          "value": 181
         },
         {
           "period": 8,
@@ -119212,7 +119212,7 @@
         {
           "period": 11,
           "year": 2016,
-          "value": 205.0
+          "value": 205
         },
         {
           "period": 12,
@@ -119247,12 +119247,12 @@
         {
           "period": 6,
           "year": 2017,
-          "value": 191.0
+          "value": 191
         },
         {
           "period": 7,
           "year": 2017,
-          "value": 181.0
+          "value": 181
         },
         {
           "period": 8,
@@ -119262,7 +119262,7 @@
         {
           "period": 9,
           "year": 2017,
-          "value": 219.0
+          "value": 219
         },
         {
           "period": 10,
@@ -119272,7 +119272,7 @@
         {
           "period": 11,
           "year": 2017,
-          "value": 280.0
+          "value": 280
         },
         {
           "period": 12,
@@ -119307,7 +119307,7 @@
         {
           "period": 6,
           "year": 2018,
-          "value": 224.0
+          "value": 224
         },
         {
           "period": 7,
@@ -119317,7 +119317,7 @@
         {
           "period": 8,
           "year": 2018,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": 9,
@@ -119327,7 +119327,7 @@
         {
           "period": 10,
           "year": 2018,
-          "value": 270.0
+          "value": 270
         },
         {
           "period": 11,
@@ -119342,7 +119342,7 @@
         {
           "period": 1,
           "year": 2019,
-          "value": 260.0
+          "value": 260
         },
         {
           "period": 2,
@@ -119387,7 +119387,7 @@
         {
           "period": 10,
           "year": 2019,
-          "value": 237.0
+          "value": 237
         },
         {
           "period": 11,
@@ -119417,7 +119417,7 @@
         {
           "period": 4,
           "year": 2020,
-          "value": 235.0
+          "value": 235
         },
         {
           "period": 5,
@@ -119427,7 +119427,7 @@
         {
           "period": 6,
           "year": 2020,
-          "value": 202.0
+          "value": 202
         },
         {
           "period": 7,
@@ -119447,27 +119447,27 @@
         {
           "period": 10,
           "year": 2020,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": 11,
           "year": 2020,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": 12,
           "year": 2020,
-          "value": 245.0
+          "value": 245
         },
         {
           "period": 1,
           "year": 2021,
-          "value": 265.0
+          "value": 265
         },
         {
           "period": 2,
           "year": 2021,
-          "value": 335.0
+          "value": 335
         },
         {
           "period": 3,
@@ -119507,7 +119507,7 @@
         {
           "period": 10,
           "year": 2021,
-          "value": 695.0
+          "value": 695
         },
         {
           "period": 11,
@@ -119517,7 +119517,7 @@
         {
           "period": 12,
           "year": 2021,
-          "value": 890.0
+          "value": 890
         },
         {
           "period": 1,
@@ -119537,7 +119537,7 @@
         {
           "period": 4,
           "year": 2022,
-          "value": 925.0
+          "value": 925
         },
         {
           "period": 5,
@@ -119547,12 +119547,12 @@
         {
           "period": 6,
           "year": 2022,
-          "value": 690.0
+          "value": 690
         },
         {
           "period": 7,
           "year": 2022,
-          "value": 601.0
+          "value": 601
         },
         {
           "period": 8,
@@ -119562,7 +119562,7 @@
         {
           "period": 9,
           "year": 2022,
-          "value": 678.0
+          "value": 678
         },
         {
           "period": 10,
@@ -119622,7 +119622,7 @@
         {
           "period": 9,
           "year": 2023,
-          "value": 380.0
+          "value": 380
         },
         {
           "period": 10,
@@ -119637,7 +119637,7 @@
         {
           "period": 12,
           "year": 2023,
-          "value": 354.0
+          "value": 354
         },
         {
           "period": 1,
@@ -119652,12 +119652,12 @@
         {
           "period": 3,
           "year": 2024,
-          "value": 330.0
+          "value": 330
         },
         {
           "period": 4,
           "year": 2024,
-          "value": 320.0
+          "value": 320
         },
         {
           "period": 5,
@@ -119697,7 +119697,7 @@
         {
           "period": 12,
           "year": 2024,
-          "value": 352.0
+          "value": 352
         },
         {
           "period": 1,
@@ -119722,7 +119722,7 @@
         {
           "period": 5,
           "year": 2025,
-          "value": 392.0
+          "value": 392
         },
         {
           "period": 6,
@@ -119732,7 +119732,7 @@
         {
           "period": 7,
           "year": 2025,
-          "value": 496.0
+          "value": 496
         },
         {
           "period": 8,
@@ -119767,7 +119767,7 @@
         {
           "period": 2,
           "year": 2026,
-          "value": 472.0
+          "value": 472
         },
         {
           "period": 3,
@@ -119792,12 +119792,12 @@
         {
           "period": 7,
           "year": 2026,
-          "value": 400.0
+          "value": 400
         },
         {
           "period": 8,
           "year": 2026,
-          "value": 390.0
+          "value": 390
         },
         {
           "period": 9,
@@ -119807,12 +119807,560 @@
         {
           "period": 10,
           "year": 2026,
-          "value": 420.0
+          "value": 420
         },
         {
           "period": 11,
           "year": 2026,
           "value": 414.4
+        }
+      ]
+    },
+    {
+      "id": "di_eurostat_cereals_output_index",
+      "product": "eurostat_cereals_output_index",
+      "region": "eu",
+      "sourceId": "eurostat",
+      "observationDate": "2026-06-30",
+      "value": 115.44,
+      "currency": "INDEX",
+      "unit": "index_2020_100",
+      "frequency": "quarterly",
+      "status": "verified",
+      "verifiedAt": "2026-12-05T21:32:08.782Z",
+      "comparability": "directional",
+      "methodology": "apri_pi_outq; EU27_2020; nominal agricultural price index, 2020=100.",
+      "history": [
+        {
+          "period": "Q3",
+          "year": 2020,
+          "value": 97.57
+        },
+        {
+          "period": "Q4",
+          "year": 2020,
+          "value": 104.84
+        },
+        {
+          "period": "Q1",
+          "year": 2021,
+          "value": 116.94
+        },
+        {
+          "period": "Q2",
+          "year": 2021,
+          "value": 120.55
+        },
+        {
+          "period": "Q3",
+          "year": 2021,
+          "value": 124.75
+        },
+        {
+          "period": "Q4",
+          "year": 2021,
+          "value": 147.34
+        },
+        {
+          "period": "Q1",
+          "year": 2022,
+          "value": 166.18
+        },
+        {
+          "period": "Q2",
+          "year": 2022,
+          "value": 200.22
+        },
+        {
+          "period": "Q3",
+          "year": 2022,
+          "value": 192.21
+        },
+        {
+          "period": "Q4",
+          "year": 2022,
+          "value": 189.29
+        },
+        {
+          "period": "Q1",
+          "year": 2023,
+          "value": 167.7
+        },
+        {
+          "period": "Q2",
+          "year": 2023,
+          "value": 142.13
+        },
+        {
+          "period": "Q3",
+          "year": 2023,
+          "value": 134.12
+        },
+        {
+          "period": "Q4",
+          "year": 2023,
+          "value": 124.79
+        },
+        {
+          "period": "Q1",
+          "year": 2024,
+          "value": 117.06
+        },
+        {
+          "period": "Q2",
+          "year": 2024,
+          "value": 121.07
+        },
+        {
+          "period": "Q3",
+          "year": 2024,
+          "value": 119.15
+        },
+        {
+          "period": "Q4",
+          "year": 2024,
+          "value": 125.15
+        },
+        {
+          "period": "Q1",
+          "year": 2025,
+          "value": 127.76
+        },
+        {
+          "period": "Q2",
+          "year": 2025,
+          "value": 122.3
+        },
+        {
+          "period": "Q3",
+          "year": 2025,
+          "value": 114.81
+        },
+        {
+          "period": "Q4",
+          "year": 2025,
+          "value": 114.03
+        },
+        {
+          "period": "Q1",
+          "year": 2026,
+          "value": 112.87
+        },
+        {
+          "period": "Q2",
+          "year": 2026,
+          "value": 115.44
+        }
+      ]
+    },
+    {
+      "id": "di_eurostat_milk_output_index",
+      "product": "eurostat_milk_output_index",
+      "region": "eu",
+      "sourceId": "eurostat",
+      "observationDate": "2026-06-30",
+      "value": 129.6,
+      "currency": "INDEX",
+      "unit": "index_2020_100",
+      "frequency": "quarterly",
+      "status": "verified",
+      "verifiedAt": "2026-12-05T21:32:08.782Z",
+      "comparability": "directional",
+      "methodology": "apri_pi_outq; EU27_2020; nominal agricultural price index, 2020=100.",
+      "history": [
+        {
+          "period": "Q3",
+          "year": 2020,
+          "value": 98.85
+        },
+        {
+          "period": "Q4",
+          "year": 2020,
+          "value": 101.68
+        },
+        {
+          "period": "Q1",
+          "year": 2021,
+          "value": 102.03
+        },
+        {
+          "period": "Q2",
+          "year": 2021,
+          "value": 105.23
+        },
+        {
+          "period": "Q3",
+          "year": 2021,
+          "value": 108.17
+        },
+        {
+          "period": "Q4",
+          "year": 2021,
+          "value": 115.21
+        },
+        {
+          "period": "Q1",
+          "year": 2022,
+          "value": 124.57
+        },
+        {
+          "period": "Q2",
+          "year": 2022,
+          "value": 139.92
+        },
+        {
+          "period": "Q3",
+          "year": 2022,
+          "value": 154.76
+        },
+        {
+          "period": "Q4",
+          "year": 2022,
+          "value": 163.75
+        },
+        {
+          "period": "Q1",
+          "year": 2023,
+          "value": 153.65
+        },
+        {
+          "period": "Q2",
+          "year": 2023,
+          "value": 135.51
+        },
+        {
+          "period": "Q3",
+          "year": 2023,
+          "value": 129.81
+        },
+        {
+          "period": "Q4",
+          "year": 2023,
+          "value": 132.82
+        },
+        {
+          "period": "Q1",
+          "year": 2024,
+          "value": 137.39
+        },
+        {
+          "period": "Q2",
+          "year": 2024,
+          "value": 137.18
+        },
+        {
+          "period": "Q3",
+          "year": 2024,
+          "value": 141.83
+        },
+        {
+          "period": "Q4",
+          "year": 2024,
+          "value": 153.3
+        },
+        {
+          "period": "Q1",
+          "year": 2025,
+          "value": 154.83
+        },
+        {
+          "period": "Q2",
+          "year": 2025,
+          "value": 155.43
+        },
+        {
+          "period": "Q3",
+          "year": 2025,
+          "value": 155.86
+        },
+        {
+          "period": "Q4",
+          "year": 2025,
+          "value": 147.79
+        },
+        {
+          "period": "Q1",
+          "year": 2026,
+          "value": 131.81
+        },
+        {
+          "period": "Q2",
+          "year": 2026,
+          "value": 129.6
+        }
+      ]
+    },
+    {
+      "id": "di_eurostat_fertiliser_input_index",
+      "product": "eurostat_fertiliser_input_index",
+      "region": "eu",
+      "sourceId": "eurostat",
+      "observationDate": "2026-06-30",
+      "value": 182.37,
+      "currency": "INDEX",
+      "unit": "index_2020_100",
+      "frequency": "quarterly",
+      "status": "verified",
+      "verifiedAt": "2026-12-05T21:32:08.782Z",
+      "comparability": "directional",
+      "methodology": "apri_pi_inq; EU27_2020; nominal agricultural price index, 2020=100.",
+      "history": [
+        {
+          "period": "Q3",
+          "year": 2020,
+          "value": 97.55
+        },
+        {
+          "period": "Q4",
+          "year": 2020,
+          "value": 98.25
+        },
+        {
+          "period": "Q1",
+          "year": 2021,
+          "value": 104.49
+        },
+        {
+          "period": "Q2",
+          "year": 2021,
+          "value": 113.14
+        },
+        {
+          "period": "Q3",
+          "year": 2021,
+          "value": 127.12
+        },
+        {
+          "period": "Q4",
+          "year": 2021,
+          "value": 172.45
+        },
+        {
+          "period": "Q1",
+          "year": 2022,
+          "value": 208.18
+        },
+        {
+          "period": "Q2",
+          "year": 2022,
+          "value": 247.92
+        },
+        {
+          "period": "Q3",
+          "year": 2022,
+          "value": 257.84
+        },
+        {
+          "period": "Q4",
+          "year": 2022,
+          "value": 262.7
+        },
+        {
+          "period": "Q1",
+          "year": 2023,
+          "value": 223.8
+        },
+        {
+          "period": "Q2",
+          "year": 2023,
+          "value": 187.49
+        },
+        {
+          "period": "Q3",
+          "year": 2023,
+          "value": 165.13
+        },
+        {
+          "period": "Q4",
+          "year": 2023,
+          "value": 161.19
+        },
+        {
+          "period": "Q1",
+          "year": 2024,
+          "value": 156.65
+        },
+        {
+          "period": "Q2",
+          "year": 2024,
+          "value": 152.25
+        },
+        {
+          "period": "Q3",
+          "year": 2024,
+          "value": 149.06
+        },
+        {
+          "period": "Q4",
+          "year": 2024,
+          "value": 150.04
+        },
+        {
+          "period": "Q1",
+          "year": 2025,
+          "value": 158.17
+        },
+        {
+          "period": "Q2",
+          "year": 2025,
+          "value": 160.83
+        },
+        {
+          "period": "Q3",
+          "year": 2025,
+          "value": 160.67
+        },
+        {
+          "period": "Q4",
+          "year": 2025,
+          "value": 162.09
+        },
+        {
+          "period": "Q1",
+          "year": 2026,
+          "value": 168.94
+        },
+        {
+          "period": "Q2",
+          "year": 2026,
+          "value": 182.37
+        }
+      ]
+    },
+    {
+      "id": "di_eurostat_energy_input_index",
+      "product": "eurostat_energy_input_index",
+      "region": "eu",
+      "sourceId": "eurostat",
+      "observationDate": "2026-06-30",
+      "value": 178.92,
+      "currency": "INDEX",
+      "unit": "index_2020_100",
+      "frequency": "quarterly",
+      "status": "verified",
+      "verifiedAt": "2026-12-05T21:32:08.782Z",
+      "comparability": "directional",
+      "methodology": "apri_pi_inq; EU27_2020; nominal agricultural price index, 2020=100.",
+      "history": [
+        {
+          "period": "Q3",
+          "year": 2020,
+          "value": 97.32
+        },
+        {
+          "period": "Q4",
+          "year": 2020,
+          "value": 98.17
+        },
+        {
+          "period": "Q1",
+          "year": 2021,
+          "value": 111.36
+        },
+        {
+          "period": "Q2",
+          "year": 2021,
+          "value": 115.79
+        },
+        {
+          "period": "Q3",
+          "year": 2021,
+          "value": 122.1
+        },
+        {
+          "period": "Q4",
+          "year": 2021,
+          "value": 138.01
+        },
+        {
+          "period": "Q1",
+          "year": 2022,
+          "value": 166.96
+        },
+        {
+          "period": "Q2",
+          "year": 2022,
+          "value": 182.66
+        },
+        {
+          "period": "Q3",
+          "year": 2022,
+          "value": 188.25
+        },
+        {
+          "period": "Q4",
+          "year": 2022,
+          "value": 199.04
+        },
+        {
+          "period": "Q1",
+          "year": 2023,
+          "value": 181.56
+        },
+        {
+          "period": "Q2",
+          "year": 2023,
+          "value": 160.74
+        },
+        {
+          "period": "Q3",
+          "year": 2023,
+          "value": 163.12
+        },
+        {
+          "period": "Q4",
+          "year": 2023,
+          "value": 164.5
+        },
+        {
+          "period": "Q1",
+          "year": 2024,
+          "value": 156.33
+        },
+        {
+          "period": "Q2",
+          "year": 2024,
+          "value": 155.2
+        },
+        {
+          "period": "Q3",
+          "year": 2024,
+          "value": 152.44
+        },
+        {
+          "period": "Q4",
+          "year": 2024,
+          "value": 152.59
+        },
+        {
+          "period": "Q1",
+          "year": 2025,
+          "value": 159.34
+        },
+        {
+          "period": "Q2",
+          "year": 2025,
+          "value": 146.7
+        },
+        {
+          "period": "Q3",
+          "year": 2025,
+          "value": 149.17
+        },
+        {
+          "period": "Q4",
+          "year": 2025,
+          "value": 149.87
+        },
+        {
+          "period": "Q1",
+          "year": 2026,
+          "value": 158.49
+        },
+        {
+          "period": "Q2",
+          "year": 2026,
+          "value": 178.92
         }
       ]
     }
