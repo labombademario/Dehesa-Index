@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T18:42:00Z",
+ "generatedAt": "2026-12-05T19:09:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-05T17:56:44.838116+00:00",
   "repoGeneratedAt": "2026-12-05T17:56:44.838116+00:00",
-  "checkedAt": "2026-12-05T18:42:00Z"
+  "checkedAt": "2026-12-05T19:09:00Z"
  },
  "pipelines": [
   {
@@ -2344,13 +2344,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-20T18:50:55Z",
-    "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/44796616457"
+    "startedAt": "2026-12-05T18:58:21Z",
+    "durationSec": 41,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47556821454"
    },
    "recent": {
-    "runs": 3,
-    "success": 3,
+    "runs": 4,
+    "success": 4,
     "failed": 0
    },
    "status": "ok",
@@ -5210,7 +5210,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-05T18:47:00Z",
+   "nextRun": "2026-12-05T21:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5610,7 +5610,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-05T18:08:46Z"
+     "lastChange": "2026-12-05T18:46:01Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6107,8 +6107,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-05T17:28:15Z",
-    "durationSec": 765,
+    "startedAt": "2026-12-05T18:57:07Z",
+    "durationSec": 764,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47548018020",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-poland-regions.py' has timed out after 12 minutes."
    },
