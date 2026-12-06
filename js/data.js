@@ -820,7 +820,7 @@
       sourceId: 'world_bank', frequency: 'monthly',
       methodology: 'World Bank Urea, E. Europe international commodity reference; USD/metric ton.',
       comparability: 'not_comparable', observationDate: '2026-11-01', publicationDate: '2026-12-02',
-      status: 'verified', verifiedAt: '2026-12-05T21:07:17Z'
+      status: 'verified', verifiedAt: '2026-12-06T21:04:09Z'
     },
     'energia-gas_natural-us': {
       sourceId: 'eia', frequency: 'weekly',
