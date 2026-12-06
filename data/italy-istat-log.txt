@@ -1,8 +1,8 @@
-macellazioni: 57 categorias, 92 meses 2019-01 -> 2026-08
-escrito slaughter.json 114 KB
-precios sold : 22 grupos, 78 meses 2020-01 -> 2026-06
-precios bought : 33 grupos, 78 meses 2020-01 -> 2026-06
-escrito prices.json 83 KB
+macellazioni: 57 categorias, 93 meses 2019-01 -> 2026-09
+escrito slaughter.json 115 KB
+precios sold : 22 grupos, 81 meses 2020-01 -> 2026-09
+precios bought : 33 grupos, 81 meses 2020-01 -> 2026-09
+escrito prices.json 86 KB
 existencias: 42 categorias, 24 areas, 2015-06 -> 2025-12
 escrito herds.json 134 KB
 fertilizantes: 59 tipos, 26 areas, 2013 -> 2024
