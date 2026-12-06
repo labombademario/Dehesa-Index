@@ -120,7 +120,7 @@
   <url><loc>https://dehesaindex.com/datos/au-partners/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/au-prices/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/au-production/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/au-trade/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/au-trade/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/be-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/be-environment/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/be-idx-pag/</loc><lastmod>2026-12-03</lastmod></url>
@@ -310,7 +310,7 @@
   <url><loc>https://dehesaindex.com/datos/en/au-partners/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/au-prices/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/au-production/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/au-trade/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/au-trade/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/be-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/be-environment/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/be-idx-pag/</loc><lastmod>2026-12-03</lastmod></url>
@@ -501,7 +501,7 @@
   <url><loc>https://dehesaindex.com/datos/en/fi-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-environment/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-idx-pag/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/fi-idx-perc/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/fi-idx-perc/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-income/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-inputs-a/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-inputs-f/</loc><lastmod>2026-12-03</lastmod></url>
@@ -727,7 +727,7 @@
   <url><loc>https://dehesaindex.com/datos/en/se-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/se-environment/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/se-idx-pag/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/se-idx-perc/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/se-idx-perc/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/se-income/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/se-inputs-a/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/se-inputs-f/</loc><lastmod>2026-12-03</lastmod></url>
@@ -838,7 +838,7 @@
   <url><loc>https://dehesaindex.com/datos/fi-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-environment/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-idx-pag/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/fi-idx-perc/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/fi-idx-perc/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-income/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-inputs-a/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-inputs-f/</loc><lastmod>2026-12-03</lastmod></url>
@@ -1064,7 +1064,7 @@
   <url><loc>https://dehesaindex.com/datos/se-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/se-environment/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/se-idx-pag/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/se-idx-perc/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/se-idx-perc/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/se-income/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/se-inputs-a/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/se-inputs-f/</loc><lastmod>2026-12-03</lastmod></url>
