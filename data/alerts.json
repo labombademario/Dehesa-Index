@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T21:32:12.407Z",
+  "generatedAt": "2026-12-06T02:39:11.063Z",
   "status": "informational",
   "rules": [
     {
@@ -507,6 +507,15 @@
     },
     {
       "type": "period_move",
+      "product": "harina_soja",
+      "region": "us",
+      "sourceId": "usda_ams_mars",
+      "severity": "high",
+      "changePct": 11.63,
+      "observationDate": "2026-12-01"
+    },
+    {
+      "type": "period_move",
       "product": "cerdo_base_us",
       "region": "us",
       "sourceId": "usda_ams_lmr",
@@ -530,15 +539,6 @@
       "sourceId": "usda_ams_lmr",
       "severity": "watch",
       "changePct": -7.29,
-      "observationDate": "2026-12-01"
-    },
-    {
-      "type": "period_move",
-      "product": "harina_soja",
-      "region": "us",
-      "sourceId": "usda_ams_mars",
-      "severity": "high",
-      "changePct": 11.63,
       "observationDate": "2026-12-01"
     },
     {
