@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T23:00:00Z",
+ "generatedAt": "2026-12-06T02:19:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -15,9 +15,9 @@
   "site": "https://dehesaindex.com",
   "build": null,
   "lagHours": 0.0,
-  "prodGeneratedAt": "2026-12-05T17:56:44.838116+00:00",
-  "repoGeneratedAt": "2026-12-05T17:56:44.838116+00:00",
-  "checkedAt": "2026-12-05T23:00:00Z"
+  "prodGeneratedAt": "2026-12-06T00:00:47.549360+00:00",
+  "repoGeneratedAt": "2026-12-06T00:00:47.549360+00:00",
+  "checkedAt": "2026-12-06T02:19:00Z"
  },
  "pipelines": [
   {
@@ -5210,14 +5210,14 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-06T00:47:00Z",
+   "nextRun": "2026-12-06T03:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-05T18:25:16Z",
-    "durationSec": 135,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47553597704"
+    "startedAt": "2026-12-06T00:34:10Z",
+    "durationSec": 81,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47588447099"
    },
    "recent": {
     "runs": 10,
@@ -5233,35 +5233,35 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-06T00:17:00Z",
+   "nextRun": "2026-12-06T03:17:00Z",
    "files": [
     {
      "path": "data/news.json",
-     "lastChange": "2026-12-05T17:56:45Z"
+     "lastChange": "2026-12-06T00:00:48Z"
     },
     {
      "path": "data/news-status.json",
-     "lastChange": "2026-12-05T17:56:45Z"
+     "lastChange": "2026-12-06T00:00:48Z"
     },
     {
      "path": "data/views/news-index.json",
-     "lastChange": "2026-12-05T17:56:45Z"
+     "lastChange": "2026-12-06T00:00:48Z"
     },
     {
      "path": "data/views/news-feed.json",
-     "lastChange": "2026-12-05T17:56:45Z"
+     "lastChange": "2026-12-06T00:00:48Z"
     },
     {
      "path": "data/views/news-product.json",
-     "lastChange": "2026-12-05T17:56:45Z"
+     "lastChange": "2026-12-06T00:00:48Z"
     }
    ],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-05T17:55:28Z",
-    "durationSec": 83,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47550640771"
+    "startedAt": "2026-12-05T23:59:14Z",
+    "durationSec": 101,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47585290511"
    },
    "recent": {
     "runs": 10,
@@ -5559,7 +5559,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-06T00:10:00Z",
+   "nextRun": "2026-12-06T03:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5610,7 +5610,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-05T22:39:03Z"
+     "lastChange": "2026-12-05T23:03:49Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5698,8 +5698,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47565114573"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
@@ -6106,16 +6106,16 @@
    "files": [],
    "last": {
     "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-05T18:57:07Z",
-    "durationSec": 764,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47548018020",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-06T01:40:01Z",
+    "durationSec": 763,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47594238866",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-poland-regions.py' has timed out after 12 minutes."
    },
    "recent": {
-    "runs": 5,
+    "runs": 6,
     "success": 2,
-    "failed": 3
+    "failed": 4
    },
    "status": "error",
    "expectedEveryHours": 744.0
@@ -8090,7 +8090,7 @@
     "55 23 * * *",
     "40 6 * * 1"
    ],
-   "nextRun": "2026-12-05T23:55:00Z",
+   "nextRun": "2026-12-06T23:55:00Z",
    "files": [
     {
      "path": "data/news-archive"
