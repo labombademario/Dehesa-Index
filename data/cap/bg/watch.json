@@ -3,7 +3,7 @@
  "country": "BG",
  "source": "mzh_bg",
  "status": "OK",
- "checkedAt": "2026-11-30",
+ "checkedAt": "2026-12-07",
  "baseline": {
   "fingerprints": {
    "naredba3": {
@@ -82,6 +82,12 @@
     "title": "Зам.-министър проф. Неделков: Облекчаваме изискванията към кланичните пунктове към животновъдните обекти, за да улесним стопаните и скъсим веригата на доставки",
     "date": "2026-11-30",
     "url": "https://www.mzh.government.bg/bg/press-center/novini/zam-ministr-prof-nedelkov-oblekchavame-iziskvaniya/"
+   },
+   {
+    "id": "https://www.mzh.government.bg/bg/press-center/novini/opredeleni-sa-stavkite-za-obvrzanoto-podpomagane-v/",
+    "title": "Определени са ставките за обвързаното подпомагане в сектор „Животновъдство“ за Кампания 2026 г.",
+    "date": "2026-12-07",
+    "url": "https://www.mzh.government.bg/bg/press-center/novini/opredeleni-sa-stavkite-za-obvrzanoto-podpomagane-v/"
    }
   ],
   "lastScanned": "2026-10-28",
@@ -95,7 +101,8 @@
   "texto nuevo: В МЗХ се проведе първото заседание на Националното координационно звено за наблюдение и контрол на веригата на доставки на хранителни стоки (2026-11-09)",
   "texto nuevo: Извършват се допълнителни проверки на стопаните, неполучили авансово плащане по обвързаната подкрепа (2026-11-16)",
   "texto nuevo: Определена е ставката за преходната национална помощ за овце-майки и кози-майки за Кампания 2026 г. (2026-11-16)",
-  "texto nuevo: Зам.-министър проф. Неделков: Облекчаваме изискванията към кланичните пунктове към животновъдните обекти, за да улесним стопаните и скъсим в (2026-11-30)"
+  "texto nuevo: Зам.-министър проф. Неделков: Облекчаваме изискванията към кланичните пунктове към животновъдните обекти, за да улесним стопаните и скъсим в (2026-11-30)",
+  "texto nuevo: Определени са ставките за обвързаното подпомагане в сектор „Животновъдство“ за Кампания 2026 г. (2026-12-07)"
  ],
  "note": "Huella del texto de páginas oficiales de la PAC (naredba3) desde el 28 de octubre de 2026 y, donde hay listado de noticias, enlaces nuevos sobre pagos directos o campaña. Solo avisa de que algo cambió: no se interpreta qué. Lo que aparece son candidatos."
 }
