@@ -6,8 +6,8 @@
    "from": "2026-11-30",
    "to": "2026-12-06",
    "complete": true,
-   "items": 2803,
-   "sources": 508,
+   "items": 2838,
+   "sources": 510,
    "coverageFrom": "2026-11-30"
   },
   {
@@ -15,7 +15,7 @@
    "from": "2026-11-23",
    "to": "2026-11-29",
    "complete": true,
-   "items": 2981,
+   "items": 2982,
    "sources": 508,
    "coverageFrom": "2026-11-23"
   },
@@ -92,5 +92,5 @@
    "coverageFrom": "2026-09-29"
   }
  ],
- "generatedAt": "2026-12-07T04:42:13Z"
+ "generatedAt": "2026-12-07T20:13:15Z"
 }
