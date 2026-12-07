@@ -3,7 +3,7 @@
  "country": "FR",
  "source": "dila_jorf",
  "status": "OK",
- "checkedAt": "2026-11-30",
+ "checkedAt": "2026-12-07",
  "baseline": {
   "fingerprints": {},
   "acknowledged": [
@@ -227,9 +227,15 @@
     "title": "Arrêté du 3 octobre 2023 portant reconnaissance d'un référentiel en application du dernier alinéa du IV de l'article D. 614-111 du code rural et de la pêche maritime",
     "date": "2026-11-27",
     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048151800"
+   },
+   {
+    "id": "JORFTEXT000055168220",
+    "title": "Arrêté du 26 novembre 2026 relatif à la décision de campagne 2026/2027 conclue dans le cadre du Bureau interprofessionnel des vins de Bourgogne (BIVB) et portant sur une mise en réserve de la récolte 2026",
+    "date": "2026-12-01",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055168220"
    }
   ],
-  "lastScanned": "2026-11-30"
+  "lastScanned": "2026-12-07"
  },
  "reviewNeeded": [
   "texto nuevo: Arrêté du 14 octobre 2026 relatif aux dispositions de l'avenant à l'accord interprofessionnel triennal relatif aux cotisations destinées à f (2026-10-20)",
@@ -258,7 +264,8 @@
   "texto nuevo: Arrêté du 8 mars 2023 fixant les conditions d'accès au programme volontaire pour le climat, l'environnement et le bien-être animal dit « éco (2026-11-27)",
   "texto nuevo: Arrêté du 23 janvier 2023 fixant les conditions d'accès aux aides couplées animales des filières ovines et caprines en faveur des agriculteu (2026-11-27)",
   "texto nuevo: Arrêté du 26 janvier 2023 fixant les conditions d'accès à l'aide aux petits ruminants en Corse dans le cadre de la politique agricole commun (2026-11-27)",
-  "texto nuevo: Arrêté du 3 octobre 2023 portant reconnaissance d'un référentiel en application du dernier alinéa du IV de l'article D. 614-111 du code rura (2026-11-27)"
+  "texto nuevo: Arrêté du 3 octobre 2023 portant reconnaissance d'un référentiel en application du dernier alinéa du IV de l'article D. 614-111 du code rura (2026-11-27)",
+  "texto nuevo: Arrêté du 26 novembre 2026 relatif à la décision de campagne 2026/2027 conclue dans le cadre du Bureau interprofessionnel des vins de Bourgo (2026-12-01)"
  ],
  "note": "Vigilancia de los boletines diarios del JORF desde el 1 de octubre de 2026 (último día leído a mano). Los textos que aparecen son candidatos: no se interpretan."
 }
