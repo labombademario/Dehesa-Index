@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-07T21:42:00Z",
+ "generatedAt": "2026-12-07T22:00:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 334,
-  "late": 3,
+  "ok": 333,
+  "late": 4,
   "error": 12,
   "not_run": 1,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-07T08:00:18.015372+00:00",
   "repoGeneratedAt": "2026-12-07T08:00:18.015372+00:00",
-  "checkedAt": "2026-12-07T21:42:00Z"
+  "checkedAt": "2026-12-07T22:00:00Z"
  },
  "pipelines": [
   {
@@ -1115,13 +1115,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-30T21:30:25Z",
-    "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46517441422"
+    "startedAt": "2026-12-07T21:58:29Z",
+    "durationSec": 36,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47928875621"
    },
    "recent": {
-    "runs": 6,
-    "success": 6,
+    "runs": 7,
+    "success": 7,
     "failed": 0
    },
    "status": "ok",
@@ -1207,13 +1207,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-30T21:27:02Z",
-    "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46516861617"
+    "startedAt": "2026-12-07T21:54:50Z",
+    "durationSec": 41,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47928209780"
    },
    "recent": {
-    "runs": 7,
-    "success": 7,
+    "runs": 8,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
@@ -1391,13 +1391,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-30T21:20:07Z",
-    "durationSec": 36,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46515632743"
+    "startedAt": "2026-12-07T21:48:06Z",
+    "durationSec": 39,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47926962940"
    },
    "recent": {
-    "runs": 7,
-    "success": 7,
+    "runs": 8,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
@@ -2887,9 +2887,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-06T17:16:06Z",
-    "durationSec": 45,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47678067851"
+    "startedAt": "2026-12-07T21:58:31Z",
+    "durationSec": 44,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47928881235"
    },
    "recent": {
     "runs": 10,
@@ -4667,9 +4667,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-06T16:59:58Z",
-    "durationSec": 39,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47676387892"
+    "startedAt": "2026-12-07T21:46:26Z",
+    "durationSec": 40,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47926653884"
    },
    "recent": {
     "runs": 10,
@@ -4874,8 +4874,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-07T20:56:10Z",
-    "durationSec": 672,
+    "startedAt": "2026-12-07T21:46:40Z",
+    "durationSec": 841,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47917086318",
     "reason": "hubo datos invalidos descartados · datos invalidos: se descarta el cambio de data/italy-istat/crops.json data/italy-istat/crops-prov.json data/italy-istat/milk.json data/italy-istat/agritourism.json data/italy-istat/irrigation.json data/italy-istat/comuni.json · ERROR    italy-istat/crops-prov.json "
    },
@@ -5221,7 +5221,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-07T21:47:00Z",
+   "nextRun": "2026-12-08T00:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5235,7 +5235,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 3.0
   },
   {
@@ -5362,9 +5362,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-06T17:00:05Z",
-    "durationSec": 47,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47676402160"
+    "startedAt": "2026-12-07T21:46:46Z",
+    "durationSec": 53,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47926715502"
    },
    "recent": {
     "runs": 10,
@@ -5621,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-07T21:28:37Z"
+     "lastChange": "2026-12-07T21:46:30Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5980,9 +5980,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-06T17:16:06Z",
-    "durationSec": 36,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47678068771"
+    "startedAt": "2026-12-07T21:58:08Z",
+    "durationSec": 45,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47928810570"
    },
    "recent": {
     "runs": 10,
@@ -7847,7 +7847,7 @@
    "crons": [
     "45 21 * * 1-5"
    ],
-   "nextRun": "2026-12-07T21:45:00Z",
+   "nextRun": "2026-12-08T21:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
