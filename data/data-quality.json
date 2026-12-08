@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T04:20:25Z",
+ "generatedAt": "2026-12-08T18:12:09Z",
  "summary": {
   "files": 104,
   "errors": 0,
@@ -173,10 +173,10 @@
    "warnings": [],
    "stats": {
     "series": 265,
-    "points": 64102,
+    "points": 64193,
     "lines": 0
    },
-   "generatedAt": "2026-12-04T08:51:25Z",
+   "generatedAt": "2026-12-08T04:38:08Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1146,7 +1146,7 @@
     "points": 2604,
     "lines": 0
    },
-   "generatedAt": "2026-12-06T22:56:28Z",
+   "generatedAt": "2026-12-08T05:26:01Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -2021,10 +2021,10 @@
    ],
    "stats": {
     "series": 713,
-    "points": 96986,
+    "points": 97033,
     "lines": 0
    },
-   "generatedAt": "2026-12-04T08:47:01Z",
+   "generatedAt": "2026-12-08T04:36:32Z",
    "info": [
     "CA/ca-trade-imp-wheat: salto 2.5 -> 2.8 en 1996-01 (mediana previa 0.1) [KNOWN_VERIFIED_ANOMALY]",
     "CA/ca-trade-imp-wheat: salto 5.3 -> 10.1 en 2002-12 (mediana previa 0.4) [KNOWN_VERIFIED_ANOMALY]",
