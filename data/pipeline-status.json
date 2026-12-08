@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T21:02:00Z",
+ "generatedAt": "2026-12-08T21:20:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-08T10:54:25.134892+00:00",
   "repoGeneratedAt": "2026-12-08T10:54:25.134892+00:00",
-  "checkedAt": "2026-12-08T21:02:00Z"
+  "checkedAt": "2026-12-08T21:20:00Z"
  },
  "pipelines": [
   {
@@ -2309,9 +2309,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-04T17:54:24Z",
-    "durationSec": 89,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47392014914"
+    "startedAt": "2026-12-08T21:19:21Z",
+    "durationSec": 84,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48163843226"
    },
    "recent": {
     "runs": 10,
@@ -3971,13 +3971,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-02T06:37:15Z",
-    "durationSec": 1029,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46826071939"
+    "startedAt": "2026-12-08T21:11:25Z",
+    "durationSec": 66,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48162332796"
    },
    "recent": {
-    "runs": 7,
-    "success": 7,
+    "runs": 8,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
@@ -5245,7 +5245,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-08T21:17:00Z",
+   "nextRun": "2026-12-09T00:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5571,7 +5571,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-08T21:10:00Z",
+   "nextRun": "2026-12-09T00:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5622,7 +5622,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-08T20:48:57Z"
+     "lastChange": "2026-12-08T21:06:03Z"
     },
     {
      "path": "data/source-candidates.json",
