@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T03:05:00Z",
+ "generatedAt": "2026-12-08T03:20:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
-  "late": 3,
+  "ok": 334,
+  "late": 4,
   "error": 11,
   "not_run": 1,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
   "repoGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
-  "checkedAt": "2026-12-08T03:05:00Z"
+  "checkedAt": "2026-12-08T03:20:00Z"
  },
  "pipelines": [
   {
@@ -1092,9 +1092,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-04T08:22:31Z",
-    "durationSec": 56,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47296974380"
+    "startedAt": "2026-12-08T03:09:18Z",
+    "durationSec": 52,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47976546025"
    },
    "recent": {
     "runs": 10,
@@ -5243,7 +5243,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-08T03:17:00Z",
+   "nextRun": "2026-12-08T06:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5569,7 +5569,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-08T03:10:00Z",
+   "nextRun": "2026-12-08T06:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5605,11 +5605,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-08T02:46:04Z"
+     "lastChange": "2026-12-08T03:10:00Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-08T02:46:04Z"
+     "lastChange": "2026-12-08T03:10:00Z"
     },
     {
      "path": "data/products"
@@ -5620,7 +5620,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-08T02:51:55Z"
+     "lastChange": "2026-12-08T03:07:55Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5712,7 +5712,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 3.0
   },
   {
