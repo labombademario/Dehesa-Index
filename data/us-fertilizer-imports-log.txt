@@ -1,10 +1,10 @@
-16:42:36 310210: 11000 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 416.6 USD/t
-16:42:40 310230: 2986 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 343.8 USD/t
-16:42:45 310280: 2267 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 299.1 USD/t
-16:42:48 310221: 3750 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 261.0 USD/t
-16:42:53 310420: 4899 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 286.6 USD/t
-16:42:58 310530: 3654 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 859.5 USD/t
-16:43:03 310520: 5758 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 988.5 USD/t
-16:43:06 281410: 2589 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 626.4 USD/t
-16:43:13 280920: 10457 filas, unidades ['T'], 129 meses con precio, ultimo 2026-09 1118.5 USD/t
-16:43:14 us-fertilizer-imports.json: 9 productos, ultimo mes 2026-09
+22:03:31 310210: 11098 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 422.8 USD/t
+22:03:36 310230: 3018 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 309.5 USD/t
+22:03:38 310280: 2289 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 305.0 USD/t
+22:03:41 310221: 3783 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 274.4 USD/t
+22:03:44 310420: 4956 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 277.4 USD/t
+22:03:47 310530: 3685 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 841.1 USD/t
+22:03:50 310520: 5811 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 977.1 USD/t
+22:03:53 281410: 2608 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 607.0 USD/t
+22:03:56 280920: 10549 filas, unidades ['T'], 130 meses con precio, ultimo 2026-10 1240.8 USD/t
+22:03:57 us-fertilizer-imports.json: 9 productos, ultimo mes 2026-10
