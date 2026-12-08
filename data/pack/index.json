@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-06",
+ "generatedAt": "2026-12-08",
  "policy": "Solo fuentes con veredicto comercial apto o con condiciones (data/commercial-summary.json). Sin estimaciones ni relleno.",
  "columns": [
   "product_key",
@@ -18,7 +18,7 @@
  "summary": {
   "files": 209,
   "excluded": 0,
-  "rows": 76806
+  "rows": 76807
  },
  "files": [
   {
@@ -137,13 +137,13 @@
    "unit": "lb",
    "currency": "USD",
    "frequency": "monthly",
-   "rows": 797,
+   "rows": 798,
    "first": "1960-01",
-   "last": "2026-09",
+   "last": "2026-11",
    "csv": "data/pack/us/azucar.csv",
    "xlsx": "data/pack/us/azucar.xlsx",
-   "csvBytes": 157970,
-   "xlsxBytes": 41291
+   "csvBytes": 158166,
+   "xlsxBytes": 41329
   },
   {
    "product": "cebada",
