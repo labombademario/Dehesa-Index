@@ -1,173 +1,173 @@
-08:46:19 descargada 32100359 5073 KB
-08:46:20 tabla 32100359 393079 filas
-08:46:20 descartada ca-crop-barley-price: 77 puntos, ultimo 1984
-08:46:20 descartada ca-crop-corn-for-grain-price: 77 puntos, ultimo 1984
-08:46:20 descartada ca-crop-flaxseed-price: 77 puntos, ultimo 1984
-08:46:20 descartada ca-crop-oats-price: 77 puntos, ultimo 1984
-08:46:20 descartada ca-crop-peas-dry-price: 77 puntos, ultimo 1984
-08:46:20 descartada ca-crop-rye-all-price: 77 puntos, ultimo 1984
-08:46:20 descartada ca-crop-sugar-beets-price: 77 puntos, ultimo 1984
-08:46:20 descartada ca-crop-wheat-all-price: 77 puntos, ultimo 1984
-08:46:20 descartada ca-crop-soybeans-price: 44 puntos, ultimo 1984
-08:46:20 descartada ca-crop-canola-rapeseed-price: 42 puntos, ultimo 1984
-08:46:20 descartada ca-crop-sunflower-seed-price: 42 puntos, ultimo 1984
-08:46:20 descartada ca-crop-mustard-seed-price: 34 puntos, ultimo 1984
-08:46:20 descartada ca-crop-lentils-price: 4 puntos, ultimo 1984
-08:46:20 cultivos 77
-08:46:20 descargada 32100358 53 KB
-08:46:20 tabla 32100358 6955 filas
-08:46:20 descartada ca-potato-price: 105 puntos, ultimo 2012
-08:46:20 patata 4
-08:46:21 descargada 32100364 494 KB
-08:46:21 tabla 32100364 46771 filas
-08:46:21 fruta 12
-08:46:21 descargada 32100482 2 KB
-08:46:21 tabla 32100482 140 filas
-08:46:21 descargada 32100483 5 KB
-08:46:21 tabla 32100483 546 filas
-08:46:21 mantequilla y queso 4
-08:46:21 descargada 32100007 129 KB
-08:46:21 tabla 32100007 20674 filas
-08:46:21 existencias 11
-08:46:21 descargada 32100351 321 KB
-08:46:21 tabla 32100351 42282 filas
-08:46:21 entregas 8
-08:46:22 descargada 32100352 70 KB
-08:46:22 tabla 32100352 12672 filas
-08:46:22 molturacion 6
-08:46:22 descargada 32100130 548 KB
-08:46:22 tabla 32100130 51554 filas
-08:46:22 descargada 32100160 67 KB
-08:46:22 tabla 32100160 5434 filas
-08:46:22 descargada 32100129 70 KB
-08:46:22 tabla 32100129 11083 filas
-08:46:22 inventarios 10
-08:46:22 descargada 32100139 101 KB
-08:46:22 tabla 32100139 8162 filas
-08:46:23 descargada 32100200 67 KB
-08:46:23 tabla 32100200 5434 filas
-08:46:23 descargada 32100126 16 KB
-08:46:23 tabla 32100126 1939 filas
-08:46:23 oferta ganado 11
-08:46:23 descargada 32100113 194 KB
-08:46:23 tabla 32100113 26814 filas
-08:46:23 descartada ca-milk-milk-production-total: 396 puntos, ultimo 1978-12
-08:46:23 descargada 32100480 5 KB
-08:46:23 tabla 32100480 546 filas
-08:46:23 lacteos 7
-08:46:23 descargada 32100121 775 KB
-08:46:23 tabla 32100121 121584 filas
-08:46:24 descargada 32100122 708 KB
-08:46:24 tabla 32100122 110036 filas
-08:46:24 descargada 32100117 188 KB
-08:46:24 tabla 32100117 21174 filas
-08:46:24 huevos y aves 9
-08:46:24 descargada 32100045 446 KB
-08:46:24 tabla 32100045 31979 filas
-08:46:25 descargada 32100046 1706 KB
-08:46:25 tabla 32100046 129878 filas
-08:46:25 descargada 32100052 74 KB
-08:46:25 tabla 32100052 8661 filas
-08:46:25 descartada ca-nfi-operating-expenses-and-depreciation-charges: 45 puntos, ultimo 1970
-08:46:25 descartada ca-nfi-supplementary-payments: 32 puntos, ultimo 1970
-08:46:25 descargada 32100098 991 KB
-08:46:26 tabla 32100098 191052 filas
-08:46:26 descargada 18100258 461 KB
-08:46:26 tabla 18100258 39459 filas
-08:46:26 finanzas 50
-08:46:26 descargada 32100038 91 KB
-08:46:26 tabla 32100038 8631 filas
-08:46:26 fertilizantes 9
-08:46:26 descargada 32100049 415 KB
-08:46:26 tabla 32100049 33360 filas
-08:46:27 costes 40
-08:46:27 descargada 32100050 81 KB
-08:46:27 tabla 32100050 9466 filas
-08:46:27 descargada 32100051 41 KB
-08:46:27 tabla 32100051 4760 filas
-08:46:27 balance 10
-08:46:27 descargada 18100001 298 KB
-08:46:27 tabla 18100001 46332 filas
-08:46:27 combustible 9
-08:46:28 descargada 12100163 7754 KB
-08:46:30 tabla 12100163 563580 filas
-08:46:30 comercio 48
-08:46:30 descargada 12100011 1142 KB
-08:46:30 tabla 12100011 93177 filas
-08:46:33 descargada 12100173 26187 KB
-08:46:39 tabla 12100173 13986 filas filtradas
-08:46:39 socios 50
-08:46:39 descargada 32100013 267 KB
-08:46:39 tabla 32100013 21782 filas
-08:46:39 balance de granos 50
-08:46:39 descargada 32100125 14 KB
-08:46:39 tabla 32100125 1812 filas
-08:46:39 vacuno y sacrificio 12
-08:46:47 descargada 12100175 49168 KB
-08:46:56 tabla 12100175 35700 filas filtradas
-08:46:56 comercio por provincia 60
-08:46:57 descargada 32100053 978 KB
-08:46:57 tabla 32100053 72543 filas
-08:46:57 descartada ca-food-rye-flour-prod: 31 puntos, ultimo 1990
-08:46:57 descartada ca-food-rye-flour-stk: 31 puntos, ultimo 1990
-08:46:57 descartada ca-food-oatmeal-and-rolled-oats-prod: 31 puntos, ultimo 1990
-08:46:57 descartada ca-food-oatmeal-and-rolled-oats-stk: 31 puntos, ultimo 1990
-08:46:57 descartada ca-food-honey-stk: 19 puntos, ultimo 1978
-08:46:57 descartada ca-food-salad-oils-prod: 41 puntos, ultimo 2001
-08:46:57 descartada ca-food-salad-oils-stk: 27 puntos, ultimo 2001
-08:46:57 descartada ca-food-potatoes-white-fresh-and-processed-prod: 42 puntos, ultimo 2001
-08:46:57 descartada ca-food-potatoes-white-fresh-and-processed-stk: 28 puntos, ultimo 1987
-08:46:57 descartada ca-food-rice-prod: 33 puntos, ultimo 2013
-08:46:57 balance de alimentos 77
-08:46:57 descargada 32100481 5 KB
-08:46:57 tabla 32100481 448 filas
-08:46:57 balance lacteo trimestral 14
-08:46:57 descargada 18100245 1670 KB
-08:46:58 tabla 18100245 3186 filas filtradas
-08:46:58 precios minoristas 27
-08:46:58 descargada 32100119 82 KB
-08:46:58 tabla 32100119 11283 filas
-08:46:58 huevos anual 3
-08:46:58 descargada 32100353 40 KB
-08:46:58 tabla 32100353 5640 filas
-08:46:58 descargada 32100354 21 KB
-08:46:58 tabla 32100354 2860 filas
-08:46:58 descartada ca-maple-production-of-maple-syrup: 77 puntos, ultimo 2000
-08:46:58 miel y arce 6
-08:46:58 descargada 32100365 1512 KB
-08:46:59 tabla 32100365 121683 filas
-08:46:59 hortalizas 38
-08:46:59 descargada 32100456 186 KB
-08:46:59 tabla 32100456 16684 filas
-08:46:59 invernadero 12
-08:46:59 descargada 32100124 157 KB
-08:46:59 tabla 32100124 13690 filas
-08:46:59 valor por cabeza 12
-08:46:59 descargada 32100132 136 KB
-08:46:59 tabla 32100132 22428 filas
-08:47:00 descargada 32100123 53 KB
-08:47:00 tabla 32100123 9463 filas
-08:47:00 mantequilla (grasa) y huevo procesado 8
-08:47:00 descargada 32100201 11 KB
-08:47:00 tabla 32100201 1521 filas
-08:47:00 descargada 32100151 9 KB
-08:47:00 tabla 32100151 1080 filas
-08:47:00 porcino y explotaciones 7
-08:47:00 descargada 32100131 3 KB
-08:47:00 tabla 32100131 144 filas
-08:47:00 descargada 32100479 2 KB
-08:47:00 tabla 32100479 98 filas
-08:47:00 molienda de trigo 5
-08:47:00 descargada 32100047 8 KB
-08:47:00 tabla 32100047 1100 filas
-08:47:00 descargada 32100106 85 KB
-08:47:00 tabla 32100106 6182 filas
-08:47:00 tierra y pagos directos 12
-08:47:00 descargada 32100036 15 KB
-08:47:00 tabla 32100036 2160 filas
-08:47:01 descargada 32100037 7 KB
-08:47:01 tabla 32100037 748 filas
-08:47:01 descargada 32100039 21 KB
-08:47:01 tabla 32100039 3200 filas
-08:47:01 fert_more 23
-08:47:01 series 713
+04:35:12 descargada 32100359 5076 KB
+04:35:14 tabla 32100359 393199 filas
+04:35:14 descartada ca-crop-barley-price: 77 puntos, ultimo 1984
+04:35:14 descartada ca-crop-corn-for-grain-price: 77 puntos, ultimo 1984
+04:35:14 descartada ca-crop-flaxseed-price: 77 puntos, ultimo 1984
+04:35:14 descartada ca-crop-oats-price: 77 puntos, ultimo 1984
+04:35:14 descartada ca-crop-peas-dry-price: 77 puntos, ultimo 1984
+04:35:14 descartada ca-crop-rye-all-price: 77 puntos, ultimo 1984
+04:35:14 descartada ca-crop-sugar-beets-price: 77 puntos, ultimo 1984
+04:35:14 descartada ca-crop-wheat-all-price: 77 puntos, ultimo 1984
+04:35:14 descartada ca-crop-soybeans-price: 44 puntos, ultimo 1984
+04:35:14 descartada ca-crop-canola-rapeseed-price: 42 puntos, ultimo 1984
+04:35:14 descartada ca-crop-sunflower-seed-price: 42 puntos, ultimo 1984
+04:35:14 descartada ca-crop-mustard-seed-price: 34 puntos, ultimo 1984
+04:35:14 descartada ca-crop-lentils-price: 4 puntos, ultimo 1984
+04:35:14 cultivos 77
+04:35:14 descargada 32100358 54 KB
+04:35:14 tabla 32100358 6988 filas
+04:35:14 descartada ca-potato-price: 105 puntos, ultimo 2012
+04:35:14 patata 4
+04:35:15 descargada 32100364 494 KB
+04:35:15 tabla 32100364 46771 filas
+04:35:15 fruta 12
+04:35:15 descargada 32100482 2 KB
+04:35:15 tabla 32100482 140 filas
+04:35:16 descargada 32100483 5 KB
+04:35:16 tabla 32100483 546 filas
+04:35:16 mantequilla y queso 4
+04:35:16 descargada 32100007 129 KB
+04:35:16 tabla 32100007 20674 filas
+04:35:16 existencias 11
+04:35:17 descargada 32100351 321 KB
+04:35:17 tabla 32100351 42282 filas
+04:35:17 entregas 8
+04:35:17 descargada 32100352 70 KB
+04:35:17 tabla 32100352 12672 filas
+04:35:17 molturacion 6
+04:35:18 descargada 32100130 548 KB
+04:35:18 tabla 32100130 51554 filas
+04:35:19 descargada 32100160 67 KB
+04:35:19 tabla 32100160 5434 filas
+04:35:19 descargada 32100129 70 KB
+04:35:19 tabla 32100129 11083 filas
+04:35:19 inventarios 10
+04:35:19 descargada 32100139 101 KB
+04:35:19 tabla 32100139 8162 filas
+04:35:20 descargada 32100200 67 KB
+04:35:20 tabla 32100200 5434 filas
+04:35:20 descargada 32100126 16 KB
+04:35:20 tabla 32100126 1939 filas
+04:35:20 oferta ganado 11
+04:35:21 descargada 32100113 194 KB
+04:35:21 tabla 32100113 26814 filas
+04:35:21 descartada ca-milk-milk-production-total: 396 puntos, ultimo 1978-12
+04:35:21 descargada 32100480 5 KB
+04:35:21 tabla 32100480 546 filas
+04:35:21 lacteos 7
+04:35:22 descargada 32100121 775 KB
+04:35:22 tabla 32100121 121584 filas
+04:35:23 descargada 32100122 708 KB
+04:35:23 tabla 32100122 110036 filas
+04:35:23 descargada 32100117 188 KB
+04:35:23 tabla 32100117 21174 filas
+04:35:23 huevos y aves 9
+04:35:24 descargada 32100045 446 KB
+04:35:24 tabla 32100045 31979 filas
+04:35:25 descargada 32100046 1706 KB
+04:35:26 tabla 32100046 129878 filas
+04:35:26 descargada 32100052 74 KB
+04:35:26 tabla 32100052 8661 filas
+04:35:26 descartada ca-nfi-operating-expenses-and-depreciation-charges: 45 puntos, ultimo 1970
+04:35:26 descartada ca-nfi-supplementary-payments: 32 puntos, ultimo 1970
+04:35:27 descargada 32100098 994 KB
+04:35:28 tabla 32100098 191574 filas
+04:35:28 descargada 18100258 461 KB
+04:35:29 tabla 18100258 39459 filas
+04:35:29 finanzas 50
+04:35:29 descargada 32100038 91 KB
+04:35:29 tabla 32100038 8631 filas
+04:35:29 fertilizantes 9
+04:35:29 descargada 32100049 415 KB
+04:35:29 tabla 32100049 33360 filas
+04:35:29 costes 40
+04:35:30 descargada 32100050 81 KB
+04:35:30 tabla 32100050 9466 filas
+04:35:30 descargada 32100051 41 KB
+04:35:30 tabla 32100051 4760 filas
+04:35:30 balance 10
+04:35:31 descargada 18100001 298 KB
+04:35:31 tabla 18100001 46332 filas
+04:35:31 combustible 9
+04:35:34 descargada 12100163 7754 KB
+04:35:36 tabla 12100163 563580 filas
+04:35:36 comercio 48
+04:35:37 descargada 12100011 1142 KB
+04:35:37 tabla 12100011 93177 filas
+04:35:44 descargada 12100173 26187 KB
+04:35:52 tabla 12100173 13986 filas filtradas
+04:35:52 socios 50
+04:35:53 descargada 32100013 267 KB
+04:35:53 tabla 32100013 21782 filas
+04:35:53 balance de granos 50
+04:35:53 descargada 32100125 14 KB
+04:35:53 tabla 32100125 1812 filas
+04:35:53 vacuno y sacrificio 12
+04:36:08 descargada 12100175 49168 KB
+04:36:22 tabla 12100175 35700 filas filtradas
+04:36:22 comercio por provincia 60
+04:36:22 descargada 32100053 978 KB
+04:36:23 tabla 32100053 72543 filas
+04:36:23 descartada ca-food-rye-flour-prod: 31 puntos, ultimo 1990
+04:36:23 descartada ca-food-rye-flour-stk: 31 puntos, ultimo 1990
+04:36:23 descartada ca-food-oatmeal-and-rolled-oats-prod: 31 puntos, ultimo 1990
+04:36:23 descartada ca-food-oatmeal-and-rolled-oats-stk: 31 puntos, ultimo 1990
+04:36:23 descartada ca-food-honey-stk: 19 puntos, ultimo 1978
+04:36:23 descartada ca-food-salad-oils-prod: 41 puntos, ultimo 2001
+04:36:23 descartada ca-food-salad-oils-stk: 27 puntos, ultimo 2001
+04:36:23 descartada ca-food-potatoes-white-fresh-and-processed-prod: 42 puntos, ultimo 2001
+04:36:23 descartada ca-food-potatoes-white-fresh-and-processed-stk: 28 puntos, ultimo 1987
+04:36:23 descartada ca-food-rice-prod: 33 puntos, ultimo 2013
+04:36:23 balance de alimentos 77
+04:36:23 descargada 32100481 5 KB
+04:36:23 tabla 32100481 448 filas
+04:36:23 balance lacteo trimestral 14
+04:36:24 descargada 18100245 1670 KB
+04:36:24 tabla 18100245 3186 filas filtradas
+04:36:24 precios minoristas 27
+04:36:25 descargada 32100119 82 KB
+04:36:25 tabla 32100119 11283 filas
+04:36:25 huevos anual 3
+04:36:25 descargada 32100353 40 KB
+04:36:25 tabla 32100353 5640 filas
+04:36:26 descargada 32100354 21 KB
+04:36:26 tabla 32100354 2860 filas
+04:36:26 descartada ca-maple-production-of-maple-syrup: 77 puntos, ultimo 2000
+04:36:26 miel y arce 6
+04:36:26 descargada 32100365 1512 KB
+04:36:27 tabla 32100365 121683 filas
+04:36:27 hortalizas 38
+04:36:27 descargada 32100456 186 KB
+04:36:28 tabla 32100456 16684 filas
+04:36:28 invernadero 12
+04:36:28 descargada 32100124 157 KB
+04:36:28 tabla 32100124 13690 filas
+04:36:28 valor por cabeza 12
+04:36:29 descargada 32100132 136 KB
+04:36:29 tabla 32100132 22428 filas
+04:36:29 descargada 32100123 53 KB
+04:36:29 tabla 32100123 9463 filas
+04:36:29 mantequilla (grasa) y huevo procesado 8
+04:36:30 descargada 32100201 11 KB
+04:36:30 tabla 32100201 1521 filas
+04:36:30 descargada 32100151 9 KB
+04:36:30 tabla 32100151 1080 filas
+04:36:30 porcino y explotaciones 7
+04:36:30 descargada 32100131 3 KB
+04:36:30 tabla 32100131 144 filas
+04:36:30 descargada 32100479 2 KB
+04:36:30 tabla 32100479 98 filas
+04:36:30 molienda de trigo 5
+04:36:31 descargada 32100047 8 KB
+04:36:31 tabla 32100047 1100 filas
+04:36:31 descargada 32100106 85 KB
+04:36:31 tabla 32100106 6182 filas
+04:36:31 tierra y pagos directos 12
+04:36:32 descargada 32100036 15 KB
+04:36:32 tabla 32100036 2160 filas
+04:36:32 descargada 32100037 7 KB
+04:36:32 tabla 32100037 748 filas
+04:36:32 descargada 32100039 21 KB
+04:36:32 tabla 32100039 3200 filas
+04:36:32 fert_more 23
+04:36:32 series 713
