@@ -49381,6 +49381,7 @@ avena,eu,eu_agrifood,2026-11-01,2026-12-04,2026-12-04,127.38,EUR,tonelada,weekly
 azucar_mundo,eu,world_bank,2026-11-01,2026-12-02,2026-12-04,0.39,USD,kg,monthly,verified,2026-12-04T18:20:03Z,not_comparable,
 azucar_ue,eu,world_bank,2026-11-01,2026-12-02,2026-12-04,0.36,USD,kg,monthly,verified,2026-12-04T18:20:03Z,not_comparable,
 azucar_us,eu,world_bank,2026-11-01,2026-12-02,2026-12-04,0.9,USD,kg,monthly,verified,2026-12-04T18:20:03Z,not_comparable,
+azucar,us,usda_ers,2026-11-01,,2026-12-08,0.6,USD,lb,monthly,verified,2026-12-08T01:23:40.000Z,directional,
 banana_ue,eu,world_bank,2026-11-01,2026-12-02,2026-12-04,1.08,USD,kg,monthly,verified,2026-12-04T18:20:03Z,not_comparable,
 banana_us,eu,world_bank,2026-11-01,2026-12-02,2026-12-04,1.21,USD,kg,monthly,verified,2026-12-04T18:20:03Z,not_comparable,
 cacahuete,eu,world_bank,2026-11-01,2026-12-02,2026-12-04,1638,USD,tonelada,monthly,verified,2026-12-04T18:20:03Z,not_comparable,
