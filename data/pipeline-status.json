@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T02:04:00Z",
+ "generatedAt": "2026-12-08T02:30:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
-  "late": 2,
+  "ok": 334,
+  "late": 3,
   "error": 12,
   "not_run": 1,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
   "repoGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
-  "checkedAt": "2026-12-08T02:04:00Z"
+  "checkedAt": "2026-12-08T02:30:00Z"
  },
  "pipelines": [
   {
@@ -4039,9 +4039,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-04T20:59:59Z",
-    "durationSec": 48,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47424188391"
+    "startedAt": "2026-12-08T02:19:14Z",
+    "durationSec": 46,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47969830738"
    },
    "recent": {
     "runs": 10,
@@ -5083,9 +5083,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-05T03:42:25Z",
-    "durationSec": 46,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47474724978"
+    "startedAt": "2026-12-08T02:26:32Z",
+    "durationSec": 56,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47970832444"
    },
    "recent": {
     "runs": 10,
@@ -5606,11 +5606,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-08T01:23:48Z"
+     "lastChange": "2026-12-08T02:27:19Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-08T01:23:48Z"
+     "lastChange": "2026-12-08T02:27:19Z"
     },
     {
      "path": "data/products"
@@ -5621,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-08T01:37:48Z"
+     "lastChange": "2026-12-08T02:07:11Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7145,7 +7145,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 14.8
   },
   {
@@ -7939,7 +7939,7 @@
    "crons": [
     "30 2 * * *"
    ],
-   "nextRun": "2026-12-08T02:30:00Z",
+   "nextRun": "2026-12-09T02:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
