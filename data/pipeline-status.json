@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-07T23:26:00Z",
+ "generatedAt": "2026-12-08T00:04:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
   "repoGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
-  "checkedAt": "2026-12-07T23:26:00Z"
+  "checkedAt": "2026-12-08T00:04:00Z"
  },
  "pipelines": [
   {
@@ -100,7 +100,7 @@
     "45 23 * * 1-5",
     "30 13 * * 6"
    ],
-   "nextRun": "2026-12-07T23:45:00Z",
+   "nextRun": "2026-12-08T23:45:00Z",
    "files": [
     {
      "path": "data/ams"
@@ -904,13 +904,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-07T16:32:00Z",
-    "durationSec": 47,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/42391762659"
+    "startedAt": "2026-12-07T23:52:55Z",
+    "durationSec": 44,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47948578799"
    },
    "recent": {
-    "runs": 2,
-    "success": 2,
+    "runs": 3,
+    "success": 3,
     "failed": 0
    },
    "status": "ok",
@@ -1060,7 +1060,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-07T23:40:00Z",
+   "nextRun": "2026-12-08T23:40:00Z",
    "files": [
     {
      "path": "data/ca"
@@ -5621,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-07T23:12:21Z"
+     "lastChange": "2026-12-07T23:29:19Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7131,7 +7131,7 @@
     "15 14 * * 1-5",
     "30 23 * * 1-5"
    ],
-   "nextRun": "2026-12-07T23:30:00Z",
+   "nextRun": "2026-12-08T14:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7732,7 +7732,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-07T23:40:00Z",
+   "nextRun": "2026-12-08T23:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8101,7 +8101,7 @@
     "55 23 * * *",
     "40 6 * * 1"
    ],
-   "nextRun": "2026-12-07T23:55:00Z",
+   "nextRun": "2026-12-08T23:55:00Z",
    "files": [
     {
      "path": "data/news-archive"
