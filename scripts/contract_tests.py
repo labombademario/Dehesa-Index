@@ -5879,7 +5879,7 @@ def _it_regions_le_total(doc, errs, what, axis, G, tol=1.03):
             parts = [v[j] for a, v in e["v"].items() if A.get(a, {}).get("kind") == "region" and a not in ("ITD1", "ITD2") and v[j] is not None]
             if tot and len(parts) >= 15 and sum(parts) > tol * tot: errs.append("%s %s %s: las regiones suman %.0f e Italia %.0f" % (what, c, doc[axis][j], sum(parts), tot)); break
 def it_istat_crops(doc, errs, warns, stats):
-    """Cultivos: años ordenados, una cifra por año, superficie por cultivo < 10 Mha, produccion < 60 Mt, las regiones no suman mas de un 3 % por encima de Italia y el rendimiento nacional (t/ha) entre 0,1 y 150."""
+    """Cultivos: años ordenados, una cifra por año, superficie por cultivo < 10 Mha, produccion < 60 Mt, las regiones no suman mas de un 3 % por encima de Italia y el rendimiento nacional (t/ha) entre 0,1 y 150 (por debajo de 1.000 ha solo avisa: cultivos residuales con cifras del ISTAT poco fiables)."""
     if not _it_axis_ok(doc["years"], errs, "cultivos"): return
     C = doc["crops"]
     stats["series"] = _it_vals_ok(doc, errs, "cultivos", "years", [("a", {c: {"v": e["a"]} for c, e in C.items()})], 1e7) + _it_vals_ok(doc, errs, "cultivos", "years", [("p", {c: {"v": e["p"]} for c, e in C.items()})], 6e7)
@@ -5888,7 +5888,9 @@ def it_istat_crops(doc, errs, warns, stats):
         a = e["a"].get("IT"); p = e["p"].get("IT")
         if a and p:
             for j in range(len(a)):
-                if a[j] and p[j] and not 0.1 < p[j] / a[j] < 150: errs.append("cultivos %s %s: %.1f t/ha fuera de 0,1-150" % (c, doc["years"][j], p[j] / a[j])); break
+                if a[j] and p[j] and not 0.1 < p[j] / a[j] < 150:
+                    if a[j] < 1000: warns.append("cultivos %s %s: %.2f t/ha fuera de 0,1-150 en solo %d ha (cifra del ISTAT; cultivo residual, no bloquea)" % (c, doc["years"][j], p[j] / a[j], a[j])); break   # p. ej. CROOIN 2026: 314 ha y 140 q segun el ISTAT
+                    errs.append("cultivos %s %s: %.1f t/ha fuera de 0,1-150" % (c, doc["years"][j], p[j] / a[j])); break
 def it_istat_crops_prov(doc, errs, warns, stats):
     """Cultivos por provincia: mismas reglas que el fichero regional (provincias no superan Italia, rendimiento 0,1-150 t/ha) y al menos 100 provincias."""
     if sum(1 for a in doc["areas"].values() if a.get("kind") == "province") < 100: errs.append("menos de 100 provincias")
