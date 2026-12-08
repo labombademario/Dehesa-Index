@@ -140,7 +140,7 @@
       (ST.real && r ? '<div class="di-movers-hint" style="margin:0 0 6px">' + esc(rfill(w[1], { src: RSRC[r.d.src] || r.d.name, base: r.d.base, ref: rref(r.d) })) + ' ' + nf(cur0.latest, dec(cur0.latest)) + ' ' + esc(cur0.unit) + (r.d.miss ? '. ' + esc(rfill(w[2], { n: r.d.miss })) : '') + ' ' + esc(w[3]) + cite + '</div>' : '') +
       (ST.real && RCPI && cur._realNo ? '<div class="di-movers-hint" style="margin:0 0 6px">' + esc(w[4]) + '</div>' : '');
   }
-  fetch('data/fx-history.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { if (d && d.currencies) { FX = d; if (DATA) build(); } }).catch(function () {});
+  fetch('data/fx-history.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { if (d && d.currencies) { FX = d; if (DATA && BUILT) build(); } }).catch(function () {});
   var PS = null,
     LV = { es: ['Linaje del dato', 'Fichero', 'último cambio', 'próxima ejecución prevista', 'última ejecución'], en: ['Data lineage', 'File', 'last change', 'next run due', 'last run'], fr: ['Lignage de la donnée', 'Fichier', 'dernier changement', 'prochaine exécution prévue', 'dernière exécution'], it: ['Lignaggio del dato', 'File', 'ultima modifica', 'prossima esecuzione prevista', 'ultima esecuzione'] };
   function dshort(i) { try { return new Date(i).toLocaleDateString(lang(), { day: 'numeric', month: 'short', year: 'numeric' }); } catch (e) { return String(i).slice(0, 10); } }
@@ -1006,10 +1006,10 @@
   function setTab() { document.title = tabTitle(tt()); }
   window.DehesaShared.init('informacion');
   var prev = window.DehesaShared.onLangChange;
-  window.DehesaShared.onLangChange = function () { if (prev) prev.apply(this, arguments); shell(); build(); if (LABELS_ON && window.DILabelTl && !window.DILabelTl.ready(lang())) window.DILabelTl.load(lang()).then(function (ok) { if (ok) { shell(); build(); } }); };
+  window.DehesaShared.onLangChange = function () { if (prev) prev.apply(this, arguments); shell(); build(); if (LABELS_ON && window.DILabelTl && !window.DILabelTl.ready(lang())) window.DILabelTl.load(lang()).then(function (ok) { if (ok) { shell(); if (BUILT) build(); } }); };
   // Glosario de etiquetas: activo (presupuesto 530 KB gz, 8-oct-2026)
   var LABELS_ON = true;
-  if (LABELS_ON && window.DILabelTl && !window.DILabelTl.ready(lang())) window.DILabelTl.load(lang()).then(function (ok) { if (ok) { shell(); build(); } });
+  if (LABELS_ON && window.DILabelTl && !window.DILabelTl.ready(lang())) window.DILabelTl.load(lang()).then(function (ok) { if (ok) { shell(); if (BUILT) build(); } });
   shell();
   var q = new URLSearchParams(window.location.search); if (q.get('c')) ST.c = q.get('c').toUpperCase(); if (q.get('g')) ST.g = q.get('g'); if (q.get('s')) ST.s = q.get('s'); var REQS = q.get('s') || '', SNOTE = null;   /* enlace a una serie concreta: si cambio de id o ya no existe, se dice (no se cambia de serie en silencio) */ if (q.get('r')) ST.r = q.get('r'); if (q.get('cmp')) { var cm = q.get('cmp').split(':'); if (cm.length > 1 && cm[0].toUpperCase() === ST.c) ST.cmp = { cc: cm[0].toUpperCase(), id: cm.slice(1).join(':') }; } if (q.get('fx') === '1') ST.fx = true; if (q.get('real') === '1' && !ST.fx) { ST.real = true; window.addEventListener('load', function () { if (window.DehesaChart && window.DehesaChart.real) window.DehesaChart.real.load().then(function (d) { RCPI = d || false; if (DATA) build(); }); }); }
   /* Carga por catalogo (capa de datos unificada): manifiesto -> catalogo del pais -> trozo de la serie. Nunca se piden los *-stats.json. */
