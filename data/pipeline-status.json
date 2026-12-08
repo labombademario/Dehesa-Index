@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T07:19:00Z",
+ "generatedAt": "2026-12-08T07:38:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 333,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
   "repoGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
-  "checkedAt": "2026-12-08T07:19:00Z"
+  "checkedAt": "2026-12-08T07:38:00Z"
  },
  "pipelines": [
   {
@@ -646,7 +646,7 @@
    "crons": [
     "20 7 8 * *"
    ],
-   "nextRun": "2026-12-08T07:20:00Z",
+   "nextRun": "2027-01-08T07:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -743,8 +743,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-08T04:58:11Z",
-    "durationSec": 66,
+    "startedAt": "2026-12-08T07:37:36Z",
+    "durationSec": 60,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47990561511",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError(\"https://open.alberta.ca/api/3/action/package_search?q=%22Alberta+farm+input+prices%22&rows=60: <HTTPError 403: 'Forbidden'>\")"
    },
@@ -3804,7 +3804,7 @@
    "crons": [
     "25 7 * * 2"
    ],
-   "nextRun": "2026-12-08T07:25:00Z",
+   "nextRun": "2026-12-15T07:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4640,7 +4640,7 @@
    "crons": [
     "25 7 * * 2,5"
    ],
-   "nextRun": "2026-12-08T07:25:00Z",
+   "nextRun": "2026-12-11T07:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5107,8 +5107,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-08T03:27:33Z",
-    "durationSec": 74,
+    "startedAt": "2026-12-08T07:37:37Z",
+    "durationSec": 67,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47978953363",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · SEMANA DESCARTADA cattle-sheep-goat-prices-2026-12-04.pdf: Killarney: fecha de venta 2153-10-31 fuera de la semana del informe 2026-12-04"
    },
@@ -5335,7 +5335,7 @@
    "crons": [
     "30 7 * * 2,5"
    ],
-   "nextRun": "2026-12-08T07:30:00Z",
+   "nextRun": "2026-12-11T07:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5622,7 +5622,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-08T07:05:21Z"
+     "lastChange": "2026-12-08T07:22:35Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5792,7 +5792,7 @@
    "crons": [
     "30 7 * * *"
    ],
-   "nextRun": "2026-12-08T07:30:00Z",
+   "nextRun": "2026-12-09T07:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7248,7 +7248,7 @@
    "crons": [
     "25 7 8 * *"
    ],
-   "nextRun": "2026-12-08T07:25:00Z",
+   "nextRun": "2027-01-08T07:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7623,9 +7623,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-05T03:37:03Z",
-    "durationSec": 86,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47474242316"
+    "startedAt": "2026-12-08T07:38:12Z",
+    "durationSec": 93,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48012342859"
    },
    "recent": {
     "runs": 10,
