@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T21:37:00Z",
+ "generatedAt": "2026-12-08T21:55:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-08T10:54:25.134892+00:00",
   "repoGeneratedAt": "2026-12-08T10:54:25.134892+00:00",
-  "checkedAt": "2026-12-08T21:37:00Z"
+  "checkedAt": "2026-12-08T21:55:00Z"
  },
  "pipelines": [
   {
@@ -1534,9 +1534,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-02T07:46:07Z",
-    "durationSec": 74,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/46835370162"
+    "startedAt": "2026-12-08T21:50:57Z",
+    "durationSec": 87,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48169792751"
    },
    "recent": {
     "runs": 10,
@@ -5222,7 +5222,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-08T21:47:00Z",
+   "nextRun": "2026-12-09T00:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5622,7 +5622,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-08T21:24:00Z"
+     "lastChange": "2026-12-08T21:41:13Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6138,7 +6138,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-08T21:40:00Z",
+   "nextRun": "2026-12-09T05:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7848,7 +7848,7 @@
    "crons": [
     "45 21 * * 1-5"
    ],
-   "nextRun": "2026-12-08T21:45:00Z",
+   "nextRun": "2026-12-09T21:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7863,7 +7863,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 72.0
   },
   {
    "workflow": "update-us-snotel.yml",
@@ -7973,9 +7973,9 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/43616644567"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 9,
-    "failed": 1
+    "failed": 0
    },
    "status": "ok",
    "expectedEveryHours": 600.0
