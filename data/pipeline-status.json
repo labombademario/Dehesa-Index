@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T03:20:00Z",
+ "generatedAt": "2026-12-08T03:39:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
-  "late": 4,
-  "error": 11,
+  "late": 3,
+  "error": 12,
   "not_run": 1,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
   "repoGeneratedAt": "2026-12-07T22:49:18.309543+00:00",
-  "checkedAt": "2026-12-08T03:20:00Z"
+  "checkedAt": "2026-12-08T03:39:00Z"
  },
  "pipelines": [
   {
@@ -5104,18 +5104,19 @@
    "nextRun": "2026-12-11T22:30:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-05T03:41:40Z",
-    "durationSec": 40,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47474658328"
+    "startedAt": "2026-12-08T03:27:33Z",
+    "durationSec": 74,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47978953363",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · SEMANA DESCARTADA cattle-sheep-goat-prices-2026-12-04.pdf: Killarney: fecha de venta 2153-10-31 fuera de la semana del informe 2026-12-04"
    },
    "recent": {
     "runs": 10,
-    "success": 10,
-    "failed": 0
+    "success": 9,
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 104.3
   },
   {
@@ -5620,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-08T03:07:55Z"
+     "lastChange": "2026-12-08T03:23:43Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7135,16 +7136,16 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-05T04:36:22Z",
-    "durationSec": 45,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47479543037"
+    "startedAt": "2026-12-08T03:31:00Z",
+    "durationSec": 48,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47979415301"
    },
    "recent": {
     "runs": 10,
     "success": 10,
     "failed": 0
    },
-   "status": "late",
+   "status": "ok",
    "expectedEveryHours": 14.8
   },
   {
@@ -7782,9 +7783,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-04T08:34:33Z",
-    "durationSec": 75,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47298734464"
+    "startedAt": "2026-12-08T03:29:20Z",
+    "durationSec": 70,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47979180303"
    },
    "recent": {
     "runs": 10,
@@ -7805,9 +7806,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-06T21:57:24Z",
-    "durationSec": 89,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47707056125"
+    "startedAt": "2026-12-08T03:38:37Z",
+    "durationSec": 70,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47980415102"
    },
    "recent": {
     "runs": 10,
