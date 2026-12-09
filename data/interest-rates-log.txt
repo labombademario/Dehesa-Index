@@ -1,8 +1,6 @@
-19:05:33 us-policy-rate: 444 puntos, ultimo 2026-12=3.89 (primaria)
-19:05:33   error https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?format=csvdata&startPeriod=: HTTP Error 503: Service Temporarily Unavailable
-19:05:36   error https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.MRR_FR.LEV?format=csvdata&startPeriod=: HTTP Error 503: Service Temporarily Unavailable
-19:05:39 eu-policy-rate: 46 puntos, ultimo 2026-09=2.65 (primaria)
-19:05:40 eu-deposit-rate: 64 puntos, ultimo 2026-09=2.5 (primaria)
-19:05:40 ca-policy-rate: 213 puntos, ultimo 2026-12=2.5 (primaria)
-19:05:41 au-policy-rate: 436 puntos, ultimo 2026-11=4.83 (primaria)
-19:05:42 uk-policy-rate: 444 puntos, ultimo 2026-12=4.0 (primaria)
+21:44:32 us-policy-rate: sin datos
+21:44:33 eu-policy-rate: 46 puntos, ultimo 2026-09=2.65 (primaria)
+21:44:34 eu-deposit-rate: 64 puntos, ultimo 2026-09=2.5 (primaria)
+21:44:35 ca-policy-rate: 213 puntos, ultimo 2026-12=2.5 (primaria)
+21:44:36 au-policy-rate: 436 puntos, ultimo 2026-11=4.83 (primaria)
+21:44:37 uk-policy-rate: 444 puntos, ultimo 2026-12=4.0 (primaria)
