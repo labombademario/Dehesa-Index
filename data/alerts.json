@@ -1,8 +1,16 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T23:54:00.536Z",
+  "generatedAt": "2026-12-09T02:56:09.646Z",
   "status": "informational",
   "rules": [
+    {
+      "type": "stale_data",
+      "product": "azucar",
+      "region": "eu",
+      "sourceId": "eu_agrifood",
+      "severity": "watch",
+      "message": "Latest observation is older than the configured freshness threshold."
+    },
     {
       "type": "stale_data",
       "product": "coste_maiz_etanol_us",
