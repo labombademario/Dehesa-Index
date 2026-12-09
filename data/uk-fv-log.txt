@@ -1,2 +1,2 @@
-CSV https://assets.publishing.service.gov.uk/media/6b001ada2c7ef31e8b207901/fruitvegprices-261123.csv
-series 72 ultimo dato 2026-11-23
+CSV https://assets.publishing.service.gov.uk/media/6b12a0d7aff8a57535c697c0/fruitvegprices-261207.csv
+series 72 ultimo dato 2026-12-07
