@@ -326,6 +326,34 @@ def clean_label(s):
     return re.sub(r"\s+", " ", t)
 
 
+def dedupe(out):
+    """La misma serie dos veces (el boletin renumera tablas o filas y la edicion vieja se conserva con su numero; caso del 8-dic-2026 en Porcins,
+    Gros bovins y Ovins): misma etiqueta, grupo y unidad, al menos 12 meses en comun y TODOS con el mismo valor. Se queda una sola, la de dato
+    mas reciente (luego la mas larga), con los meses de la otra que le falten. Si un solo valor comun difiere, se conservan las dos.
+    scripts/guard-series-loss.py y data/series-renames.json llevan el id que se va al que se queda."""
+    keep = []
+    for x in sorted(out, key=lambda s: (s["latestPeriod"], len(s["points"])), reverse=True):
+        px = dict(x["points"])
+        twin = None
+        for k in keep:
+            if (k["label"], k["group"], k["unit"]) != (x["label"], x["group"], x["unit"]):
+                continue
+            pk = dict(k["points"])
+            com = [p for p in px if p in pk]
+            if len(com) >= 12 and all(abs(px[p] - pk[p]) <= 1e-9 * max(1, abs(px[p])) for p in com):
+                twin = k
+                break
+        if twin is None:
+            keep.append(x)
+            continue
+        pk = dict(twin["points"])
+        for p, v in px.items():
+            pk.setdefault(p, v)
+        twin["points"] = [[p, pk[p]] for p in sorted(pk)]
+    kept = {id(k) for k in keep}
+    return [x for x in out if id(x) in kept]
+
+
 def stats(sheets, now):
     out = []
     allm = [max(p for p in s["pts"] if re.fullmatch(r"\d{4}-\d{2}", p)) for d in sheets.values() for s in d["series"] if any(re.fullmatch(r"\d{4}-\d{2}", p) for p in s["pts"])]
@@ -359,6 +387,7 @@ def stats(sheets, now):
             lab = "%s - %s, %s, France (BulConj)" % (lab, ctx, SHEET_ES.get(key, name))
             out.append({"id": "fr-bulconj-" + d["file"][:-5] + "-" + slug(s["id"].replace("|", "-"))[:90], "group": grp, "label": lab[:170], "unit": u, "frequency": "monthly",
                         "latestPeriod": pts[-1][0], "latest": last, "changePct": ch, "points": pts, "sourceGroup": "agreste-bulconj"})
+    out = dedupe(out)
     seen = {}
     for x in out:
         n = seen.get(x["id"], 0)

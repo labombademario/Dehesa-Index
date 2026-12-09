@@ -38,4 +38,13 @@ check(fb.unit_short("Euro / tonne") == "€/t" and fb.unit_short("Euro / kg carc
 sheets = {"Céréales": {"file": "cereales.json", "title": "t", "series": [dict(s, pts={"2025-%02d" % i: 100 + i for i in range(1, 13)}, id="cotations-x|1|euro-tonne", sec="COTATIONS DES CEREALES > Marché", detail="")]}}
 st = fb.stats(sheets, "2026-10-22T00:00:00Z")["countries"]["FR"]["series"]
 check(len(st) == 1 and st[0]["group"] == "prices" and st[0]["unit"] == "€/t" and st[0]["latestPeriod"] == "2025-12" and st[0]["points"][0][0] == "2025-01", "stats")
+# tabla renumerada (8-dic-2026): dos series identicas con la misma etiqueta se quedan en una (la de dato mas reciente, con los meses de la otra)
+pv = [["2021-%02d" % i, 100.0 + i] for i in range(1, 13)]
+a = {"id": "a", "label": "Espagne - Prix", "group": "prices_lv", "unit": "€", "latestPeriod": "2021-12", "points": [["2020-12", 99.0]] + pv}
+b = {"id": "b", "label": "Espagne - Prix", "group": "prices_lv", "unit": "€", "latestPeriod": "2022-01", "points": pv + [["2022-01", 120.0]]}
+d = fb.dedupe([a, b])
+check(len(d) == 1 and d[0]["id"] == "b" and d[0]["points"][0] == ["2020-12", 99.0] and d[0]["points"][-1] == ["2022-01", 120.0], "dedupe: %r" % [x["id"] for x in d])
+c = dict(a, points=[["2021-05", 1.0]] + [p for p in pv if p[0] != "2021-05"])
+check(len(fb.dedupe([c, dict(b)])) == 2, "un valor distinto: se conservan las dos")
+check(len(fb.dedupe([dict(a, label="Pologne - Prix"), dict(b)])) == 2, "etiqueta distinta: se conservan las dos")
 print("ok: test-fr-bulconj")
