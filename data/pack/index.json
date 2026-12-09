@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08",
+ "generatedAt": "2026-12-09",
  "policy": "Solo fuentes con veredicto comercial apto o con condiciones (data/commercial-summary.json). Sin estimaciones ni relleno.",
  "columns": [
   "product_key",
@@ -3663,12 +3663,12 @@
    "currency": "GBP",
    "frequency": "weekly",
    "rows": 520,
-   "first": "2016-12-19",
-   "last": "2026-11-30",
+   "first": "2016-12-26",
+   "last": "2026-12-07",
    "csv": "data/pack/uk/gasolina_uk.csv",
    "xlsx": "data/pack/uk/gasolina_uk.xlsx",
-   "csvBytes": 169550,
-   "xlsxBytes": 31378
+   "csvBytes": 169552,
+   "xlsxBytes": 31379
   },
   {
    "product": "diesel_uk",
@@ -3694,12 +3694,12 @@
    "currency": "GBP",
    "frequency": "weekly",
    "rows": 520,
-   "first": "2016-12-19",
-   "last": "2026-11-30",
+   "first": "2016-12-26",
+   "last": "2026-12-07",
    "csv": "data/pack/uk/diesel_uk.csv",
    "xlsx": "data/pack/uk/diesel_uk.xlsx",
    "csvBytes": 163318,
-   "xlsxBytes": 30769
+   "xlsxBytes": 30774
   },
   {
    "product": "huevos_campero_uk",
