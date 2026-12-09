@@ -26,9 +26,9 @@
 1101 OK 13 series, 649 filas, ultimo 2026-12-04, 21 KB, dims=commodity,group,trade_Activity,region sin_precio={"Report":1}
 1102 OK 4 series, 432 filas, ultimo 2026-12-04, 14 KB, dims=group
 1623 OK 555 series, 6281 filas, ultimo 2026-11-30, 223 KB, dims=commodity,grade,category,community,group,lot_Desc,report_month,region,package sin_precio={"CME Monthly Averages":120,"Dairy Monthly Averages":3,"Fluid Products Monthly Averages":205,"Dry Products Monthly Averages":345,"International Monthly Averages":253}
-1650 OK 58 series, 1071 filas, ultimo 2026-12-01, 30 KB, dims=commodity,class,quality,crop,desc,non-Conventional,pkg sin_precio={"Volumes":145}
+1650 OK 58 series, 1092 filas, ultimo 2026-12-08, 31 KB, dims=commodity,class,quality,crop,desc,non-Conventional,pkg sin_precio={"Volumes":147}
 1655 OK 23 series, 9360 filas, ultimo 2026-12-11, 53 KB, dims=commodity,class,group,trade_location,package sin_precio={"Report Details":2700}
-1716 OK 72 series, 2213 filas, ultimo 2026-11-30, 59 KB, dims=commodity,class,quality,desc,pkg sin_precio={"Volumes":209}
+1716 OK 72 series, 2232 filas, ultimo 2026-12-07, 59 KB, dims=commodity,class,quality,desc,pkg sin_precio={"Volumes":211}
 1725 OK 62 series, 1521 filas, ultimo 2026-12-02, 38 KB, dims=commodity,class,quality,desc,pkg sin_precio={"Volumes":212}
 1778 OK 665 series, 18804 filas, ultimo 2026-12-05, 316 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=2386
 1784 OK 878 series, 35527 filas, ultimo 2026-12-05, 506 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=4129
@@ -47,10 +47,10 @@
 1907 OK 246 series, 14154 filas, ultimo 2026-12-05, 136 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=1511
 1919 OK 134 series, 11693 filas, ultimo 2026-12-05, 159 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=1295
 2011 OK 130 series, 11916 filas, ultimo 2026-12-05, 133 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=1351
-2039 OK 331 series, 13359 filas, ultimo 2026-12-05, 139 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=1396
+2039 OK 331 series, 13357 filas, ultimo 2026-12-05, 139 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=1396
 2041 OK 332 series, 9402 filas, ultimo 2026-12-05, 182 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=520
 2056 OK 346 series, 23716 filas, ultimo 2026-12-05, 239 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=1722
-2082 OK 542 series, 52026 filas, ultimo 2026-12-05, 333 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=4766
+2082 OK 541 series, 52175 filas, ultimo 2026-12-07, 333 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=4777
 2091 OK 409 series, 29538 filas, ultimo 2026-12-05, 211 KB, dims=commodity,class,age,category,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,weight_collect,yield_grade descartados_por_ambiguedad=2791
 2106 OK 111 series, 3944 filas, ultimo 2026-12-05, 65 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,offspring_weight_est,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=296
 2167 OK 172 series, 11386 filas, ultimo 2026-12-05, 141 KB, dims=commodity,class,age,dressing,frame,lot_desc,muscle_grade,pregnancy_stage,quality_grade_name,yield_grade descartados_por_ambiguedad=1109
@@ -61,172 +61,172 @@
 2244 OK 259 series, 2611 filas, ultimo 2026-12-03, 85 KB, dims=commodity,class,quality,crop,desc,pkg sin_precio={"Volumes":211}
 2245 OK 39 series, 951 filas, ultimo 2026-11-30, 17 KB, dims=commodity,class,quality,crop,desc,pkg sin_precio={"Volumes":191}
 2246 OK 45 series, 1591 filas, ultimo 2026-12-01, 26 KB, dims=commodity,class,quality,pkg sin_precio={"Volumes":332}
-2277 OK 349 series, 9778 filas, ultimo 2026-12-07, 244 KB, dims=commodity,variety,condition,grade,quality,appearance,crop,district,item_size,organic,properties,repack,origin,package descartados_por_ambiguedad=12 sin_precio={"Report Details":841}
-2278 OK 530 series, 14125 filas, ultimo 2026-12-07, 392 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,crop,district,item_size,properties,repack,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=135 sin_precio={"Report Details":789}
-2279 OK 146 series, 4095 filas, ultimo 2026-12-07, 117 KB, dims=commodity,variety,grade,appearance,district,item_size,properties,repack,origin,package descartados_por_ambiguedad=26 sin_precio={"Report Details":138}
-2280 OK 18 series, 558 filas, ultimo 2026-12-07, 13 KB, dims=commodity,variety,crop,item_size,properties,origin,package sin_precio={"Report Details":86}
-2281 OK 162 series, 4334 filas, ultimo 2026-12-07, 123 KB, dims=commodity,variety,condition,grade,appearance,district,item_size,organic,properties,unit_sales,origin,package descartados_por_ambiguedad=3 sin_precio={"Report Details":52}
-2282 OK 283 series, 6861 filas, ultimo 2026-12-07, 199 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package
-2283 OK 50 series, 1300 filas, ultimo 2026-12-07, 41 KB, dims=commodity,variety,grade,quality,district,item_size,properties,origin,package
-2284 OK 4 series, 108 filas, ultimo 2026-12-07, 3 KB, dims=commodity,variety,appearance,properties,repack,origin,package
-2285 OK 236 series, 5784 filas, ultimo 2026-12-07, 149 KB, dims=commodity,variety,condition,grade,quality,appearance,district,item_size,organic,properties,unit_sales,origin,package descartados_por_ambiguedad=2
-2286 OK 354 series, 9513 filas, ultimo 2026-12-07, 273 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,origin,package
-2287 OK 78 series, 1895 filas, ultimo 2026-12-07, 54 KB, dims=commodity,variety,grade,appearance,district,item_size,organic,properties,repack,origin,package
-2288 OK 12 series, 303 filas, ultimo 2026-12-07, 9 KB, dims=commodity,variety,item_size,properties,repack,origin,package
-2290 OK 381 series, 8925 filas, ultimo 2026-12-07, 233 KB, dims=commodity,variety,condition,grade,quality,appearance,item_size,organic,properties,repack,transportation_mode,origin,package sin_precio={"Report Details":2}
-2291 OK 520 series, 13385 filas, ultimo 2026-12-07, 364 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=103
-2292 OK 87 series, 2281 filas, ultimo 2026-12-07, 59 KB, dims=commodity,variety,grade,appearance,district,item_size,organic,properties,repack,origin,package
-2293 OK 13 series, 324 filas, ultimo 2026-12-07, 10 KB, dims=commodity,variety,grade,item_size,properties,origin,package
-2294 OK 170 series, 3512 filas, ultimo 2026-12-07, 93 KB, dims=commodity,variety,condition,grade,quality,appearance,district,item_size,organic,properties,repack,origin,package
-2295 OK 206 series, 4816 filas, ultimo 2026-12-07, 127 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,crop,district,item_size,organic,properties,repack,storage,transportation_mode,origin,package
-2296 OK 55 series, 1272 filas, ultimo 2026-12-07, 35 KB, dims=commodity,variety,grade,district,item_size,properties,repack,origin,package
-2297 OK 11 series, 261 filas, ultimo 2026-12-07, 7 KB, dims=commodity,variety,crop,item_size,properties,repack,origin,package
-2302 OK 310 series, 7494 filas, ultimo 2026-12-07, 225 KB, dims=commodity,variety,grade,appearance,crop,item_size,organic,properties,unit_sales,origin,package
-2303 OK 442 series, 11670 filas, ultimo 2026-12-07, 318 KB, dims=commodity,variety,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=78
-2304 OK 73 series, 2020 filas, ultimo 2026-12-07, 62 KB, dims=commodity,variety,grade,appearance,item_size,organic,properties,repack,unit_sales,origin,package
-2305 OK 11 series, 250 filas, ultimo 2026-12-07, 8 KB, dims=commodity,variety,grade,appearance,item_size,properties,origin,package
-2306 OK 270 series, 6380 filas, ultimo 2026-12-07, 173 KB, dims=commodity,variety,condition,grade,quality,appearance,crop,district,item_size,properties,transportation_mode,unit_sales,origin,package sin_precio={"Report Details":109}
-2307 OK 271 series, 7289 filas, ultimo 2026-12-07, 199 KB, dims=commodity,variety,environment,grade,quality,appearance,district,item_size,organic,properties,transportation_mode,origin,package descartados_por_ambiguedad=7 sin_precio={"Report Details":53}
-2308 OK 53 series, 1387 filas, ultimo 2026-12-07, 44 KB, dims=commodity,variety,grade,district,item_size,properties,origin,package
-2309 OK 5 series, 112 filas, ultimo 2026-12-07, 3 KB, dims=commodity,variety,crop,district,item_size,properties,origin sin_precio={"Report Details":18}
-2310 OK 110 series, 2867 filas, ultimo 2026-12-07, 78 KB, dims=commodity,variety,condition,grade,quality,appearance,item_size,properties,repack,unit_sales,origin,package
-2311 OK 219 series, 5666 filas, ultimo 2026-12-07, 149 KB, dims=commodity,variety,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package
-2312 OK 26 series, 676 filas, ultimo 2026-12-07, 21 KB, dims=commodity,variety,grade,district,item_size,properties,repack,origin,package
-2313 OK 1 series, 26 filas, ultimo 2026-12-07, 1 KB, dims=
-2314 OK 638 series, 13789 filas, ultimo 2026-12-07, 355 KB, dims=commodity,variety,condition,grade,quality,appearance,district,item_size,organic,properties,repack,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=25
-2315 OK 380 series, 9800 filas, ultimo 2026-12-07, 238 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=117 sin_precio={"Report Details":74}
-2316 OK 87 series, 2077 filas, ultimo 2026-12-07, 58 KB, dims=commodity,variety,condition,grade,appearance,district,item_size,properties,repack,origin,package
-2317 OK 23 series, 553 filas, ultimo 2026-12-07, 18 KB, dims=commodity,variety,condition,grade,appearance,item_size,properties,repack,origin,package
-2318 OK 417 series, 8885 filas, ultimo 2026-12-07, 220 KB, dims=commodity,variety,condition,grade,quality,appearance,district,item_size,organic,properties,unit_sales,origin,package sin_precio={"Report Details":94}
-2319 OK 376 series, 8240 filas, ultimo 2026-12-07, 223 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=1 sin_precio={"Report Details":6}
-2320 OK 86 series, 2120 filas, ultimo 2026-12-07, 63 KB, dims=commodity,variety,grade,quality,appearance,district,item_size,properties,repack,origin,package
-2321 OK 9 series, 183 filas, ultimo 2026-12-07, 6 KB, dims=commodity,variety,grade,item_size,properties,origin,package
-2386 OK 10 series, 260 filas, ultimo 2026-12-07, 9 KB, dims=commodity,var,grade,district,import_export_flag,item_size,organic,rep_cmt,pkg
-2387 SIN SERIES (filas 41, secciones sin precio {"Report Details":1})
-2388 OK 4 series, 84 filas, ultimo 2026-12-07, 3 KB, dims=commodity,var,grade,district,item_size,properties,rep_cmt,pkg sin_precio={"Report Details":2}
-2389 OK 12 series, 100 filas, ultimo 2026-12-03, 3 KB, dims=commodity,var,item_size,rep_cmt,pkg sin_precio={"Report Details":5}
-2390 OK 21 series, 542 filas, ultimo 2026-12-07, 9 KB, dims=commodity,var,district,import_export_flag,item_size,organic,rep_cmt,pkg sin_precio={"Report Details":101}
-2391 OK 9 series, 71 filas, ultimo 2026-12-07, 3 KB, dims=commodity,var,grade,district,import_export_flag,item_size,properties,rep_cmt,market_location_name,pkg sin_precio={"Report Details":7}
-2392 OK 14 series, 364 filas, ultimo 2026-12-07, 11 KB, dims=var,item_size,rep_cmt,pkg
-2393 OK 104 series, 2548 filas, ultimo 2026-12-07, 75 KB, dims=commodity,var,grade,district,import_export_flag,item_size,properties,rep_cmt,unit_sales,pkg
-2394 OK 18 series, 469 filas, ultimo 2026-12-07, 14 KB, dims=var,grade,item_size,pkg
-2395 OK 57 series, 1598 filas, ultimo 2026-12-07, 33 KB, dims=commodity,var,basis_of_sale,district,import_export_flag,item_size,properties,rep_cmt,market_location_name,pkg sin_precio={"Report Details":118}
-2396 OK 38 series, 839 filas, ultimo 2026-12-07, 20 KB, dims=commodity,var,district,item_size,organic,properties,rep_cmt,market_location_name,pkg sin_precio={"Report Details":34}
+2277 OK 352 series, 9772 filas, ultimo 2026-12-08, 246 KB, dims=commodity,variety,condition,grade,quality,appearance,crop,district,item_size,organic,properties,repack,origin,package descartados_por_ambiguedad=11 sin_precio={"Report Details":842}
+2278 OK 526 series, 14136 filas, ultimo 2026-12-08, 390 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,crop,district,item_size,properties,repack,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=136 sin_precio={"Report Details":795}
+2279 OK 145 series, 4094 filas, ultimo 2026-12-08, 117 KB, dims=commodity,variety,grade,appearance,district,item_size,properties,repack,origin,package descartados_por_ambiguedad=26 sin_precio={"Report Details":136}
+2280 OK 18 series, 562 filas, ultimo 2026-12-08, 13 KB, dims=commodity,variety,crop,item_size,properties,origin,package sin_precio={"Report Details":87}
+2281 OK 162 series, 4315 filas, ultimo 2026-12-08, 124 KB, dims=commodity,variety,condition,grade,appearance,district,item_size,organic,properties,unit_sales,origin,package descartados_por_ambiguedad=3 sin_precio={"Report Details":52}
+2282 OK 283 series, 6866 filas, ultimo 2026-12-08, 198 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package
+2283 OK 50 series, 1300 filas, ultimo 2026-12-08, 41 KB, dims=commodity,variety,grade,quality,district,item_size,properties,origin,package
+2284 OK 4 series, 107 filas, ultimo 2026-12-08, 3 KB, dims=commodity,variety,appearance,properties,repack,origin,package
+2285 OK 232 series, 5778 filas, ultimo 2026-12-08, 148 KB, dims=commodity,variety,condition,grade,quality,appearance,district,item_size,organic,properties,unit_sales,origin,package descartados_por_ambiguedad=2
+2286 OK 355 series, 9473 filas, ultimo 2026-12-08, 274 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,origin,package
+2287 OK 79 series, 1891 filas, ultimo 2026-12-08, 54 KB, dims=commodity,variety,grade,appearance,district,item_size,organic,properties,repack,origin,package
+2288 OK 12 series, 304 filas, ultimo 2026-12-08, 10 KB, dims=commodity,variety,item_size,properties,repack,origin,package
+2290 OK 381 series, 8958 filas, ultimo 2026-12-08, 234 KB, dims=commodity,variety,condition,grade,quality,appearance,item_size,organic,properties,repack,transportation_mode,origin,package sin_precio={"Report Details":3}
+2291 OK 516 series, 13373 filas, ultimo 2026-12-08, 365 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=105
+2292 OK 92 series, 2259 filas, ultimo 2026-12-08, 60 KB, dims=commodity,variety,grade,appearance,district,item_size,organic,properties,repack,origin,package
+2293 OK 13 series, 325 filas, ultimo 2026-12-08, 11 KB, dims=commodity,variety,grade,item_size,properties,origin,package
+2294 OK 166 series, 3519 filas, ultimo 2026-12-08, 93 KB, dims=commodity,variety,condition,grade,quality,appearance,district,item_size,organic,properties,repack,unit_sales,origin,package
+2295 OK 211 series, 4769 filas, ultimo 2026-12-08, 129 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,crop,district,item_size,organic,properties,repack,storage,transportation_mode,origin,package
+2296 OK 54 series, 1260 filas, ultimo 2026-12-08, 35 KB, dims=commodity,variety,grade,district,item_size,properties,repack,origin,package
+2297 OK 11 series, 263 filas, ultimo 2026-12-08, 7 KB, dims=commodity,variety,crop,item_size,properties,repack,origin,package
+2302 OK 293 series, 7489 filas, ultimo 2026-12-08, 216 KB, dims=commodity,variety,grade,appearance,crop,item_size,organic,properties,unit_sales,origin,package
+2303 OK 437 series, 11636 filas, ultimo 2026-12-08, 318 KB, dims=commodity,variety,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=79
+2304 OK 73 series, 2013 filas, ultimo 2026-12-08, 62 KB, dims=commodity,variety,grade,appearance,item_size,organic,properties,repack,unit_sales,origin,package
+2305 OK 10 series, 253 filas, ultimo 2026-12-08, 8 KB, dims=commodity,variety,grade,appearance,item_size,properties,origin,package
+2306 OK 270 series, 6412 filas, ultimo 2026-12-08, 175 KB, dims=commodity,variety,condition,grade,quality,appearance,crop,district,item_size,properties,transportation_mode,unit_sales,origin,package sin_precio={"Report Details":106}
+2307 OK 270 series, 7253 filas, ultimo 2026-12-08, 200 KB, dims=commodity,variety,environment,grade,quality,appearance,district,item_size,organic,properties,transportation_mode,origin,package descartados_por_ambiguedad=7 sin_precio={"Report Details":54}
+2308 OK 53 series, 1386 filas, ultimo 2026-12-08, 44 KB, dims=commodity,variety,grade,district,item_size,properties,origin,package
+2309 OK 5 series, 113 filas, ultimo 2026-12-08, 3 KB, dims=commodity,variety,crop,district,item_size,properties,origin sin_precio={"Report Details":17}
+2310 OK 112 series, 2866 filas, ultimo 2026-12-08, 79 KB, dims=commodity,variety,condition,grade,quality,appearance,item_size,properties,repack,unit_sales,origin,package
+2311 OK 220 series, 5657 filas, ultimo 2026-12-08, 151 KB, dims=commodity,variety,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package
+2312 OK 26 series, 676 filas, ultimo 2026-12-08, 21 KB, dims=commodity,variety,grade,district,item_size,properties,repack,origin,package
+2313 OK 1 series, 26 filas, ultimo 2026-12-08, 1 KB, dims=
+2314 OK 643 series, 13843 filas, ultimo 2026-12-08, 361 KB, dims=commodity,variety,condition,grade,quality,appearance,district,item_size,organic,properties,repack,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=25
+2315 OK 380 series, 9755 filas, ultimo 2026-12-08, 241 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=115 sin_precio={"Report Details":73}
+2316 OK 80 series, 2066 filas, ultimo 2026-12-08, 54 KB, dims=commodity,variety,condition,grade,appearance,district,item_size,properties,repack,origin,package
+2317 OK 23 series, 557 filas, ultimo 2026-12-08, 18 KB, dims=commodity,variety,condition,grade,appearance,item_size,properties,repack,origin,package
+2318 OK 430 series, 8883 filas, ultimo 2026-12-08, 227 KB, dims=commodity,variety,condition,grade,quality,appearance,district,item_size,organic,properties,unit_sales,origin,package sin_precio={"Report Details":97}
+2319 OK 375 series, 8187 filas, ultimo 2026-12-08, 225 KB, dims=commodity,variety,condition,environment,grade,quality,appearance,district,item_size,organic,properties,repack,storage,transportation_mode,unit_sales,origin,package descartados_por_ambiguedad=1 sin_precio={"Report Details":6}
+2320 OK 93 series, 2116 filas, ultimo 2026-12-08, 64 KB, dims=commodity,variety,grade,quality,appearance,district,item_size,properties,repack,origin,package
+2321 OK 9 series, 181 filas, ultimo 2026-12-08, 6 KB, dims=commodity,variety,grade,item_size,properties,origin,package
+2386 OK 10 series, 260 filas, ultimo 2026-12-08, 9 KB, dims=commodity,var,grade,district,import_export_flag,item_size,organic,rep_cmt,pkg
+2387 SIN SERIES (filas 39, secciones sin precio {"Report Details":1})
+2388 OK 4 series, 87 filas, ultimo 2026-12-08, 3 KB, dims=commodity,var,grade,district,item_size,properties,rep_cmt,pkg sin_precio={"Report Details":2}
+2389 OK 12 series, 107 filas, ultimo 2026-12-08, 4 KB, dims=commodity,var,item_size,rep_cmt,pkg sin_precio={"Report Details":7}
+2390 OK 19 series, 536 filas, ultimo 2026-12-08, 9 KB, dims=commodity,var,district,import_export_flag,item_size,organic,rep_cmt,pkg sin_precio={"Report Details":99}
+2391 OK 9 series, 69 filas, ultimo 2026-12-07, 3 KB, dims=commodity,var,grade,district,import_export_flag,item_size,properties,rep_cmt,market_location_name,pkg sin_precio={"Report Details":7}
+2392 OK 14 series, 364 filas, ultimo 2026-12-08, 11 KB, dims=var,item_size,rep_cmt,pkg
+2393 OK 101 series, 2560 filas, ultimo 2026-12-08, 74 KB, dims=commodity,var,grade,district,import_export_flag,item_size,properties,rep_cmt,unit_sales,pkg
+2394 OK 18 series, 470 filas, ultimo 2026-12-08, 14 KB, dims=var,grade,item_size,pkg
+2395 OK 56 series, 1612 filas, ultimo 2026-12-08, 33 KB, dims=commodity,var,basis_of_sale,district,import_export_flag,item_size,properties,rep_cmt,market_location_name,pkg sin_precio={"Report Details":117}
+2396 OK 39 series, 848 filas, ultimo 2026-12-08, 21 KB, dims=commodity,var,district,item_size,organic,properties,rep_cmt,market_location_name,pkg sin_precio={"Report Details":34}
 2398 SIN SERIES (filas 0, secciones sin precio {})
-2399 OK 2 series, 9 filas, ultimo 2026-12-07, 1 KB, dims=rep_cmt
-2400 OK 32 series, 778 filas, ultimo 2026-12-07, 17 KB, dims=commodity,var,grade,quality,district,item_size,properties,rep_cmt,storage,pkg sin_precio={"Report Details":53}
-2401 OK 14 series, 293 filas, ultimo 2026-12-07, 5 KB, dims=commodity,var,district,item_size,properties,rep_cmt,pkg sin_precio={"Report Details":21}
-2402 OK 123 series, 2858 filas, ultimo 2026-12-07, 85 KB, dims=commodity,var,grade,appear,district,import_export_flag,item_size,organic,properties,rep_cmt,reporting_city,market_location_name,pkg sin_precio={"Report Details":260}
-2403 OK 234 series, 4764 filas, ultimo 2026-12-07, 130 KB, dims=commodity,var,quality,basis_of_sale,district,env,import_export_flag,item_size,organic,properties,rep_cmt,reporting_city,unit_sales,market_location_name,pkg sin_precio={"Report Details":338}
+2399 OK 1 series, 10 filas, ultimo 2026-12-08, 0 KB, dims=rep_cmt
+2400 OK 29 series, 781 filas, ultimo 2026-12-08, 16 KB, dims=commodity,var,grade,quality,district,item_size,properties,rep_cmt,storage,pkg sin_precio={"Report Details":55}
+2401 OK 9 series, 287 filas, ultimo 2026-12-08, 4 KB, dims=commodity,var,district,item_size,properties,rep_cmt,pkg sin_precio={"Report Details":21}
+2402 OK 118 series, 2885 filas, ultimo 2026-12-08, 84 KB, dims=commodity,var,grade,appear,district,import_export_flag,item_size,organic,properties,rep_cmt,reporting_city,market_location_name,pkg sin_precio={"Report Details":258}
+2403 OK 236 series, 4802 filas, ultimo 2026-12-08, 131 KB, dims=commodity,var,quality,basis_of_sale,district,env,import_export_flag,item_size,organic,properties,rep_cmt,reporting_city,unit_sales,market_location_name,pkg sin_precio={"Report Details":338}
 2404 SIN SERIES (filas 0, secciones sin precio {})
 2405 OK 3 series, 18 filas, ultimo 2026-12-07, 1 KB, dims=grade,item_size,rep_cmt
 2406 SIN SERIES (filas 0, secciones sin precio {})
 2409 SIN SERIES (filas 0, secciones sin precio {})
-2410 OK 1 series, 246 filas, ultimo 2026-12-07, 1 KB, dims=commodity,var,quality,basis_of_sale,item_size,properties,rep_cmt,storage,pkg sin_precio={"Report Details":66}
+2410 OK 1 series, 231 filas, ultimo 2026-12-08, 1 KB, dims=commodity,var,quality,basis_of_sale,item_size,properties,rep_cmt,storage,pkg sin_precio={"Report Details":65}
 2411 OK 4 series, 24 filas, ultimo 2026-12-07, 1 KB, dims=grade,district,item_size,rep_cmt
-2412 OK 133 series, 2857 filas, ultimo 2026-12-07, 102 KB, dims=commodity,var,grade,appear,item_size,rep_cmt,pkg sin_precio={"Report Details":12}
+2412 OK 116 series, 2878 filas, ultimo 2026-12-08, 91 KB, dims=commodity,var,grade,appear,item_size,rep_cmt,pkg sin_precio={"Report Details":12}
 2413 SIN SERIES (filas 0, secciones sin precio {})
 2707 OK 83 series, 1392 filas, ultimo 2026-11-13, 35 KB, dims=class,quality,conventional,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":12}
 2708 OK 122 series, 613 filas, ultimo 2026-12-04, 21 KB, dims=class,frame,lot_desc,muscle_grade,weight_max,weight_min,freight descartados_por_ambiguedad=11 sin_precio={"Report Receipts":117}
 2709 OK 321 series, 1062 filas, ultimo 2026-12-04, 39 KB, dims=class,lot_desc,muscle_grade,weight_max,weight_min descartados_por_ambiguedad=25 sin_precio={"Report Receipts":110}
 2710 OK 1160 series, 5307 filas, ultimo 2026-12-04, 210 KB, dims=class,frame,lot_desc,muscle_grade,weight_max,weight_min,freight,purchase_type descartados_por_ambiguedad=283 sin_precio={"Report Receipts":298}
-2711 OK 11 series, 968 filas, ultimo 2026-12-07, 33 KB, dims=commodity,class,protein,delivery_point,trade_loc,sale Type,trans_mode
-2714 OK 23 series, 70 filas, ultimo 2026-12-01, 5 KB, dims=commodity,class,grade,protein,application,delivery_end,delivery_start,desc,trade_loc,quote_type sin_precio={"Report Detail":3}
+2711 OK 11 series, 968 filas, ultimo 2026-12-08, 33 KB, dims=commodity,class,protein,delivery_point,trade_loc,sale Type,trans_mode
+2714 OK 23 series, 94 filas, ultimo 2026-12-08, 6 KB, dims=commodity,class,grade,protein,application,delivery_end,delivery_start,desc,trade_loc,quote_type sin_precio={"Report Detail":4}
 2720 SIN SERIES (filas 0, secciones sin precio {})
 2721 SIN SERIES (filas 0, secciones sin precio {})
-2734 OK 3 series, 264 filas, ultimo 2026-12-07, 7 KB, dims=class
+2734 OK 3 series, 264 filas, ultimo 2026-12-08, 7 KB, dims=class
 2756 OK 1567 series, 52351 filas, ultimo 2026-12-04, 1632 KB, dims=type,condition,environment,section,region,package_size sin_precio={"Report Metrics":972}
 2757 OK 410 series, 10531 filas, ultimo 2026-12-04, 230 KB, dims=type,environment,quality_grade,section,region,package_size descartados_por_ambiguedad=1429 sin_precio={"Report Metrics":868}
 2769 OK 93 series, 520 filas, ultimo 2026-11-27, 17 KB, dims=commodity,class,quality,crop_Age,desc,use,region,package,sale_Type sin_precio={"Report Receipts":108}
 2770 OK 2 series, 33 filas, ultimo 2026-10-02, 0 KB, dims=class,lot_desc,weight_max,weight_min sin_precio={"Report Receipts":25}
-2771 OK 52 series, 4447 filas, ultimo 2026-12-07, 150 KB, dims=commodity,class,grade,protein,trade_loc,quote_type
-2787 OK 66 series, 2024 filas, ultimo 2026-12-07, 77 KB, dims=commodity,class,grade,protein,application,delivery End Half,delivery_end,delivery_point,delivery_start,desc,location_City,trade_loc,quote_type
+2771 OK 52 series, 4446 filas, ultimo 2026-12-08, 150 KB, dims=commodity,class,grade,protein,trade_loc,quote_type
+2787 OK 66 series, 2018 filas, ultimo 2026-12-08, 77 KB, dims=commodity,class,grade,protein,application,delivery End Half,delivery_end,delivery_point,delivery_start,desc,location_City,trade_loc,quote_type
 2807 OK 110 series, 1138 filas, ultimo 2026-12-04, 29 KB, dims=commodity,class,quality,crop_Age,desc,freight,package,sale_Type sin_precio={"Report Receipts":208}
 2808 OK 43 series, 218 filas, ultimo 2026-11-27, 5 KB, dims=class,frame,muscle_grade,weight_max,weight_min descartados_por_ambiguedad=1 sin_precio={"Report Receipts":113}
 2810 OK 12 series, 3412 filas, ultimo 2026-12-04, 32 KB, dims=class,lot_size,weight_basis,purchase_type sin_precio={"Report Receipts":216,"Report Volume":1888,"Report Comprehensive":215}
-2829 OK 32 series, 3060 filas, ultimo 2026-12-07, 87 KB, dims=commodity,item,sub_Group sin_precio={"Report Totals":180}
-2830 OK 13 series, 89 filas, ultimo 2026-12-04, 3 KB, dims=class,hide_desc,hide_weight
-2833 OK 45 series, 366 filas, ultimo 2026-12-04, 14 KB, dims=commodity,item,class,export,item_description
+2829 OK 32 series, 3060 filas, ultimo 2026-12-08, 87 KB, dims=commodity,item,sub_Group sin_precio={"Report Totals":180}
+2830 OK 12 series, 87 filas, ultimo 2026-12-04, 3 KB, dims=class,hide_desc,hide_weight
+2833 OK 45 series, 346 filas, ultimo 2026-12-04, 13 KB, dims=commodity,item,class,export,item_description
 2834 OK 15 series, 288 filas, ultimo 2026-12-04, 9 KB, dims=commodity,item sin_precio={"Report Totals":18}
 2835 OK 17 series, 1944 filas, ultimo 2026-12-04, 54 KB, dims=commodity,item sin_precio={"Report Totals":108}
-2837 OK 14 series, 101 filas, ultimo 2026-12-07, 5 KB, dims=commodity,item,class,edible,freight_region,freight,trans_mode
+2837 OK 14 series, 100 filas, ultimo 2026-12-07, 5 KB, dims=commodity,item,class,edible,freight_region,freight,trans_mode
 2838 OK 55 series, 2022 filas, ultimo 2026-12-04, 60 KB, dims=commodity,item,class,export,item_description
 2839 OK 14 series, 474 filas, ultimo 2026-12-04, 15 KB, dims=commodity,item,class,edible,freight_region,freight,trans_mode
 2842 OK 24 series, 882 filas, ultimo 2026-12-05, 19 KB, dims=commodity,class,egg_type,environment,delivery,destination,origin,region,Section,freight,purchase_type sin_precio={"Report Volume Weighted":66,"Report Detail Weighted":130,"Report Detail Simple":144}
-2843 OK 34 series, 3760 filas, ultimo 2026-12-07, 39 KB, dims=class,egg_type,color,environment,destination,origin,freight descartados_por_ambiguedad=4 sin_precio={"Report Volume Weighted":1792,"Report Detail Weighted":762}
+2843 OK 34 series, 3764 filas, ultimo 2026-12-08, 39 KB, dims=class,egg_type,color,environment,destination,origin,freight descartados_por_ambiguedad=4 sin_precio={"Report Volume Weighted":1796,"Report Detail Weighted":752}
 2844 OK 9 series, 873 filas, ultimo 2026-12-05, 24 KB, dims=class,delivery,region,purchase_type
 2848 OK 21 series, 2037 filas, ultimo 2026-12-05, 57 KB, dims=class,delivery,region
-2850 OK 15 series, 1305 filas, ultimo 2026-12-07, 47 KB, dims=commodity,class,grade,delivery_point,trade_loc
-2851 OK 57 series, 2328 filas, ultimo 2026-12-07, 87 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc
+2850 OK 15 series, 1305 filas, ultimo 2026-12-08, 47 KB, dims=commodity,class,grade,delivery_point,trade_loc
+2851 OK 56 series, 2331 filas, ultimo 2026-12-08, 87 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc
 2863 OK 7 series, 321 filas, ultimo 2026-11-27, 10 KB, dims=commod,class,material_type,shipping_point
 2867 OK 788 series, 20101 filas, ultimo 2026-12-04, 629 KB, dims=type,condition,environment,section,region,package_size sin_precio={"Report Metrics":970}
 2868 OK 1849 series, 64882 filas, ultimo 2026-12-04, 2027 KB, dims=type,condition,environment,section,region,package_size sin_precio={"Report Metrics":972}
-2885 OK 504 series, 7047 filas, ultimo 2026-11-20, 181 KB, dims=commodity,class,quality,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":323}
-2886 OK 49 series, 4208 filas, ultimo 2026-12-07, 146 KB, dims=commodity,class,grade,protein,delivery_point,trade_loc sin_precio={"Report Detail":10}
-2887 OK 96 series, 4049 filas, ultimo 2026-12-07, 135 KB, dims=commodity,class,grade,cat,delivery End Half,delivery Start Half,delivery_end,delivery_point,delivery_start,location_City,location_State,trans_mode
-2892 OK 90 series, 4041 filas, ultimo 2026-12-07, 148 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc
+2885 OK 506 series, 7142 filas, ultimo 2026-12-04, 184 KB, dims=commodity,class,quality,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":328}
+2886 OK 49 series, 4208 filas, ultimo 2026-12-08, 146 KB, dims=commodity,class,grade,protein,delivery_point,trade_loc sin_precio={"Report Detail":10}
+2887 OK 90 series, 4037 filas, ultimo 2026-12-08, 134 KB, dims=commodity,class,grade,cat,delivery End Half,delivery Start Half,delivery_end,delivery_point,delivery_start,location_City,location_State,trans_mode
+2892 OK 87 series, 4038 filas, ultimo 2026-12-08, 147 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc
 2904 OK 486 series, 2005 filas, ultimo 2026-12-04, 103 KB, dims=commodity,class,quality,conventional,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":240}
 2905 OK 359 series, 1939 filas, ultimo 2026-12-04, 77 KB, dims=commodity,class,quality,conventional,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":188}
 2906 OK 320 series, 1324 filas, ultimo 2026-12-04, 49 KB, dims=class,frame,lot_desc,muscle_grade,weight_max,weight_min,freight descartados_por_ambiguedad=31 sin_precio={"Report Receipts":228}
 2911 OK 40 series, 2019 filas, ultimo 2026-05-15, 6 KB, dims=class,variety,micron/grade,region sin_precio={"Report Details - Domestic Volume":181,"Report Details - AUS AWEX":1344,"Report Details - AUS Price":384}
-2912 OK 54 series, 2397 filas, ultimo 2026-12-07, 85 KB, dims=commodity,class,grade,protein,delivery_end,delivery_start,trade_loc
+2912 OK 50 series, 2391 filas, ultimo 2026-12-08, 85 KB, dims=commodity,class,grade,protein,delivery_end,delivery_start,trade_loc
 2914 OK 20 series, 1524 filas, ultimo 2026-12-07, 38 KB, dims=commodity,class,conventional,desc,trade_loc,freight
-2917 OK 5 series, 385 filas, ultimo 2026-12-07, 10 KB, dims=class,trade_loc
-2920 OK 9 series, 680 filas, ultimo 2026-12-04, 23 KB, dims=commodity,class,grade,application,trade_loc sin_precio={"Report Detail":11}
-2928 OK 42 series, 1368 filas, ultimo 2026-12-04, 46 KB, dims=commodity,class,grade,protein,delivery_end,delivery_start,desc,location_City
+2917 OK 5 series, 386 filas, ultimo 2026-12-08, 10 KB, dims=class,trade_loc
+2920 OK 9 series, 672 filas, ultimo 2026-12-04, 22 KB, dims=commodity,class,grade,application,trade_loc sin_precio={"Report Detail":10}
+2928 OK 42 series, 1372 filas, ultimo 2026-12-07, 46 KB, dims=commodity,class,grade,protein,delivery_end,delivery_start,desc,location_City
 2929 OK 12 series, 828 filas, ultimo 2026-12-04, 19 KB, dims=commodity,class,quality,package
-2932 OK 34 series, 2673 filas, ultimo 2026-12-07, 95 KB, dims=commodity,class,grade,protein,delivery_point,trade_loc
+2932 OK 33 series, 2674 filas, ultimo 2026-12-08, 95 KB, dims=commodity,class,grade,protein,delivery_point,trade_loc
 2935 OK 186 series, 1565 filas, ultimo 2026-12-04, 49 KB, dims=commodity,class,quality,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":173}
 2939 OK 149 series, 1301 filas, ultimo 2026-11-20, 41 KB, dims=class,quality,conventional,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":72}
 2940 OK 49 series, 574 filas, ultimo 2026-12-04, 9 KB, dims=class,frame,lot_desc,muscle_grade,weight_max,weight_min,freight descartados_por_ambiguedad=46 sin_precio={"Report Receipts":236}
-2960 OK 89 series, 3030 filas, ultimo 2026-12-07, 117 KB, dims=commodity,class,grade,protein,delivery End Half,delivery Start Half,delivery_end,delivery_point,delivery_start,location_City,trade_loc
+2960 OK 89 series, 3059 filas, ultimo 2026-12-08, 118 KB, dims=commodity,class,grade,protein,delivery End Half,delivery Start Half,delivery_end,delivery_point,delivery_start,location_City,trade_loc
 2995 SIN SERIES (filas 78102, secciones sin precio {"Report":39051,"Report Details":39051})
-3043 OK 18 series, 1156 filas, ultimo 2026-12-07, 42 KB, dims=commodity,class,grade,delivery_end,delivery_start,desc,trade_loc sin_precio={"Report Detail":1}
-3046 OK 58 series, 1350 filas, ultimo 2026-12-07, 53 KB, dims=commodity,class,grade,protein,application,delivery_end,delivery_point,delivery_start,desc,freight,sale Type,trans_mode
-3049 OK 6 series, 348 filas, ultimo 2026-12-07, 13 KB, dims=commodity,class,grade,delivery_end,delivery_start,desc
+3043 OK 18 series, 1154 filas, ultimo 2026-12-08, 42 KB, dims=commodity,class,grade,delivery_end,delivery_start,desc,trade_loc sin_precio={"Report Detail":1}
+3046 OK 54 series, 1349 filas, ultimo 2026-12-08, 53 KB, dims=commodity,class,grade,protein,application,delivery_end,delivery_point,delivery_start,desc,freight,sale Type,trans_mode
+3049 OK 6 series, 348 filas, ultimo 2026-12-08, 13 KB, dims=commodity,class,grade,delivery_end,delivery_start,desc
 3050 OK 16 series, 686 filas, ultimo 2026-11-13, 16 KB, dims=commodity,class,quality,package sin_precio={"Report Receipts":149}
 3056 OK 96 series, 496 filas, ultimo 2026-11-13, 18 KB, dims=commodity,class,quality,conventional,crop_Age,desc,use,region,freight,package sin_precio={"Report Receipts":129}
 3057 OK 207 series, 1125 filas, ultimo 2026-12-04, 44 KB, dims=class,quality,conventional,crop_Age,desc,use,region,freight,package sin_precio={"Report Receipts":126}
 3058 OK 142 series, 724 filas, ultimo 2026-11-13, 29 KB, dims=commodity,class,quality,conventional,crop_Age,desc,use,region,freight,package sin_precio={"Report Receipts":126}
 3059 OK 118 series, 667 filas, ultimo 2026-12-04, 17 KB, dims=class,lot_desc,muscle_grade,weight_max,weight_min,freight descartados_por_ambiguedad=4 sin_precio={"Report Receipts":203}
-3088 OK 119 series, 3382 filas, ultimo 2026-12-07, 129 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc sin_precio={"Report Detail":6}
-3091 OK 25 series, 331 filas, ultimo 2026-12-01, 14 KB, dims=commodity,class,grade,protein,conventional,delivery_end,delivery_start,desc,trade_loc,quote_type sin_precio={"Report Detail":8}
+3088 OK 106 series, 3359 filas, ultimo 2026-12-08, 126 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc sin_precio={"Report Detail":6}
+3091 OK 25 series, 349 filas, ultimo 2026-12-08, 14 KB, dims=commodity,class,grade,protein,conventional,delivery_end,delivery_start,desc,trade_loc,quote_type sin_precio={"Report Detail":8}
 3095 OK 118 series, 1161 filas, ultimo 2026-11-27, 33 KB, dims=class,quality,crop_Age,desc,region,freight,package,sale_Type sin_precio={"Report Receipts":103}
 3096 OK 99 series, 540 filas, ultimo 2026-12-04, 16 KB, dims=class,frame,lot_desc,muscle_grade,weight_max,weight_min,freight descartados_por_ambiguedad=31 sin_precio={"Report Receipts":124}
 3097 OK 404 series, 1861 filas, ultimo 2026-12-04, 63 KB, dims=class,lot_desc,muscle_grade,weight_max,weight_min,freight descartados_por_ambiguedad=63 sin_precio={"Report Receipts":220}
 3098 OK 289 series, 1396 filas, ultimo 2026-12-04, 46 KB, dims=class,lot_desc,muscle_grade,weight_max,weight_min,freight descartados_por_ambiguedad=25 sin_precio={"Report Receipts":216}
-3100 OK 68 series, 4472 filas, ultimo 2026-12-07, 157 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,desc,location_City,trade_loc
+3100 OK 67 series, 4473 filas, ultimo 2026-12-08, 157 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,desc,location_City,trade_loc
 3133 SIN SERIES (filas 0, secciones sin precio {})
 3134 SIN SERIES (filas 0, secciones sin precio {})
 3135 SIN SERIES (filas 0, secciones sin precio {})
 3146 OK 4 series, 68 filas, ultimo 2026-12-03, 3 KB, dims=commodity,class,delivery_point,trade_loc,freight,trans_mode
-3147 OK 54 series, 1692 filas, ultimo 2026-12-07, 63 KB, dims=commodity,class,grade,protein,delivery End Half,delivery Start Half,delivery_end,delivery_start sin_precio={"Report Detail":2}
-3148 OK 44 series, 2219 filas, ultimo 2026-12-07, 77 KB, dims=commodity,class,grade,protein,application,delivery_end,delivery_point,delivery_start,trade_loc,quote_type,trans_mode sin_precio={"Report Detail":1}
-3156 OK 157 series, 5769 filas, ultimo 2026-12-07, 217 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,location_City,trade_loc,quote_type
+3147 OK 51 series, 1691 filas, ultimo 2026-12-08, 63 KB, dims=commodity,class,grade,protein,delivery End Half,delivery Start Half,delivery_end,delivery_start sin_precio={"Report Detail":2}
+3148 OK 41 series, 2216 filas, ultimo 2026-12-08, 76 KB, dims=commodity,class,grade,protein,application,delivery_end,delivery_point,delivery_start,trade_loc,quote_type,trans_mode sin_precio={"Report Detail":1}
+3156 OK 158 series, 5765 filas, ultimo 2026-12-08, 218 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,location_City,trade_loc,quote_type
 3159 OK 10 series, 520 filas, ultimo 2026-11-27, 16 KB, dims=commod,class,material_type,shipping_point,freight
-3167 OK 48 series, 2196 filas, ultimo 2026-12-07, 80 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,desc,trade_loc,quote_type
+3167 OK 47 series, 2189 filas, ultimo 2026-12-08, 80 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,desc,trade_loc,quote_type
 3183 OK 29 series, 604 filas, ultimo 2026-11-20, 9 KB, dims=commodity,class,quality,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":148}
 3184 OK 11 series, 53 filas, ultimo 2026-10-16, 1 KB, dims=class,lot_desc,weight_max,weight_min sin_precio={"Report Receipts":35}
-3186 OK 22 series, 1798 filas, ultimo 2026-12-07, 62 KB, dims=commodity,class,grade,protein,trade_loc,quote_type sin_precio={"Report Detail":1}
-3192 OK 97 series, 4449 filas, ultimo 2026-12-07, 166 KB, dims=commodity,class,grade,protein,delivery End Half,delivery Start Half,delivery_end,delivery_point,delivery_start,trade_loc sin_precio={"Report Detail":1}
+3186 OK 22 series, 1797 filas, ultimo 2026-12-08, 62 KB, dims=commodity,class,grade,protein,trade_loc,quote_type sin_precio={"Report Detail":1}
+3192 OK 95 series, 4449 filas, ultimo 2026-12-08, 166 KB, dims=commodity,class,grade,protein,delivery End Half,delivery Start Half,delivery_end,delivery_point,delivery_start,trade_loc sin_precio={"Report Detail":1}
 3195 OK 10 series, 518 filas, ultimo 2026-11-27, 15 KB, dims=commod,class,material_type,shipping_point
-3223 OK 17 series, 1479 filas, ultimo 2026-12-07, 50 KB, dims=protein
-3225 OK 25 series, 2016 filas, ultimo 2026-12-07, 70 KB, dims=commodity,class,grade,protein,trade_loc
+3223 OK 17 series, 1479 filas, ultimo 2026-12-08, 50 KB, dims=protein
+3225 OK 25 series, 2017 filas, ultimo 2026-12-08, 70 KB, dims=commodity,class,grade,protein,trade_loc
 3228 OK 3743 series, 84471 filas, ultimo 2026-12-04, 2859 KB, dims=type,condition,environment,quality_grade,section,region,package_size sin_precio={"Report Metrics":972}
 3229 OK 337 series, 5641 filas, ultimo 2026-12-04, 168 KB, dims=type,condition,environment,section,region,package_size sin_precio={"Report Metrics":803}
 3236 OK 91 series, 758 filas, ultimo 2026-11-27, 21 KB, dims=commodity,class,quality,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":96}
 3237 OK 61 series, 409 filas, ultimo 2026-11-13, 10 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_estimate,pregnancy,weight_max,weight_min,freight descartados_por_ambiguedad=1 sin_precio={"Report Receipts":233}
-3239 OK 6 series, 335 filas, ultimo 2026-12-07, 12 KB, dims=commodity,class,grade,protein,delivery_end,delivery_start
+3239 OK 5 series, 334 filas, ultimo 2026-12-08, 12 KB, dims=commodity,class,grade,protein,delivery_end,delivery_start
 3324 SIN SERIES (filas 200000, secciones sin precio {"Report Details":100000,"Report by Region":100000})
 3364 OK 56 series, 1279 filas, ultimo 2026-12-02, 34 KB, dims=commodity,class,quality,crop,desc,non-Conventional,pkg sin_precio={"Volumes":173}
 3455 OK 24 series, 155 filas, ultimo 2026-12-04, 3 KB, dims=class,frame,lot_desc,muscle_grade,weight_max,weight_min,freight sin_precio={"Report Receipts":105}
-3463 OK 109 series, 4670 filas, ultimo 2026-12-07, 173 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc,trans_mode
+3463 OK 101 series, 4668 filas, ultimo 2026-12-08, 172 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc,trans_mode
 3489 OK 45 series, 200 filas, ultimo 2026-12-02, 6 KB, dims=commodity,class,quality,crop,desc,pkg sin_precio={"Volumes":47}
 3510 OK 28 series, 2154 filas, ultimo 2026-12-04, 59 KB, dims=commodity,variety,protein,trade Loc,freight,sale_type,trans_mode
 3511 OK 74 series, 6794 filas, ultimo 2026-12-04, 200 KB, dims=commodity,variety,protein,category,market_location_name,trade Loc,trade_loc,Section,freight,quote_type,sale_type,trans_mode
 3512 OK 17 series, 1798 filas, ultimo 2026-12-04, 48 KB, dims=commodity,variety,protein,category,trade Loc,freight,sale_type,trans_mode
 3616 OK 57 series, 5376 filas, ultimo 2026-12-04, 144 KB, dims=commodity,variety,application,cat,shipping_point,region,state/Province,sale Type,trans_mode
-3617 OK 12 series, 1044 filas, ultimo 2026-12-07, 35 KB, dims=region,state/Province
+3617 OK 12 series, 1044 filas, ultimo 2026-12-08, 35 KB, dims=region,state/Province
 3618 OK 50 series, 6010 filas, ultimo 2026-12-04, 143 KB, dims=commodity,class,variety,grade,application,cat,delivery_point,grp,shipping_point,trade_loc,Section,freight sin_precio={"Report Detail":287,"Report EPV":1014}
 3621 OK 16 series, 820 filas, ultimo 2026-11-27, 23 KB, dims=commod,class,material_type,shipping_point
 3641 OK 18 series, 550 filas, ultimo 2026-12-04, 15 KB, dims=class,hide_desc,hide_weight
@@ -247,9 +247,9 @@
 3796 OK 28 series, 719 filas, ultimo 2026-12-04, 17 KB, dims=type,condition,environment,section,region,package_size sin_precio={"Report Metrics":218}
 3797 OK 17 series, 675 filas, ultimo 2026-12-04, 13 KB, dims=type,condition,environment,section,region,package_size sin_precio={"Report Metrics":281}
 3802 OK 1402 series, 3477 filas, ultimo 2026-11-20, 352 KB, dims=commod,class,grade,protein,cat,delivery_End,delivery_Point,delivery_Start,desc,group,seller,region,freight,package,saleType,trans_Mode descartados_por_ambiguedad=5
-3878 OK 17 series, 1281 filas, ultimo 2026-12-07, 45 KB, dims=commodity,class,grade,protein,trade_loc
+3878 OK 17 series, 1281 filas, ultimo 2026-12-08, 45 KB, dims=commodity,class,grade,protein,trade_loc
 3883 OK 8 series, 155 filas, ultimo 2026-11-20, 6 KB, dims=commod,class,material_type,shipping_point,freight
-3888 OK 1 series, 88 filas, ultimo 2026-12-07, 2 KB, dims=
+3888 OK 1 series, 88 filas, ultimo 2026-12-08, 2 KB, dims=
 3905 OK 97 series, 187 filas, ultimo 2026-09-04, 15 KB, dims=class,quality,conventional,crop_Age,desc,use,package,sale_Type sin_precio={"Report Receipts":14}
 3913 OK 67 series, 1017 filas, ultimo 2026-12-07, 32 KB, dims=commodity,variety,environment,grade,appearance,item_size,organic,properties,repack,storage,transportation_mode,origin,package
 3914 OK 64 series, 970 filas, ultimo 2026-12-07, 29 KB, dims=commodity,variety,grade,district,item_size,organic,properties,repack,origin,package
