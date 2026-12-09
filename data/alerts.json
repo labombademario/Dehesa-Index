@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-09T02:56:09.646Z",
+  "generatedAt": "2026-12-09T03:45:40.038Z",
   "status": "informational",
   "rules": [
     {
@@ -413,6 +413,24 @@
       "severity": "high",
       "changePct": 12.47,
       "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "diesel_uk",
+      "region": "uk",
+      "sourceId": "desnz_fuel_prices",
+      "severity": "watch",
+      "changePct": -5.61,
+      "observationDate": "2026-12-01"
+    },
+    {
+      "type": "period_move",
+      "product": "gasolina_uk",
+      "region": "uk",
+      "sourceId": "desnz_fuel_prices",
+      "severity": "high",
+      "changePct": -11.09,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
