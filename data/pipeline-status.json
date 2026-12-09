@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-09T01:48:00Z",
+ "generatedAt": "2026-12-09T02:08:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-08T23:31:24.684097+00:00",
   "repoGeneratedAt": "2026-12-08T23:31:24.684097+00:00",
-  "checkedAt": "2026-12-09T01:48:00Z"
+  "checkedAt": "2026-12-09T02:08:00Z"
  },
  "pipelines": [
   {
@@ -490,9 +490,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-04T23:21:16Z",
-    "durationSec": 45,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47446043435"
+    "startedAt": "2026-12-09T01:56:43Z",
+    "durationSec": 49,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48209012897"
    },
    "recent": {
     "runs": 10,
@@ -743,15 +743,15 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-08T07:37:36Z",
-    "durationSec": 60,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47990561511",
+    "startedAt": "2026-12-09T01:49:06Z",
+    "durationSec": 64,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48207996746",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError(\"https://open.alberta.ca/api/3/action/package_search?q=%22Alberta+farm+input+prices%22&rows=60: <HTTPError 403: 'Forbidden'>\")"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 8,
+    "failed": 2
    },
    "status": "error",
    "expectedEveryHours": 72.0
@@ -5622,7 +5622,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-09T01:32:56Z"
+     "lastChange": "2026-12-09T01:53:05Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5940,8 +5940,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47447173736"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 1
    },
    "status": "ok",
@@ -7692,9 +7692,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-08T05:25:26Z",
-    "durationSec": 42,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47994140021"
+    "startedAt": "2026-12-09T02:06:47Z",
+    "durationSec": 39,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48210393378"
    },
    "recent": {
     "runs": 10,
