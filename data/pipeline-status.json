@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-09T04:27:00Z",
+ "generatedAt": "2026-12-09T04:55:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
+  "ok": 335,
   "late": 2,
-  "error": 14,
+  "error": 12,
   "not_run": 1,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-08T23:31:24.684097+00:00",
   "repoGeneratedAt": "2026-12-08T23:31:24.684097+00:00",
-  "checkedAt": "2026-12-09T04:27:00Z"
+  "checkedAt": "2026-12-09T04:55:00Z"
  },
  "pipelines": [
   {
@@ -741,19 +741,18 @@
    "nextRun": "2026-12-09T16:10:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-09T01:49:06Z",
-    "durationSec": 64,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48207996746",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError(\"https://open.alberta.ca/api/3/action/package_search?q=%22Alberta+farm+input+prices%22&rows=60: <HTTPError 403: 'Forbidden'>\")"
+    "startedAt": "2026-12-09T04:43:43Z",
+    "durationSec": 81,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48207996746"
    },
    "recent": {
     "runs": 10,
-    "success": 8,
-    "failed": 2
+    "success": 9,
+    "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 72.0
   },
   {
@@ -4293,8 +4292,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-09T01:14:55Z",
-    "durationSec": 38,
+    "startedAt": "2026-12-09T04:43:44Z",
+    "durationSec": 46,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48203166740",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · cereales ficheros []"
    },
@@ -5622,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-09T04:13:56Z"
+     "lastChange": "2026-12-09T04:30:08Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5933,19 +5932,18 @@
    "nextRun": "2026-12-11T16:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-09T02:05:35Z",
-    "durationSec": 1544,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48210229553",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-portugal.py ' has timed out after 25 minutes."
+    "startedAt": "2026-12-09T04:43:44Z",
+    "durationSec": 299,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48210229553"
    },
    "recent": {
     "runs": 10,
-    "success": 8,
-    "failed": 2
+    "success": 9,
+    "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 96.0
   },
   {
@@ -6208,7 +6206,7 @@
    "crons": [
     "47 4 * * 3"
    ],
-   "nextRun": "2026-12-09T04:47:00Z",
+   "nextRun": "2026-12-16T04:47:00Z",
    "files": [],
    "last": null,
    "recent": null,
@@ -7583,8 +7581,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48005659591"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
