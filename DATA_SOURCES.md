@@ -4,7 +4,7 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 205 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41350 series en el catalogo unificado.
+Resumen: 205 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41349 series en el catalogo unificado.
 
 ## VERIFIED (205)
 
@@ -87,7 +87,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `eurostat` | Eurostat | EU | EU-REUSE-2011-833 | conditional/si | si | 17680 | Modified data must be flagged prominently with a note that Eurostat is not responsible for the changes. Logos and trademarks excluded. |
 | `eurostat_comext` | Eurostat — Comext international trade in goods | EU | EU-REUSE-2011-833 | conditional/si | si | 2240 | Modified data must be flagged. Not commercially redisseminable: EFTA reporters' trade data and Austria trade data at CN 8-digit level (keep … |
 | `fadn_fsdn` | European Commission - FADN/FSDN public database (standard results) | EU | EU-REUSE-2011-833 | si/si | si | 0 | Reuse allowed with acknowledgement of the source; changes must be indicated. The agridata pages themselves state no licence and point to a d… |
-| `fed_board` | Federal Reserve Board (H.15 Selected Interest Rates, effective federal funds rate) | US | US-PD | si/si | si | 11 | Cite the Board as the source. Board seals, logos and insignia need its written permission and are not used. No endorsement implied. Third-pa… |
+| `fed_board` | Federal Reserve Board (H.15 Selected Interest Rates, effective federal funds rate) | US | US-PD | si/si | si | 10 | Cite the Board as the source. Board seals, logos and insignia need its written permission and are not used. No endorsement implied. Third-pa… |
 | `fek_gr` | Εφημερίς της Κυβερνήσεως (ΦΕΚ) — Υ.Α. 519/135068/2023 και 520/135074/2023 | EL | PUBLIC-LAW | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el ΦΕΚ. Los textos se leyeron en copias de prensa jurídica (forin.gr), no en et.gr, y e… |
 | `finlex_fi` | Ley 1332/2022 (viljelijätuet) y ley 1334/2022 (toimeenpano), decretos 77/2023, 1384/2022, 65/2023, 86/2026 y 1431/2025; guía Ruokavirasto 2026 | FI | CC-BY-4.0 | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el texto oficial. Las guías, fichas y tablas de tasas de los ministerios y agencias pag… |
 | `fmi_fi` | Finland — Finnish Meteorological Institute (FMI) open data: monthly weather observations | FI | CC-BY-4.0 | si/si | si | 7 | Credit «©Finnish Meteorological Institute» required; the WFS query limits each request to under 10 years. |

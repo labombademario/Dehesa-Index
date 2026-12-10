@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-09T20:51:13Z",
+ "generatedAt": "2026-12-10T09:36:17Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -4802,7 +4802,7 @@
    "country": "US",
    "scope": "integrated",
    "institution": "Federal Reserve Board (H.15 Selected Interest Rates, effective federal funds rate)",
-   "dataset": "Ya integrada (11 series en el catalogo unificado)",
+   "dataset": "Ya integrada (10 series en el catalogo unificado)",
    "products": [],
    "productsConfirmed": true,
    "metrics": [],
