@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-10T07:53:00Z",
+ "generatedAt": "2026-12-10T08:10:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-10T02:57:12.812122+00:00",
   "repoGeneratedAt": "2026-12-10T02:57:12.812122+00:00",
-  "checkedAt": "2026-12-10T07:53:00Z"
+  "checkedAt": "2026-12-10T08:10:00Z"
  },
  "pipelines": [
   {
@@ -393,7 +393,7 @@
    "crons": [
     "55 7 * * 4"
    ],
-   "nextRun": "2026-12-10T07:55:00Z",
+   "nextRun": "2026-12-17T07:55:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2073,7 +2073,7 @@
    "crons": [
     "2 8 * * *"
    ],
-   "nextRun": "2026-12-10T08:02:00Z",
+   "nextRun": "2026-12-11T08:02:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3624,13 +3624,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T19:57:14Z",
-    "durationSec": 395,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47190633460"
+    "startedAt": "2026-12-10T07:53:17Z",
+    "durationSec": 275,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48499546870"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -4524,7 +4524,7 @@
    "crons": [
     "55 7 * * *"
    ],
-   "nextRun": "2026-12-10T07:55:00Z",
+   "nextRun": "2026-12-11T07:55:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4662,7 +4662,7 @@
    "crons": [
     "5 8 * * *"
    ],
-   "nextRun": "2026-12-10T08:05:00Z",
+   "nextRun": "2026-12-11T08:05:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4777,7 +4777,7 @@
    "crons": [
     "58 7 * * *"
    ],
-   "nextRun": "2026-12-10T07:58:00Z",
+   "nextRun": "2026-12-11T07:58:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5357,7 +5357,7 @@
    "crons": [
     "10 8 * * *"
    ],
-   "nextRun": "2026-12-10T08:10:00Z",
+   "nextRun": "2026-12-11T08:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5621,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-10T07:35:28Z"
+     "lastChange": "2026-12-10T07:56:37Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6368,7 +6368,7 @@
    "crons": [
     "5 8 * * 4"
    ],
-   "nextRun": "2026-12-10T08:05:00Z",
+   "nextRun": "2026-12-17T08:05:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
