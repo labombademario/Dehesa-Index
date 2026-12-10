@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-10T09:03:00Z",
+ "generatedAt": "2026-12-10T09:22:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
-  "late": 3,
+  "ok": 334,
+  "late": 4,
   "error": 12,
   "not_run": 0,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-10T02:57:12.812122+00:00",
   "repoGeneratedAt": "2026-12-10T02:57:12.812122+00:00",
-  "checkedAt": "2026-12-10T09:03:00Z"
+  "checkedAt": "2026-12-10T09:22:00Z"
  },
  "pipelines": [
   {
@@ -531,7 +531,7 @@
    "crons": [
     "20 9 * * 1-5"
    ],
-   "nextRun": "2026-12-10T09:20:00Z",
+   "nextRun": "2026-12-11T09:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -623,7 +623,7 @@
    "crons": [
     "20 9 * * 4"
    ],
-   "nextRun": "2026-12-10T09:20:00Z",
+   "nextRun": "2026-12-17T09:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5244,7 +5244,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-10T09:17:00Z",
+   "nextRun": "2026-12-10T12:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5570,7 +5570,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-10T09:10:00Z",
+   "nextRun": "2026-12-10T12:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5621,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-10T08:30:27Z"
+     "lastChange": "2026-12-10T09:08:28Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5713,7 +5713,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 3.0
   },
   {
@@ -6460,7 +6460,7 @@
    "crons": [
     "10 9 * * 4"
    ],
-   "nextRun": "2026-12-10T09:10:00Z",
+   "nextRun": "2026-12-17T09:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -6507,7 +6507,7 @@
    "crons": [
     "5 9 * * 4"
    ],
-   "nextRun": "2026-12-10T09:05:00Z",
+   "nextRun": "2026-12-17T09:05:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
