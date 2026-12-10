@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T05:43:19.565Z",
+  "generatedAt": "2026-12-10T11:31:46.237Z",
   "status": "informational",
   "rules": [
     {
@@ -407,15 +407,6 @@
     },
     {
       "type": "period_move",
-      "product": "cheddar",
-      "region": "us",
-      "sourceId": "usda_ams_mars",
-      "severity": "high",
-      "changePct": 12.47,
-      "observationDate": "2026-11-01"
-    },
-    {
-      "type": "period_move",
       "product": "diesel_uk",
       "region": "uk",
       "sourceId": "desnz_fuel_prices",
@@ -438,8 +429,8 @@
       "region": "us",
       "sourceId": "usda_ams_mars",
       "severity": "watch",
-      "changePct": 7.92,
-      "observationDate": "2026-11-01"
+      "changePct": 6.68,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
