@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T03:55:04.953Z",
+  "generatedAt": "2026-12-10T05:43:19.565Z",
   "status": "informational",
   "rules": [
     {
@@ -119,21 +119,21 @@
     },
     {
       "type": "period_move",
+      "product": "petroleo_wti",
+      "region": "us",
+      "sourceId": "eia",
+      "severity": "high",
+      "changePct": -11.07,
+      "observationDate": "2026-12-01"
+    },
+    {
+      "type": "period_move",
       "product": "lenteja",
       "region": "ca",
       "sourceId": "statcan",
       "severity": "watch",
       "changePct": 5.16,
       "observationDate": "2026-09-01"
-    },
-    {
-      "type": "period_move",
-      "product": "petroleo_brent",
-      "region": "eu",
-      "sourceId": "eia",
-      "severity": "high",
-      "changePct": -16.35,
-      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
@@ -276,7 +276,7 @@
       "region": "us",
       "sourceId": "eia",
       "severity": "high",
-      "changePct": 20.31,
+      "changePct": 12.64,
       "observationDate": "2026-12-01"
     },
     {
