@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T06:34:00Z",
+ "generatedAt": "2026-12-11T06:52:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
-  "late": 6,
+  "ok": 333,
+  "late": 5,
   "error": 12,
   "not_run": 0,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-10T18:02:30.495095+00:00",
   "repoGeneratedAt": "2026-12-10T18:02:30.495095+00:00",
-  "checkedAt": "2026-12-11T06:34:00Z"
+  "checkedAt": "2026-12-11T06:52:00Z"
  },
  "pipelines": [
   {
@@ -669,7 +669,7 @@
    "crons": [
     "40 6 * * *"
    ],
-   "nextRun": "2026-12-11T06:40:00Z",
+   "nextRun": "2026-12-12T06:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -1092,9 +1092,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-08T03:09:18Z",
-    "durationSec": 52,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47976546025"
+    "startedAt": "2026-12-11T06:47:07Z",
+    "durationSec": 58,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48731030029"
    },
    "recent": {
     "runs": 10,
@@ -1916,16 +1916,16 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-10T09:47:33Z",
-    "durationSec": 92,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48518214740"
+    "startedAt": "2026-12-11T06:40:24Z",
+    "durationSec": 104,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48730141874"
    },
    "recent": {
     "runs": 10,
     "success": 10,
     "failed": 0
    },
-   "status": "late",
+   "status": "ok",
    "expectedEveryHours": 8.0
   },
   {
@@ -3827,7 +3827,7 @@
    "crons": [
     "50 6 * * *"
    ],
-   "nextRun": "2026-12-11T06:50:00Z",
+   "nextRun": "2026-12-12T06:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4754,7 +4754,7 @@
    "crons": [
     "45 6 * * 1-5"
    ],
-   "nextRun": "2026-12-11T06:45:00Z",
+   "nextRun": "2026-12-14T06:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4769,7 +4769,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 24.0
   },
   {
    "workflow": "update-it-drought.yml",
@@ -5221,7 +5221,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-11T06:47:00Z",
+   "nextRun": "2026-12-11T09:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5495,7 +5495,7 @@
    "crons": [
     "50 6 * * *"
    ],
-   "nextRun": "2026-12-11T06:50:00Z",
+   "nextRun": "2026-12-12T06:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5606,11 +5606,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-11T06:23:29Z"
+     "lastChange": "2026-12-11T06:47:58Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-11T06:23:29Z"
+     "lastChange": "2026-12-11T06:47:58Z"
     },
     {
      "path": "data/products"
@@ -5621,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-11T05:54:07Z"
+     "lastChange": "2026-12-11T06:37:25Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6147,8 +6147,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48519979641"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "late",
@@ -7719,7 +7719,7 @@
    "crons": [
     "35 6 11 * *"
    ],
-   "nextRun": "2026-12-11T06:35:00Z",
+   "nextRun": "2027-01-11T06:35:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8041,7 +8041,7 @@
    "crons": [
     "40 6 * * 1-5"
    ],
-   "nextRun": "2026-12-11T06:40:00Z",
+   "nextRun": "2026-12-14T06:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8056,7 +8056,7 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 24.0
   },
   {
    "workflow": "update-usda-psd.yml",
