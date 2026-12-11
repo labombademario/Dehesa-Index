@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T01:41:00Z",
+ "generatedAt": "2026-12-11T01:58:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 333,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-10T18:02:30.495095+00:00",
   "repoGeneratedAt": "2026-12-10T18:02:30.495095+00:00",
-  "checkedAt": "2026-12-11T01:41:00Z"
+  "checkedAt": "2026-12-11T01:58:00Z"
  },
  "pipelines": [
   {
@@ -2561,9 +2561,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-09T23:37:31Z",
-    "durationSec": 42,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48432233793"
+    "startedAt": "2026-12-11T01:48:58Z",
+    "durationSec": 46,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48693186287"
    },
    "recent": {
     "runs": 10,
@@ -3323,16 +3323,16 @@
    "files": [],
    "last": {
     "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-10T23:28:18Z",
-    "durationSec": 99,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48672661685",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-10T13:41:16Z",
+    "durationSec": 179,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48559006744",
     "reason": "hubo datos invalidos descartados · datos invalidos: se descarta el cambio de data/eu-regions-es.json data/eu-regions-fr.json data/eu-regions-it.json data/eu-regions-de.json data/eu-regions-nl.json data/eu-regions-at.json data/eu-regions-be.json data/eu-regions-dk.json data/eu-regions-pl.json data/eu"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 6,
-    "failed": 3
+    "failed": 2
    },
    "status": "error",
    "expectedEveryHours": 168.0
@@ -5621,7 +5621,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-11T01:27:03Z"
+     "lastChange": "2026-12-11T01:45:00Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6488,15 +6488,15 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-04T06:52:26Z",
-    "durationSec": 38,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47284723618",
+    "startedAt": "2026-12-11T01:58:04Z",
+    "durationSec": 39,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48692755054",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR de validacion: 2026-08 ovino heads: las comunidades suman 515310.0 y el nacional 509527.0"
    },
    "recent": {
     "runs": 10,
-    "success": 4,
-    "failed": 6
+    "success": 3,
+    "failed": 7
    },
    "status": "error",
    "expectedEveryHours": 168.0
@@ -6563,8 +6563,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47284831245"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 1
    },
    "status": "ok",
