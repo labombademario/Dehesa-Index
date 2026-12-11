@@ -1,4 +1,4 @@
 informes en el archivo: 166, nuevos: 0
-informes web: 168 valores
+informes web: 180 valores
 abonos: 1477 valores de 2 PDF
-escrito: 100 series, última semana 2026-11-23
+escrito: 100 series, última semana 2026-11-30
