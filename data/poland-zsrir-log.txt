@@ -1,8 +1,8 @@
-cereales: leido (semana 2026-11-22, 2 tablas, 14 series)
+cereales: leido (semana 2026-11-29, 2 tablas, 14 series)
 colza: leido (semana 2026-11-22, 2 tablas, 2 series)
-carne: leido (semana 2026-11-22, 5 tablas, 8 series)
+carne: leido (semana 2026-11-29, 5 tablas, 8 series)
 lacteos-semanal: pl-dairy-wmp-w y pl-dairy-edam-w tienen 204 valores identicos hasta 2025-W48; se recortan a lo posterior
-lacteos: leido (semana 2026-11-22, 3 tablas, 8 series)
+lacteos: leido (semana 2026-11-29, 3 tablas, 8 series)
 piensos: sin cambios (mes 2026-10)
 fecha fuera de orden 2025-02-02 tras 2026-01-25 (año mal escrito en la hoja): fila omitida
 fecha fuera de orden 2025-02-09 tras 2026-01-25 (año mal escrito en la hoja): fila omitida
@@ -10,7 +10,9 @@ fecha fuera de orden 2025-02-16 tras 2026-01-25 (año mal escrito en la hoja): f
 fecha fuera de orden 2025-02-02 tras 2026-01-25 (año mal escrito en la hoja): fila omitida
 fecha fuera de orden 2025-02-09 tras 2026-01-25 (año mal escrito en la hoja): fila omitida
 fecha fuera de orden 2025-02-16 tras 2026-01-25 (año mal escrito en la hoja): fila omitida
-fruta: leido (semana 2026-11-22, 2 tablas, 7 series)
-mayorista: leido (semana 2026-11-26, 2 tablas, 8 series)
-azucar: leido (mes 2026-10, 1 tablas, 3 series)
+fruta: manzana-detal-semanal: Jonagold (WYKRES JABŁKA DETAL): semana 2026-11-29 vale 328.34 pero el resumen del boletin dice 248.26; no se publica
+fruta: la tabla manzana-detal-semanal no se pudo leer; se conserva la publicada
+fruta: leido (semana 2026-11-29, 2 tablas, 7 series)
+mayorista: leido (semana 2026-12-03, 2 tablas, 8 series)
+azucar: sin cambios (mes 2026-10)
 escrito: 8 ficheros, 12 series en las estadisticas
