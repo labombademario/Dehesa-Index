@@ -1,2 +1,2 @@
 fr-rnm-potato-consumption-monthly 2026-11 510.0 13
-fr-rnm-potato-consumption-weekly 2026-12-03 510.0 25
+fr-rnm-potato-consumption-weekly 2026-12-10 510.0 26
