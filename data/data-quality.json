@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T05:50:11Z",
+ "generatedAt": "2026-12-11T14:50:03Z",
  "summary": {
   "files": 104,
   "errors": 0,
@@ -111,10 +111,10 @@
    "warnings": [],
    "stats": {
     "series": 13,
-    "points": 1042,
+    "points": 1043,
     "lines": 0
    },
-   "generatedAt": "2026-12-04T22:01:44Z",
+   "generatedAt": "2026-12-11T07:09:24Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -173,10 +173,10 @@
    "warnings": [],
    "stats": {
     "series": 265,
-    "points": 64193,
+    "points": 64280,
     "lines": 0
    },
-   "generatedAt": "2026-12-08T04:38:08Z",
+   "generatedAt": "2026-12-11T07:51:31Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -958,7 +958,7 @@
     "points": 28434,
     "lines": 0
    },
-   "generatedAt": "2026-12-04T08:41:35Z",
+   "generatedAt": "2026-12-11T07:19:26Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -992,7 +992,7 @@
     "points": 1923,
     "lines": 0
    },
-   "generatedAt": "2026-12-10T06:15:05Z",
+   "generatedAt": "2026-12-11T08:03:14Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1008,7 +1008,7 @@
     "points": 5720,
     "lines": 0
    },
-   "generatedAt": "2026-12-10T05:58:16Z",
+   "generatedAt": "2026-12-11T07:49:48Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1709,10 +1709,10 @@
    "warnings": [],
    "stats": {
     "series": 35,
-    "points": 4715,
+    "points": 4719,
     "lines": 0
    },
-   "generatedAt": "2026-12-10T09:35:32Z",
+   "generatedAt": "2026-12-11T05:52:58Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -2023,10 +2023,10 @@
    ],
    "stats": {
     "series": 713,
-    "points": 97033,
+    "points": 97168,
     "lines": 0
    },
-   "generatedAt": "2026-12-08T04:36:32Z",
+   "generatedAt": "2026-12-11T07:47:27Z",
    "info": [
     "CA/ca-trade-imp-wheat: salto 2.5 -> 2.8 en 1996-01 (mediana previa 0.1) [KNOWN_VERIFIED_ANOMALY]",
     "CA/ca-trade-imp-wheat: salto 5.3 -> 10.1 en 2002-12 (mediana previa 0.4) [KNOWN_VERIFIED_ANOMALY]",
