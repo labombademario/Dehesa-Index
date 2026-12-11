@@ -1,79 +1,79 @@
 {
  "schemaVersion": "1.0",
  "source": "eu_agrifood",
- "generatedAt": "2026-12-04T08:38:56.889Z",
+ "generatedAt": "2026-12-11T07:09:35.195Z",
  "families": [
   {
    "id": "cereales",
    "endpoint": "cereal",
    "freq": "weekly",
    "series": 88,
-   "points": 189267,
-   "latest": "2026-11-29"
+   "points": 189487,
+   "latest": "2026-12-06"
   },
   {
    "id": "oleaginosas",
    "endpoint": "oilseeds",
    "freq": "weekly",
    "series": 84,
-   "points": 22829,
-   "latest": "2026-11-29"
+   "points": 22903,
+   "latest": "2026-12-06"
   },
   {
    "id": "lacteos",
    "endpoint": "dairy",
    "freq": "weekly",
    "series": 11,
-   "points": 45046,
-   "latest": "2026-11-29"
+   "points": 45107,
+   "latest": "2026-12-06"
   },
   {
    "id": "vacuno",
    "endpoint": "beef",
    "freq": "weekly",
    "series": 38,
-   "points": 427241,
-   "latest": "2026-11-29"
+   "points": 427923,
+   "latest": "2026-12-06"
   },
   {
    "id": "cerdo",
    "endpoint": "pigmeat",
    "freq": "weekly",
    "series": 5,
-   "points": 49505,
-   "latest": "2026-11-29"
+   "points": 49575,
+   "latest": "2026-12-06"
   },
   {
    "id": "pollo",
    "endpoint": "poultry",
    "freq": "weekly",
    "series": 3,
-   "points": 26527,
-   "latest": "2026-11-29"
+   "points": 26590,
+   "latest": "2026-12-06"
   },
   {
    "id": "huevos",
    "endpoint": "poultry/egg",
    "freq": "weekly",
    "series": 4,
-   "points": 27606,
-   "latest": "2026-11-29"
+   "points": 27682,
+   "latest": "2026-12-06"
   },
   {
    "id": "ovino",
    "endpoint": "sheepAndGoat",
    "freq": "weekly",
    "series": 2,
-   "points": 19025,
-   "latest": "2026-11-29"
+   "points": 19054,
+   "latest": "2026-12-06"
   },
   {
    "id": "arroz",
    "endpoint": "rice",
    "freq": "weekly",
    "series": 113,
-   "points": 42260,
-   "latest": "2026-11-29"
+   "points": 42295,
+   "latest": "2026-12-06"
   },
   {
    "id": "leche",
@@ -88,8 +88,8 @@
    "endpoint": "oliveOil",
    "freq": "weekly",
    "series": 6,
-   "points": 44625,
-   "latest": "2026-11-29"
+   "points": 44661,
+   "latest": "2026-12-06"
   },
   {
    "id": "azucar",
@@ -112,64 +112,64 @@
    "endpoint": "fruitAndVegetable/pricesSupplyChain",
    "freq": "weekly",
    "series": 192,
-   "points": 187933,
-   "latest": "2026-11-29"
+   "points": 188193,
+   "latest": "2026-12-06"
   },
   {
    "id": "fertilizantes",
    "endpoint": "fertiliser",
    "freq": "monthly",
    "series": 3,
-   "points": 279,
-   "latest": "2026-09-01"
+   "points": 285,
+   "latest": "2026-11-01"
   },
   {
    "id": "despiece-vacuno",
    "endpoint": "beef/cuts",
    "freq": "weekly",
    "series": 5,
-   "points": 6695,
-   "latest": "2026-11-29"
+   "points": 6718,
+   "latest": "2026-12-06"
   },
   {
    "id": "despiece-vacuno-mes",
    "endpoint": "beef/cuts/month",
    "freq": "monthly",
    "series": 3,
-   "points": 752,
-   "latest": "2026-10-31"
+   "points": 760,
+   "latest": "2026-11-30"
   },
   {
    "id": "despiece-cerdo",
    "endpoint": "pigmeat/cuts",
    "freq": "weekly",
-   "series": 8,
-   "points": 13755,
-   "latest": "2026-11-29"
+   "series": 7,
+   "points": 13605,
+   "latest": "2026-12-06"
   },
   {
    "id": "despiece-cerdo-mes",
    "endpoint": "pigmeat/cuts/month",
    "freq": "monthly",
    "series": 3,
-   "points": 717,
-   "latest": "2026-10-31"
+   "points": 869,
+   "latest": "2026-11-30"
   },
   {
    "id": "vivos",
    "endpoint": "liveAnimal",
    "freq": "weekly",
    "series": 5,
-   "points": 29745,
-   "latest": "2026-11-29"
+   "points": 29797,
+   "latest": "2026-12-06"
   },
   {
    "id": "pollo-mes",
    "endpoint": "poultry/month",
    "freq": "monthly",
    "series": 6,
-   "points": 5944,
-   "latest": "2026-10-31"
+   "points": 5988,
+   "latest": "2026-11-30"
   }
  ]
 }
