@@ -3,9 +3,9 @@ sacrificio 23 series 3877 filas; regionales 29
 fruta-hortaliza candidatas 198 incluidas 45
 GENESIS API 61211-0001 49 series; periodos 1968 .. 2025
 destatis 61211-0001 49 series
-GENESIS API 61211-0003 49 series; periodos 1968-01 .. 2026-09
+GENESIS API 61211-0003 49 series; periodos 1968-01 .. 2026-10
 destatis 61211-0003 49 series
-GENESIS API 61221-0003 38 series; periodos 1968-01 .. 2026-07
+GENESIS API 61221-0003 38 series; periodos 1968-01 .. 2026-10
 destatis 61221-0003 38 series
 agri GENESIS 41241-0010 27745 filas
 agri GENESIS 41241-0005 1735 filas
