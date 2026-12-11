@@ -1,19 +1,19 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T20:49:36Z",
+ "generatedAt": "2026-12-11T14:54:17Z",
  "facts": [
   {
    "id": "eu",
    "file": "eu/index.json",
-   "date": "2026-11-30",
-   "series": 617,
+   "date": "2026-12-06",
+   "series": 616,
    "families": 21
   },
   {
    "id": "drought",
    "file": "drought.json",
-   "date": "2026-12-01",
-   "pctD1": 37.83
+   "date": "2026-12-08",
+   "pctD1": 34.06
   },
   {
    "id": "cattle",
