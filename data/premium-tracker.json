@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-10T09:36:28Z",
+ "generatedAt": "2026-12-11T05:53:46Z",
  "sourceIds": [
   "usda_ams_mars"
  ],
@@ -20,23 +20,23 @@
    "unit": "bu",
    "saleType": "Bid",
    "organicReportId": 3802,
-   "organicSeries": 73,
-   "conventionalSeries": 123,
-   "date": "2026-11-20",
+   "organicSeries": 83,
+   "conventionalSeries": 124,
+   "date": "2026-12-04",
    "organic": {
-    "median": 10.375,
+    "median": 11,
     "min": 9.75,
     "max": 14,
-    "n": 10
+    "n": 11
    },
    "conventional": {
-    "median": 4.3581,
-    "min": 3.4075,
-    "max": 5.245,
-    "n": 123
+    "median": 4.5263,
+    "min": 3.715,
+    "max": 5.4025,
+    "n": 124
    },
-   "premium": 6.0169,
-   "premiumPct": 138.1,
+   "premium": 6.4737,
+   "premiumPct": 143.0,
    "reason": null
   },
   {
@@ -48,23 +48,23 @@
    "unit": "bu",
    "saleType": "Bid",
    "organicReportId": 3802,
-   "organicSeries": 54,
-   "conventionalSeries": 109,
-   "date": "2026-11-20",
+   "organicSeries": 62,
+   "conventionalSeries": 115,
+   "date": "2026-12-04",
    "organic": {
-    "median": 23.125,
+    "median": 23.0,
     "min": 21,
-    "max": 24.3,
+    "max": 25.1,
     "n": 10
    },
    "conventional": {
-    "median": 11.8075,
-    "min": 11.0775,
+    "median": 12.23,
+    "min": 11.0325,
     "max": 22.0,
-    "n": 109
+    "n": 115
    },
-   "premium": 11.3175,
-   "premiumPct": 95.9,
+   "premium": 10.77,
+   "premiumPct": 88.1,
    "reason": null
   },
   {
