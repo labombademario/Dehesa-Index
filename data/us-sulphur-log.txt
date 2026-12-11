@@ -1,14 +1,14 @@
-21:58:24 HS4: filas 6267, unidades ['-'], total mundial en la fuente: False
-21:58:24 HS4: sin unidad de cantidad conocida (['-']): se descarta
-21:58:29 diag mensual 2024 2503000010 (gen kt/MUSD | con kt/MUSD): 01 67/5 | 158/52; 02 61/4 | 136/45; 03 55/3 | 129/43; 04 59/3 | 138/45; 05 67/4 | 158/55; 06 56/3 | 111/33; 07 49/3 | 114/39; 08 68/4 | 135/41; 09 36/2 | 106/38; 10 56/4 | 127/42; 11 69/6 | 126/37; 12 79/6 | 149/43
-21:58:29 diag 2503000010 2023: gen 866 kt 84 MUSD | consumo 1876 kt, valor 638, CIF 664, cargos 26, dutiable 0 MUSD
-21:58:29 diag 2503000010 2024: gen 728 kt 55 MUSD | consumo 1593 kt, valor 520, CIF 540, cargos 20, dutiable 0 MUSD
-21:58:29 diag 2503000010 2025: gen 819 kt 156 MUSD | consumo 1047 kt, valor 274, CIF 286, cargos 12, dutiable 1 MUSD
-21:58:29 diag 2503000010 2026: gen 1199 kt 591 MUSD | consumo 1236 kt, valor 607, CIF 620, cargos 13, dutiable 0 MUSD
-21:58:30 diag 2503000090 2023: gen 277 kt 44 MUSD | consumo 424 kt, valor 135, CIF 152, cargos 17, dutiable 1 MUSD
-21:58:30 diag 2503000090 2024: gen 271 kt 52 MUSD | consumo 516 kt, valor 181, CIF 193, cargos 12, dutiable 0 MUSD
-21:58:30 diag 2503000090 2025: gen 601 kt 156 MUSD | consumo 719 kt, valor 214, CIF 231, cargos 16, dutiable 6 MUSD
-21:58:30 diag 2503000090 2026: gen 275 kt 134 MUSD | consumo 275 kt, valor 134, CIF 138, cargos 4, dutiable 4 MUSD
-21:58:30 HS10: filas 9301, unidades ['T'], total mundial en la fuente: True
-21:58:30 toneladas por año (meses con volumen): 2023 1144 kt, 2024 1000 kt, 2025 1421 kt, 2026 1476 kt
-21:58:30 us-sulphur.json: 142 meses, ultimo 2026-10, 696.5 USD/t
+03:35:57 HS4: filas 6267, unidades ['-'], total mundial en la fuente: False
+03:35:57 HS4: sin unidad de cantidad conocida (['-']): se descarta
+03:36:08 diag mensual 2024 2503000010 (gen kt/MUSD | con kt/MUSD): 01 67/5 | 158/52; 02 61/4 | 136/45; 03 55/3 | 129/43; 04 59/3 | 138/45; 05 67/4 | 158/55; 06 56/3 | 111/33; 07 49/3 | 114/39; 08 68/4 | 135/41; 09 36/2 | 106/38; 10 56/4 | 127/42; 11 69/6 | 126/37; 12 79/6 | 149/43
+03:36:08 diag 2503000010 2023: gen 866 kt 84 MUSD | consumo 1876 kt, valor 638, CIF 664, cargos 26, dutiable 0 MUSD
+03:36:08 diag 2503000010 2024: gen 728 kt 55 MUSD | consumo 1593 kt, valor 520, CIF 540, cargos 20, dutiable 0 MUSD
+03:36:08 diag 2503000010 2025: gen 819 kt 156 MUSD | consumo 1047 kt, valor 274, CIF 286, cargos 12, dutiable 1 MUSD
+03:36:08 diag 2503000010 2026: gen 1199 kt 591 MUSD | consumo 1236 kt, valor 607, CIF 620, cargos 13, dutiable 0 MUSD
+03:36:17 diag 2503000090 2023: gen 277 kt 44 MUSD | consumo 424 kt, valor 135, CIF 152, cargos 17, dutiable 1 MUSD
+03:36:17 diag 2503000090 2024: gen 271 kt 52 MUSD | consumo 516 kt, valor 181, CIF 193, cargos 12, dutiable 0 MUSD
+03:36:17 diag 2503000090 2025: gen 601 kt 156 MUSD | consumo 719 kt, valor 214, CIF 231, cargos 16, dutiable 6 MUSD
+03:36:17 diag 2503000090 2026: gen 275 kt 134 MUSD | consumo 275 kt, valor 134, CIF 138, cargos 4, dutiable 4 MUSD
+03:36:17 HS10: filas 9301, unidades ['T'], total mundial en la fuente: True
+03:36:17 toneladas por año (meses con volumen): 2023 1144 kt, 2024 1000 kt, 2025 1421 kt, 2026 1476 kt
+03:36:17 us-sulphur.json: 142 meses, ultimo 2026-10, 696.5 USD/t
