@@ -1,4 +1,4 @@
 año 2025: 8184 precios
-año 2026: 6472 precios
+año 2026: 6511 precios
 filas descartadas: {'bad_date': 0, 'not_monday': 0, 'bad_price': 0, 'nonpositive': 0}
-escrito: 296 series, 414 semanas (2018-12-31 a 2026-11-30)
+escrito: 296 series, 415 semanas (2018-12-31 a 2026-12-07)
