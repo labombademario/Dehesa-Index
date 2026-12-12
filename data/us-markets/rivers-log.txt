@@ -1,9 +1,9 @@
-07:11:57 05420500 Mississippi Clinton, IA: 34900.0 cfs el 2026-12-09, media 7 dias 36986, percentil del mes 58.8 (26 años)
-07:11:57 05586100 Illinois Valley City, IL: 29700.0 cfs el 2026-12-09, media 7 dias 17571, percentil del mes 58.7 (26 años)
-07:11:57 07010000 Mississippi St. Louis, MO: 202000.0 cfs el 2026-12-09, media 7 dias 156429, percentil del mes 74.6 (26 años)
-07:11:57 07020500 Mississippi Chester, IL: 190000.0 cfs el 2026-12-09, media 7 dias 148714, percentil del mes 67.5 (26 años)
-07:11:57 07022000 Mississippi Thebes, IL: 172000.0 cfs el 2026-12-09, media 7 dias 144571, percentil del mes 58.8 (26 años)
-07:11:57 03612600 Ohio Olmsted, IL: 445000.0 cfs el 2026-12-09, media 7 dias 312429, percentil del mes 59.1 (12 años)
-07:11:57 07032000 Mississippi Memphis, TN: 465000.0 cfs el 2026-12-09, media 7 dias 404571, percentil del mes 50.3 (11 años)
-07:11:57 07289000 Mississippi Vicksburg, MS: 465000.0 cfs el 2026-12-09, media 7 dias 366286, percentil del mes 30.5 (18 años)
-07:11:57 rivers.json: 8 estaciones, ultimo dia 2026-12-09
+07:09:56 05420500 Mississippi Clinton, IA: 35400.0 cfs el 2026-12-10, media 7 dias 36629, percentil del mes 57.9 (26 años)
+07:09:56 05586100 Illinois Valley City, IL: 31600.0 cfs el 2026-12-10, media 7 dias 20486, percentil del mes 66.0 (26 años)
+07:09:56 07010000 Mississippi St. Louis, MO: 205000.0 cfs el 2026-12-10, media 7 dias 166000, percentil del mes 77.3 (26 años)
+07:09:56 07020500 Mississippi Chester, IL: 199000.0 cfs el 2026-12-10, media 7 dias 157143, percentil del mes 71.5 (26 años)
+07:09:56 07022000 Mississippi Thebes, IL: 193000.0 cfs el 2026-12-10, media 7 dias 152000, percentil del mes 63.3 (26 años)
+07:09:56 03612600 Ohio Olmsted, IL: 447000.0 cfs el 2026-12-10, media 7 dias 341286, percentil del mes 63.3 (12 años)
+07:09:56 07032000 Mississippi Memphis, TN: 510000.0 cfs el 2026-12-10, media 7 dias 429286, percentil del mes 55.6 (11 años)
+07:09:56 07289000 Mississippi Vicksburg, MS: 478000.0 cfs el 2026-12-10, media 7 dias 395286, percentil del mes 35.7 (18 años)
+07:09:56 rivers.json: 8 estaciones, ultimo dia 2026-12-10
