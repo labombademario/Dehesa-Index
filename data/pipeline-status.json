@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T14:45:00Z",
+ "generatedAt": "2026-12-12T17:24:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 334,
-  "late": 2,
+  "ok": 333,
+  "late": 3,
   "error": 14,
   "not_run": 0,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-12T02:26:33.950189+00:00",
   "repoGeneratedAt": "2026-12-12T02:26:33.950189+00:00",
-  "checkedAt": "2026-12-12T14:45:00Z"
+  "checkedAt": "2026-12-12T17:24:00Z"
  },
  "pipelines": [
   {
@@ -76,7 +76,7 @@
    "crons": [
     "20 15 * * 6"
    ],
-   "nextRun": "2026-12-12T15:20:00Z",
+   "nextRun": "2026-12-19T15:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -1865,7 +1865,7 @@
    "crons": [
     "25 16 12 * *"
    ],
-   "nextRun": "2026-12-12T16:25:00Z",
+   "nextRun": "2027-01-12T16:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5222,7 +5222,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-12T15:47:00Z",
+   "nextRun": "2026-12-12T18:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5245,7 +5245,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-12T15:17:00Z",
+   "nextRun": "2026-12-12T18:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5280,7 +5280,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 3.0
   },
   {
@@ -5571,7 +5571,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-12T15:10:00Z",
+   "nextRun": "2026-12-12T18:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5590,7 +5590,7 @@
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/product-compare.json",
@@ -5607,11 +5607,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/products"
@@ -5622,11 +5622,11 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-12T14:38:03Z"
+     "lastChange": "2026-12-12T14:48:05Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -5650,7 +5650,7 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/country-pending.json",
@@ -5658,22 +5658,22 @@
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -5681,7 +5681,7 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-12T14:49:12Z"
     },
     {
      "path": "data/home-explore.json",
@@ -5704,14 +5704,14 @@
    ],
    "last": {
     "conclusion": "success",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-12-12T14:21:12Z",
-    "durationSec": 407,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48984902548"
+    "event": "schedule",
+    "startedAt": "2026-12-12T14:43:12Z",
+    "durationSec": 365,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48987046907"
    },
    "recent": {
-    "runs": 9,
-    "success": 8,
+    "runs": 10,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -7956,9 +7956,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-11T18:34:18Z",
-    "durationSec": 33,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48848739890"
+    "startedAt": "2026-12-12T17:13:12Z",
+    "durationSec": 34,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49002355767"
    },
    "recent": {
     "runs": 10,
