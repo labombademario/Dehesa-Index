@@ -1,4 +1,4 @@
-2026-12-10T05:43:13.234Z
+2026-12-12T07:44:21.175Z
 OK Henry Hub gas RNGWHHD: 2026-12-08 = 3.09 (1561 pts) (diario)
 OK WTI crude RWTC: 2026-12-04 = 85.35 (2136 pts)
 OK Brent crude RBRTE: 2026-12-04 = 99.13 (2065 pts)
