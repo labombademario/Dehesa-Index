@@ -1,26 +1,25 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-12T11:24:55.942Z",
+  "generatedAt": "2026-12-12T11:54:44.349Z",
   "region": "us",
   "base": {
     "period": "2024-10",
     "value": 100
   },
   "lastPeriod": "2026-10",
-  "value": 99.81,
-  "changeMoMPct": -1.28,
-  "changeYoYPct": 10.56,
+  "value": 97.06,
+  "changeMoMPct": -1.32,
+  "changeYoYPct": 6.82,
   "weights": {
-    "cereales": 27.78,
-    "ganaderia": 27.78,
-    "lacteos": 16.67,
-    "pienso": 16.67,
-    "energia": 11.11
+    "cereales": 33.33,
+    "ganaderia": 33.33,
+    "lacteos": 20,
+    "energia": 13.33
   },
   "groups": [
     {
       "id": "cereales",
-      "weightPct": 27.78,
+      "weightPct": 33.33,
       "value": 103.68,
       "members": [
         "trigo",
@@ -30,7 +29,7 @@
     },
     {
       "id": "ganaderia",
-      "weightPct": 27.78,
+      "weightPct": 33.33,
       "value": 80.13,
       "members": [
         "cerdo",
@@ -41,23 +40,15 @@
     },
     {
       "id": "lacteos",
-      "weightPct": 16.67,
+      "weightPct": 20,
       "value": 79.68,
       "members": [
         "leche"
       ]
     },
     {
-      "id": "pienso",
-      "weightPct": 16.67,
-      "value": 113.58,
-      "members": [
-        "harina_soja"
-      ]
-    },
-    {
       "id": "energia",
-      "weightPct": 11.11,
+      "weightPct": 13.33,
       "value": 148.88,
       "members": [
         "diesel",
@@ -148,16 +139,6 @@
       "gapFilledMonths": []
     },
     {
-      "group": "pienso",
-      "product": "harina_soja",
-      "sourceId": "usda_ams_mars",
-      "unit": "ton_corta",
-      "currency": "USD",
-      "basePeriod": "2024-10",
-      "baseValue": 319.6,
-      "gapFilledMonths": []
-    },
-    {
       "group": "energia",
       "product": "diesel",
       "sourceId": "eia",
@@ -190,6 +171,14 @@
   ],
   "excluded": [
     {
+      "product": "harina_soja",
+      "reason": "historia insuficiente para el periodo del índice"
+    },
+    {
+      "group": "pienso",
+      "reason": "grupo sin series"
+    },
+    {
       "product": "urea",
       "reason": "sin serie verificada"
     },
@@ -214,278 +203,253 @@
         "cereales": 100,
         "ganaderia": 100,
         "lacteos": 100,
-        "pienso": 100,
         "energia": 100
       }
     },
     {
       "period": "2024-11",
-      "value": 99.7,
+      "value": 100.83,
       "groups": {
         "cereales": 100.99,
         "ganaderia": 105.22,
         "lacteos": 96.41,
-        "pienso": 94.06,
         "energia": 96.03
       }
     },
     {
       "period": "2024-12",
-      "value": 103.23,
+      "value": 106.36,
       "groups": {
         "cereales": 102.35,
         "ganaderia": 117.77,
         "lacteos": 92.83,
-        "pienso": 87.57,
         "energia": 108.18
       }
     },
     {
       "period": "2025-01",
-      "value": 112.1,
+      "value": 116.75,
       "groups": {
         "cereales": 104.82,
         "ganaderia": 136.75,
         "lacteos": 96.02,
-        "pienso": 88.88,
         "energia": 127.66
       }
     },
     {
       "period": "2025-02",
-      "value": 114.28,
+      "value": 120.35,
       "groups": {
         "cereales": 106.33,
         "ganaderia": 146.39,
         "lacteos": 94.02,
-        "pienso": 83.91,
         "energia": 129.78
       }
     },
     {
       "period": "2025-03",
-      "value": 109.51,
+      "value": 114.19,
       "groups": {
         "cereales": 106.31,
         "ganaderia": 133.65,
         "lacteos": 87.65,
-        "pienso": 86.12,
         "energia": 125.06
       }
     },
     {
       "period": "2025-04",
-      "value": 102.18,
+      "value": 105.37,
       "groups": {
         "cereales": 105.45,
         "ganaderia": 114.6,
         "lacteos": 84.06,
-        "pienso": 86.26,
         "energia": 114.03
       }
     },
     {
       "period": "2025-05",
-      "value": 101.23,
+      "value": 104.18,
       "groups": {
         "cereales": 104.31,
         "ganaderia": 114.39,
         "lacteos": 85.26,
-        "pienso": 86.48,
         "energia": 106.73
       }
     },
     {
       "period": "2025-06",
-      "value": 100.19,
+      "value": 103.66,
       "groups": {
         "cereales": 102.4,
         "ganaderia": 113.97,
         "lacteos": 84.86,
-        "pienso": 82.81,
         "energia": 109.24
       }
     },
     {
       "period": "2025-07",
-      "value": 98.16,
+      "value": 102.49,
       "groups": {
         "cereales": 97.71,
         "ganaderia": 114.51,
         "lacteos": 82.87,
-        "pienso": 76.52,
         "energia": 113.83
       }
     },
     {
       "period": "2025-08",
-      "value": 95.16,
+      "value": 97.51,
       "groups": {
         "cereales": 93.67,
         "ganaderia": 105.69,
         "lacteos": 83.27,
-        "pienso": 83.42,
         "energia": 108.01
       }
     },
     {
       "period": "2025-09",
-      "value": 95.05,
+      "value": 94.96,
       "groups": {
         "cereales": 91.51,
         "ganaderia": 101.44,
         "lacteos": 81.27,
-        "pienso": 95.51,
         "energia": 107.88
       }
     },
     {
       "period": "2025-10",
-      "value": 90.28,
+      "value": 90.86,
       "groups": {
         "cereales": 89.4,
         "ganaderia": 92.09,
         "lacteos": 79.28,
-        "pienso": 87.37,
         "energia": 108.8
       }
     },
     {
       "period": "2025-11",
-      "value": 93.72,
+      "value": 93.32,
       "groups": {
         "cereales": 90.4,
         "ganaderia": 94.95,
         "lacteos": 78.09,
-        "pienso": 95.73,
         "energia": 119.38
       }
     },
     {
       "period": "2025-12",
-      "value": 92.7,
+      "value": 92.87,
       "groups": {
         "cereales": 94.88,
         "ganaderia": 89.66,
         "lacteos": 75.7,
-        "pienso": 91.87,
         "energia": 121.64
       }
     },
     {
       "period": "2026-01",
-      "value": 95.27,
+      "value": 96.32,
       "groups": {
         "cereales": 95.07,
         "ganaderia": 85.76,
         "lacteos": 69.72,
-        "pienso": 90.05,
         "energia": 165.74
       }
     },
     {
       "period": "2026-02",
-      "value": 91.38,
+      "value": 90.73,
       "groups": {
         "cereales": 92.42,
         "ganaderia": 89.23,
         "lacteos": 72.91,
-        "pienso": 94.64,
         "energia": 116.99
       }
     },
     {
       "period": "2026-03",
-      "value": 96.18,
+      "value": 95.94,
       "groups": {
         "cereales": 95.04,
         "ganaderia": 92.84,
         "lacteos": 78.49,
-        "pienso": 97.4,
         "energia": 132.09
       }
     },
     {
       "period": "2026-04",
-      "value": 96.75,
+      "value": 96.1,
       "groups": {
         "cereales": 96.24,
         "ganaderia": 87.05,
         "lacteos": 82.87,
-        "pienso": 99.99,
         "energia": 138.22
       }
     },
     {
       "period": "2026-05",
-      "value": 99.42,
+      "value": 98.65,
       "groups": {
         "cereales": 98.54,
         "ganaderia": 89.8,
         "lacteos": 84.86,
-        "pienso": 103.24,
         "energia": 141.75
       }
     },
     {
       "period": "2026-06",
-      "value": 96.56,
+      "value": 96.59,
       "groups": {
         "cereales": 96.67,
         "ganaderia": 89.8,
         "lacteos": 84.06,
-        "pienso": 96.42,
         "energia": 132.13
       }
     },
     {
       "period": "2026-07",
-      "value": 96.63,
+      "value": 95.89,
       "groups": {
         "cereales": 98.69,
         "ganaderia": 90.18,
         "lacteos": 80.88,
-        "pienso": 100.36,
         "energia": 125.67
       }
     },
     {
       "period": "2026-08",
-      "value": 97.69,
+      "value": 96.9,
       "groups": {
         "cereales": 103.78,
         "ganaderia": 87.57,
         "lacteos": 78.88,
-        "pienso": 101.66,
         "energia": 130.07
       }
     },
     {
       "period": "2026-09",
-      "value": 101.1,
+      "value": 98.36,
       "groups": {
         "cereales": 106.99,
         "ganaderia": 83.18,
         "lacteos": 77.69,
-        "pienso": 114.75,
         "energia": 145.78
       }
     },
     {
       "period": "2026-10",
-      "value": 99.81,
+      "value": 97.06,
       "groups": {
         "cereales": 103.68,
         "ganaderia": 80.13,
         "lacteos": 79.68,
-        "pienso": 113.58,
         "energia": 148.88
       }
     }
   ],
   "methodology": {
-    "es": "Índice mensual base 100 = 2024-10. Cada serie verificada se convierte a media mensual y se reexpresa a base 100; cada grupo es la media simple de sus series; el índice es la media ponderada de los grupos (Cereales 27.78, Ganadería 27.78, Lácteos 16.67, Pienso 16.67, Energía 11.11). Solo usa series REAL de data/latest.json; las series sin historia suficiente se excluyen y se listan. Huecos aislados de un mes en el origen se rellenan con el mes anterior y se declaran en gapFilledMonths. No mezcla monedas: cada serie se reexpresa en su propia unidad (números índice), por lo que es una medida de evolución, no un precio. No es asesoramiento financiero.",
-    "en": "Monthly index, base 100 = 2024-10. Each verified series is converted to a monthly average and rebased to 100; each group is the simple mean of its series; the index is the weighted mean of groups (Cereals 27.78, Livestock 27.78, Dairy 16.67, Feed 16.67, Energy 11.11). It uses only verified series from data/latest.json; series without enough history are excluded and listed. Each series is rebased in its own unit, so it measures evolution, not a price. Not financial advice."
+    "es": "Índice mensual base 100 = 2024-10. Cada serie verificada se convierte a media mensual y se reexpresa a base 100; cada grupo es la media simple de sus series; el índice es la media ponderada de los grupos (Cereales 33.33, Ganadería 33.33, Lácteos 20, Energía 13.33). Solo usa series REAL de data/latest.json; las series sin historia suficiente se excluyen y se listan. Huecos aislados de un mes en el origen se rellenan con el mes anterior y se declaran en gapFilledMonths. No mezcla monedas: cada serie se reexpresa en su propia unidad (números índice), por lo que es una medida de evolución, no un precio. No es asesoramiento financiero.",
+    "en": "Monthly index, base 100 = 2024-10. Each verified series is converted to a monthly average and rebased to 100; each group is the simple mean of its series; the index is the weighted mean of groups (Cereals 33.33, Livestock 33.33, Dairy 20, Energy 13.33). It uses only verified series from data/latest.json; series without enough history are excluded and listed. Each series is rebased in its own unit, so it measures evolution, not a price. Not financial advice."
   },
   "limits": "Solo EE. UU. (USDA NASS, USDA AMS, EIA). Sin grupo de fertilizantes: no hay serie verificada de fertilizantes de EE. UU. (la urea de DTN no tiene licencia pública); el resto de pesos se reescala. Cordero no tiene serie mensual de NASS. Petróleo WTI en lugar de Brent. Base 2024-10 (la de la UE) porque la harina de soja de AMS solo tiene historia desde sep-2024."
 }

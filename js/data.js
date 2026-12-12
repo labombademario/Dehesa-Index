@@ -415,7 +415,7 @@
           eu: { price: 383.78, changePct: -4.2441, history: [416.42, 425.4, 412.54, 414.03, 398.53, 406, 395.69, 405.49, 407.14, 407.68, 400.79, 383.78], currency: 'EUR', kgPerUnit: 100 },
           quoteTypes: { eu: { type: 'referencia', market: 'Comisión Europea (mantequilla, agregado UE)' } } },
         { nameKey: 'leche_polvo', imperialUnitKey: 'lb', imperialKgPerUnit: 0.453592, metricUnitKey: '100kg', metricKgPerUnit: 100,
-          us: { price: 2.065, changePct: 0, history: [1.905, 2.03, 2.12, 2.17, 2.185, 2.165, 2.105, 2.155, 2.205, 2.13, 2.065, 2.065], currency: 'USD', kgPerUnit: 0.453592 },
+          us: { price: 2.055, changePct: -0.48, history: [2.03, 2.12, 2.17, 2.185, 2.165, 2.105, 2.155, 2.205, 2.13, 2.065, 2.065, 2.055], currency: 'USD', kgPerUnit: 0.453592 },
           eu: { price: 365.75, changePct: 0.1643, history: [308.73, 311.02, 321.06, 326.01, 327.63, 341.23, 342.7, 352.78, 353.45, 358.95, 365.15, 365.75], currency: 'EUR', kgPerUnit: 100 },
           quoteTypes: { us: { type: 'referencia', market: 'USDA AMS (leche desnatada en polvo, Este y Centro, calor bajo/medio, punto medio del rango)' }, eu: { type: 'referencia', market: 'Comisión Europea (leche desnatada en polvo, agregado UE)' } } }
       ]
@@ -496,7 +496,7 @@
           footnoteKey: 'pienso',
           quoteTypes: { us: { type: 'referencia', market: 'USDA NASS (precio recibido, broilers, peso vivo)' }, eu: { type: 'indice', market: 'Comisión Europea (índices regionales)' } } },
         { nameKey: 'harina_soja', imperialUnitKey: 'ton_corta', imperialKgPerUnit: 907.185, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
-          us: { price: 370.06, changePct: 7.43, history: [351.8, 379.08, 384.14, 364.06, 361.13, 383.37, 362.8, 343.6, 331.5, 339.7, 344.46, 370.06], currency: 'USD', kgPerUnit: 907.185 },
+          us: { price: 360.67, changePct: -2.54, history: [379.08, 384.14, 364.06, 361.13, 383.37, 362.8, 343.6, 331.5, 339.7, 344.46, 370.06, 360.67], currency: 'USD', kgPerUnit: 907.185 },
           eu: { price: 443.1, changePct: -0.9279, history: [409.67, 424.84, 422.46, 435.07, 439.21, 435.06, 424.73, 417.4, 426.12, 434.85, 447.25, 443.1], currency: 'EUR', kgPerUnit: 1000 },
           footnoteKey: 'harina_soja',
           uk: { price: 355.00, changePct: 5.65, history: [340, 343, 346, 349, 351, 353, 355], currency: 'GBP', kgPerUnit: 1000 },
@@ -1085,7 +1085,7 @@
     'pienso-harina_soja-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
       methodology: 'USDA AMS Market News (API MARS, informe 3511 «National Grain and Oilseed Processor Feedstuff Report», semanal): precio medio semanal de la harina de soja de 46,5-48 % de proteína en Iowa, FOB, cotización de venta (ask), en USD por tonelada. El informe solo indica «$ Per Ton»; se trata como tonelada corta (2.000 lb) porque el precio se expresa como base sobre el futuro de harina de soja de CBOT, que cotiza en toneladas cortas. Es un mercado regional, no un futuro ni la media nacional, y no es exactamente el mismo producto que la referencia europea (España, 40-50 % de proteína, salida de fábrica, EUR/t).',
-      comparability: 'directional', observationDate: '2026-12-04', publicationDate: '2026-12-07', status: 'verified', verifiedAt: '2026-12-08T02:27:11.337Z'
+      comparability: 'directional', observationDate: '2026-12-11', publicationDate: '2026-12-11', status: 'verified', verifiedAt: '2026-12-12T11:54:40.758Z'
     },
     'pienso-harina_soja-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
@@ -1120,7 +1120,7 @@
     'lacteos-leche_polvo-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
       methodology: 'USDA AMS Market News (API MARS, informe 1049 «Nonfat Dry Milk - East and Central U.S.», semanal): leche desnatada en polvo de calor bajo y medio, en USD por libra. El informe publica un rango semanal (mínimo y máximo) y el valor mostrado es el punto medio de ese rango, calculado por Dehesa Index. Es un mercado regional (Este y Centro de EE. UU.), no un futuro; el producto es equivalente en tipo al SMP europeo, pero no es idéntico.',
-      comparability: 'directional', observationDate: '2026-12-04', publicationDate: '2026-12-04', status: 'verified', verifiedAt: '2026-12-08T02:27:11.395Z'
+      comparability: 'directional', observationDate: '2026-12-11', publicationDate: '2026-12-11', status: 'verified', verifiedAt: '2026-12-12T11:54:40.861Z'
     },
     'lacteos-leche_polvo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
