@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-12T08:58:20.895Z",
+  "generatedAt": "2026-12-12T09:37:05.148Z",
   "status": "informational",
   "rules": [
     {
@@ -557,6 +557,15 @@
       "severity": "watch",
       "changePct": -7.14,
       "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "vacas_ni",
+      "region": "uk",
+      "sourceId": "daera_ni",
+      "severity": "watch",
+      "changePct": -5.61,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
