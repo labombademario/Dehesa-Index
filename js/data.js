@@ -566,8 +566,8 @@
   // --- Gasóleo agrícola / diésel (Energía) ---------------------------------
   var LITRO_KG = 0.835;
   var GAL_KG = LITRO_KG * 3.78541;
-  var DIESEL_US_NATIONAL = { price: 5.474, changePct: -3.8806, history: [6.276, 6.352, 6.292, 6.127, 5.937, 5.695, 5.474], currency: 'USD', kgPerUnit: GAL_KG };
-  var DIESEL_EU_NATIONAL = { price: 1.9548723528764191, changePct: -2.2681, history: [2.1460179622549327, 2.153318760476133, 2.094592454431992, 2.0497103140755484, 2.0002406608734584, 1.9548723528764191], currency: 'EUR', kgPerUnit: LITRO_KG };
+  var DIESEL_US_NATIONAL = { price: 5.286, changePct: -3.4344, history: [6.352, 6.292, 6.127, 5.937, 5.695, 5.474, 5.286], currency: 'USD', kgPerUnit: GAL_KG };
+  var DIESEL_EU_NATIONAL = { price: 1.9480744608948268, changePct: -0.3477, history: [2.153318760476133, 2.094592454431992, 2.0497103140755484, 2.0002406608734584, 1.9548723528764191, 1.9480744608948268], currency: 'EUR', kgPerUnit: LITRO_KG };
   var DIESEL_UK_NATIONAL = { price: 1.9918, changePct: 0.4, history: [1.9300, 1.9450, 1.9580, 1.9690, 1.9760, 1.9840, 1.9918], currency: 'GBP', kgPerUnit: LITRO_KG };
   var DIESEL_US_REGIONS = [
     { key: 'usMidwest', price: 6.680, changePct: 0.9, history: [6.55, 6.58, 6.61, 6.60, 6.64, 6.67, 6.680], currency: 'USD', kgPerUnit: GAL_KG },
@@ -994,13 +994,13 @@
     },
     'energia-diesel-us': {
       sourceId: 'eia', frequency: 'weekly',
-      methodology: 'US national diesel fuel reference; USD/gallon. Observation dated 2026-11-30; EIA release dated 2026-11-30.',
-      comparability: 'directional', observationDate: '2026-11-30', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-04T21:07:36.720Z'
+      methodology: 'US national diesel fuel reference; USD/gallon. Observation dated 2026-12-07; EIA release dated 2026-12-07.',
+      comparability: 'directional', observationDate: '2026-12-07', publicationDate: '2026-12-07', status: 'verified', verifiedAt: '2026-12-12T06:02:43.324Z'
     },
     'energia-diesel-eu': {
       sourceId: 'eu_oil_bulletin', frequency: 'weekly',
       methodology: 'Media ponderada de la UE de gasóleo de automoción, con impuestos, publicada en EUR/1.000 litros y almacenada sin convertir su precisión de origen. Es un precio semanal al consumidor; no equivale a una cotización agrícola en finca.',
-      comparability: 'directional', observationDate: '2026-11-30', publicationDate: '2026-12-04', status: 'verified', verifiedAt: '2026-12-04T21:07:38.523418Z'
+      comparability: 'directional', observationDate: '2026-12-07', publicationDate: '2026-12-12', status: 'verified', verifiedAt: '2026-12-12T06:02:45.111058Z'
     },
     'porcino-cerdo-us': {
       sourceId: 'usda_nass', frequency: 'monthly',

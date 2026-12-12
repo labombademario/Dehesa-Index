@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-12T02:43:27.997Z",
+  "generatedAt": "2026-12-12T06:02:47.682Z",
   "status": "informational",
   "rules": [
     {
@@ -263,6 +263,15 @@
     },
     {
       "type": "period_move",
+      "product": "diesel",
+      "region": "us",
+      "sourceId": "eia",
+      "severity": "high",
+      "changePct": -15.99,
+      "observationDate": "2026-12-01"
+    },
+    {
+      "type": "period_move",
       "product": "aceite_palmiste",
       "region": "eu",
       "sourceId": "world_bank",
@@ -332,6 +341,15 @@
       "severity": "watch",
       "changePct": 5.61,
       "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "diesel",
+      "region": "eu",
+      "sourceId": "eu_oil_bulletin",
+      "severity": "watch",
+      "changePct": -9.53,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",

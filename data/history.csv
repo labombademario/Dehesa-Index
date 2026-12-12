@@ -49512,6 +49512,8 @@ cutout_cerdo,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,67.01,USD,cwt,dail
 cutout_vacuno_choice,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,363.52,USD,cwt,daily,verified,2026-12-04T11:39:51Z,directional,
 cutout_vacuno_select,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,349.14,USD,cwt,daily,verified,2026-12-04T11:39:51Z,directional,
 diesel_uk,uk,desnz_fuel_prices,2026-12-01,2026-12-09,2026-12-09,1.8744,GBP,litro,weekly,verified,2026-12-09T03:45:37Z,directional,
+diesel,eu,eu_oil_bulletin,2026-12-01,2026-12-12,2026-12-12,1.9480744608948268,EUR,litro,weekly,verified,2026-12-12T06:02:45.111058Z,directional,
+diesel,us,eia,2026-12-01,2026-12-07,2026-12-12,5.286,USD,gal,weekly,verified,2026-12-12T06:02:43.324Z,directional,
 gas_natural,us,eia,2026-12-01,2026-12-08,2026-12-10,2.94,USD,mmbtu,weekly,verified,2026-12-10T05:43:13.234Z,directional,
 gasolina_uk,uk,desnz_fuel_prices,2026-12-01,2026-12-09,2026-12-09,1.5362,GBP,litro,weekly,verified,2026-12-09T03:45:37Z,directional,
 guisante_verde_ab,ca,alberta_ag,2026-12-01,2026-12-04,2026-12-05,369.83,CAD,tonelada,weekly,verified,2026-12-05T03:01:32Z,directional,
