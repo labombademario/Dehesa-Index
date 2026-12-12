@@ -35,6 +35,7 @@ let ANNUAL = false;
 let MARKET_YEAR = false; // solo en los trabajos de precios recibidos anuales (campaña de comercialización)
 const num = v => { const s = String(v).replace(/,/g, '').trim(); return /^-?\d+(\.\d+)?$/.test(s) ? Number(s) : null; };
 const store = {};
+const QUARTERLY_FIRST = /^HOGS - (PIG CROP|LITTER RATE)/, QSEEN = new Set();
 function add(rows, keep) {
   let n = 0;
   for (const r of rows) {
@@ -42,6 +43,13 @@ function add(rows, keep) {
     if (keep && !keep(r)) continue;
     const p = period(r), v = num(r.Value); if (!p || v === null) continue;
     const k = r.short_desc;
+    // camada de lechones y lechones por camada: Quick Stats trae la cifra mensual y la trimestral (p. ej. AUG y JUN THRU AUG)
+    // y las dos se etiquetan con el mismo mes (2026-08): la mensual (11,3 M) pisaba a la trimestral (34,5 M). La trimestral manda siempre.
+    if (QUARTERLY_FIRST.test(k)) {
+      const q = / THRU /.test(String(r.reference_period_desc || '').toUpperCase()), id = k + '|' + (r.agg_level_desc === 'NATIONAL' ? '' : (r.state_alpha || r.location_desc)) + '|' + p;
+      if (!q && QSEEN.has(id)) continue;
+      if (q) QSEEN.add(id);
+    }
     const s = store[k] = store[k] || { d: k, u: r.unit_desc, n: {}, s: {} };
     if (r.agg_level_desc === 'NATIONAL') s.n[p] = v;
     else if (/REGION/.test(r.agg_level_desc)) { const st = r.location_desc; (s.s[st] = s.s[st] || {})[p] = v; }
