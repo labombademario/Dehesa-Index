@@ -1,15 +1,15 @@
-sacrificio: 26 series; publicado 2026-11-17
+sacrificio: 26 series; publicado 2026-12-10
 FBI: 10 series; publicado 2026-12-03
 alquileres: 20 series; publicado 2026-03-12
-censo ganado: 7 series; publicado 2026-10-02
-cereales: 8 series; publicado 2026-10-08
+censo ganado: 7 series; publicado 2026-12-10
+cereales: 8 series; publicado 2026-12-10
 omitida (sin datos recientes): uk-egg-price-barn 2005-Q4
 omitida (sin datos recientes): uk-egg-price-organic -
 huevos: 29 series; publicado 2026-10-29
 omitida (sin datos recientes): uk-poultry-meat-production-turkeys 2021-12
 omitida (sin datos recientes): uk-poultry-meat-production-ducks 2021-12
 aves: 12 series; publicado 2026-11-19
-cereales por región: 222 series; publicado 2026-10-08
+cereales por región: 222 series; publicado 2026-12-10
 omitida (sin datos recientes): prod-milk-powders
 leche: 12 series; publicado 2026-12-03
 lácteos: 21 series; publicado 2026-12-03
