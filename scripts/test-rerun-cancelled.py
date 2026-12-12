@@ -30,6 +30,26 @@ many = [run(200 + k, "update-m%d.yml" % k, "2026-10-09T22:00:00Z") for k in rang
 for k in range(9): J[200 + k] = 0
 n = len(rc.decide(many, jobs, NOW)); ok = n == rc.MAX_PER_RUN; bad += not ok; print(("OK   " if ok else "FALLO"), "tope por pasada", n)
 
+# crons que GitHub se salta: decide_late lanza lo «late» sin ejecucion reciente
+def L(wf, status="late", crons=("17 */3 * * *",), **k): d = {"workflow": wf, "status": status, "crons": list(crons)}; d.update(k); return d
+DOC = lambda gen, items: {"generatedAt": gen, "pipelines": items}
+FRESH = "2026-10-09T21:00:00Z"
+late_cases = [
+    ("late sin ejecucion reciente -> lanzar", DOC(FRESH, [L("update-news.yml")]), [run(300, "update-news.yml", "2026-10-09T10:00:00Z", concl="success")], ["update-news.yml"]),
+    ("late pero ejecutada hace menos de 2 h -> no", DOC(FRESH, [L("update-news.yml")]), [run(301, "update-news.yml", "2026-10-09T21:30:00Z", concl="success")], []),
+    ("late y en curso -> no", DOC(FRESH, [L("update-news.yml")]), [run(302, "update-news.yml", "2026-10-09T10:00:00Z", status="in_progress", concl=None)], []),
+    ("ok -> no", DOC(FRESH, [L("update-news.yml", status="ok")]), [], []),
+    ("fuente caida (pausa) -> no", DOC(FRESH, [L("update-x.yml", sourceUnavailable={"since": "x"})]), [], []),
+    ("sin cron -> no", DOC(FRESH, [L("update-y.yml", crons=())]), [], []),
+    ("no es workflow update- -> no", DOC(FRESH, [L("quality.yml")]), [], []),
+    ("ya lanzada 3 veces hoy -> no", DOC(FRESH, [L("update-news.yml")]), [run(310 + k, "update-news.yml", "2026-10-09T1%d:00:00Z" % k, concl="success", event="workflow_dispatch") for k in range(3)], []),
+    ("estado con mas de 6 h -> lanzar el del estado", DOC("2026-10-09T10:00:00Z", []), [], ["update-pipeline-status.yml"]),
+    ("estado reciente -> no", DOC(FRESH, []), [], []),
+]
+for name, doc, runs, want in late_cases:
+    got = [p.split("/")[-1] for _, p, _ in rc.decide_late(doc, runs, NOW)]
+    ok = got == want; bad += not ok; print(("OK   " if ok else "FALLO"), "late:", name, got)
+
 # gh(): un POST que sale bien responde sin cuerpo (204/201) y se hace UNA sola vez; una lectura vacia se reintenta y acaba en error
 import types as _t
 def _gh_case(mod, args, outs):

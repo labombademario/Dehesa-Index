@@ -39,6 +39,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: gh workflow run deploy-cloudflare.yml --ref main && echo "Despliegue relanzado"
+      - name: Lanzar lo que GitHub se ha saltado (crons perdidos)
+        # Este workflow corre tras cada despliegue (por evento, no por calendario): sirve de segunda red cuando el watchdog horario tambien se salta.
+        if: github.event_name == 'workflow_run'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/rerun-cancelled.py
       - name: Avisar (issue) o cerrar el aviso
         # Si lo unico que falla es un despliegue pendiente que se acaba de relanzar, no se avisa: lo comprueba la pasada de despues del despliegue.
         if: github.event_name == 'workflow_run' || steps.live.outputs.stale != 'yes' || steps.live.outputs.severe == 'yes'

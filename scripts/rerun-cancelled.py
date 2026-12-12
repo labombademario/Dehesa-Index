@@ -7,7 +7,7 @@ termino cancelada SIN haber ejecutado ni un job (cancelacion por cola, no un fal
 Salvaguardas: maximo MAX_PER_RUN relanzamientos por pasada, maximo MAX_PER_DAY por workflow y dia, y nada si ya hay una ejecucion suya en curso.
 Uso: GH_TOKEN=... python3 scripts/rerun-cancelled.py [--dry-run]   (repo por GITHUB_REPOSITORY)"""
 import time, datetime, json, os, subprocess, sys
-MAX_PER_RUN, MAX_PER_DAY, WINDOW_H, RETRY_H = 4, 3, 30, 6
+MAX_PER_RUN, MAX_PER_DAY, WINDOW_H, RETRY_H, STATUS_STALE_H = 4, 3, 30, 6, 6
 def parse(ts): return datetime.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
 def decide(runs, jobs_of, now):
     """runs: ejecuciones (dict de la API). jobs_of(run_id) -> n.º de jobs. Devuelve [(accion, path, run_id)] con accion 'dispatch' o 'retry'."""
@@ -30,6 +30,30 @@ def decide(runs, jobs_of, now):
         if sum(1 for r in rs if r["event"] == "workflow_dispatch" and parse(r["created_at"]) > since and r["actor"]["login"].endswith("[bot]")) >= MAX_PER_DAY: continue
         out.append(("dispatch", path, last["id"]))
     return out[:MAX_PER_RUN]
+def decide_late(doc, runs, now):
+    """Crons que GitHub se salta: la ejecucion programada simplemente no existe, asi que no hay nada que relanzar ni cancelado que detectar.
+    Con el estado publicado (data/pipeline-status.json) se lanza a mano lo que esta «late» y no tiene ninguna ejecucion reciente ni en curso.
+    No toca lo que esta en pausa por fuente caida (sourceUnavailable) ni lo que no tiene cron. Maximo MAX_PER_DAY lanzamientos manuales por workflow y dia.
+    Si el propio estado tiene mas de STATUS_STALE_H horas, lanza su workflow (update-pipeline-status.yml), que es el que marca lo atrasado."""
+    out = []; STATUS = "update-pipeline-status.yml"
+    by = {}
+    for r in runs: by.setdefault(str(r.get("path", "")).split("/")[-1], []).append(r)
+    def blocked(wf, min_age_h):
+        rs = by.get(wf, [])
+        if any(r["status"] != "completed" for r in rs): return True                 # en cola o en curso
+        if any(now - parse(r["created_at"]) < datetime.timedelta(hours=min_age_h) for r in rs): return True
+        since = now - datetime.timedelta(hours=24)
+        return sum(1 for r in rs if r["event"] == "workflow_dispatch" and parse(r["created_at"]) > since and r["actor"]["login"].endswith("[bot]")) >= MAX_PER_DAY
+    try: gen = parse(doc["generatedAt"])
+    except Exception: gen = None
+    if gen is not None and now - gen > datetime.timedelta(hours=STATUS_STALE_H) and not blocked(STATUS, 2): out.append(("dispatch", ".github/workflows/" + STATUS, 0))
+    for it in doc.get("pipelines", []):
+        wf = it.get("workflow", "")
+        if it.get("status") != "late" or not wf.startswith("update-") or wf == STATUS: continue
+        if not it.get("crons") or it.get("sourceUnavailable"): continue
+        if blocked(wf, 2): continue
+        out.append(("dispatch", ".github/workflows/" + wf, 0))
+    return out
 def gh(*a):
     # la API de GitHub devuelve a ratos una respuesta vacia o 5xx: hasta 3 intentos con espera antes de dar el error.
     # Las acciones (POST: lanzar con /dispatches, relanzar con /rerun-failed-jobs) responden 204/201 SIN cuerpo cuando salen bien:
@@ -52,7 +76,13 @@ def main():
     def jobs_of(i):
         rc, out, err = gh("repos/%s/actions/runs/%d/jobs" % (repo, i))
         return json.loads(out).get("total_count", 1) if rc == 0 else 1             # ante la duda, no relanzar
-    todo = decide(runs, jobs_of, datetime.datetime.now(datetime.timezone.utc))
+    now = datetime.datetime.now(datetime.timezone.utc)
+    todo = decide(runs, jobs_of, now)
+    try: doc = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "pipeline-status.json")))
+    except Exception as e: doc = {}; print("::warning::sin pipeline-status.json:", e)
+    seen = {p for _, p, _ in todo}
+    todo += [t for t in decide_late(doc, runs, now) if t[1] not in seen]
+    todo = todo[:MAX_PER_RUN]
     print("acciones:", [(a, p.split("/")[-1]) for a, p, _ in todo] or "nada")
     bad = 0
     for a, p, rid in todo:

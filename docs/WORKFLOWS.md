@@ -277,7 +277,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | deploy-cloudflare.yml | a mano | varias veces al dia | check-deploy-limits.mjs | - | - |
 | e2e-full.yml | a mano | semanal (1) | e2e-variants.mjs | - | - |
 | fetch-fao-areas.yml | a mano | manual / por evento | - | - | - |
-| monitor-web.yml | a mano | varias veces al dia | alert-web-issue.mjs, check-live.mjs | - | - |
+| monitor-web.yml | a mano | varias veces al dia | alert-web-issue.mjs, check-live.mjs, rerun-cancelled.py | - | - |
 | refresh-observatory.yml | a mano | manual / por evento | build-observatory.py, build-pipeline-status.py, build-readme-status.py | - | - |
 | release-dispatch.yml | a mano | 2 veces al dia | release-dispatch.py | - | - |
 | send-digest.yml | a mano | semanal (1) | build-digest.py, send-digest.py | - | - |
