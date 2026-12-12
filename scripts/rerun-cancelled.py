@@ -34,7 +34,8 @@ def decide_late(doc, runs, now):
     """Crons que GitHub se salta: la ejecucion programada simplemente no existe, asi que no hay nada que relanzar ni cancelado que detectar.
     Con el estado publicado (data/pipeline-status.json) se lanza a mano lo que esta «late» y no tiene ninguna ejecucion reciente ni en curso.
     No toca lo que esta en pausa por fuente caida (sourceUnavailable) ni lo que no tiene cron. Maximo MAX_PER_DAY lanzamientos manuales por workflow y dia.
-    Si el propio estado tiene mas de STATUS_STALE_H horas, lanza su workflow (update-pipeline-status.yml), que es el que marca lo atrasado."""
+    Si el propio estado tiene mas de STATUS_STALE_H horas, o su workflow (update-pipeline-status.yml, que tambien reconstruye los derivados) esta «late» o
+    no corre desde hace mas de STATUS_STALE_H horas, lo lanza."""
     out = []; STATUS = "update-pipeline-status.yml"
     by = {}
     for r in runs: by.setdefault(str(r.get("path", "")).split("/")[-1], []).append(r)
@@ -46,7 +47,15 @@ def decide_late(doc, runs, now):
         return sum(1 for r in rs if r["event"] == "workflow_dispatch" and parse(r["created_at"]) > since and r["actor"]["login"].endswith("[bot]")) >= MAX_PER_DAY
     try: gen = parse(doc["generatedAt"])
     except Exception: gen = None
-    if gen is not None and now - gen > datetime.timedelta(hours=STATUS_STALE_H) and not blocked(STATUS, 2): out.append(("dispatch", ".github/workflows/" + STATUS, 0))
+    # OJO: refresh-observatory.yml rehace pipeline-status.json tras cada publicacion de datos, asi que generatedAt casi nunca envejece aunque
+    # update-pipeline-status.yml (el UNICO que reconstruye los derivados: catalogo, vistas, relaciones, brief...) lleve horas sin correr.
+    # Por eso tambien cuenta su propia entrada: «late» o ultima ejecucion de hace mas de STATUS_STALE_H horas -> los derivados estan viejos.
+    ent = next((it for it in doc.get("pipelines", []) if it.get("workflow") == STATUS), None)
+    try: last_status = parse((ent or {}).get("last", {}).get("startedAt", ""))
+    except Exception: last_status = None
+    stale = (gen is not None and now - gen > datetime.timedelta(hours=STATUS_STALE_H)) or (ent is not None and ent.get("status") == "late") \
+        or (last_status is not None and now - last_status > datetime.timedelta(hours=STATUS_STALE_H))
+    if stale and not blocked(STATUS, 2): out.append(("dispatch", ".github/workflows/" + STATUS, 0))
     for it in doc.get("pipelines", []):
         wf = it.get("workflow", "")
         if it.get("status") != "late" or not wf.startswith("update-") or wf == STATUS: continue
