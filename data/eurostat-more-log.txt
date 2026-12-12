@@ -3,7 +3,6 @@ mensuales 14 series
 ambiente 3 series
 silvicultura 22 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
 acuicultura 6 series
 ecologico 12 series
@@ -13,7 +12,6 @@ mensuales 14 series
 ambiente 6 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
 acuicultura 6 series
 ecologico 11 series
@@ -23,7 +21,6 @@ mensuales 13 series
 ambiente 2 series
 silvicultura 22 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
 acuicultura 4 series
 ecologico 0 series
@@ -33,7 +30,6 @@ mensuales 13 series
 ambiente 2 series
 silvicultura 21 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ('F00',)
   todo a cero, se oculta aq2b ('F01',)
@@ -46,7 +42,6 @@ mensuales 11 series
 ambiente 2 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ('F00',)
   todo a cero, se oculta aq2b ('F01',)
@@ -59,7 +54,6 @@ mensuales 11 series
 ambiente 2 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ()
 acuicultura 3 series
@@ -70,7 +64,6 @@ mensuales 14 series
 ambiente 3 series
 silvicultura 11 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 5 series
 acuicultura 6 series
 ecologico 12 series
@@ -80,7 +73,6 @@ mensuales 14 series
 ambiente 8 series
 silvicultura 6 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 5 series
 acuicultura 6 series
 ecologico 2 series
@@ -90,7 +82,6 @@ mensuales 13 series
 ambiente 7 series
 silvicultura 21 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ('F00',)
   todo a cero, se oculta aq2b ('F01',)
@@ -103,7 +94,6 @@ mensuales 14 series
 ambiente 6 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
 acuicultura 5 series
 ecologico 11 series
@@ -113,7 +103,6 @@ mensuales 14 series
 ambiente 8 series
 silvicultura 21 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
 acuicultura 5 series
 ecologico 0 series
@@ -123,7 +112,6 @@ mensuales 14 series
 ambiente 6 series
 silvicultura 9 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ()
 acuicultura 3 series
@@ -134,7 +122,6 @@ mensuales 13 series
 ambiente 4 series
 silvicultura 22 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 0 series
 acuicultura 6 series
 ecologico 12 series
@@ -144,7 +131,6 @@ mensuales 14 series
 ambiente 7 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
 acuicultura 6 series
 ecologico 12 series
@@ -154,7 +140,6 @@ mensuales 14 series
 ambiente 7 series
 silvicultura 21 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 5 series
   todo a cero, se oculta aq2b ()
 acuicultura 2 series
@@ -165,7 +150,6 @@ mensuales 13 series
 ambiente 8 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ('F00',)
   todo a cero, se oculta aq2b ('F01',)
@@ -178,7 +162,6 @@ mensuales 12 series
 ambiente 7 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ('F00',)
   todo a cero, se oculta aq2b ('F01',)
@@ -191,7 +174,6 @@ mensuales 14 series
 ambiente 8 series
 silvicultura 22 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ('F00',)
   todo a cero, se oculta aq2b ('F01',)
@@ -204,7 +186,6 @@ mensuales 13 series
 ambiente 7 series
 silvicultura 22 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 5 series
 acuicultura 6 series
 ecologico 11 series
@@ -214,7 +195,6 @@ mensuales 14 series
 ambiente 8 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 5 series
 acuicultura 5 series
 ecologico 10 series
@@ -224,7 +204,6 @@ mensuales 14 series
 ambiente 8 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 5 series
   todo a cero, se oculta aq2b ()
 acuicultura 2 series
@@ -235,7 +214,6 @@ mensuales 14 series
 ambiente 7 series
 silvicultura 22 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
 acuicultura 3 series
 ecologico 11 series
@@ -245,7 +223,6 @@ mensuales 9 series
 ambiente 3 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 6 series
   todo a cero, se oculta aq2b ('F00',)
   todo a cero, se oculta aq2b ('F01',)
@@ -258,7 +235,6 @@ mensuales 12 series
 ambiente 8 series
 silvicultura 23 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 3 series
   todo a cero, se oculta aq2b ()
 acuicultura 2 series
@@ -269,7 +245,6 @@ mensuales 2 series
 ambiente 2 series
 silvicultura 2 series
 energia 10 series
-  sin unidad, se omite farm ()
 lacteo 0 series
 acuicultura 4 series
 ecologico 0 series
