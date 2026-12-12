@@ -20,7 +20,7 @@ PEAS 2912 filas 489 utiles
 HONEY 1731 filas 144 utiles
 WOOL 671 filas 137 utiles
 MOHAIR 664 filas 130 utiles
-GOATS 3625 filas 291 utiles
+GOATS 3626 filas 291 utiles
   rechazadas por dominio/practica []
 TOBACCO 6586 filas 2057 utiles
 MUSHROOMS 1083 filas 201 utiles
@@ -30,7 +30,7 @@ TURKEYS 25089 filas 436 utiles
 AG LAND 98 filas 81 utiles
 RENT 2696 filas 54 utiles
 FARM OPERATIONS 989 filas 78 utiles
-CHICKENS 47749 filas 596 utiles
+CHICKENS 47751 filas 596 utiles
 EGGS 6321 filas 780 utiles
 descartada ('APPLES',) production value sin dato desde 2003
 descartada ('BLUEBERRIES',) price received sin dato desde 2016
