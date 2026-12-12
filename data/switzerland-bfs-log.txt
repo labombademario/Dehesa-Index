@@ -1,9 +1,7 @@
-Erlöspreisstatistik Mengen años 1985 .. 2024 (estimacion descartada: nota 3) provisional: ['2024']
-Erlöspreisstatistik Preise años 1985 .. 2024 (estimacion descartada: nota 3) provisional: ['2024']
-Erlöspreisstatistik: series 60 de https://dam-api.bfs.admin.ch/hub/api/dam/assets/36210423/master
+ERROR erloes RuntimeError("https://opendata.swiss/api/3/action/package_show?id=erlospreisstatistik-mengen-und-preise-zur-produktion-der-landwirtschaft2: <HTTPError 404: 'NOT FOUND'>")
 T 7.2.3.2.1 series 14 años 1994 .. 2025 de https://dam-api.bfs.admin.ch/hub/api/dam/assets/36840036/master
 T 7.2.3.2.2 series 13 años 1994 .. 2025 de https://dam-api.bfs.admin.ch/hub/api/dam/assets/36840035/master
 descartada ch-es-dairy-butter 0
 descartada ch-es-dairy-cheese 0
 apro_mk_pobta CH: []
-escrito switzerland-bfs-stats.json 87 series
+escrito switzerland-bfs-stats.json 27 series
