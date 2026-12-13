@@ -108,8 +108,12 @@ def us(csv_path, ims_pdf=None, feed_pdf=None, prev_dir=None, sub=True):
                     for rid, rows in us_prev(prev_dir, t).items(): out.setdefault(rid, []).extend(rows)
     try:
         gz = geo_us()
+        try: gz2 = geo_gn_places("US")
+        except Exception as e: gz2 = {}; print("AVISO US GeoNames: %s" % e)
+        keys = {}
+        for (st, k) in list(gz) + list(gz2): keys.setdefault(st, set()).add(k)
         for rid, rows in out.items():
-            for r in rows: put_geo(r, gz.get((rid, gkey(r["c"]))), "US")
+            for r in rows: put_geo(r, us_place(gz, gz2, keys, rid, r["c"]), "US")
     except Exception as e: print("AVISO US coordenadas: %s (el mapa quedara sin puntos)" % e)
     return {"regions": out, "hidden": {}, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": notes}
 
@@ -221,6 +225,7 @@ def es_prov_num(name):
         k = nrm(c)
         if k in ES_PROV_NUM: return ES_PROV_NUM[k]
     return None
+ES_PROV_NUM["palma de mallorca"] = 7                    # RGSEAA escribe asi la provincia de Baleares en algunas fichas
 ES_PROV_BY_NAME.update({"alava": ("PV", "Álava"), "araba": ("PV", "Álava"), "balears illes": ("IB", "Illes Balears"), "baleares": ("IB", "Illes Balears"), "coruna a": ("GA", "A Coruña"), "la coruna": ("GA", "A Coruña"),
     "palmas las": ("CN", "Las Palmas"), "rioja la": ("RI", "La Rioja"), "guipuzcoa": ("PV", "Gipuzkoa"), "vizcaya": ("PV", "Bizkaia"), "gerona": ("CT", "Girona"), "lerida": ("CT", "Lleida"),
     "orense": ("GA", "Ourense"), "castellon": ("VC", "Castellón"), "alacant": ("VC", "Alicante"), "valencia valencia": ("VC", "Valencia"), "asturias": ("AS", "Asturias"), "cantabria": ("CB", "Cantabria"),
@@ -426,6 +431,7 @@ IT_PAGE = "https://www.dati.salute.gov.it/it/dataset/stabilimenti-italiani-gli-a
 IT_PD = "https://www.dati.salute.gov.it/page-data/it/dataset/stabilimenti-italiani-gli-alimenti-di-origine-animale/page-data.json"
 IT_REG = {"PIEMONTE": "PIE", "VALLE D'AOSTA": "VDA", "LIGURIA": "LIG", "LOMBARDIA": "LOM", "PROV. AUTON. BOLZANO": "TAA", "PROV. AUTON. TRENTO": "TAA", "VENETO": "VEN", "FRIULI VENEZIA GIULIA": "FVG", "EMILIA ROMAGNA": "EMR", "TOSCANA": "TOS", "UMBRIA": "UMB", "MARCHE": "MAR", "LAZIO": "LAZ", "ABRUZZO": "ABR", "MOLISE": "MOL", "CAMPANIA": "CAM", "PUGLIA": "PUG", "BASILICATA": "BAS", "CALABRIA": "CAL", "SICILIA": "SIC", "SARDEGNA": "SAR"}
 IT_BIZ = re.compile(r"\b(srl|s r l|spa|s p a|snc|s n c|sas|s a s|ss|s s|scarl|s c a r l|scpa|soc|societa|cooperativa|coop|consorzio|f lli|fratelli|az agr|azienda|agricola|caseificio|latteria|macello|mattatoio|salumificio|prosciuttificio|industria|centro|gruppo|ditta|stabilimento|e figli|figli)\b", re.I)
+IT_ALIAS = {"roma capitale": "roma", "reggio nell emilia": "reggio emilia", "reggio emilia": "reggio nell emilia", "corigliano rossano": "rossano", "lonato del garda": "lonato", "jesolo": "san michele al tagliamento", "ville d anaunia": "nanno", "borgo d anaunia": "castelfondo"}
 def it_entity(name, cf):
     """Mostrar solo empresas: el codigo fiscal de 16 caracteres es el de una persona fisica (ditta individuale) y no se muestra. Sin codigo, se exige un termino empresarial en el nombre."""
     cf = (cf or "").strip()
@@ -452,6 +458,8 @@ def it():
         if k not in geo: geo[k] = ll; keys.setdefault(c[6], []).append(k[1])
         pname.setdefault(c[6], clean(c[5]))
     if len(geo) < 10000: raise ValueError("GeoNames IT: %d lugares" % len(geo))
+    uniq = {}
+    for (sg, nm), ll in geo.items(): uniq.setdefault(nm, []).append(ll)
     import difflib
     seen = {}; hidden = {}
     for r in rows:
@@ -479,6 +487,8 @@ def it():
             town = it_fix(clean(r.get("comune", ""))); sig = clean(r.get("provincia", ""))
             row = {"t": t, "n": title(name) if name == name.upper() else name, "c": title(town), "p": pname.get(sig, sig), "d": det, "i": ident, "r": rid}
             k = (sig, gkey(town)); ll = geo.get(k)
+            if not ll: ll = geo.get((sig, IT_ALIAS.get(k[1], k[1])))
+            if not ll and k[1] in uniq and len(uniq[k[1]]) == 1: ll = uniq[k[1]][0]                  # nombre unico en toda Italia (p. ej. provincia nueva «Sud Sardegna» que GeoNames no conoce)
             if not ll:
                 h = difflib.get_close_matches(k[1], keys.get(sig, []), n=1, cutoff=0.85)
                 if h: ll = geo.get((sig, h[0]))
@@ -520,10 +530,38 @@ def geo_us():
         try: lat, lon = float(c[ila]), float(c[ilo])
         except ValueError: continue
         words = c[inm].split()
+        if len(words) > 1 and words[-1].lower() in US_LSAD: words.pop()                  # solo una palabra de tipo: "Salt Lake City city" -> "Salt Lake City"
+        g.setdefault((c[iu].strip(), gkey(" ".join(words))), (lat, lon))
         while len(words) > 1 and words[-1].lower() in US_LSAD: words.pop()
         g.setdefault((c[iu].strip(), gkey(" ".join(words))), (lat, lon))
     if len(g) < 10000: raise ValueError("Censo: gazetteer demasiado pequeno (%d)" % len(g))
     return g
+US_BORO = {"brooklyn": "new york", "bronx": "new york", "queens": "new york", "staten island": "new york", "manhattan": "new york", "flushing": "new york", "jamaica": "new york"}
+def geo_gn_places(cc):
+    """GeoNames: (estado/provincia, lugar) -> coordenadas; incluye localidades sin personalidad municipal que no estan en el Censo."""
+    txt = zipped_text(fetch_bytes(opener(), GN_ZIP % cc), cc + ".txt"); g = {}
+    for ln in txt.splitlines():
+        c = ln.split("\t")
+        if len(c) < 11: continue
+        try: g.setdefault((c[4], gkey(c[2])), (float(c[9]), float(c[10])))
+        except ValueError: continue
+    return g
+def us_place(gz, gz2, keys, st, city):
+    """Busca el lugar con variantes (sufijo de estado, Twp, punto, barrios de Nueva York) y, si no, el mas parecido del MISMO estado (corte alto)."""
+    import difflib
+    base = gkey(city); cands = [base]
+    cands.append(re.sub(r"\s+%s$" % st.lower(), "", base))
+    cands.append(re.sub(r"\b(twp|township|town of|city of|village of)\b", " ", base).strip())
+    cands.append(re.sub(r"\s+(city|town|village)$", "", base))
+    if base in US_BORO: cands.append(US_BORO[base])
+    cands.append(base.replace(" and ", " & ")); cands.append(re.sub(r"[^a-z ]", "", base))
+    for k in cands:
+        k = re.sub(r"\s+", " ", k).strip()
+        for g in (gz, gz2):
+            if (st, k) in g: return g[(st, k)]
+    h = difflib.get_close_matches(cands[1] or base, sorted(keys.get(st, ())), n=1, cutoff=0.9)
+    if h: return gz.get((st, h[0])) or gz2.get((st, h[0]))
+    return None
 def geo_gn(cc):
     """GeoNames (CC BY 4.0): codigos postales -> lugar y coordenadas. Devuelve (por_cp, por_lugar[(provincia o departamento, lugar)], claves por provincia para coincidencia aproximada)."""
     txt = zipped_text(fetch_bytes(opener(), GN_ZIP % cc), cc + ".txt")
@@ -535,7 +573,8 @@ def geo_gn(cc):
         except ValueError: continue
         cp = c[1].replace(" ", ""); by_cp.setdefault(cp, (lat, lon))
         pk = cp[:2] if cc == "ES" else c[6]                                       # ES: provincia = prefijo del CP; FR: codigo de departamento
-        for part in [c[2]] + [x for x in c[2].split("/") if x.strip()]:        # «Alicante/Alacant»: se indexan los dos nombres
+        names = [c[2], re.sub(r"\s*\([^)]*\)", "", c[2])] + ([c[7]] if cc == "ES" else [])          # ES: tambien el municipio (columna 8: «Guitiriz» para «Guitiriz (Casco Urbano)»)
+        for part in [x for n in names for x in [n] + n.split("/") if x.strip()]:        # «Alicante/Alacant»: se indexan los dos nombres
             k = gkey(part)
             if (pk, k) not in by_place: by_place[(pk, k)] = (lat, lon); keys.setdefault(pk, []).append(k)
     if len(by_cp) < 5000: raise ValueError("GeoNames %s: %d codigos postales" % (cc, len(by_cp)))
@@ -602,6 +641,11 @@ def main():
     for cc in only:
         try:
             if cc == "ES" and opt("--es-raw"): res = json.loads(Path(opt("--es-raw")).read_text())     # descarga guardada antes (solo para pruebas locales)
+            if cc == "ES" and opt("--es-raw"):
+                gn = geo_gn("ES")                                            # vuelve a buscar solo las posiciones que faltan
+                for rows in res["regions"].values():
+                    for r in rows:
+                        if "g" not in r and r["t"] != "p": put_geo(r, es_place(gn, r["p"], r["c"]), "ES")
             else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it}[cc]()
             if opt("--save-raw"): Path(opt("--save-raw") + "." + cc).write_text(json.dumps(res, ensure_ascii=False))
             files, idx = pack(cc, res, now)
