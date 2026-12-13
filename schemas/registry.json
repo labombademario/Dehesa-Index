@@ -2577,6 +2577,18 @@
   "fi-sector/inde[x].json": [
    "fi-sector-index",
    []
+  ],
+  "companies/[A-Z][A-Z]-*.json": [
+   "companies",
+   [
+    "companies"
+   ]
+  ],
+  "companies/inde[x].json": [
+   "companies-index",
+   [
+    "companies_index"
+   ]
   ]
  },
  "derived": [

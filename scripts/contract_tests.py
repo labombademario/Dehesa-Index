@@ -6756,3 +6756,56 @@ def weather_forecast(doc, errs, warns, stats):
         if age > 30: warns.append("prevision: la pasada tiene %.0f h" % age)
     except ValueError: errs.append("prevision: generatedAt %r" % doc["generatedAt"])
     stats["regiones"] = n
+
+
+def _companies_mod():
+    import importlib.util as _iu
+    spec = _iu.spec_from_file_location("update_companies", ROOT / "scripts" / "update-companies.py"); m = _iu.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+
+def companies(doc, errs, warns, stats):
+    """Directorio de empresas por region (data/companies/<PAIS>-<REGION>.json): filas bien formadas, sin duplicados, contadores coherentes, region valida del pais y
+    PRIVACIDAD: en Espana solo personas juridicas (el nombre trae forma societaria o es un ente publico), en Francia ningun titulo civil (M., Mme...), y en ningun caso
+    telefonos ni correos en los nombres."""
+    import datetime as _dt, re as _re
+    cc, rid = doc["country"], doc["region"]; cm = _companies_mod()
+    valid = {"US": set(cm.US_STATES), "ES": {"AN", "AR", "AS", "CB", "CL", "CM", "CN", "CT", "EX", "GA", "IB", "MC", "MD", "NC", "PV", "RI", "VC"}, "FR": set(cm.FR_DEP)}
+    if cc not in valid: errs.append("companies: pais %r" % cc); return
+    if rid not in valid[cc]: errs.append("companies %s: region %r no existe" % (cc, rid))
+    seen = set(); cnt = {"m": 0, "l": 0, "p": 0}
+    for r in doc["rows"]:
+        if not isinstance(r, list) or len(r) not in (6, 7): errs.append("companies %s-%s: fila mal formada %r" % (cc, rid, r)); continue
+        name, town, pi, t, det, ident = r[:6]
+        if not isinstance(name, str) or not name.strip(): errs.append("companies %s-%s: nombre vacio (%s)" % (cc, rid, ident)); continue
+        if t not in cnt: errs.append("companies %s-%s: tipo %r" % (cc, rid, t)); continue
+        if not isinstance(pi, int) or pi < 0 or pi > len(doc["provinces"]): errs.append("companies %s-%s: provincia %r fuera de rango (%s)" % (cc, rid, pi, name))
+        if not ident: errs.append("companies %s-%s: sin n.º de registro (%s)" % (cc, rid, name))
+        if (t, ident) in seen: errs.append("companies %s-%s: duplicado %s %s" % (cc, rid, t, ident))
+        seen.add((t, ident)); cnt[t] += 1
+        if _re.search(r"[\w.+-]+@[\w-]+\.\w+|(?<!\d)(\+?\d[\d \-.]{8,}\d)(?!\d)", name + " " + str(town)): errs.append("companies %s-%s: telefono o correo en %r" % (cc, rid, name))
+        if cc == "ES" and not cm.es_entity(name): errs.append("companies ES-%s: nombre que no parece persona juridica (privacidad): %r" % (rid, name))
+        if cc == "FR" and cm.FR_CIVIL.match(name): errs.append("companies FR-%s: razon social con titulo civil: %r" % (rid, name))
+    if cnt != doc["counts"]: errs.append("companies %s-%s: counts %r no coincide con las filas %r" % (cc, rid, doc["counts"], cnt))
+    if not doc["rows"]: errs.append("companies %s-%s: sin filas" % (cc, rid))
+    try:
+        age = (_dt.datetime.now(_dt.timezone.utc) - _dt.datetime.strptime(doc["updatedAt"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=_dt.timezone.utc)).days
+        if age > 60: warns.append("companies %s-%s: datos de hace %d dias" % (cc, rid, age))
+    except ValueError: errs.append("companies: updatedAt %r" % doc["updatedAt"])
+    stats["empresas"] = len(doc["rows"])
+
+
+def companies_index(doc, errs, warns, stats):
+    """data/companies/index.json: cada region del indice tiene su fichero y los totales cuadran; los minimos por pais evitan publicar una descarga a medias."""
+    cm = _companies_mod(); n = 0
+    for cc, info in doc["countries"].items():
+        regs = info.get("regions")
+        if not regs: continue
+        tot = 0
+        for rid, x in regs.items():
+            f = D / "companies" / ("%s-%s.json" % (cc, rid))
+            if not f.exists(): errs.append("companies index: falta %s" % f.name); continue
+            fd = json.loads(f.read_text(encoding="utf-8")); tot += fd["counts"]["m"]; n += 1
+            if fd["counts"] != x["counts"]: errs.append("companies index: %s-%s no coincide con su fichero" % (cc, rid))
+        if tot != info.get("slaughter"): errs.append("companies index: %s mataderos %s frente a %s en los ficheros" % (cc, info.get("slaughter"), tot))
+        if info.get("found", tot) < cm.MIN[cc]: errs.append("companies index: %s solo %d mataderos encontrados (minimo %d)" % (cc, info.get("found", tot), cm.MIN[cc]))
+    stats["regiones"] = n

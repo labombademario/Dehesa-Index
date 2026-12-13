@@ -2677,6 +2677,18 @@ sources:
     data: [us-arcplc/index.json, us-arcplc/national.json, us-arcplc/log.txt]
     extra: ['!data/us-arcplc']
     message: Tasas ARC/PLC de EE. UU. (USDA FSA)
+  - id: companies
+    name: Update company directory by region (USDA FSIS, AESAN RGSEAA, MAPA SILUM, DGAL)
+    cron: ['17 3 14 * *']
+    script: scripts/update-companies.py
+    failsafe: true
+    timeout: 95
+    script_timeout: 85
+    continue: true
+    check: python3 scripts/validate-data.py --no-report --files $(git ls-files -m -o --exclude-standard -- 'data/companies/*.json')
+    data: [companies/index.json]
+    extra: ['!data/companies']
+    message: Directorio de empresas del sector por región (mataderos, lácteas, piensos)
   - id: us-county-yields
     name: Update US county yields, harvested area and production (USDA NASS Quick Stats)
     cron: ['25 7 8 * *']

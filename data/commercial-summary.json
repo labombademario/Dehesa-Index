@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T02:29:31Z",
+ "generatedAt": "2026-12-13T12:25:02Z",
  "summary": {
-  "sources": 209,
-  "sourcesApto": 193,
+  "sources": 212,
+  "sourcesApto": 196,
   "sourcesCondiciones": 9,
   "sourcesNoApto": 7,
-  "datasets": 444,
-  "datasets_apto": 303,
+  "datasets": 445,
+  "datasets_apto": 304,
   "datasets_condiciones": 129,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
@@ -33,6 +33,10 @@
   },
   "abs": {
    "name": "Australian Bureau of Statistics (Data API)",
+   "verdict": "apto"
+  },
+  "aesan_rgseaa": {
+   "name": "Spain — AESAN, Registro General Sanitario de Empresas Alimentarias y Alimentos (RGSEAA)",
    "verdict": "apto"
   },
   "agence_bio": {
@@ -201,6 +205,10 @@
   },
   "dfo_landings": {
    "name": "Fisheries and Oceans Canada (DFO) — Commercial Seafisheries Landings",
+   "verdict": "apto"
+  },
+  "dgal_agrements": {
+   "name": "France — Ministère de l'Agriculture (DGAL), listes des établissements agréés CE (règlement 853/2004)",
    "verdict": "apto"
   },
   "dgec_prix_petroliers": {
@@ -785,6 +793,10 @@
   },
   "usda_fsa": {
    "name": "USDA Farm Service Agency (ARC/PLC program data)",
+   "verdict": "apto"
+  },
+  "usda_fsis_mpi": {
+   "name": "USDA Food Safety and Inspection Service (FSIS) — Meat, Poultry and Egg Product Inspection (MPI) Directory",
    "verdict": "apto"
   },
   "usda_nass": {

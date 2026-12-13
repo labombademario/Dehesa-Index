@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T10:20:00Z",
+ "generatedAt": "2026-12-13T13:18:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
-  "late": 2,
-  "error": 15,
+  "ok": 332,
+  "late": 3,
+  "error": 16,
   "not_run": 0,
   "unknown": 1
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-13T07:32:49.989466+00:00",
   "repoGeneratedAt": "2026-12-13T07:32:49.989466+00:00",
-  "checkedAt": "2026-12-13T10:20:00Z"
+  "checkedAt": "2026-12-13T13:18:00Z"
  },
  "pipelines": [
   {
@@ -1546,6 +1546,24 @@
    "expectedEveryHours": 168.0
   },
   {
+   "workflow": "update-companies.yml",
+   "name": "Update company directory by region (USDA FSIS, AESAN RGSEAA, MAPA SILUM, DGAL)",
+   "crons": [
+    "17 3 14 * *"
+   ],
+   "nextRun": "2026-12-14T03:17:00Z",
+   "files": [
+    {
+     "path": "data/source-status.json",
+     "lastChange": "2026-12-04T06:52:42Z"
+    }
+   ],
+   "last": null,
+   "recent": null,
+   "status": "unknown",
+   "expectedEveryHours": 744.0
+  },
+  {
    "workflow": "update-country-macro.yml",
    "name": "Update country macro indicators",
    "crons": [
@@ -2510,7 +2528,7 @@
    "crons": [
     "20 11 * * *"
    ],
-   "nextRun": "2026-12-13T11:20:00Z",
+   "nextRun": "2026-12-14T11:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5222,7 +5240,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-13T12:47:00Z",
+   "nextRun": "2026-12-13T15:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5236,7 +5254,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 3.0
   },
   {
@@ -5245,7 +5263,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-13T12:17:00Z",
+   "nextRun": "2026-12-13T15:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5571,7 +5589,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-13T12:10:00Z",
+   "nextRun": "2026-12-13T15:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5622,7 +5640,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-13T09:29:05Z"
+     "lastChange": "2026-12-13T10:24:09Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8115,9 +8133,20 @@
    ],
    "nextRun": "2026-12-13T14:37:00Z",
    "files": [],
-   "last": null,
-   "recent": null,
-   "status": "unknown",
+   "last": {
+    "conclusion": "failure",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-13T10:08:56Z",
+    "durationSec": 1002,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49096579164",
+    "reason": "no se pudo publicar tras 10 intentos"
+   },
+   "recent": {
+    "runs": 1,
+    "success": 0,
+    "failed": 1
+   },
+   "status": "error",
    "expectedEveryHours": 6.0
   },
   {
@@ -8342,7 +8371,7 @@
    "crons": [
     "0 13 * * *"
    ],
-   "nextRun": "2026-12-13T13:00:00Z",
+   "nextRun": "2026-12-14T13:00:00Z",
    "files": [],
    "last": {
     "conclusion": "success",

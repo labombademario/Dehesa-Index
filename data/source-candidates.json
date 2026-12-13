@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T02:51:42Z",
+ "generatedAt": "2026-12-13T13:21:37Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -14,9 +14,9 @@
   "gate": "READY solo si el registro dice VERIFIED con uso comercial y derivados = yes. licenseClaim recoge lo que dicen las notas del proyecto y nunca cuenta como licencia."
  },
  "summary": {
-  "total": 239,
+  "total": 242,
   "byStatus": {
-   "ACTIVE": 209,
+   "ACTIVE": 212,
    "BLOCKED": 8,
    "DISCOVERED": 18,
    "LICENSE_REVIEW": 2,
@@ -1559,6 +1559,45 @@
    "lastChecked": "2026-10-01",
    "verification": "REGISTRY",
    "legalConfidence": "MEDIUM",
+   "registryAlignment": "ALIGNED",
+   "datasetIdentified": true,
+   "gate": {
+    "result": "READY",
+    "reasons": [
+     "Registro: VERIFIED, uso comercial y derivados permitidos"
+    ]
+   },
+   "ingestionStatus": "ACTIVE",
+   "technicalBlockers": [],
+   "canStart": false,
+   "evidence": [
+    "data/license-registry.json"
+   ]
+  },
+  {
+   "sourceId": "aesan_rgseaa",
+   "registryId": "aesan_rgseaa",
+   "country": "ES",
+   "scope": "integrated",
+   "institution": "Spain — AESAN, Registro General Sanitario de Empresas Alimentarias y Alimentos (RGSEAA)",
+   "dataset": "Ya integrada (ficheros propios fuera del catalogo unificado)",
+   "products": [],
+   "productsConfirmed": false,
+   "metrics": [],
+   "frequency": "unknown",
+   "access": {
+    "api": null,
+    "csv": null,
+    "json": null
+   },
+   "licenseStatus": "VERIFIED",
+   "licenseId": "ES-LEY-37-2007",
+   "commercialReuse": "yes",
+   "derivatives": "yes",
+   "attribution": "Fuente: AESAN, Registro General Sanitario de Empresas Alimentarias y Alimentos (RGSEAA)",
+   "lastChecked": "2026-12-13",
+   "verification": "REGISTRY",
+   "legalConfidence": "HIGH",
    "registryAlignment": "ALIGNED",
    "datasetIdentified": true,
    "gate": {
@@ -3538,6 +3577,45 @@
    "lastChecked": "2026-10-30",
    "verification": "REGISTRY",
    "legalConfidence": "HIGH",
+   "registryAlignment": "ALIGNED",
+   "datasetIdentified": true,
+   "gate": {
+    "result": "READY",
+    "reasons": [
+     "Registro: VERIFIED, uso comercial y derivados permitidos"
+    ]
+   },
+   "ingestionStatus": "ACTIVE",
+   "technicalBlockers": [],
+   "canStart": false,
+   "evidence": [
+    "data/license-registry.json"
+   ]
+  },
+  {
+   "sourceId": "dgal_agrements",
+   "registryId": "dgal_agrements",
+   "country": "FR",
+   "scope": "integrated",
+   "institution": "France — Ministère de l'Agriculture (DGAL), listes des établissements agréés CE (règlement 853/2004)",
+   "dataset": "Ya integrada (ficheros propios fuera del catalogo unificado)",
+   "products": [],
+   "productsConfirmed": false,
+   "metrics": [],
+   "frequency": "unknown",
+   "access": {
+    "api": null,
+    "csv": null,
+    "json": null
+   },
+   "licenseStatus": "VERIFIED",
+   "licenseId": "CUSTOM",
+   "commercialReuse": "yes",
+   "derivatives": "yes",
+   "attribution": "Source : Ministère de l'Agriculture (DGAL), listes des établissements agréés CE",
+   "lastChecked": "2026-12-13",
+   "verification": "REGISTRY",
+   "legalConfidence": "OWNER_ACCEPTED",
    "registryAlignment": "ALIGNED",
    "datasetIdentified": true,
    "gate": {
@@ -9888,6 +9966,45 @@
    "lastChecked": "2026-10-05",
    "verification": "REGISTRY",
    "legalConfidence": "HIGH",
+   "registryAlignment": "ALIGNED",
+   "datasetIdentified": true,
+   "gate": {
+    "result": "READY",
+    "reasons": [
+     "Registro: VERIFIED, uso comercial y derivados permitidos"
+    ]
+   },
+   "ingestionStatus": "ACTIVE",
+   "technicalBlockers": [],
+   "canStart": false,
+   "evidence": [
+    "data/license-registry.json"
+   ]
+  },
+  {
+   "sourceId": "usda_fsis_mpi",
+   "registryId": "usda_fsis_mpi",
+   "country": "US",
+   "scope": "integrated",
+   "institution": "USDA Food Safety and Inspection Service (FSIS) — Meat, Poultry and Egg Product Inspection (MPI) Directory",
+   "dataset": "Ya integrada (ficheros propios fuera del catalogo unificado)",
+   "products": [],
+   "productsConfirmed": false,
+   "metrics": [],
+   "frequency": "unknown",
+   "access": {
+    "api": null,
+    "csv": null,
+    "json": null
+   },
+   "licenseStatus": "VERIFIED",
+   "licenseId": "US-PD",
+   "commercialReuse": "yes",
+   "derivatives": "yes",
+   "attribution": "Fuente: USDA FSIS, Meat, Poultry and Egg Product Inspection Directory",
+   "lastChecked": "2026-12-13",
+   "verification": "REGISTRY",
+   "legalConfidence": "MEDIUM",
    "registryAlignment": "ALIGNED",
    "datasetIdentified": true,
    "gate": {
