@@ -4,9 +4,9 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 206 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
+Resumen: 209 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
 
-## VERIFIED (206)
+## VERIFIED (209)
 
 una pagina oficial concede explicitamente la reutilizacion (uso comercial y derivados) con o sin atribucion.
 
@@ -17,6 +17,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `aafc_wholesale` | Agriculture and Agri-Food Canada — Weekly and Daily Wholesale Prices Reports | CA | OGL-Canada | si/si | si | 0 | No suggestion of official status or endorsement by the Information Provider; excludes personal information, third-party rights, official sym… |
 | `abares` | Australia — ABARES (Australian Bureau of Agricultural and Resource Economics and Sciences) | AU | CC-BY-4.0 | si/si | si | 58 | Cite source, dataset, date, licence and original link on every use. Excludes content supplied by third parties, logos and the Commonwealth C… |
 | `abs` | Australian Bureau of Statistics (Data API) | AU | CC-BY-4.0 | si/si | si | 220 | Excludes the Coat of Arms, ABS logo, trademarks and unit-record microdata; no endorsement claims. The page does not address the Data API spe… |
+| `aesan_rgseaa` | Spain — AESAN, Registro General Sanitario de Empresas Alimentarias y Alimentos (RGSEAA) | ES | ES-LEY-37-2007 | si/si | si | 0 | Prohibido desnaturalizar el contenido; citar la fuente. El registro incluye autónomos con nombre y apellidos (datos personales): Dehesa Inde… |
 | `agence_bio` | Agence BIO — historique détaillé des surfaces, cheptels et opérateurs par département (data.gouv.fr) | FR | etalab-2.0 | si/si | si | 155 | Citar la fuente y la fecha de la última actualización. Solo se usan los ficheros por departamento: la ficha «par région» de data.gouv.fr no … |
 | `agreste_bulconj` | France — Agreste / SSP, Bulletin de conjoncture mensuel (BulConj) | FR | etalab-1.0 | si/si | si | 71 | Citar Agreste/SSP; el boletín recoge cotizaciones y datos de terceros (FranceAgriMer, Eurostat, INSEE, bolsas), que se publican tal cual los… |
 | `agreste_comex` | France — Agreste / SSP con datos de la DGDDI (aduanas), Échanges extérieurs de céréales, produits laitiers, œufs et produits des IAA | FR | etalab-1.0 | si/si | si | 152 | Citar Agreste/SSP y la DGDDI; las cifras de aduanas se revisan, por eso cada edición sustituye a la anterior. |
@@ -58,6 +59,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `desnz_fuel_prices` | UK Department for Energy Security and Net Zero (DESNZ) — Weekly road fuel prices | UK | OGL-UK-3.0 | si/si | si | 6 | Sin respaldo oficial implícito. |
 | `destatis` | Destatis (GENESIS-Online) | DE | DL-DE-BY-2.0 | si/si | si | 340 | Modifications must be marked as such. |
 | `dfo_landings` | Fisheries and Oceans Canada (DFO) — Commercial Seafisheries Landings | CA | OGL-Canada | si/si | si | 0 | No suggestion of official status or endorsement by the Information Provider; excludes personal information, third-party rights, official sym… |
+| `dgal_agrements` | France — Ministère de l'Agriculture (DGAL), listes des établissements agréés CE (règlement 853/2004) | FR | CUSTOM | si/si | si | 0 | Conflicto documentado entre dos textos oficiales del Ministerio (ver evidence). Solo razón social, municipio, n.º de agrément y SIRET; sin t… |
 | `dgec_prix_petroliers` | Ministère de la Transition écologique (DGEC) — Prix des produits pétroliers | FR | LO-2.0 | si/si | si | 0 | Mencionar la fuente y la fecha de la última actualización. |
 | `dila_jorf` | DILA — Journal officiel de la République française (données ouvertes JORF) | FR | CUSTOM | si/si | si | 0 | The Légifrance page «Open data et API» (read 2026-10-08, text supplied by the owner) states that the data are made available for free reuse … |
 | `dmi` | DMI — Danmarks Meteorologiske Institut (datos abiertos, friedata) | DK | CC-BY-4.0 | si/si | si | 0 | Citar al DMI como fuente; no sugerir que el DMI respalda el uso. |
@@ -202,6 +204,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `usda_fas_gats` | USDA FAS — Global Agricultural Trade System (GATS) | US | CC-BY-4.0 | si/si | si | 16 | The catalogue record dates from 2015 and the GATS site states no terms. No endorsement claims. |
 | `usda_fas_psd` | USDA FAS — Production, Supply and Distribution (PSD Online) | US | CC-BY-4.0 | si/si | si | 0 | Licence is declared in dataset metadata, not on the PSD site. No endorsement claims; no USDA logos. |
 | `usda_fsa` | USDA Farm Service Agency (ARC/PLC program data) | US | US-PD | si/si | no | 0 | Byline requested. Some FSA web materials are copyrighted and labelled as such; the ARC/PLC program data files are FSA's own publications. No… |
+| `usda_fsis_mpi` | USDA Food Safety and Inspection Service (FSIS) — Meat, Poultry and Egg Product Inspection (MPI) Directory | US | US-PD | si/si | si | 0 | No usar el nombre ni el logotipo del USDA para sugerir respaldo. El servidor del USDA bloquea a veces las descargas desde centros de datos: … |
 | `usda_nass` | USDA National Agricultural Statistics Service (Quick Stats) | US | US-PD | si/si | si | 1123 | No use of USDA/NASS logos or name to imply endorsement. The Quick Stats API terms page could not be read (robots.txt); API key rules and rat… |
 | `usda_nrcs` | USDA Natural Resources Conservation Service (SNOTEL, AWDB REST API) | US | US-PD | si/si | si | 12 | No implied USDA endorsement. Provisional data: NRCS notes SNOTEL data are not quality controlled in real time. |
 | `usda_oce_wasde` | USDA Office of the Chief Economist / World Agricultural Outlook Board (WASDE) | US | US-PD | si/si | no | 0 | Credit requested ('U.S. Department of Agriculture'). Some USDA pages carry third-party material that is labelled; only the public release da… |
