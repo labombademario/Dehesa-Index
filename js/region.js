@@ -776,13 +776,13 @@
     MOD_NAME.fcst = 'fcst'; OPTIONAL.fcst = true;
     Object.keys(C).forEach(function (c) { if (!MODS[c]) MODS[c] = []; MODS[c].push(['fcst', F.mod]); });
   })();
-  /* Empresas del sector (js/region-companies.js, data/companies/<PAIS>-<REGION>.json): mataderos, lacteas y fabricas de pienso de registros oficiales; solo EE. UU., Espana y Francia. Sin fichero o con datos de mas de 180 dias no se lista como «sin datos». */
+  /* Empresas del sector (js/region-companies.js, data/companies/<PAIS>-<REGION>.json): mataderos, lacteas y fabricas de pienso de registros oficiales; EE. UU., Espana, Francia, Reino Unido e Italia. Sin fichero o con datos de mas de 180 dias no se lista como «sin datos». */
   (function () {
     if (!window.DehesaRegionCompanies) return;
     var K = window.DehesaRegionCompanies({ get: get, card: card, cite: cite, esc: esc, nf: nf, lang: lang });
     ['es', 'en', 'fr', 'it'].forEach(function (l) { if (T[l]) T[l].cos = K.T[l]; });
     MOD_NAME.cos = 'cos'; OPTIONAL.cos = true;
-    ['US', 'ES', 'FR'].forEach(function (c) { if (!MODS[c]) MODS[c] = []; MODS[c].push(['cos', K.mod]); });
+    ['US', 'ES', 'FR', 'UK', 'IT'].forEach(function (c) { if (!MODS[c]) MODS[c] = []; MODS[c].push(['cos', K.mod]); });
   })();
   (function () {
     /* Orden unico en todos los paises: resumen, precios y mercado, costes, produccion (cuentas, cultivos, ganado, explotaciones), PAC y seguros, clima y comercio. Estable: dentro de cada grupo se respeta el orden de cada pais. */

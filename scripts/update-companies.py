@@ -10,13 +10,13 @@ Privacidad: no se guarda telefono ni correo. En Espana solo se muestran personas
 solo se cuentan. En Francia no se muestran las razones sociales que son un titulo civil + nombre (M., Mme...).
 Cada pais falla cerrado: si la descarga falla o trae mucho menos que la vez anterior, no se toca lo que ya hay de ese pais.
 Uso: python3 scripts/update-companies.py [--only US,ES,FR] [--out dir] [--us-csv fichero] [--es-max-pages N]"""
-import csv, datetime, html, http.cookiejar, io, json, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import ssl, csv, tempfile, datetime, html, http.cookiejar, io, json, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 UA = "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"
 PAUSE = 0.35
 KEEP_RATIO = 0.6          # un pais que baja de este porcentaje de lo anterior no se acepta
-MIN = {"US": 1000, "ES": 500, "FR": 600}          # minimo de mataderos para aceptar un pais
+MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600}          # minimo de mataderos para aceptar un pais
 TYPES = ("m", "l", "p")   # m mataderos, l lacteas, p piensos
 
 def nrm(s): return re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
@@ -33,7 +33,7 @@ def title(s):
             parts = re.split(r"([-'/])", w); t = []
             for k, x in enumerate(parts):
                 low = x.lower()
-                t.append(low if (x and (k > 0 or n > 0) and low in SMALL and x.isalpha()) else x[:1] + x[1:].lower())
+                t.append(low if (x and (k > 0 or n > 0) and low in SMALL and x.isalpha()) or (k > 0 and parts[k - 1] == "'" and low in ("s", "t", "re", "ll", "ve")) else x[:1] + x[1:].lower())
             out.append("".join(t))
         elif n > 0 and w.lower() in SMALL and w.lower() not in ("sur", "sous"): out.append(w.lower())
         else: out.append(w[:1] + w[1:].lower())
@@ -43,22 +43,32 @@ def opener():
     cj = http.cookiejar.CookieJar()
     o = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj)); o.addheaders = [("User-Agent", UA)]
     return o
-def fetch(o, url, data=None, tries=3, t=90, enc="utf-8"):
+def fetch_bytes(o, url, data=None, tries=3, t=90):
     last = None
     for i in range(tries):
         try:
-            with o.open(url, data=urllib.parse.urlencode(data).encode() if data is not None else None, timeout=t) as r: return r.read().decode(enc, "replace")
+            with o.open(url, data=urllib.parse.urlencode(data).encode() if data is not None else None, timeout=t) as r: return r.read()
         except urllib.error.HTTPError as e:
             if e.code in (401, 403, 404): raise RuntimeError("%s -> HTTP %d" % (url[-80:], e.code))
             last = e; time.sleep(3 * (i + 1))
-        except Exception as e: last = e; time.sleep(3 * (i + 1))
+        except Exception as e:
+            if "HANDSHAKE_FAILURE" in str(e) and not getattr(o, "_legacy", False):
+                # el servidor del Ministero della Salute solo acepta cifrados antiguos (sin secreto perfecto); se permite solo para ese caso y SIN desactivar la verificacion del certificado
+                ctx = ssl.create_default_context(); ctx.set_ciphers("DEFAULT:@SECLEVEL=0")
+                o2 = urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx), urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())); o2.addheaders = [("User-Agent", UA)]; o2._legacy = True
+                try:
+                    with o2.open(url, timeout=t) as r: return r.read()
+                except Exception as e2: last = e2
+            else: last = e
+            time.sleep(3 * (i + 1))
     raise RuntimeError("%s -> %s" % (url[-80:], last))
+def fetch(o, url, data=None, tries=3, t=90, enc="utf-8"): return fetch_bytes(o, url, data, tries, t).decode(enc, "replace")
 
 # ---------------------------------------------------------------- EE. UU.
 US_URL = "https://www.fsis.usda.gov/sites/default/files/media_file/documents/MPI_Directory_by_Establishment_Number.csv"
 US_PAGE = "https://www.fsis.usda.gov/inspection/establishments/meat-poultry-and-egg-product-inspection-directory"
 US_STATES = set("AK AL AR AZ CA CO CT DC DE FL GA HI IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY".split())
-def us(csv_path):
+def us_fsis(csv_path):
     txt = Path(csv_path).read_text(encoding="utf-8-sig", errors="replace") if csv_path else fetch(opener(), US_URL)
     rows = list(csv.DictReader(io.StringIO(txt)))
     if not rows or "activities" not in rows[0] or "establishment_number" not in rows[0]: raise ValueError("FSIS: columnas inesperadas")
@@ -71,7 +81,115 @@ def us(csv_path):
         size = {"Large": "L", "Small": "S", "Very Small": "V"}.get(r.get("size", ""), "")
         name = clean(r.get("dbas") and r["establishment_name"] or r["establishment_name"])
         out.setdefault(r["state"], []).append({"t": "m", "n": title(name), "c": title(r.get("city", "")), "p": 0, "d": det, "i": clean(r["establishment_number"]), "s": size})
-    return {"regions": out, "hidden": {}, "provs": {}, "asOf": datetime.date.today().isoformat()}
+    return out
+US_MIN_SUB = {"l": 300, "p": 300}     # minimo de lacteas (IMS) y molinos medicados (FDA) para aceptar la descarga; si no, se conservan las filas anteriores
+def us_prev(prev_dir, t):
+    """Filas de un tipo (l/p) de los ficheros anteriores, para no perderlas si la FDA falla un dia."""
+    out = {}
+    for f in Path(prev_dir).glob("US-*.json"):
+        try: d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception: continue
+        for r in d.get("rows", []):
+            if r[3] == t: out.setdefault(d["region"], []).append({"t": t, "n": r[0], "c": r[1], "p": 0, "d": r[4], "i": r[5]})
+    return out
+def us(csv_path, ims_pdf=None, feed_pdf=None, prev_dir=None, sub=True):
+    out = us_fsis(csv_path); notes = {}
+    if sub:
+        for t, fn in (("l", lambda: us_dairies(ims_pdf)), ("p", lambda: us_feed(feed_pdf))):
+            try:
+                res = fn(); lab = None
+                if t == "l": lab, res = res
+                if len(res) < US_MIN_SUB[t]: raise ValueError("solo %d filas (minimo %d)" % (len(res), US_MIN_SUB[t]))
+                for r in res: out.setdefault(r.pop("r"), []).append(r)
+                if lab: notes["imsList"] = lab
+            except Exception as e:
+                print("AVISO US %s: %s (se conservan las filas anteriores)" % ("lacteas" if t == "l" else "piensos", e)); notes["carry_" + t] = str(e)[:160]
+                if prev_dir:
+                    for rid, rows in us_prev(prev_dir, t).items(): out.setdefault(rid, []).extend(rows)
+    try:
+        gz = geo_us()
+        for rid, rows in out.items():
+            for r in rows: put_geo(r, gz.get((rid, gkey(r["c"]))), "US")
+    except Exception as e: print("AVISO US coordenadas: %s (el mapa quedara sin puntos)" % e)
+    return {"regions": out, "hidden": {}, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": notes}
+
+# ---- EE. UU.: lacteas (FDA, lista IMS en PDF) y molinos de piensos medicados (FDA CVM, PDF por estado)
+IMS_ARCHIVE = "https://www.fda.gov/food/interstate-milk-shippers-list/interstate-milk-shippers-ims-list-printing-archive"
+FEED_PDF = "https://animaldrugsatfda.fda.gov/adafda/app/search/public/medicatedFeedPdfByStateName/MedicatedFeedByStateName"
+def pdf_text(path):
+    import subprocess
+    r = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True, timeout=300)
+    if r.returncode != 0 or not r.stdout.strip(): raise ValueError("pdftotext fallo: %s" % r.stderr[:100])
+    return r.stdout
+def ims_url(html):
+    """Primer enlace del archivo de la FDA cuyo titulo es una lista trimestral «Interstate Milk Shippers (IMS) List - <mes> <ano>» (el mas reciente va arriba)."""
+    for href, ttl in re.findall(r'<a href="(/media/\d+/download[^"]*)"[^>]*title="([^"]*)"', html):
+        if re.search(r"Interstate Milk Shippers.*List.*(January|April|July|October)\s+20\d\d", ttl, re.I) and "Report" not in ttl: return "https://www.fda.gov" + href.replace("&amp;", "&"), clean(ttl)
+    raise ValueError("FDA IMS: no encuentro la lista trimestral en el archivo")
+IMS_STATE = re.compile(r"^([A-Z][A-Z .]+?) \(STATECODE\s+(\d+)\)")
+IMS_ROW = re.compile(r"^ (\S.*?)\s{2,}(\w[\w-]*)\s{2,}(\d+(?:-\d+)?(?:, ?\d+(?:-\d+)?)*)\s{2,}\d+")
+def ims_rows(txt, now_year=None):
+    """[(estado_seccion, nombre, ciudad, estado_ciudad, plant, codigos)] — solo envasadoras/transformadoras: se descartan las granjas, camiones y grupos de tanques (solo leche cruda, codigo 1)."""
+    out = []; sec = None; lines = txt.splitlines(); i = 0
+    while i < len(lines):
+        ln = lines[i]
+        if "LOCATED OUTSIDE THE UNITED STATES" in ln: break          # desde aqui la lista trae plantas de otros paises
+        m = IMS_STATE.match(ln.strip())
+        if m: sec = m.group(1).strip(); i += 1; continue
+        r = IMS_ROW.match(ln)
+        if r and sec and i + 1 < len(lines):
+            name, plant, codes = clean(r.group(1)), r.group(2), r.group(3)
+            city = clean(lines[i + 1]); i += 2
+            cs = [c.strip().split("-")[0] for c in codes.split(",")]
+            if all(c == "1" for c in cs): continue
+            if re.search(r"\((BTU|TR|STA|RS)\)|\b(HAULING|TRANSPORT|TRUCKING)\b", name, re.I): continue
+            st = None; mc = re.search(r"^(.*),\s*([A-Z]{2})$", city)
+            if mc: city, st = mc.group(1), mc.group(2)
+            out.append((sec, name, city, st, plant, codes)); continue
+        i += 1
+    return out
+STATE_NAMES = {"ALABAMA": "AL", "ALASKA": "AK", "ARIZONA": "AZ", "ARKANSAS": "AR", "CALIFORNIA": "CA", "COLORADO": "CO", "CONNECTICUT": "CT", "DELAWARE": "DE", "DISTRICT OF COLUMBIA": "DC", "FLORIDA": "FL", "GEORGIA": "GA", "HAWAII": "HI", "IDAHO": "ID", "ILLINOIS": "IL", "INDIANA": "IN", "IOWA": "IA", "KANSAS": "KS", "KENTUCKY": "KY", "LOUISIANA": "LA", "MAINE": "ME", "MARYLAND": "MD", "MASSACHUSETTS": "MA", "MICHIGAN": "MI", "MINNESOTA": "MN", "MISSISSIPPI": "MS", "MISSOURI": "MO", "MONTANA": "MT", "NEBRASKA": "NE", "NEVADA": "NV", "NEW HAMPSHIRE": "NH", "NEW JERSEY": "NJ", "NEW MEXICO": "NM", "NEW YORK": "NY", "NORTH CAROLINA": "NC", "NORTH DAKOTA": "ND", "OHIO": "OH", "OKLAHOMA": "OK", "OREGON": "OR", "PENNSYLVANIA": "PA", "RHODE ISLAND": "RI", "SOUTH CAROLINA": "SC", "SOUTH DAKOTA": "SD", "TENNESSEE": "TN", "TEXAS": "TX", "UTAH": "UT", "VERMONT": "VT", "VIRGINIA": "VA", "WASHINGTON": "WA", "WEST VIRGINIA": "WV", "WISCONSIN": "WI", "WYOMING": "WY"}
+IMS_ABBR = {"Dy": "Dairy", "Dys": "Dairies", "Cry": "Creamery", "Fm": "Farm", "Fms": "Farms", "Fty": "Factory", "Assn": "Association", "Prods": "Products", "Mfg": "Manufacturing", "CRY": "Creamery", "FMS": "Farms", "DYS": "Dairies", "FTY": "Factory"}
+def ims_name(n):
+    n = clean(re.sub(r"\((BTU|TR|PLT|PLANT)[^)]*\)", " ", n))
+    t = title(n.upper()) if n.upper() == n or True else n
+    return " ".join(IMS_ABBR.get(w, w) for w in t.split(" "))
+def us_dairies(pdf_path=None):
+    o = opener(); label = None
+    if not pdf_path:
+        url, label = ims_url(fetch(o, IMS_ARCHIVE)); tmp = Path(tempfile.mkdtemp()) / "ims.pdf"; tmp.write_bytes(fetch_bytes(o, url)); pdf_path = tmp
+    out = {}
+    for sec, name, city, st, plant, codes in ims_rows(pdf_text(pdf_path)):
+        rid = st if st in US_STATES else STATE_NAMES.get(sec)
+        if rid not in US_STATES: continue
+        out.setdefault((rid, plant), {"t": "l", "n": ims_name(name), "c": title(city), "p": 0, "d": "", "i": ("%s-%s" % (STATE_NAMES.get(sec, "")[:2] or sec[:2], plant)), "r": rid})
+    return label, list(out.values())
+def us_feed(pdf_path=None):
+    """Molinos con licencia de piensos medicados (FDA CVM). El PDF parte las filas largas en varias lineas: las columnas se leen por posicion (la cabecera se repite en cada pagina) y las continuaciones se pegan a la fila anterior."""
+    o = opener()
+    if pdf_path: txt = pdf_text(pdf_path)
+    else:
+        tmp = Path(tempfile.mkdtemp()) / "feed.pdf"; tmp.write_bytes(fetch_bytes(o, FEED_PDF)); txt = pdf_text(tmp)
+    cols = None; recs = []
+    for ln in txt.splitlines():
+        if ln.startswith("Site Name"):
+            try: cols = (ln.index("License No."), ln.index("Address"), ln.index("City"), ln.index("State"), ln.index("Zip Code"))
+            except ValueError: cols = None
+            continue
+        if not cols or not ln.strip() or ln.startswith("Listing of") or re.match(r"\s*(Current as of|Page\s+\d)", ln): continue
+        c_lic, c_addr, c_city, c_st, c_zip = cols
+        lic = re.search(r"\b(50[01]-\d{3})\b", ln[max(c_lic - 3, 0):c_addr])
+        if lic and ln[:c_lic].strip():
+            recs.append({"name": ln[:c_lic].strip(), "lic": lic.group(1), "city": ln[c_city:c_st].strip(), "st": ln[c_st:c_zip].strip()})
+        elif recs:
+            recs[-1]["name"] = (recs[-1]["name"] + " " + ln[:c_lic].strip()).strip()
+            recs[-1]["city"] = (recs[-1]["city"] + " " + ln[c_city:c_st].strip()).strip()
+            if not recs[-1]["st"]: recs[-1]["st"] = ln[c_st:c_zip].strip()
+    out = {}
+    for r in recs:
+        if r["st"] not in US_STATES: continue
+        out[r["lic"]] = {"t": "p", "n": title(clean(r["name"])), "c": title(clean(r["city"])), "p": 0, "d": "M", "i": r["lic"], "r": r["st"]}
+    return list(out.values())
 
 # ---------------------------------------------------------------- ESPANA
 ES_FORM = "https://rgsa-web-aesan.mscbs.es/rgsa/formulario_principal_js.jsp"
@@ -90,6 +208,19 @@ ES_PROV_POSTAL = {1: ("PV", "Álava"), 2: ("CM", "Albacete"), 3: ("VC", "Alicant
     40: ("CL", "Segovia"), 41: ("AN", "Sevilla"), 42: ("CL", "Soria"), 43: ("CT", "Tarragona"), 44: ("AR", "Teruel"), 45: ("CM", "Toledo"), 46: ("VC", "Valencia"), 47: ("CL", "Valladolid"),
     48: ("PV", "Bizkaia"), 49: ("CL", "Zamora"), 50: ("AR", "Zaragoza")}
 ES_PROV_BY_NAME = {nrm(v[1]): (v[0], v[1]) for v in ES_PROV_POSTAL.values()}
+ES_PROV_NUM = {nrm(v[1]): k for k, v in ES_PROV_POSTAL.items()}
+ES_PROV_NUM.update({"baleares": 7, "islas baleares": 7, "illes balears": 7, "principado de asturias": 33, "araba": 1, "alava": 1, "araba alava": 1, "vizcaya": 48, "guipuzcoa": 20, "gerona": 17, "lerida": 25, "orense": 32, "coruna": 15, "la coruna": 15, "a coruna": 15, "castello": 12, "alacant": 3,
+                    "rioja": 26, "nafarroa": 31, "comunidad foral de navarra": 31, "valencia valencia": 46, "palmas": 35, "las palmas": 35, "tenerife": 38})
+def es_prov_num(name):
+    """Numero de provincia (= prefijo del codigo postal) a partir del nombre tal como lo escriben RGSEAA o GeoNames («Palmas, Las», «Coruña, A», «Araba/Álava»...)."""
+    n = clean(name); cands = [n]
+    m = re.match(r"^(.*),\s*(las|los|la|el|a|o)$", n, re.I)
+    if m: cands.append(m.group(2) + " " + m.group(1))
+    cands += [x for x in re.split(r"[/]", n) if x.strip()]
+    for c in cands:
+        k = nrm(c)
+        if k in ES_PROV_NUM: return ES_PROV_NUM[k]
+    return None
 ES_PROV_BY_NAME.update({"alava": ("PV", "Álava"), "araba": ("PV", "Álava"), "balears illes": ("IB", "Illes Balears"), "baleares": ("IB", "Illes Balears"), "coruna a": ("GA", "A Coruña"), "la coruna": ("GA", "A Coruña"),
     "palmas las": ("CN", "Las Palmas"), "rioja la": ("RI", "La Rioja"), "guipuzcoa": ("PV", "Gipuzkoa"), "vizcaya": ("PV", "Bizkaia"), "gerona": ("CT", "Girona"), "lerida": ("CT", "Lleida"),
     "orense": ("GA", "Ourense"), "castellon": ("VC", "Castellón"), "alacant": ("VC", "Alicante"), "valencia valencia": ("VC", "Valencia"), "asturias": ("AS", "Asturias"), "cantabria": ("CB", "Cantabria"),
@@ -132,7 +263,7 @@ def silum_rows(h):
     return out
 def es(maxp):
     o = opener(); fetch(o, ES_FORM, enc="latin-1")
-    seen = {}; hidden = {}
+    seen = {}; hidden = {}; cps = {}
     def add(t, rid, prov, name, town, det, ident):
         if not rid: return
         key = (t, ident)
@@ -143,12 +274,12 @@ def es(maxp):
         seen[key] = {"t": t, "n": title(name), "c": title(town), "p": prov, "d": det, "i": ident, "r": rid}
     for act, sp in ES_MAT:
         for c in es_search(o, "10", "6", act, maxp):
-            prov = ES_PROV_BY_NAME.get(nrm(c[4])); rid = es_region(c[5], c[4])
+            pn = es_prov_num(c[4]); prov = (ES_PROV_POSTAL[pn][0], ES_PROV_POSTAL[pn][1]) if pn else ES_PROV_BY_NAME.get(nrm(c[4])); rid = es_region(c[5], c[4])
             add("m", rid, (prov[1] if prov else title(c[4])), c[1], c[3], "" if sp == "x" else sp, c[0])
         time.sleep(PAUSE)
     for clave, cat, act in ES_LAC:
         for c in es_search(o, clave, cat, act, maxp):
-            prov = ES_PROV_BY_NAME.get(nrm(c[4])); rid = es_region(c[5], c[4])
+            pn = es_prov_num(c[4]); prov = (ES_PROV_POSTAL[pn][0], ES_PROV_POSTAL[pn][1]) if pn else ES_PROV_BY_NAME.get(nrm(c[4])); rid = es_region(c[5], c[4])
             add("l", rid, (prov[1] if prov else title(c[4])), c[1], c[3], "Q" if act in ("10d", "11d", "12c", "34e") else "L", c[0])
         time.sleep(PAUSE)
     # piensos: SILUM, POST sin estado, 10 filas por pagina
@@ -163,8 +294,15 @@ def es(maxp):
             for c in silum_rows(h):
                 mp = re.search(r"\b(\d{5})\s+[A-ZÁÉÍÓÚÑ ]+$", c[1])
                 pr = mp and ES_PROV_POSTAL.get(int(mp.group(1)[:2]))
-                if pr: add("p", pr[0], pr[1], c[0], "", "", c[3])      # el municipio viene pegado a la calle: se muestra solo la provincia
+                if pr: add("p", pr[0], pr[1], c[0], "", "", c[3]); cps[("p", c[3])] = mp.group(1)      # el municipio viene pegado a la calle: se muestra solo la provincia (y el CP sirve para ubicarla)
             pg += 1; time.sleep(PAUSE)
+    try:
+        gn = geo_gn("ES")
+        for (t, ident), v in seen.items():
+            if not v: continue
+            ll = gn[0].get(cps.get((t, ident), "")) if t == "p" else es_place(gn, v["p"], v["c"])
+            put_geo(v, ll, "ES")
+    except Exception as e: print("AVISO ES coordenadas: %s (el mapa quedara sin puntos)" % e)
     regions = {}; hid = {}
     for v in seen.values():
         if v: regions.setdefault(v.pop("r"), []).append(v)
@@ -185,6 +323,17 @@ FR_NAMES = dict(zip("01 02 03 04 05 06 07 08 09 10 11 12 13 14 15 16 17 18 19 21
      "Orne", "Pas-de-Calais", "Puy-de-Dôme", "Pyrénées-Atlantiques", "Hautes-Pyrénées", "Pyrénées-Orientales", "Bas-Rhin", "Haut-Rhin", "Rhône", "Haute-Saône", "Saône-et-Loire", "Sarthe", "Savoie", "Haute-Savoie", "Paris", "Seine-Maritime", "Seine-et-Marne",
      "Yvelines", "Deux-Sèvres", "Somme", "Tarn", "Tarn-et-Garonne", "Var", "Vaucluse", "Vendée", "Vienne", "Haute-Vienne", "Vosges", "Yonne", "Territoire de Belfort", "Essonne", "Hauts-de-Seine", "Seine-Saint-Denis", "Val-de-Marne", "Val-d'Oise"]))
 FR_CIVIL = re.compile(r"^(M\.?|MME\.?|MR\.?|MLLE\.?|MONSIEUR|MADAME|MADEMOISELLE|EI|E\.I\.)\s", re.I)
+FR_FIRST = set('adrien agnes ahmed alain alexandre alexis ali alice amandine amelie andre angelique anne annie anthony antoine antonio arnaud audrey aurelie aurelien baptiste bastien beatrice benoit bernadette bernard bertrand brigitte bruno camille carine carlos carole caroline catherine cecile cedric celine chantal christelle christian christine christophe claire claude clement colette coralie corentin corinne cyril cyrille damien daniel danielle dany david davy delphine denis didier dimitri dominique eddy edouard eliane elisabeth elodie emanuel emilie emmanuel emmanuelle eric estelle etienne evelyne fabien fabienne fabrice fanny fernand fernande flavie florence florent francisco franck francois francoise frank françoise frederic gabriel gael gaetan genevieve gerald gerard germain ghislaine gilbert gilles gisele gregory guillaume gustave guy gwenael gwenaelle hassan helene henri herve hugues huguette hélène ingrid isabel isabelle ivan jacqueline jacques javier jean jeanne jeremy jerome jessica jocelyne joel johan jonathan jordan jose joseph josiane juan jules julie julien justine karine kevin kilian kristel laetitia laure laurence laurent lea leo lina lionel loic louis lucas lucette lucie lucien ludivine ludovic luis lydie madeleine mael magali magalie manon manuel marc marcel marguerite marie marine marion marius marlene martin martine maryse mathias mathieu mathilde mathis maud maurice max maxence maxime melanie michel michele micheline mickael miguel mireille mohamed monique morgane muriel myriam nadia nadine nathalie nelly nelson nicolas nicole noe noel noemie norbert oceane odette odile olga olivier ophelie pablo paola pascal pascale patrice patricia patrick paul paulette pauline pedro peggy philippe pierre pierrick quentin rachel raphael raymond regis remi rene renee robert rodolphe roger roland rolande romain ronan rose ruddy rudi sabine sabrina sacha samuel sandra sandrine sarah sebastien serge severine simone solange sonia sophie steeve stephane stephanie sully suzanne sylvain sylvestre sylviane sylvie tanguy teddy tessa therese thibault thibaut thierry thomas timothee tiphaine tom tony tristan ulysse ursula valentin valentine valerie vanessa veronique victor vincent virginie wilfrid william xavier yann yannick yoann yohann youssef yves yvette yvon yvonne zoe'.split())
+FR_BIZ = re.compile(r"\b(sarl|sas|sasu|sa|eurl|scea|gaec|earl|sci|snc|scop|sca|sica|gie|scl|scic|societe|ste|cooperative|coop|union|groupement|gfa|ets|etablissements?|entreprise|cie|compagnie|groupe|laiterie|laiteries|fromagerie|fromageries|abattoirs?|boucherie|charcuterie|salaisons?|ferme|domaine|maison|exploitation|elevages?|chevrerie|bergerie|fils|freres|et|cuma|cooperatives?)\b")
+def fr_person(name):
+    """Persona fisica: nombre de 2 o 3 palabras sin forma societaria ni termino empresarial cuyo nombre de pila (primera o ultima palabra) es un nombre comun.
+    Es una heuristica prudente: ante la duda se oculta, porque lo que se cuenta como oculto sigue estando en la lista oficial."""
+    n = nrm(name)
+    if "&" in name or FR_BIZ.search(n) or re.match(r"^(les|le|la|l|du|de|des|d|au|aux|chez)\b", n.strip()): return False
+    w = [x for x in re.split(r"[\s'-]+", n) if x]
+    if not 2 <= len(w) <= 4: return False
+    return w[-1] in FR_FIRST or w[0] in FR_FIRST or (len(w) > 2 and w[-2] in FR_FIRST and w[-1] in FR_FIRST)
+FR_FARM = re.compile(r"\b(gaec|earl|scea|gfa|ferme|fermier|fermiere|exploitation|elevage|chevrerie|bergerie|cuma)\b")
 def fr_csv(o, f):
     txt = fetch(o, FR_BASE + f + ".txt")
     r = list(csv.reader(io.StringIO(txt)))
@@ -198,23 +347,224 @@ def fr():
         ident = c[1]
         if (t, ident) in seen: return
         name = clean(c[3])
-        if FR_CIVIL.match(name): hidden[(rid, t)] = hidden.get((rid, t), 0) + 1; seen[(t, ident)] = None; return
-        seen[(t, ident)] = {"t": t, "n": title(name), "c": title(c[6]), "p": FR_NAMES.get(dep, dep), "d": "", "i": ident, "s": re.sub(r"\D", "", c[2])[:14], "r": rid}
+        if FR_CIVIL.match(name) or fr_person(name): hidden[(rid, t)] = hidden.get((rid, t), 0) + 1; seen[(t, ident)] = None; return
+        seen[(t, ident)] = {"t": t, "n": title(name), "c": title(c[6]), "p": FR_NAMES.get(dep, dep), "d": "F" if t == "l" and FR_FARM.search(nrm(name)) else "", "i": ident, "s": re.sub(r"\D", "", c[2])[:14], "r": rid, "cp": re.sub(r"\D", "", c[5]), "dep": dep}
     for f in ("SSA1_VIAN_ONG_DOM", "SSA1_VIAN_COL_LAGO"):
         for c in fr_csv(o, f):
             if "SH" in c[7].split(";"): add("m", c[0], c)
         time.sleep(PAUSE)
     for c in fr_csv(o, "SSA1_LAIT"): add("l", c[0], c)
+    try:
+        gn = geo_gn("FR")
+        for v in seen.values():
+            if v: put_geo(v, gn[0].get(v["cp"]) or gn[1].get((v["dep"], gkey(v["c"]))), "FR")
+    except Exception as e: print("AVISO FR coordenadas: %s (el mapa quedara sin puntos)" % e)
+    for v in seen.values():
+        if v: v.pop("cp", None); v.pop("dep", None)
     regions = {}; hid = {}
     for v in seen.values():
         if v: regions.setdefault(v.pop("r"), []).append(v)
     for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
     return {"regions": regions, "hidden": hid, "provs": {}, "asOf": datetime.date.today().isoformat()}
 
+# ---------------------------------------------------------------- REINO UNIDO (Inglaterra y Gales: FSA, Open Government Licence v3.0)
+UK_PAGE = "https://data.food.gov.uk/catalog/datasets/1e61736a-2a1a-4c6a-b8b1-e45912ebc8e3"
+UK_LEGAL = set("ltd limited llp plc lp cic inc corporation co-operative cooperative society council group holdings partnership".split())
+UK_BIZ = set(("farm farms foods food meat meats butcher butchers butchery dairy dairies creamery cheese cheeses abattoir abattoirs slaughterhouse slaughter poultry catering produce products processing processors packers "
+              "packing brothers bros sons son & company cold store stores supplies wholesale kitchen kitchens bakery chilled fresh market markets game venison lamb beef pork bacon sausage sausages "
+              "organic dairy-free milk yoghurt ice cream international uk british england scottish welsh services trading enterprises industries").split())
+def uk_entity(name):
+    """True si el nombre parece el de una empresa y no el de una persona fisica: forma societaria o palabra de negocio, y sin «t/a» (a nombre de...). Lo dudoso se oculta."""
+    n = " " + nrm(name.replace("&", " and ").replace("/", " ")) + " "
+    if re.search(r"\bt a\b|\btrading as\b", n): return False
+    toks = n.split()
+    return any(t in UK_LEGAL or t in UK_BIZ for t in toks)
+def uk():
+    o = opener(); page = fetch(o, UK_PAGE)
+    urls = re.findall(r'https://fsaopendata\.blob\.core\.windows\.net/opendatacatalog/[^"\s]+?\.csv', page)
+    if not urls: raise ValueError("FSA: no encuentro el CSV de establecimientos aprobados")
+    rows = None; used = None
+    for u in urls[:4]:                          # el mas reciente primero; si su formato no es el esperado se prueba el anterior
+        try:
+            txt = fetch(o, u).lstrip("\ufeff"); i = txt.find("AppNo,")
+            if i < 0: continue
+            rr = list(csv.DictReader(io.StringIO(txt[i:])))         # algun fichero trae antes una linea de comas vacia
+            if rr and "TradingName" in rr[0] and "Slaughterhouse" in rr[0] and len(rr) > 3000: rows, used = rr, u; break
+        except Exception: continue
+    if not rows: raise ValueError("FSA: columnas inesperadas")
+    urls = [used]
+    ref = json.loads((ROOT / "scripts" / "ref" / "uk-outcodes.json").read_text(encoding="utf-8"))["codes"]
+    seen = {}; hidden = {}
+    for r in rows:
+        if r.get("Country") not in ("England", "Wales"): continue
+        slaughter = r.get("Slaughterhouse", "").strip().lower() == "yes"
+        dairy = bool(r.get("Part_A__Section_IX__Raw_milk_and_dairy_products", "").strip())
+        if not (slaughter or dairy): continue
+        m = re.match(r"^([A-Z]{1,2}\d[A-Z\d]?)\s*\d[A-Z]{2}$", clean(r.get("Postcode", "")).upper())
+        info = ref.get(m.group(1)) if m else None
+        if not info or info[0] not in ("UKC", "UKD", "UKE", "UKF", "UKG", "UKH", "UKI", "UKJ", "UKK", "UKL"): continue
+        rid, county, lat, lon = info
+        det = ""
+        if slaughter:
+            if r.get("Part_A__Section_I__Meat_of_domestic_ungulates", "").find("SH") >= 0 or r.get("Part_A__Section_III__Meat_of_farmed_game", "").find("SH") >= 0: det += "M"
+            if r.get("Part_A__Section_II__Meat_from_poultry_and_lagomorphs", "").find("SH") >= 0: det += "A"
+        for t in (("m",) if slaughter else ()) + (("l",) if dairy else ()):
+            key = (t, clean(r["AppNo"]))
+            if key in seen: continue
+            name = clean(r["TradingName"])
+            if not uk_entity(name): hidden[(rid, t)] = hidden.get((rid, t), 0) + 1; seen[key] = None; continue
+            row = {"t": t, "n": title(name) if name == name.upper() else name, "c": title(r.get("Town", "")), "p": county, "d": det if t == "m" else "", "i": clean(r["AppNo"]), "r": rid}
+            put_geo(row, (lat, lon), "GB"); seen[key] = row
+    regions = {}; hid = {}
+    for v in seen.values():
+        if v: regions.setdefault(v.pop("r"), []).append(v)
+    for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
+    return {"regions": regions, "hidden": hid, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": {"file": urls[0].rsplit("/", 1)[-1]}}
+
+# ---------------------------------------------------------------- ITALIA (Ministero della Salute, IODL 2.0)
+IT_PAGE = "https://www.dati.salute.gov.it/it/dataset/stabilimenti-italiani-gli-alimenti-di-origine-animale/"
+IT_PD = "https://www.dati.salute.gov.it/page-data/it/dataset/stabilimenti-italiani-gli-alimenti-di-origine-animale/page-data.json"
+IT_REG = {"PIEMONTE": "PIE", "VALLE D'AOSTA": "VDA", "LIGURIA": "LIG", "LOMBARDIA": "LOM", "PROV. AUTON. BOLZANO": "TAA", "PROV. AUTON. TRENTO": "TAA", "VENETO": "VEN", "FRIULI VENEZIA GIULIA": "FVG", "EMILIA ROMAGNA": "EMR", "TOSCANA": "TOS", "UMBRIA": "UMB", "MARCHE": "MAR", "LAZIO": "LAZ", "ABRUZZO": "ABR", "MOLISE": "MOL", "CAMPANIA": "CAM", "PUGLIA": "PUG", "BASILICATA": "BAS", "CALABRIA": "CAL", "SICILIA": "SIC", "SARDEGNA": "SAR"}
+IT_BIZ = re.compile(r"\b(srl|s r l|spa|s p a|snc|s n c|sas|s a s|ss|s s|scarl|s c a r l|scpa|soc|societa|cooperativa|coop|consorzio|f lli|fratelli|az agr|azienda|agricola|caseificio|latteria|macello|mattatoio|salumificio|prosciuttificio|industria|centro|gruppo|ditta|stabilimento|e figli|figli)\b", re.I)
+def it_entity(name, cf):
+    """Mostrar solo empresas: el codigo fiscal de 16 caracteres es el de una persona fisica (ditta individuale) y no se muestra. Sin codigo, se exige un termino empresarial en el nombre."""
+    cf = (cf or "").strip()
+    if len(cf) == 16: return False
+    if re.fullmatch(r"\d{11}", cf): return True
+    return bool(IT_BIZ.search(nrm(name)))
+def it_fix(s):
+    try: return s.encode("latin-1").decode("utf-8") if ("\u00c3" in s or "\u00c2" in s) else s       # el fichero trae algun nombre con la codificacion UTF-8 duplicada
+    except Exception: return s
+def it():
+    o = opener(); page = json.loads(fetch(o, IT_PD)); node = page["result"]["data"]["allNodeDataset"]["nodes"][0]
+    f = (node["relationships"].get("field_listafile") or [{}])[0].get("url", "")
+    if not f.endswith(".csv"): raise ValueError("Salute: no encuentro el CSV de estabilimientos")
+    txt = fetch(o, "https://www.dati.salute.gov.it" + f, t=240).lstrip("\ufeff")
+    rows = list(csv.DictReader(io.StringIO(txt), delimiter=";"))
+    if not rows or "codice_impianto_attivita" not in rows[0] or len(rows) < 20000: raise ValueError("Salute: columnas inesperadas")
+    gt = zipped_text(fetch_bytes(o, GN_ZIP % "IT"), "IT.txt"); geo = {}; keys = {}; pname = {}
+    for ln in gt.splitlines():
+        c = ln.split("\t")
+        if len(c) < 11: continue
+        try: ll = (float(c[9]), float(c[10]))
+        except ValueError: continue
+        k = (c[6], gkey(c[2]))
+        if k not in geo: geo[k] = ll; keys.setdefault(c[6], []).append(k[1])
+        pname.setdefault(c[6], clean(c[5]))
+    if len(geo) < 10000: raise ValueError("GeoNames IT: %d lugares" % len(geo))
+    import difflib
+    seen = {}; hidden = {}
+    for r in rows:
+        if r.get("stato_attivita") != "AUTORIZZATA": continue
+        rid = IT_REG.get(clean(r.get("regione", "")).upper())
+        if not rid: continue
+        cls = r.get("classificazione_stabilimento", "")
+        types = (["m"] if r.get("codice_impianto_attivita") == "SH" else []) + (["l"] if cls.startswith("9 ") else [])
+        if not types: continue
+        ident = clean(r.get("num_identificativo_produzione_commercializzazione", "")).replace("UE IT ", "")
+        for t in types:
+            key = (t, ident)
+            if key in seen: continue
+            name = it_fix(clean(r.get("ragione_sociale", ""))).strip(" \"'`")
+            if not it_entity(name, r.get("cod_fiscale")): hidden.setdefault((rid, t), 0); hidden[(rid, t)] += 1; seen[key] = None; continue
+            det = ""
+            if t == "m":
+                pr = r.get("prodotti_abilitati", "")
+                if re.search(r"\bB=", pr): det += "B"
+                if re.search(r"\bP=", pr): det += "P"
+                if re.search(r"\bO=", pr): det += "O"
+                if re.search(r"\bC=", pr): det += "C"
+                if re.search(r"\bS=", pr): det += "E"
+                if re.search(r"\bA=", pr): det += "A"
+            town = it_fix(clean(r.get("comune", ""))); sig = clean(r.get("provincia", ""))
+            row = {"t": t, "n": title(name) if name == name.upper() else name, "c": title(town), "p": pname.get(sig, sig), "d": det, "i": ident, "r": rid}
+            k = (sig, gkey(town)); ll = geo.get(k)
+            if not ll:
+                h = difflib.get_close_matches(k[1], keys.get(sig, []), n=1, cutoff=0.85)
+                if h: ll = geo.get((sig, h[0]))
+            put_geo(row, ll, "IT"); seen[key] = row
+    regions = {}; hid = {}
+    for v in seen.values():
+        if v: regions.setdefault(v.pop("r"), []).append(v)
+    for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
+    return {"regions": regions, "hidden": hid, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": {"file": f.rsplit("/", 1)[-1]}}
+
+# ---------------------------------------------------------------- COORDENADAS (posicion aproximada: centro del municipio o del codigo postal)
+CENSUS_GAZ = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/%d_Gazetteer/%d_Gaz_place_national.zip"
+GN_ZIP = "https://download.geonames.org/export/zip/%s.zip"
+BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0)}
+def in_bbox(cc, lat, lon): b = BBOX[cc]; return b[0] <= lat <= b[1] and (b[2] <= lon <= b[3] or (cc == "US" and lon >= 172.0))
+def gkey(s):
+    k = nrm(s)
+    for a, b in ((" st ", " saint "), (" ste ", " sainte "), (" mt ", " mount "), (" ft ", " fort ")): k = (" " + k + " ").replace(a, b).strip()
+    return re.sub(r"^(st|ste|mt|ft) ", lambda m: {"st": "saint", "ste": "sainte", "mt": "mount", "ft": "fort"}[m.group(1)] + " ", k)
+def zipped_text(data, name_suffix):
+    import zipfile
+    z = zipfile.ZipFile(io.BytesIO(data)); n = next((x for x in z.namelist() if x.endswith(name_suffix)), None)
+    if not n: raise ValueError("zip sin %s" % name_suffix)
+    return z.read(n).decode("utf-8", "replace")
+US_LSAD = {"city", "town", "village", "cdp", "borough", "municipality", "township", "plantation", "comunidad", "zona urbana", "urbana", "metropolitan government", "unified government", "consolidated government", "city and borough", "balance"}
+def geo_us():
+    o = opener(); data = None
+    for y in (datetime.date.today().year, datetime.date.today().year - 1, datetime.date.today().year - 2):
+        try: data = fetch_bytes(o, CENSUS_GAZ % (y, y)); break
+        except Exception: continue
+    if not data: raise ValueError("Censo: no encuentro el gazetteer de lugares")
+    g = {}; lines = zipped_text(data, ".txt").splitlines()
+    sep = "|" if "|" in lines[0] else "\t"; hdr = [h.strip() for h in lines[0].split(sep)]      # el Censo ha cambiado de separador y de columnas entre anos: se lee por nombre
+    try: iu, inm, ila, ilo = hdr.index("USPS"), hdr.index("NAME"), hdr.index("INTPTLAT"), hdr.index("INTPTLONG")
+    except ValueError: raise ValueError("Censo: columnas inesperadas %r" % hdr[:6])
+    for ln in lines[1:]:
+        c = ln.split(sep)
+        if len(c) <= max(iu, inm, ila, ilo): continue
+        try: lat, lon = float(c[ila]), float(c[ilo])
+        except ValueError: continue
+        words = c[inm].split()
+        while len(words) > 1 and words[-1].lower() in US_LSAD: words.pop()
+        g.setdefault((c[iu].strip(), gkey(" ".join(words))), (lat, lon))
+    if len(g) < 10000: raise ValueError("Censo: gazetteer demasiado pequeno (%d)" % len(g))
+    return g
+def geo_gn(cc):
+    """GeoNames (CC BY 4.0): codigos postales -> lugar y coordenadas. Devuelve (por_cp, por_lugar[(provincia o departamento, lugar)], claves por provincia para coincidencia aproximada)."""
+    txt = zipped_text(fetch_bytes(opener(), GN_ZIP % cc), cc + ".txt")
+    by_cp, by_place, keys = {}, {}, {}
+    for ln in txt.splitlines():
+        c = ln.split("\t")
+        if len(c) < 11: continue
+        try: lat, lon = float(c[9]), float(c[10])
+        except ValueError: continue
+        cp = c[1].replace(" ", ""); by_cp.setdefault(cp, (lat, lon))
+        pk = cp[:2] if cc == "ES" else c[6]                                       # ES: provincia = prefijo del CP; FR: codigo de departamento
+        for part in [c[2]] + [x for x in c[2].split("/") if x.strip()]:        # «Alicante/Alacant»: se indexan los dos nombres
+            k = gkey(part)
+            if (pk, k) not in by_place: by_place[(pk, k)] = (lat, lon); keys.setdefault(pk, []).append(k)
+    if len(by_cp) < 5000: raise ValueError("GeoNames %s: %d codigos postales" % (cc, len(by_cp)))
+    return by_cp, by_place, keys
+ART = r"(el|la|los|las|l[´'’]|a|o|as|os|els|les|sa|es)"
+def es_place(gn, prov_name, town):
+    by_cp, by_place, keys = gn; pn = es_prov_num(prov_name)
+    if pn is None: return None
+    pk = "%02d" % pn; base = clean(town); cands = [base] + [x.strip() for x in re.split(r"[/]", base) if x.strip()]
+    m = re.match(r"^(.*?)\s*\(" + ART + r"\)$", base, re.I) or re.match(r"^(.*),\s*" + ART + "$", base, re.I)
+    if m:
+        art = m.group(2).replace("´", "'").replace("’", "'"); cands.insert(0, art + ("" if art.endswith("'") else " ") + m.group(1))
+    for cnd in cands:
+        k = gkey(cnd)
+        if (pk, k) in by_place: return by_place[(pk, k)]
+    import difflib
+    for cnd in cands:
+        hit = difflib.get_close_matches(gkey(cnd), keys.get(pk, []), n=1, cutoff=0.88)
+        if hit: return by_place[(pk, hit[0])]
+    return None
+def put_geo(row, ll, cc):
+    if ll and in_bbox(cc, ll[0], ll[1]): row["g"] = [round(ll[0], 2), round(ll[1], 2)]
+
 # ---------------------------------------------------------------- salida
 SRC = {"US": {"id": "usda_fsis_mpi", "url": US_PAGE, "name": "USDA FSIS, Meat, Poultry and Egg Product Inspection Directory"},
        "ES": {"id": "aesan_rgseaa", "url": ES_FORM, "name": "AESAN, Registro General Sanitario de Empresas Alimentarias (RGSEAA); MAPA, SILUM (alimentación animal)", "url2": SILUM},
-       "FR": {"id": "dgal_agrements", "url": FR_PAGE, "name": "Ministère de l'Agriculture (DGAL), listes des établissements agréés CE"}}
+       "FR": {"id": "dgal_agrements", "url": FR_PAGE, "name": "Ministère de l'Agriculture (DGAL), listes des établissements agréés CE"},
+       "IT": {"id": "salute_stabilimenti_poa", "url": IT_PAGE, "name": "Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (IODL 2.0)"},
+       "UK": {"id": "fsa_approved_establishments", "url": UK_PAGE, "name": "Food Standards Agency, Approved Establishments (England and Wales)"}}
 def pack(cc, res, now):
     files = {}; idx = {}
     for rid, rows in res["regions"].items():
@@ -226,15 +576,25 @@ def pack(cc, res, now):
             if r.get("s"): a.append(r["s"])
             arr.append(a)
         cnt = {t: sum(1 for r in rows if r["t"] == t) for t in TYPES}
+        geo = {r["t"] + r["i"]: r["g"] for r in rows if r.get("g")}
         hid = res["hidden"].get(rid, {})
         files[rid] = {"schemaVersion": 1, "country": cc, "region": rid, "updatedAt": now, "asOf": res["asOf"], "source": SRC[cc]["id"], "provinces": provs, "counts": cnt,
                       "hidden": {t: hid[t] for t in TYPES if hid.get(t)}, "rows": arr}
+        if geo: files[rid]["geo"] = geo; files[rid]["geoMissing"] = len(rows) - len(geo)
         idx[rid] = {"counts": cnt, "hidden": sum(hid.values())}
     return files, idx
+def write_search(out, now):
+    """data/companies/search.json: indice de nombres para el buscador global (se descarga solo cuando alguien escribe). Fila: [nombre, municipio, pais, region, tipo, provincia]."""
+    rows = []
+    for f in sorted(out.glob("[A-Z][A-Z]-*.json")):
+        try: d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception: continue
+        for r in d.get("rows", []): rows.append([r[0], r[1], d["country"], d["region"], r[3], d["provinces"][r[2] - 1] if r[2] else ""])
+    if rows: (out / "search.json").write_text(json.dumps({"schemaVersion": 1, "generatedAt": now, "e": rows}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 def main():
     a = sys.argv[1:]
     def opt(k, d=None): return a[a.index(k) + 1] if k in a else d
-    only = (opt("--only") or "US,ES,FR").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
+    only = (opt("--only") or "US,ES,FR,UK,IT").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     try: index = json.loads((out / "index.json").read_text())
     except Exception: index = {}
@@ -242,7 +602,7 @@ def main():
     for cc in only:
         try:
             if cc == "ES" and opt("--es-raw"): res = json.loads(Path(opt("--es-raw")).read_text())     # descarga guardada antes (solo para pruebas locales)
-            else: res = {"US": lambda: us(opt("--us-csv")), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr}[cc]()
+            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it}[cc]()
             if opt("--save-raw"): Path(opt("--save-raw") + "." + cc).write_text(json.dumps(res, ensure_ascii=False))
             files, idx = pack(cc, res, now)
             tot = sum(f["counts"]["m"] for f in files.values())
@@ -259,6 +619,7 @@ def main():
             print("AVISO %s: %s (se conservan los datos anteriores)" % (cc, e))
             index["countries"].setdefault(cc, {})["lastError"] = {"at": now, "msg": str(e)[:200]}
     index.update({"schemaVersion": 1, "generatedAt": now, "sources": SRC})
+    write_search(out, now)
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     return 0 if ok or not only else 1
 if __name__ == "__main__": sys.exit(main())

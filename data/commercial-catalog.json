@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T12:25:02Z",
+ "generatedAt": "2026-12-13T13:53:27Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
  },
  "summary": {
-  "sources": 212,
-  "sourcesApto": 196,
+  "sources": 218,
+  "sourcesApto": 202,
   "sourcesCondiciones": 9,
   "sourcesNoApto": 7,
   "datasets": 445,
@@ -1354,6 +1354,40 @@
    "conditions": "Reuse allowed with acknowledgement of the source; changes must be indicated. The agridata pages themselves state no licence and point to a disclaimer that was not readable; the licence comes from the dataset record on data.europa.eu."
   },
   {
+   "id": "fda_ims",
+   "name": "FDA — Interstate Milk Shippers (IMS) List",
+   "url": "https://www.fda.gov/food/federal-state-local-tribal-and-territorial-cooperative-human-food-programs/interstate-milk-shippers-list",
+   "country": "US",
+   "licenseId": "US-PD",
+   "licenseName": "US Government work (public domain, 17 U.S.C. §105)",
+   "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies#linking",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "MEDIUM",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "Fuente: FDA, Interstate Milk Shippers (IMS) List",
+   "conditions": "No usar el nombre ni el logotipo de la FDA para sugerir respaldo. Solo plantas de leche de Grado A de la lista trimestral; no es el censo de todas las queserías."
+  },
+  {
+   "id": "fda_medicated_feed",
+   "name": "FDA — Medicated Feed Mill Licences by State (CVM)",
+   "url": "https://animaldrugsatfda.fda.gov/adafda/app/search/public/medicatedFeedPdfByStateName/MedicatedFeedByStateName",
+   "country": "US",
+   "licenseId": "US-PD",
+   "licenseName": "US Government work (public domain, 17 U.S.C. §105)",
+   "licenseUrl": "https://www.fda.gov/about-fda/about-website/website-policies#linking",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "MEDIUM",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "Fuente: FDA, Center for Veterinary Medicine, medicated feed mill licences",
+   "conditions": "No usar el nombre ni el logotipo de la FDA para sugerir respaldo. Solo fábricas con licencia de pienso medicado: una parte de las fábricas de pienso del país."
+  },
+  {
    "id": "fed_board",
    "name": "Federal Reserve Board (H.15 Selected Interest Rates, effective federal funds rate)",
    "url": "https://www.federalreserve.gov/releases/h15/",
@@ -1470,6 +1504,40 @@
    "redistribution": "yes",
    "attribution": "Source : FranceAgriMer – Données originales téléchargées depuis https://visionet.franceagrimer.fr/ – Licence Ouverte 2.0",
    "conditions": "Citar siempre la fuente (FranceAgriMer) y la fecha; mantener la integridad de los datos; no implica respaldo oficial. La licencia no cubre derechos de terceros. Licencia por conjunto/recurso pendiente de comprobar para los recursos listados en notes."
+  },
+  {
+   "id": "fsa_approved_establishments",
+   "name": "Food Standards Agency (UK) — Approved Establishments (England and Wales)",
+   "url": "https://data.food.gov.uk/catalog/datasets/1e61736a-2a1a-4c6a-b8b1-e45912ebc8e3",
+   "country": "UK",
+   "licenseId": "OGL-UK-3.0",
+   "licenseName": "Open Government Licence v3.0",
+   "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "HIGH",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: Food Standards Agency, Approved Establishments",
+   "conditions": "No sugerir respaldo de la FSA. Solo Inglaterra y Gales (Escocia e Irlanda del Norte tienen otros registros). No se muestran nombres que parezcan personas físicas."
+  },
+  {
+   "id": "geonames_postal",
+   "name": "GeoNames — postal codes",
+   "url": "https://download.geonames.org/export/zip/",
+   "country": "INT",
+   "licenseId": "CC-BY-4.0",
+   "licenseName": "Creative Commons Attribution 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "HIGH",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "GeoNames, geonames.org, CC BY 4.0",
+   "conditions": "Atribución obligatoria; sin garantías. Solo centros de municipio o código postal."
   },
   {
    "id": "geosphere_austria",
@@ -2710,6 +2778,23 @@
    "conditions": "No formal licence name (not CC0/CC BY); the open-data page states re-use is allowed and lists the market-ordering statistics for cereals, calves and pigs among the available datasets. Cite RVO and do not present the figures as official RVO publications."
   },
   {
+   "id": "salute_stabilimenti_poa",
+   "name": "Italy — Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (Reg. CE 853/2004)",
+   "url": "https://www.dati.salute.gov.it/it/dataset/stabilimenti-italiani-gli-alimenti-di-origine-animale/",
+   "country": "IT",
+   "licenseId": "IODL-2.0",
+   "licenseName": "Italian Open Data License v2.0 (compatible con CC BY 4.0)",
+   "licenseUrl": "https://www.dati.gov.it/iodl/2.0/",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "HIGH",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "Fonte: Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (IODL 2.0)",
+   "conditions": "Atribución obligatoria. El fichero indica que algunas coordenadas proceden de OpenStreetMap: no se usan; la posición del mapa sale de GeoNames. No se muestran personas físicas (código fiscal de 16 caracteres)."
+  },
+  {
    "id": "scb_se",
    "name": "Sweden — Statistics Sweden (SCB): statistical database (CPI, PPI, fertiliser sales)",
    "url": "https://www.statistikdatabasen.scb.se/",
@@ -3116,6 +3201,23 @@
    "redistribution": "yes",
    "attribution": "Fuente: INIA / MGAP / URSEA / Ministerio de Ambiente, Uruguay (catalogodatos.gub.uy), Licencia de Datos Abiertos - Uruguay. Dehesa Index calcula medias mensuales, sumas anuales y promedios ponderados; esas cifras derivadas no cuentan con aval del proveedor.",
    "conditions": "Identificar proveedor, licencia y conjunto; declarar las modificaciones. No extender a logos ni a materiales de terceros."
+  },
+  {
+   "id": "us_census_gazetteer",
+   "name": "US Census Bureau — Gazetteer Files (places)",
+   "url": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+   "country": "US",
+   "licenseId": "US-PD",
+   "licenseName": "US Government work (public domain, 17 U.S.C. §105)",
+   "licenseUrl": "https://www.census.gov/about/policies/open-gov/open-data.html",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "HIGH",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "Fuente: US Census Bureau, Gazetteer Files",
+   "conditions": "Solo centros de municipio para la posición aproximada en el mapa."
   },
   {
    "id": "us_drought_monitor",
@@ -4434,7 +4536,13 @@
    "sources": [
     "aesan_rgseaa",
     "dgal_agrements",
+    "fda_ims",
+    "fda_medicated_feed",
+    "fsa_approved_establishments",
+    "geonames_postal",
     "mapa_es",
+    "salute_stabilimenti_poa",
+    "us_census_gazetteer",
     "usda_fsis_mpi"
    ]
   },

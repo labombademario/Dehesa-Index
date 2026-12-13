@@ -1,0 +1,21 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Contorno de region del mapa de empresas: data/companies/shape/<PAIS>-<REGION>.json; el detalle lo comprueba contract_tests.companies_shape",
+ "type": "object",
+ "required": [
+  "c",
+  "b",
+  "r"
+ ],
+ "properties": {
+  "c": {
+   "type": "number"
+  },
+  "b": {
+   "type": "array"
+  },
+  "r": {
+   "type": "array"
+  }
+ }
+}

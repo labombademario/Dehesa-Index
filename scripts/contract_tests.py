@@ -6765,11 +6765,12 @@ def _companies_mod():
 
 def companies(doc, errs, warns, stats):
     """Directorio de empresas por region (data/companies/<PAIS>-<REGION>.json): filas bien formadas, sin duplicados, contadores coherentes, region valida del pais y
-    PRIVACIDAD: en Espana solo personas juridicas (el nombre trae forma societaria o es un ente publico), en Francia ningun titulo civil (M., Mme...), y en ningun caso
+    PRIVACIDAD: en Espana y Reino Unido solo empresas (forma societaria o termino empresarial), en Francia ningun titulo civil (M., Mme...), en Italia las fichas de personas fisicas ya vienen ocultas, y en ningun caso
     telefonos ni correos en los nombres."""
     import datetime as _dt, re as _re
     cc, rid = doc["country"], doc["region"]; cm = _companies_mod()
-    valid = {"US": set(cm.US_STATES), "ES": {"AN", "AR", "AS", "CB", "CL", "CM", "CN", "CT", "EX", "GA", "IB", "MC", "MD", "NC", "PV", "RI", "VC"}, "FR": set(cm.FR_DEP)}
+    valid = {"US": set(cm.US_STATES), "ES": {"AN", "AR", "AS", "CB", "CL", "CM", "CN", "CT", "EX", "GA", "IB", "MC", "MD", "NC", "PV", "RI", "VC"}, "FR": set(cm.FR_DEP),
+             "UK": {"UKC", "UKD", "UKE", "UKF", "UKG", "UKH", "UKI", "UKJ", "UKK", "UKL"}, "IT": {"PIE", "VDA", "LIG", "LOM", "TAA", "VEN", "FVG", "EMR", "TOS", "UMB", "MAR", "LAZ", "ABR", "MOL", "CAM", "PUG", "BAS", "CAL", "SIC", "SAR"}}
     if cc not in valid: errs.append("companies: pais %r" % cc); return
     if rid not in valid[cc]: errs.append("companies %s: region %r no existe" % (cc, rid))
     seen = set(); cnt = {"m": 0, "l": 0, "p": 0}
@@ -6784,6 +6785,9 @@ def companies(doc, errs, warns, stats):
         seen.add((t, ident)); cnt[t] += 1
         if _re.search(r"[\w.+-]+@[\w-]+\.\w+|(?<!\d)(\+?\d[\d \-.]{8,}\d)(?!\d)", name + " " + str(town)): errs.append("companies %s-%s: telefono o correo en %r" % (cc, rid, name))
         if cc == "ES" and not cm.es_entity(name): errs.append("companies ES-%s: nombre que no parece persona juridica (privacidad): %r" % (rid, name))
+        if cc == "UK" and not cm.uk_entity(name): errs.append("companies UK-%s: nombre que no parece empresa (privacidad): %r" % (rid, name))
+        if _re.search(r"\b[A-Z]{6}\d{2}[A-EHLMPRST]\d{2}[A-Z]\d{3}[A-Z]\b", name): errs.append("companies %s-%s: codigo fiscal personal en el nombre %r" % (cc, rid, name))
+        if cc == "FR" and cm.fr_person(name): errs.append("companies FR-%s: nombre de persona fisica (privacidad): %r" % (rid, name))
         if cc == "FR" and cm.FR_CIVIL.match(name): errs.append("companies FR-%s: razon social con titulo civil: %r" % (rid, name))
     if cnt != doc["counts"]: errs.append("companies %s-%s: counts %r no coincide con las filas %r" % (cc, rid, doc["counts"], cnt))
     if not doc["rows"]: errs.append("companies %s-%s: sin filas" % (cc, rid))
@@ -6791,6 +6795,12 @@ def companies(doc, errs, warns, stats):
         age = (_dt.datetime.now(_dt.timezone.utc) - _dt.datetime.strptime(doc["updatedAt"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=_dt.timezone.utc)).days
         if age > 60: warns.append("companies %s-%s: datos de hace %d dias" % (cc, rid, age))
     except ValueError: errs.append("companies: updatedAt %r" % doc["updatedAt"])
+    keys = {r[3] + r[5] for r in doc["rows"] if isinstance(r, list) and len(r) >= 6}
+    for k, g in (doc.get("geo") or {}).items():
+        if k not in keys: errs.append("companies %s-%s: coordenadas de una fila que no existe (%s)" % (cc, rid, k)); continue
+        if not (isinstance(g, list) and len(g) == 2 and all(isinstance(v, (int, float)) for v in g)): errs.append("companies %s-%s: coordenadas mal formadas en %s" % (cc, rid, k)); continue
+        if not cm.in_bbox(cm_cc(cc), g[0], g[1]): errs.append("companies %s-%s: %s fuera del pais (%s)" % (cc, rid, k, g))
+    if doc.get("geo") is not None and doc.get("geoMissing") != len(doc["rows"]) - len(doc["geo"]): errs.append("companies %s-%s: geoMissing no cuadra" % (cc, rid))
     stats["empresas"] = len(doc["rows"])
 
 
@@ -6809,3 +6819,30 @@ def companies_index(doc, errs, warns, stats):
         if tot != info.get("slaughter"): errs.append("companies index: %s mataderos %s frente a %s en los ficheros" % (cc, info.get("slaughter"), tot))
         if info.get("found", tot) < cm.MIN[cc]: errs.append("companies index: %s solo %d mataderos encontrados (minimo %d)" % (cc, info.get("found", tot), cm.MIN[cc]))
     stats["regiones"] = n
+
+
+def cm_cc(cc): return {"UK": "GB"}.get(cc, cc)
+
+
+def companies_shape(doc, errs, warns, stats):
+    """Contorno de region del mapa de empresas (data/companies/shape/<PAIS>-<REGION>.json): c en (0,1], caja de 4 numeros y anillos de pares lon/lat validos."""
+    if not (isinstance(doc.get("c"), (int, float)) and 0 < doc["c"] <= 1): errs.append("shape: c fuera de (0,1]")
+    b = doc.get("b")
+    if not (isinstance(b, list) and len(b) == 4 and b[0] < b[2] and b[1] < b[3]): errs.append("shape: caja invalida %r" % (b,)); return
+    for r in doc["r"]:
+        if not (isinstance(r, list) and len(r) >= 6 and len(r) % 2 == 0): errs.append("shape: anillo invalido"); return
+        for i in range(0, len(r), 2):
+            if not (b[0] - 0.02 <= r[i] <= b[2] + 0.02 and b[1] - 0.02 <= r[i + 1] <= b[3] + 0.02): errs.append("shape: punto fuera de la caja"); return
+    stats["puntos"] = sum(len(r) // 2 for r in doc["r"])
+
+
+def companies_search(doc, errs, warns, stats):
+    """Indice de nombres del buscador (data/companies/search.json): filas [nombre, municipio, pais, region, tipo, provincia] y tantas como filas hay en los ficheros de region."""
+    n = 0
+    for e in doc["e"]:
+        if not (isinstance(e, list) and len(e) == 6 and e[4] in ("m", "l", "p") and isinstance(e[0], str) and e[0].strip()): errs.append("search: fila mal formada %r" % (e,)); return
+        n += 1
+    total = 0
+    for f in (D / "companies").glob("[A-Z][A-Z]-*.json"): total += len(json.loads(f.read_text(encoding="utf-8"))["rows"])
+    if n != total: errs.append("search: %d filas frente a %d en los ficheros de region" % (n, total))
+    stats["empresas"] = n

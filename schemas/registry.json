@@ -2589,6 +2589,18 @@
    [
     "companies_index"
    ]
+  ],
+  "companies/shape/[A-Z][A-Z]-*.json": [
+   "companies-shape",
+   [
+    "companies_shape"
+   ]
+  ],
+  "companies/searc[h].json": [
+   "companies-search",
+   [
+    "companies_search"
+   ]
   ]
  },
  "derived": [

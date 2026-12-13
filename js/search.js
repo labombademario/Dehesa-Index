@@ -4,15 +4,15 @@
   'use strict';
   var TXT = {
     es: { ph: 'Busca un producto, país, dato o página…', hint: 'Prueba con', empty: 'Sin resultados para', tryTxt: 'Prueba con otro término, en cualquier idioma (p. ej. «trigo», «wheat», «exportaciones soja»).', partial: 'Coincidencias parciales', close: 'Cerrar', popular: 'Sugerencias', nav: '↑↓ moverse · Enter abrir · Esc cerrar', loadFail: 'No se pudo cargar el buscador.',
-      types: { series: 'Serie', product: 'Precio', category: 'Categoría', supply: 'Oferta y demanda', map: 'Mapa', crop: 'Cultivos', market: 'Mercado USDA', country: 'País', climate: 'Clima', page: 'Página', section: 'Sección', concept: 'Explicación', news: 'Noticia' } },
+      types: { series: 'Serie', product: 'Precio', category: 'Categoría', supply: 'Oferta y demanda', map: 'Mapa', crop: 'Cultivos', market: 'Mercado USDA', country: 'País', climate: 'Clima', page: 'Página', section: 'Sección', concept: 'Explicación', news: 'Noticia', company: 'Empresa' } },
     en: { ph: 'Search a product, country, dataset or page…', hint: 'Try', empty: 'No results for', tryTxt: 'Try another term, in any language (e.g. “wheat”, “trigo”, “soy exports”).', partial: 'Partial matches', close: 'Close', popular: 'Suggestions', nav: '↑↓ move · Enter open · Esc close', loadFail: 'The search could not be loaded.',
-      types: { series: 'Series', product: 'Price', category: 'Category', supply: 'Supply & demand', map: 'Map', crop: 'Crops', market: 'USDA market', country: 'Country', climate: 'Climate', page: 'Page', section: 'Section', concept: 'Explainer', news: 'News' } },
+      types: { series: 'Series', product: 'Price', category: 'Category', supply: 'Supply & demand', map: 'Map', crop: 'Crops', market: 'USDA market', country: 'Country', climate: 'Climate', page: 'Page', section: 'Section', concept: 'Explainer', news: 'News', company: 'Company' } },
     fr: { ph: 'Cherchez un produit, un pays, une donnée ou une page…', hint: 'Essayez', empty: 'Aucun résultat pour', tryTxt: 'Essayez un autre terme, dans n’importe quelle langue (p. ex. « blé », « wheat », « exportations soja »).', partial: 'Correspondances partielles', close: 'Fermer', popular: 'Suggestions', nav: '↑↓ naviguer · Entrée ouvrir · Échap fermer', loadFail: 'La recherche n’a pas pu être chargée.',
-      types: { series: 'Série', product: 'Prix', category: 'Catégorie', supply: 'Offre et demande', map: 'Carte', crop: 'Cultures', market: 'Marché USDA', country: 'Pays', climate: 'Climat', page: 'Page', section: 'Section', concept: 'Explication', news: 'Actualité' } },
+      types: { series: 'Série', product: 'Prix', category: 'Catégorie', supply: 'Offre et demande', map: 'Carte', crop: 'Cultures', market: 'Marché USDA', country: 'Pays', climate: 'Climat', page: 'Page', section: 'Section', concept: 'Explication', news: 'Actualité', company: 'Entreprise' } },
     it: { ph: 'Cerca un prodotto, un paese, un dato o una pagina…', hint: 'Prova', empty: 'Nessun risultato per', tryTxt: 'Prova un altro termine, in qualsiasi lingua (es. «grano», «wheat», «esportazioni soia»).', partial: 'Corrispondenze parziali', close: 'Chiudi', popular: 'Suggerimenti', nav: '↑↓ muovi · Invio apri · Esc chiudi', loadFail: 'Impossibile caricare la ricerca.',
-      types: { series: 'Serie', product: 'Prezzo', category: 'Categoria', supply: 'Offerta e domanda', map: 'Mappa', crop: 'Colture', market: 'Mercato USDA', country: 'Paese', climate: 'Clima', page: 'Pagina', section: 'Sezione', concept: 'Spiegazione', news: 'Notizia' } }
+      types: { series: 'Serie', product: 'Prezzo', category: 'Categoria', supply: 'Offerta e domanda', map: 'Mappa', crop: 'Colture', market: 'Mercato USDA', country: 'Paese', climate: 'Clima', page: 'Pagina', section: 'Sezione', concept: 'Spiegazione', news: 'Notizia', company: 'Azienda' } }
   };
-  var ICON = { product: '💶', category: '🏷️', supply: '⚖️', map: '🗺️', crop: '🌱', market: '📈', country: '🌍', climate: '🌦️', page: '📄', section: '📑', concept: '💡', news: '📰', series: '📊' };
+  var ICON = { product: '💶', category: '🏷️', supply: '⚖️', map: '🗺️', crop: '🌱', market: '📈', country: '🌍', climate: '🌦️', page: '📄', section: '📑', concept: '💡', news: '📰', series: '📊', company: '🏭' };
   var BOOST = { series: 0.14, product: 0.18, supply: 0.1, crop: 0.1, market: 0.06, category: 0.12, climate: 0.04, page: 0.05, concept: 0.05, news: -0.05, section: 0, map: -0.04 };
   var STOP = { de: 1, del: 1, la: 1, el: 1, los: 1, las: 1, en: 1, of: 1, the: 1, in: 1, and: 1, y: 1, e: 1, et: 1, le: 1, les: 1, du: 1, des: 1, di: 1, il: 1, lo: 1, da: 1, un: 1, una: 1, a: 1, to: 1, for: 1, por: 1, para: 1, con: 1, pour: 1, per: 1, is: 1, are: 1, was: 1, what: 1, does: 1, do: 1, how: 1, where: 1, who: 1, which: 1, que: 1, qu: 1, cual: 1, como: 1, donde: 1, quien: 1, est: 1, sont: 1, quel: 1, quelle: 1, comment: 1, che: 1, quale: 1, come: 1, dove: 1, sono: 1 };
   // Palabras de pregunta o de tipo de dato («precio», «cuánto vale», «how much», «prix»…): ayudan a ordenar pero no descartan una entrada
@@ -159,6 +159,38 @@
   }
   // Series del pais abierto (solo en paises.html?c=XX): el catalogo se baja al buscar, igual que las noticias.
   var SER = { cc: null, arr: null, p: null };
+
+  // Empresas del sector (data/companies/search.json): se descargan solo al buscar, nunca con la página
+  var CO = { p: null, arr: null }, CO_KIND = { es: { m: 'Matadero', l: 'Láctea', p: 'Fábrica de pienso' }, en: { m: 'Slaughterhouse', l: 'Dairy', p: 'Feed mill' }, fr: { m: 'Abattoir', l: 'Laiterie', p: 'Usine d’aliments' }, it: { m: 'Macello', l: 'Caseificio', p: 'Mangimificio' } };
+  function loadCompanies() {
+    if (CO.p) return CO.p;
+    CO.p = fetch(href('data/companies/search.json')).then(function (r) { if (!r.ok) throw Error('x'); return r.json(); }).then(function (d) {
+      CO.arr = (d.e || []).map(function (e) { return { e: e, nt: toks(e[0]), tt: toks(e[1]) }; });
+    }).catch(function () { CO.p = null; CO.arr = []; });
+    return CO.p;
+  }
+  function companiesFor(query, lang) {
+    if (!CO.arr || !CO.arr.length) return [];
+    var qs = toks(query).filter(function (x) { return !STOP[x] && !GEN[x]; }), out = [];
+    if (!qs.length || norm(query).length < 3) return [];
+    CO.arr.forEach(function (c) {
+      var sc = 0, inName = 0, k, q;
+      for (k = 0; k < qs.length; k++) {
+        q = qs[k]; var a = fieldBest(q, c.nt), b = a >= 0.85 ? 0 : fieldBest(q, c.tt);
+        if (a < 0.85 && b < 0.85) return;      // cada palabra buscada tiene que estar (empezando igual) en el nombre o en el municipio
+        if (a >= 0.85) inName++; sc += Math.max(a, b);
+      }
+      if (!inName) return;
+      sc = sc / qs.length + (norm(c.e[0]).indexOf(norm(query)) === 0 ? 0.3 : 0) - c.e[0].length / 2000;
+      out.push({ c: c, s: sc });
+    });
+    out.sort(function (a, b) { return b.s - a.s; });
+    var kind = CO_KIND[lang] || CO_KIND.es;
+    return out.slice(0, 5).map(function (x) {
+      var e = x.c.e, nm = {}, sub = {}; L.forEach(function (l) { nm[l] = e[0]; sub[l] = (CO_KIND[l] || kind)[e[4]] + ' · ' + e[1] + (e[5] && e[5] !== e[1] ? ' (' + e[5] + ')' : '') + ' · ' + e[2]; });
+      return { t: 'company', u: 'region.html?c=' + e[2] + '&r=' + e[3] + '&co=' + encodeURIComponent(e[0]), n: nm, s: sub };
+    });
+  }
   function serCtx() { try { if (!/paises\.html$/.test(global.location.pathname)) return null; var c = new URLSearchParams(global.location.search).get('c'); return c && /^[A-Za-z]{2}$/.test(c) ? c.toUpperCase() : null; } catch (e) { return null; } }
   function loadSeries() {
     var cc = serCtx(); if (!cc || !global.DISeries) return Promise.resolve();
@@ -250,8 +282,9 @@
       STATE.results = SUGGEST.map(function (u) { return by[u]; }).filter(Boolean);
       html = chipsHtml(l) + '<div class="ds-head">' + esc(t.popular) + '</div><ul id="ds-list" role="listbox">' + STATE.results.map(function (e, i) { return item(e, l, i); }).join('') + '</ul><div class="ds-msg">' + esc(TRYQ.honest[l] || TRYQ.honest.es) + '</div>';
     } else {
-      var r = search(q, l); r.list = seriesFor(q, l).concat(r.list, newsFor(q, l)); STATE.results = r.list;
+      var r = search(q, l); r.list = seriesFor(q, l).concat(r.list, companiesFor(q, l), newsFor(q, l)); STATE.results = r.list;
       if (serCtx() && norm(q).length >= 2 && !SER.arr) loadSeries().then(function () { if (STATE.open && STATE.q === q) renderResults(); });
+      if (norm(q).length >= 3 && !CO.arr) loadCompanies().then(function () { if (STATE.open && STATE.q === q) renderResults(); });
       if (norm(q).length >= 3 && !NEWS.arr) loadNews().then(function () { if (STATE.open && STATE.q === q) renderResults(); });
       if (!r.list.length) html = '<div class="ds-msg">' + esc(t.empty) + ' «' + esc(q.trim()) + '». ' + esc(t.tryTxt) + '</div>' + chipsHtml(l) + '<div class="ds-msg">' + esc(TRYQ.honest[l] || TRYQ.honest.es) + '</div>';
       else html = (r.partial ? '<div class="ds-head">' + esc(t.partial) + '</div>' : '') + '<ul id="ds-list" role="listbox">' + r.list.map(function (e, i) { return item(e, l, i); }).join('') + '</ul>';

@@ -36,5 +36,20 @@ csv.write_text('Establishment ID,Establishment Number,Establishment Name,Street,
 try:
     m.us(str(csv)); fails.append("us: un CSV vacio debia fallar")
 except Exception: pass
+# UK: solo empresas; IT: persona fisica (codigo fiscal de 16 caracteres) fuera; mojibake; provincias y lugares ES
+for n, ok in [("Bridge Cheese Ltd", True), ("Muller UK and Ireland LLP", True), ("Lodge Farm Kitchen", True), ("J Smith t/a Smith Meats", False), ("John Smith", False), ("Harper Adams Co-operative Society", True)]:
+    eq("uk_entity " + n, m.uk_entity(n), ok)
+for n, cf, ok in [("PAPPALARDO ALFIO", "PPPLFA53L03C351I", False), ("ROMANO MICHELE S.R.L.", "01150240776", True), ("Rossi Mario", "-", False), ("CASEIFICIO LA LEONESSA SRL", "-", True)]:
+    eq("it_entity " + n, m.it_entity(n, cf), ok)
+eq("it_fix", m.it_fix("SECL\u00c3\u00ac"), "Secl\u00ec".replace("Secl", "SECL")); eq("it_fix limpio", m.it_fix("SECLÌ"), "SECLÌ")
+eq("es_prov_num Cacares", m.es_prov_num("Cáceres"), 10); eq("es_prov_num Coruna", m.es_prov_num("Coruña, A"), 15)
+gn = ({}, {("10", m.gkey("Zafra")): (38.4, -6.4)}, {"10": [m.gkey("Zafra")]})
+eq("es_place exacto", m.es_place(({}, {("06", m.gkey("Zafra")): (38.4, -6.4)}, {"06": [m.gkey("Zafra")]}), "Badajoz", "Zafra"), (38.4, -6.4))
+eq("in_bbox GB", m.in_bbox("GB", 51.5, -0.1), True); eq("in_bbox GB fuera", m.in_bbox("GB", 40.0, -3.7), False); eq("in_bbox IT", m.in_bbox("IT", 41.9, 12.5), True)
+for n, e in [("LES SALOIRS DE LOUIS", False), ("FERRARI SABINE", True), ("NESTLE FRANCE", False), ("GAEC LES 4 SAISONS", False), ("DUPONT JEAN", True), ("SAVOIE FROMAGES", False), ("PRADAL & FILS", False)]:
+    eq("fr_person " + n, m.fr_person(n), e)
+eq("FR_FARM", bool(m.FR_FARM.search(m.nrm("GAEC LES PRES"))), True); eq("FR_FARM no", bool(m.FR_FARM.search(m.nrm("LACTALIS"))), False)
+# IMS (FDA): parser de plantas, nombres
+eq("ims_name", m.ims_name("ACME DY"), "Acme Dairy")
 if fails: print("FALLOS:"); [print(" -", x) for x in fails]; sys.exit(1)
-print("OK: test-companies (%d comprobaciones)" % 38)
+print("OK: test-companies (%d comprobaciones)" % 71)

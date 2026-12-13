@@ -1,5 +1,5 @@
 # GENERADO por scripts/gen-workflows.py a partir de sources.yml. No editar a mano.
-name: Update company directory by region (USDA FSIS, AESAN RGSEAA, MAPA SILUM, DGAL)
+name: Update company directory by region (USDA FSIS, FDA, AESAN RGSEAA, MAPA SILUM, DGAL, FSA, Ministero della Salute)
 on:
   schedule:
     - cron: '17 3 14 * *'
@@ -15,6 +15,8 @@ jobs:
     timeout-minutes: 95
     steps:
       - uses: actions/checkout@v6
+      - run: sudo apt-get update -q >/dev/null
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null
       - id: fetch
         run: bash scripts/annotate-failure.sh python3 scripts/update-companies.py
         timeout-minutes: 85
@@ -34,7 +36,7 @@ jobs:
         continue-on-error: true
       - name: Publicar
         if: always() && steps.qa.outcome != 'failure' && steps.fetch.outputs.source != 'unavailable'
-        run: bash scripts/publish-data.sh "Directorio de empresas del sector por región (mataderos, lácteas, piensos)" data/companies/index.json data/companies data/revisions.json
+        run: bash scripts/publish-data.sh "Directorio de empresas del sector por región (mataderos, lácteas, piensos; EE. UU., España, Francia, Reino Unido, Italia)" data/companies/index.json data/companies data/revisions.json
       - name: Estado de la fuente (un corte del proveedor se registra como retraso, no como error de Dehesa Index)
         if: always()
         env:

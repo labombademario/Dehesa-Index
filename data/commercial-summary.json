@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T12:25:02Z",
+ "generatedAt": "2026-12-13T13:53:27Z",
  "summary": {
-  "sources": 212,
-  "sourcesApto": 196,
+  "sources": 218,
+  "sourcesApto": 202,
   "sourcesCondiciones": 9,
   "sourcesNoApto": 7,
   "datasets": 445,
@@ -327,6 +327,14 @@
    "name": "European Commission - FADN/FSDN public database (standard results)",
    "verdict": "apto"
   },
+  "fda_ims": {
+   "name": "FDA — Interstate Milk Shippers (IMS) List",
+   "verdict": "apto"
+  },
+  "fda_medicated_feed": {
+   "name": "FDA — Medicated Feed Mill Licences by State (CVM)",
+   "verdict": "apto"
+  },
   "fed_board": {
    "name": "Federal Reserve Board (H.15 Selected Interest Rates, effective federal funds rate)",
    "verdict": "apto"
@@ -353,6 +361,14 @@
   },
   "franceagrimer": {
    "name": "FranceAgriMer (VISIONet)",
+   "verdict": "apto"
+  },
+  "fsa_approved_establishments": {
+   "name": "Food Standards Agency (UK) — Approved Establishments (England and Wales)",
+   "verdict": "apto"
+  },
+  "geonames_postal": {
+   "name": "GeoNames — postal codes",
    "verdict": "apto"
   },
   "geosphere_austria": {
@@ -647,6 +663,10 @@
    "name": "RVO (Rijksdienst voor Ondernemend Nederland) — market statistics (pigs, calves, cattle, milk)",
    "verdict": "apto"
   },
+  "salute_stabilimenti_poa": {
+   "name": "Italy — Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (Reg. CE 853/2004)",
+   "verdict": "apto"
+  },
   "scb_se": {
    "name": "Sweden — Statistics Sweden (SCB): statistical database (CPI, PPI, fertiliser sales)",
    "verdict": "apto"
@@ -741,6 +761,10 @@
   },
   "uruguay_datos_abiertos": {
    "name": "Uruguay - Catalogo de datos abiertos (INIA, MGAP, URSEA, Ministerio de Ambiente)",
+   "verdict": "apto"
+  },
+  "us_census_gazetteer": {
+   "name": "US Census Bureau — Gazetteer Files (places)",
    "verdict": "apto"
   },
   "us_drought_monitor": {
