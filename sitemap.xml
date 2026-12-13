@@ -173,8 +173,8 @@
   <url><loc>https://dehesaindex.com/datos/ch-idx-pag/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/ch-idx-perc/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/ch-livestock/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/ch-prices/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/ch-production/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/ch-prices/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/ch-production/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/ch-trade/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/cl-partners/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/cl-prices-fv/</loc><lastmod>2026-12-10</lastmod></url>
@@ -363,8 +363,8 @@
   <url><loc>https://dehesaindex.com/datos/en/ch-idx-pag/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/ch-idx-perc/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/ch-livestock/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/ch-prices/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/ch-production/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/ch-prices/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/ch-production/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/ch-trade/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/cl-partners/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/cl-prices-fv/</loc><lastmod>2026-12-10</lastmod></url>
@@ -496,7 +496,7 @@
   <url><loc>https://dehesaindex.com/datos/en/eu-partners/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/eu-prices/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/eu-production/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/eu-trade/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/eu-trade/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-climate/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-environment/</loc><lastmod>2026-12-04</lastmod></url>
@@ -609,7 +609,7 @@
   <url><loc>https://dehesaindex.com/datos/en/lt-inputs/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/lt-livestock/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/lt-milk/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/lt-organic/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/lt-organic/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/lt-partners/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/lt-prices-lv/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/lt-prices/</loc><lastmod>2026-12-03</lastmod></url>
@@ -788,7 +788,7 @@
   <url><loc>https://dehesaindex.com/datos/en/uk-prices/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/uk-production/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/uk-trade/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/us-climate/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/us-climate/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/us-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/us-idx-perc/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/us-inputs/</loc><lastmod>2026-12-12</lastmod></url>
@@ -833,7 +833,7 @@
   <url><loc>https://dehesaindex.com/datos/eu-partners/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/eu-prices/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/eu-production/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/eu-trade/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/eu-trade/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-climate/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-environment/</loc><lastmod>2026-12-04</lastmod></url>
@@ -946,7 +946,7 @@
   <url><loc>https://dehesaindex.com/datos/lt-inputs/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/lt-livestock/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/lt-milk/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/lt-organic/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/lt-organic/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/lt-partners/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/lt-prices-lv/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/lt-prices/</loc><lastmod>2026-12-03</lastmod></url>
@@ -1125,7 +1125,7 @@
   <url><loc>https://dehesaindex.com/datos/uk-prices/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/uk-production/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/uk-trade/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/us-climate/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/us-climate/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/us-crops/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/us-idx-perc/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/us-inputs/</loc><lastmod>2026-12-12</lastmod></url>
