@@ -1,5 +1,5 @@
 {
- "note": "Sustituye el punto representativo de scripts/ref/forecast-points.json por una localidad agrícola de la región cuando ese punto cae en alta montaña (más de ~900 m) o en zonas sin agricultura (norte de Canadá, interior de Australia, desierto o sierra). Lo lee scripts/update-weather-forecast.py y la ficha muestra el nombre de la localidad.",
+ "note": "Sustituye el punto representativo de scripts/ref/forecast-points.json por una localidad agrícola de la región cuando ese punto cae en alta montaña (más de ~900 m) o en zonas sin agricultura (norte de Canadá, interior de Australia, desierto o sierra). Lo lee scripts/update-weather-forecast.py y la ficha muestra el nombre de la localidad. La sección «sub» hace lo mismo con los departamentos de Francia y las provincias de Italia (scripts/ref/forecast-subpoints.json) cuyo punto caía por encima de ~700 m: se usa su capital.",
  "points": {
   "AR": {
    "F": {
@@ -456,6 +456,187 @@
     "latlon": [
      42.06,
      -104.18
+    ]
+   }
+  }
+ },
+ "sub": {
+  "FR": {
+   "FRJ14": {
+    "place": "Mende",
+    "latlon": [
+     44.52,
+     3.5
+    ]
+   },
+   "FRJ15": {
+    "place": "Perpignan",
+    "latlon": [
+     42.7,
+     2.9
+    ]
+   },
+   "FRJ21": {
+    "place": "Foix",
+    "latlon": [
+     42.97,
+     1.61
+    ]
+   },
+   "FRJ22": {
+    "place": "Rodez",
+    "latlon": [
+     44.35,
+     2.57
+    ]
+   },
+   "FRK12": {
+    "place": "Aurillac",
+    "latlon": [
+     44.93,
+     2.44
+    ]
+   },
+   "FRK13": {
+    "place": "Le Puy-en-Velay",
+    "latlon": [
+     45.04,
+     3.88
+    ]
+   },
+   "FRK22": {
+    "place": "Privas",
+    "latlon": [
+     44.74,
+     4.6
+    ]
+   },
+   "FRK24": {
+    "place": "Grenoble",
+    "latlon": [
+     45.19,
+     5.72
+    ]
+   },
+   "FRK27": {
+    "place": "Chambéry",
+    "latlon": [
+     45.57,
+     5.92
+    ]
+   },
+   "FRK28": {
+    "place": "Annecy",
+    "latlon": [
+     45.9,
+     6.13
+    ]
+   },
+   "FRL02": {
+    "place": "Gap",
+    "latlon": [
+     44.56,
+     6.08
+    ]
+   }
+  },
+  "IT": {
+   "ITC14": {
+    "place": "Verbania",
+    "latlon": [
+     45.92,
+     8.55
+    ]
+   },
+   "ITC20": {
+    "place": "Aosta",
+    "latlon": [
+     45.74,
+     7.32
+    ]
+   },
+   "ITC31": {
+    "place": "Imperia",
+    "latlon": [
+     43.89,
+     8.03
+    ]
+   },
+   "ITC43": {
+    "place": "Lecco",
+    "latlon": [
+     45.86,
+     9.4
+    ]
+   },
+   "ITC44": {
+    "place": "Sondrio",
+    "latlon": [
+     46.17,
+     9.87
+    ]
+   },
+   "ITC46": {
+    "place": "Bergamo",
+    "latlon": [
+     45.7,
+     9.67
+    ]
+   },
+   "ITF11": {
+    "place": "L'Aquila",
+    "latlon": [
+     42.35,
+     13.4
+    ]
+   },
+   "ITF21": {
+    "place": "Isernia",
+    "latlon": [
+     41.59,
+     14.23
+    ]
+   },
+   "ITF51": {
+    "place": "Potenza",
+    "latlon": [
+     40.64,
+     15.8
+    ]
+   },
+   "ITF65": {
+    "place": "Reggio Calabria",
+    "latlon": [
+     38.11,
+     15.65
+    ]
+   },
+   "ITG13": {
+    "place": "Messina",
+    "latlon": [
+     38.19,
+     15.55
+    ]
+   },
+   "ITG2E": {
+    "place": "Nuoro",
+    "latlon": [
+     40.32,
+     9.33
+    ]
+   },
+   "ITH10": {
+    "place": "Bolzano",
+    "latlon": [
+     46.5,
+     11.35
+    ]
+   },
+   "ITH33": {
+    "place": "Belluno",
+    "latlon": [
+     46.14,
+     12.22
     ]
    }
   }

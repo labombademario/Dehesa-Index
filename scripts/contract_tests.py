@@ -6725,15 +6725,16 @@ def poland_zsrir(doc, errs, warns, stats):
 
 def weather_forecast(doc, errs, warns, stats):
     """Prevision MET Norway: dias consecutivos y ordenados, maxima >= minima, temperaturas y lluvias posibles, avisos coherentes con los umbrales,
-    puntos dentro de su rango, al menos 300 regiones y, si hay provincias de España, las 50 con su comunidad; aviso si la pasada tiene mas de 30 h."""
+    puntos dentro de su rango, al menos 300 regiones y, las provincias/departamentos (España, Francia, Italia) completos y con su region; aviso si la pasada tiene mas de 30 h."""
     import datetime as _dt
     th = doc["thresholds"]; n = 0
-    provs = (doc.get("provinces") or {}).get("ES") or {}
-    if provs:
-        if len(provs) != 50: errs.append("prevision: %d provincias de España (se esperan 50)" % len(provs))
-        bad = sorted(k for k, v in provs.items() if v.get("parent") not in (doc["points"].get("ES") or {}) or not v.get("name"))
-        if bad: errs.append("prevision: provincias sin comunidad o sin nombre: %s" % bad[:5])
-    layers = [(cc, rid, p) for cc, regs in doc["points"].items() for rid, p in regs.items()] + [("ES", "prov-" + k, v) for k, v in provs.items()]
+    layers = [(cc, rid, p) for cc, regs in doc["points"].items() for rid, p in regs.items()]
+    MIN_SUB = {"ES": 50, "FR": 90, "IT": 100}   # provincias de España, departamentos de Francia (96) y provincias de Italia (107)
+    for cc, provs in (doc.get("provinces") or {}).items():
+        if cc in MIN_SUB and len(provs) < MIN_SUB[cc]: errs.append("prevision: solo %d provincias/departamentos en %s" % (len(provs), cc))
+        bad = sorted(k for k, v in provs.items() if v.get("parent") not in (doc["points"].get(cc) or {}) or not v.get("name"))
+        if bad: errs.append("prevision %s: provincias sin region o sin nombre: %s" % (cc, bad[:5]))
+        layers += [(cc, "prov-" + k, v) for k, v in provs.items()]
     for cc, rid, p in layers:
         n += not rid.startswith("prov-"); days = p.get("days") or []; prev = None
         if not all(k in p for k in ("lat", "lon", "tz", "updatedAt")) or not (-90 <= p["lat"] <= 90 and -180 <= p["lon"] <= 180): errs.append("prevision %s-%s: punto sin lat/lon/tz/updatedAt validos" % (cc, rid)); continue

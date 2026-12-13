@@ -7,25 +7,25 @@
   'use strict';
   var MAX_AGE_H = 30;
   var T = {
-    es: { whole: 'Comunidad', byProv: 'Elige provincia (el punto es su capital):', provAlerts: 'Provincias con avisos', pointProv: 'Punto de la previsión: la capital de la provincia, {where}{alt}. Es un solo punto, no una media de la provincia.', t: 'Previsión a 7 días', sub: 'Máxima, mínima y lluvia de cada día en un punto de la región, con avisos para el campo.', today: 'Hoy', from: 'desde las {h} h',
+    es: { whole: 'Comunidad', byProv: { ES: 'Elige provincia (el punto es su capital):', FR: 'Elige departamento:', IT: 'Elige provincia:' }, provAlerts: { ES: 'Provincias con avisos', FR: 'Departamentos con avisos', IT: 'Provincias con avisos' }, pointCap: 'Punto de la previsión: la capital, {where}{alt} (el interior queda en alta montaña). Es un solo punto, no una media.', pointIn: 'Punto de la previsión: un punto del interior, {where}{alt}. Es un solo punto, no una media.', pointProv: 'Punto de la previsión: la capital de la provincia, {where}{alt}. Es un solo punto, no una media de la provincia.', t: 'Previsión a 7 días', sub: 'Máxima, mínima y lluvia de cada día en un punto de la región, con avisos para el campo.', today: 'Hoy', from: 'desde las {h} h',
       max: 'Máx.', min: 'Mín.', rain: 'Lluvia', frost: 'Helada', heat: 'Calor fuerte', wet: 'Lluvia intensa', none: 'Sin avisos de helada, calor fuerte ni lluvia intensa en los próximos 7 días.',
       alerts: 'Avisos', point: 'Punto de la previsión: {where}{alt}. Es un solo punto dentro de la región, no una media: en zonas de montaña o de costa el tiempo puede ser muy distinto a pocos kilómetros.',
       alt: ', a {m} m de altitud', upd: 'Previsión del modelo de {d}.', stale: 'Esta región no se pudo actualizar en la última pasada: es la previsión anterior.',
       thr: 'Umbrales de Dehesa Index (no son avisos oficiales): helada si la mínima es de {f} o menos, calor fuerte si la máxima pasa de {h}, lluvia intensa si el día suma {r} o más.',
       off: 'Avisos oficiales: ', day0: 'El primer día solo cuenta desde la hora de la previsión.' },
-    en: { whole: 'Region', byProv: 'Choose a province (the point is its capital):', provAlerts: 'Provinces with alerts', pointProv: 'Forecast point: the provincial capital, {where}{alt}. It is a single point, not a province average.', t: '7-day forecast', sub: 'Daily high, low and rainfall at one point in the region, with farm alerts.', today: 'Today', from: 'from {h}:00',
+    en: { whole: 'Region', byProv: { ES: 'Choose a province (the point is its capital):', FR: 'Choose a department:', IT: 'Choose a province:' }, provAlerts: { ES: 'Provinces with alerts', FR: 'Departments with alerts', IT: 'Provinces with alerts' }, pointCap: 'Forecast point: the capital, {where}{alt} (the interior is high mountain). It is a single point, not an average.', pointIn: 'Forecast point: a point inside the area, {where}{alt}. It is a single point, not an average.', pointProv: 'Forecast point: the provincial capital, {where}{alt}. It is a single point, not a province average.', t: '7-day forecast', sub: 'Daily high, low and rainfall at one point in the region, with farm alerts.', today: 'Today', from: 'from {h}:00',
       max: 'High', min: 'Low', rain: 'Rain', frost: 'Frost', heat: 'Extreme heat', wet: 'Heavy rain', none: 'No frost, extreme heat or heavy rain alerts in the next 7 days.',
       alerts: 'Alerts', point: 'Forecast point: {where}{alt}. It is a single point inside the region, not an average: in mountain or coastal areas the weather can differ a lot within a few kilometres.',
       alt: ', {m} m above sea level', upd: 'Model run of {d}.', stale: 'This region could not be updated in the last run: this is the previous forecast.',
       thr: 'Dehesa Index thresholds (not official warnings): frost when the low is {f} or below, extreme heat when the high is above {h}, heavy rain when the day totals {r} or more.',
       off: 'Official warnings: ', day0: 'The first day only counts from the time of the forecast.' },
-    fr: { whole: 'Communauté', byProv: 'Choisissez une province (le point est son chef-lieu) :', provAlerts: 'Provinces avec alertes', pointProv: 'Point de prévision : le chef-lieu de la province, {where}{alt}. C’est un seul point, pas une moyenne de la province.', t: 'Prévisions à 7 jours', sub: 'Maximum, minimum et pluie de chaque jour en un point de la région, avec des alertes pour l’agriculture.', today: 'Aujourd’hui', from: 'à partir de {h} h',
+    fr: { whole: 'Communauté', byProv: { ES: 'Choisissez une province (le point est son chef-lieu) :', FR: 'Choisissez un département :', IT: 'Choisissez une province :' }, provAlerts: { ES: 'Provinces avec alertes', FR: 'Départements avec alertes', IT: 'Provinces avec alertes' }, pointCap: 'Point de prévision : le chef-lieu, {where}{alt} (l’intérieur est en haute montagne). C’est un seul point, pas une moyenne.', pointIn: 'Point de prévision : un point à l’intérieur, {where}{alt}. C’est un seul point, pas une moyenne.', pointProv: 'Point de prévision : le chef-lieu de la province, {where}{alt}. C’est un seul point, pas une moyenne de la province.', t: 'Prévisions à 7 jours', sub: 'Maximum, minimum et pluie de chaque jour en un point de la région, avec des alertes pour l’agriculture.', today: 'Aujourd’hui', from: 'à partir de {h} h',
       max: 'Max.', min: 'Min.', rain: 'Pluie', frost: 'Gel', heat: 'Forte chaleur', wet: 'Pluie intense', none: 'Pas d’alerte de gel, de forte chaleur ni de pluie intense dans les 7 prochains jours.',
       alerts: 'Alertes', point: 'Point de prévision : {where}{alt}. C’est un seul point dans la région, pas une moyenne : en montagne ou sur la côte, le temps peut changer beaucoup en quelques kilomètres.',
       alt: ', à {m} m d’altitude', upd: 'Run du modèle du {d}.', stale: 'Cette région n’a pas pu être mise à jour au dernier passage : c’est la prévision précédente.',
       thr: 'Seuils de Dehesa Index (ce ne sont pas des alertes officielles) : gel si le minimum est de {f} ou moins, forte chaleur si le maximum dépasse {h}, pluie intense si la journée cumule {r} ou plus.',
       off: 'Alertes officielles : ', day0: 'Le premier jour ne compte qu’à partir de l’heure de la prévision.' },
-    it: { whole: 'Comunità', byProv: 'Scegli una provincia (il punto è il capoluogo):', provAlerts: 'Province con avvisi', pointProv: 'Punto della previsione: il capoluogo della provincia, {where}{alt}. È un solo punto, non una media della provincia.', t: 'Previsioni a 7 giorni', sub: 'Massima, minima e pioggia di ogni giorno in un punto della regione, con avvisi per l’agricoltura.', today: 'Oggi', from: 'dalle {h}',
+    it: { whole: 'Comunità', byProv: { ES: 'Scegli una provincia (il punto è il capoluogo):', FR: 'Scegli un dipartimento:', IT: 'Scegli una provincia:' }, provAlerts: { ES: 'Province con avvisi', FR: 'Dipartimenti con avvisi', IT: 'Province con avvisi' }, pointCap: 'Punto della previsione: il capoluogo, {where}{alt} (l’interno è in alta montagna). È un solo punto, non una media.', pointIn: 'Punto della previsione: un punto all’interno, {where}{alt}. È un solo punto, non una media.', pointProv: 'Punto della previsione: il capoluogo della provincia, {where}{alt}. È un solo punto, non una media della provincia.', t: 'Previsioni a 7 giorni', sub: 'Massima, minima e pioggia di ogni giorno in un punto della regione, con avvisi per l’agricoltura.', today: 'Oggi', from: 'dalle {h}',
       max: 'Max.', min: 'Min.', rain: 'Pioggia', frost: 'Gelata', heat: 'Caldo intenso', wet: 'Pioggia intensa', none: 'Nessun avviso di gelata, caldo intenso o pioggia intensa nei prossimi 7 giorni.',
       alerts: 'Avvisi', point: 'Punto della previsione: {where}{alt}. È un solo punto nella regione, non una media: in montagna o sulla costa il tempo può cambiare molto in pochi chilometri.',
       alt: ', a {m} m di altitudine', upd: 'Corsa del modello del {d}.', stale: 'Questa regione non è stata aggiornata nell’ultimo passaggio: è la previsione precedente.',
@@ -71,7 +71,7 @@
       } else sum = '<p class="di-movers-hint" style="margin:0 0 10px">' + H.esc(s.none) + '</p>';
       var off = OFF[c] || EU, run = '';
       try { run = new Date(p.updatedAt).toLocaleString(H.lang(), { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit', timeZone: p.tz }); } catch (e) { run = p.updatedAt; }
-      var notes = [fill(p.parent ? s.pointProv : s.point, { where: (p.place ? p.place + ' (' : '') + H.nf(p.lat, 2) + ', ' + H.nf(p.lon, 2) + (p.place ? ')' : ''), alt: p.alt != null ? fill(s.alt, { m: H.nf(p.alt, 0) }) : '' }), fill(s.upd, { d: run }) + (days[0].length > 5 ? ' ' + s.day0 : ''),
+      var notes = [fill(!p.parent ? s.point : p.capital === false ? s.pointIn : p.capital === true ? s.pointCap : s.pointProv, { where: (p.place ? p.place + ' (' : '') + H.nf(p.lat, 2) + ', ' + H.nf(p.lon, 2) + (p.place ? ')' : ''), alt: p.alt != null ? fill(s.alt, { m: H.nf(p.alt, 0) }) : '' }), fill(s.upd, { d: run }) + (days[0].length > 5 ? ' ' + s.day0 : ''),
         fill(s.thr, { f: temp(c, th.frostC != null ? th.frostC : 0), h: temp(c, th.heatC != null ? th.heatC : 35), r: rain(c, th.rainMm != null ? th.rainMm : 20) })];
       if (p.stale) notes.unshift(s.stale);
       var leg = '<p class="di-movers-hint" style="margin:0 0 6px;font-size:12px"><span style="color:#b4341f;font-weight:700">' + H.esc(s.max) + '</span> / <span style="color:#2b6cb0;font-weight:700">' + H.esc(s.min) + '</span> (' + (us(c) ? '°F' : '°C') + ') · ' + H.esc(s.rain) + ' (' + (us(c) ? 'in' : 'mm') + ')</p>';
@@ -102,18 +102,19 @@
         var m = panel(x.c, main, d); if (!m) return null;
         if (provs.length < 2) return H.card(s.t, s.sub, m.html, H.cite('met_norway'));
         wire();
-        var lbl = { F: s.frost, H: s.heat, R: s.wet }, hot = [], tabs = ['<button type="button" data-fc-tab="all" aria-pressed="true" style="font:inherit;font-size:13px;border:1px solid var(--border);border-radius:14px;padding:3px 10px;margin:0 4px 4px 0;cursor:pointer;background:var(--accent,#2f6b3a);color:#fff">' + H.esc(s.whole) + '</button>'],
+        var lbl = { F: s.frost, H: s.heat, R: s.wet }, hot = { F: [], H: [], R: [] }, tabs = ['<button type="button" data-fc-tab="all" aria-pressed="true" style="font:inherit;font-size:13px;border:1px solid var(--border);border-radius:14px;padding:3px 10px;margin:0 4px 4px 0;cursor:pointer;background:var(--accent,#2f6b3a);color:#fff">' + H.esc(s.whole) + '</button>'],
           panels = ['<div data-fc-panel="all">' + m.html + '</div>'];
         provs.forEach(function (p, i) {
           var q = panel(x.c, p, d); if (!q) return;
           var ks = {}; q.warn.forEach(function (w) { ks[w[0]] = 1; });
           var kl = ['F', 'H', 'R'].filter(function (k) { return ks[k]; });
-          if (kl.length) hot.push(H.esc(p.name) + ' ' + kl.map(function (k) { return chip(k, lbl[k]); }).join(''));
+          kl.forEach(function (k) { hot[k].push(p.name); });
           tabs.push('<button type="button" data-fc-tab="p' + i + '" aria-pressed="false" style="font:inherit;font-size:13px;border:1px solid ' + (kl.length ? COL[kl[0]] : 'var(--border)') + ';border-radius:14px;padding:3px 10px;margin:0 4px 4px 0;cursor:pointer;background:transparent;color:inherit">' + H.esc(p.name) + '</button>');
           panels.push('<div data-fc-panel="p' + i + '" style="display:none">' + q.html + '</div>');
         });
-        var head = '<p style="margin:0 0 6px;font-size:13px">' + H.esc(s.byProv) + '</p><div role="group" aria-label="' + H.esc(s.byProv) + '" style="margin:0 0 10px">' + tabs.join('') + '</div>' +
-          (hot.length ? '<p style="margin:0 0 10px;font-size:14px"><b>' + H.esc(s.provAlerts) + ':</b> ' + hot.join(' &nbsp; ') + '</p>' : '');
+        var head = '<p style="margin:0 0 6px;font-size:13px">' + H.esc(s.byProv[x.c] || s.byProv.ES) + '</p><div role="group" aria-label="' + H.esc(s.byProv[x.c] || s.byProv.ES) + '" style="margin:0 0 10px">' + tabs.join('') + '</div>' +
+          (hot.F.length + hot.H.length + hot.R.length ? '<p style="margin:0 0 10px;font-size:14px"><b>' + H.esc(s.provAlerts[x.c] || s.provAlerts.ES) + ':</b></p><ul style="margin:0 0 10px;padding-left:18px;font-size:14px">' +
+            ['F', 'H', 'R'].filter(function (k) { return hot[k].length; }).map(function (k) { return '<li style="margin:2px 0">' + chip(k, lbl[k]) + ' ' + H.esc(hot[k].join(', ')) + '</li>'; }).join('') + '</ul>' : '');
         return H.card(s.t, s.sub, '<div>' + head + panels.join('') + '</div>', H.cite('met_norway'));
       });
     }

@@ -1,0 +1,1633 @@
+{
+ "note": "Punto de prevision de cada departamento de Francia y provincia de Italia (NUTS 3, Eurostat), con su region de region.html. Generado por scripts/build-forecast-subpoints.py; no editar a mano.",
+ "points": {
+  "FR": {
+   "FR101": {
+    "name": "Paris",
+    "parent": "IDF",
+    "latlon": [
+     48.86,
+     2.34
+    ]
+   },
+   "FR102": {
+    "name": "Seine-et-Marne",
+    "parent": "IDF",
+    "latlon": [
+     48.63,
+     2.93
+    ]
+   },
+   "FR103": {
+    "name": "Yvelines",
+    "parent": "IDF",
+    "latlon": [
+     48.82,
+     1.84
+    ]
+   },
+   "FR104": {
+    "name": "Essonne",
+    "parent": "IDF",
+    "latlon": [
+     48.52,
+     2.24
+    ]
+   },
+   "FR105": {
+    "name": "Hauts-de-Seine",
+    "parent": "IDF",
+    "latlon": [
+     48.84,
+     2.2
+    ]
+   },
+   "FR106": {
+    "name": "Seine-Saint-Denis",
+    "parent": "IDF",
+    "latlon": [
+     48.92,
+     2.48
+    ]
+   },
+   "FR107": {
+    "name": "Val-de-Marne",
+    "parent": "IDF",
+    "latlon": [
+     48.78,
+     2.47
+    ]
+   },
+   "FR108": {
+    "name": "Val-d’Oise",
+    "parent": "IDF",
+    "latlon": [
+     49.08,
+     2.13
+    ]
+   },
+   "FRB01": {
+    "name": "Cher",
+    "parent": "CVL",
+    "latlon": [
+     47.07,
+     2.49
+    ]
+   },
+   "FRB02": {
+    "name": "Eure-et-Loir",
+    "parent": "CVL",
+    "latlon": [
+     48.39,
+     1.37
+    ]
+   },
+   "FRB03": {
+    "name": "Indre",
+    "parent": "CVL",
+    "latlon": [
+     46.78,
+     1.58
+    ]
+   },
+   "FRB04": {
+    "name": "Indre-et-Loire",
+    "parent": "CVL",
+    "latlon": [
+     47.26,
+     0.69
+    ]
+   },
+   "FRB05": {
+    "name": "Loir-et-Cher",
+    "parent": "CVL",
+    "latlon": [
+     47.62,
+     1.43
+    ]
+   },
+   "FRB06": {
+    "name": "Loiret",
+    "parent": "CVL",
+    "latlon": [
+     47.91,
+     2.34
+    ]
+   },
+   "FRC11": {
+    "name": "Côte-d’Or",
+    "parent": "BFC",
+    "latlon": [
+     47.43,
+     4.77
+    ]
+   },
+   "FRC12": {
+    "name": "Nièvre",
+    "parent": "BFC",
+    "latlon": [
+     47.12,
+     3.5
+    ]
+   },
+   "FRC13": {
+    "name": "Saône-et-Loire",
+    "parent": "BFC",
+    "latlon": [
+     46.64,
+     4.54
+    ]
+   },
+   "FRC14": {
+    "name": "Yonne",
+    "parent": "BFC",
+    "latlon": [
+     47.84,
+     3.56
+    ]
+   },
+   "FRC21": {
+    "name": "Doubs",
+    "parent": "BFC",
+    "latlon": [
+     47.17,
+     6.36
+    ]
+   },
+   "FRC22": {
+    "name": "Jura",
+    "parent": "BFC",
+    "latlon": [
+     46.73,
+     5.7
+    ]
+   },
+   "FRC23": {
+    "name": "Haute-Saône",
+    "parent": "BFC",
+    "latlon": [
+     47.64,
+     6.09
+    ]
+   },
+   "FRC24": {
+    "name": "Territoire de Belfort",
+    "parent": "BFC",
+    "latlon": [
+     47.63,
+     6.93
+    ]
+   },
+   "FRD11": {
+    "name": "Calvados",
+    "parent": "NOR",
+    "latlon": [
+     49.1,
+     -0.36
+    ]
+   },
+   "FRD12": {
+    "name": "Manche",
+    "parent": "NOR",
+    "latlon": [
+     49.08,
+     -1.33
+    ]
+   },
+   "FRD13": {
+    "name": "Orne",
+    "parent": "NOR",
+    "latlon": [
+     48.62,
+     0.13
+    ]
+   },
+   "FRD21": {
+    "name": "Eure",
+    "parent": "NOR",
+    "latlon": [
+     49.11,
+     1.0
+    ]
+   },
+   "FRD22": {
+    "name": "Seine-Maritime",
+    "parent": "NOR",
+    "latlon": [
+     49.66,
+     1.03
+    ]
+   },
+   "FRE11": {
+    "name": "Nord",
+    "parent": "HDF",
+    "latlon": [
+     50.45,
+     3.22
+    ]
+   },
+   "FRE12": {
+    "name": "Pas-de-Calais",
+    "parent": "HDF",
+    "latlon": [
+     50.49,
+     2.29
+    ]
+   },
+   "FRE21": {
+    "name": "Aisne",
+    "parent": "HDF",
+    "latlon": [
+     49.56,
+     3.56
+    ]
+   },
+   "FRE22": {
+    "name": "Oise",
+    "parent": "HDF",
+    "latlon": [
+     49.41,
+     2.42
+    ]
+   },
+   "FRE23": {
+    "name": "Somme",
+    "parent": "HDF",
+    "latlon": [
+     49.96,
+     2.28
+    ]
+   },
+   "FRF11": {
+    "name": "Bas-Rhin",
+    "parent": "GES",
+    "latlon": [
+     48.67,
+     7.55
+    ]
+   },
+   "FRF12": {
+    "name": "Haut-Rhin",
+    "parent": "GES",
+    "latlon": [
+     47.86,
+     7.27
+    ]
+   },
+   "FRF21": {
+    "name": "Ardennes",
+    "parent": "GES",
+    "latlon": [
+     49.62,
+     4.64
+    ]
+   },
+   "FRF22": {
+    "name": "Aube",
+    "parent": "GES",
+    "latlon": [
+     48.3,
+     4.16
+    ]
+   },
+   "FRF23": {
+    "name": "Marne",
+    "parent": "GES",
+    "latlon": [
+     48.95,
+     4.24
+    ]
+   },
+   "FRF24": {
+    "name": "Haute-Marne",
+    "parent": "GES",
+    "latlon": [
+     48.11,
+     5.23
+    ]
+   },
+   "FRF31": {
+    "name": "Meurthe-et-Moselle",
+    "parent": "GES",
+    "latlon": [
+     48.79,
+     6.16
+    ]
+   },
+   "FRF32": {
+    "name": "Meuse",
+    "parent": "GES",
+    "latlon": [
+     48.99,
+     5.38
+    ]
+   },
+   "FRF33": {
+    "name": "Moselle",
+    "parent": "GES",
+    "latlon": [
+     49.04,
+     6.66
+    ]
+   },
+   "FRF34": {
+    "name": "Vosges",
+    "parent": "GES",
+    "latlon": [
+     48.2,
+     6.38
+    ]
+   },
+   "FRG01": {
+    "name": "Loire-Atlantique",
+    "parent": "PDL",
+    "latlon": [
+     47.36,
+     -1.68
+    ]
+   },
+   "FRG02": {
+    "name": "Maine-et-Loire",
+    "parent": "PDL",
+    "latlon": [
+     47.39,
+     -0.56
+    ]
+   },
+   "FRG03": {
+    "name": "Mayenne",
+    "parent": "PDL",
+    "latlon": [
+     48.15,
+     -0.66
+    ]
+   },
+   "FRG04": {
+    "name": "Sarthe",
+    "parent": "PDL",
+    "latlon": [
+     47.99,
+     0.22
+    ]
+   },
+   "FRG05": {
+    "name": "Vendée",
+    "parent": "PDL",
+    "latlon": [
+     46.67,
+     -1.29
+    ]
+   },
+   "FRH01": {
+    "name": "Côtes-d’Armor",
+    "parent": "BRE",
+    "latlon": [
+     48.44,
+     -2.86
+    ]
+   },
+   "FRH02": {
+    "name": "Finistère",
+    "parent": "BRE",
+    "latlon": [
+     48.26,
+     -4.06
+    ]
+   },
+   "FRH03": {
+    "name": "Ille-et-Vilaine",
+    "parent": "BRE",
+    "latlon": [
+     48.15,
+     -1.63
+    ]
+   },
+   "FRH04": {
+    "name": "Morbihan",
+    "parent": "BRE",
+    "latlon": [
+     47.86,
+     -2.8
+    ]
+   },
+   "FRI11": {
+    "name": "Dordogne",
+    "parent": "NAQ",
+    "latlon": [
+     45.1,
+     0.74
+    ]
+   },
+   "FRI12": {
+    "name": "Gironde",
+    "parent": "NAQ",
+    "latlon": [
+     44.82,
+     -0.58
+    ]
+   },
+   "FRI13": {
+    "name": "Landes",
+    "parent": "NAQ",
+    "latlon": [
+     43.97,
+     -0.78
+    ]
+   },
+   "FRI14": {
+    "name": "Lot-et-Garonne",
+    "parent": "NAQ",
+    "latlon": [
+     44.37,
+     0.46
+    ]
+   },
+   "FRI15": {
+    "name": "Pyrénées-Atlantiques",
+    "parent": "NAQ",
+    "latlon": [
+     43.26,
+     -0.76
+    ]
+   },
+   "FRI21": {
+    "name": "Corrèze",
+    "parent": "NAQ",
+    "latlon": [
+     45.36,
+     1.88
+    ]
+   },
+   "FRI22": {
+    "name": "Creuse",
+    "parent": "NAQ",
+    "latlon": [
+     46.09,
+     2.02
+    ]
+   },
+   "FRI23": {
+    "name": "Haute-Vienne",
+    "parent": "NAQ",
+    "latlon": [
+     45.89,
+     1.24
+    ]
+   },
+   "FRI31": {
+    "name": "Charente",
+    "parent": "NAQ",
+    "latlon": [
+     45.72,
+     0.2
+    ]
+   },
+   "FRI32": {
+    "name": "Charente-Maritime",
+    "parent": "NAQ",
+    "latlon": [
+     45.77,
+     -0.65
+    ]
+   },
+   "FRI33": {
+    "name": "Deux-Sèvres",
+    "parent": "NAQ",
+    "latlon": [
+     46.56,
+     -0.32
+    ]
+   },
+   "FRI34": {
+    "name": "Vienne",
+    "parent": "NAQ",
+    "latlon": [
+     46.56,
+     0.46
+    ]
+   },
+   "FRJ11": {
+    "name": "Aude",
+    "parent": "OCC",
+    "latlon": [
+     43.1,
+     2.41
+    ]
+   },
+   "FRJ12": {
+    "name": "Gard",
+    "parent": "OCC",
+    "latlon": [
+     43.99,
+     4.18
+    ]
+   },
+   "FRJ13": {
+    "name": "Hérault",
+    "parent": "OCC",
+    "latlon": [
+     43.58,
+     3.37
+    ]
+   },
+   "FRJ14": {
+    "name": "Lozère",
+    "parent": "OCC",
+    "latlon": [
+     44.52,
+     3.5
+    ]
+   },
+   "FRJ15": {
+    "name": "Pyrénées-Orientales",
+    "parent": "OCC",
+    "latlon": [
+     42.6,
+     2.52
+    ]
+   },
+   "FRJ21": {
+    "name": "Ariège",
+    "parent": "OCC",
+    "latlon": [
+     42.92,
+     1.5
+    ]
+   },
+   "FRJ22": {
+    "name": "Aveyron",
+    "parent": "OCC",
+    "latlon": [
+     44.28,
+     2.68
+    ]
+   },
+   "FRJ23": {
+    "name": "Haute-Garonne",
+    "parent": "OCC",
+    "latlon": [
+     43.36,
+     1.18
+    ]
+   },
+   "FRJ24": {
+    "name": "Gers",
+    "parent": "OCC",
+    "latlon": [
+     43.69,
+     0.45
+    ]
+   },
+   "FRJ25": {
+    "name": "Lot",
+    "parent": "OCC",
+    "latlon": [
+     44.62,
+     1.61
+    ]
+   },
+   "FRJ26": {
+    "name": "Hautes-Pyrénées",
+    "parent": "OCC",
+    "latlon": [
+     43.05,
+     0.17
+    ]
+   },
+   "FRJ27": {
+    "name": "Tarn",
+    "parent": "OCC",
+    "latlon": [
+     43.79,
+     2.17
+    ]
+   },
+   "FRJ28": {
+    "name": "Tarn-et-Garonne",
+    "parent": "OCC",
+    "latlon": [
+     44.09,
+     1.28
+    ]
+   },
+   "FRK11": {
+    "name": "Allier",
+    "parent": "ARA",
+    "latlon": [
+     46.39,
+     3.19
+    ]
+   },
+   "FRK12": {
+    "name": "Cantal",
+    "parent": "ARA",
+    "latlon": [
+     45.05,
+     2.67
+    ]
+   },
+   "FRK13": {
+    "name": "Haute-Loire",
+    "parent": "ARA",
+    "latlon": [
+     45.13,
+     3.81
+    ]
+   },
+   "FRK14": {
+    "name": "Puy-de-Dôme",
+    "parent": "ARA",
+    "latlon": [
+     45.73,
+     3.14
+    ]
+   },
+   "FRK21": {
+    "name": "Ain",
+    "parent": "ARA",
+    "latlon": [
+     46.1,
+     5.35
+    ]
+   },
+   "FRK22": {
+    "name": "Ardèche",
+    "parent": "ARA",
+    "latlon": [
+     44.75,
+     4.43
+    ]
+   },
+   "FRK23": {
+    "name": "Drôme",
+    "parent": "ARA",
+    "latlon": [
+     44.69,
+     5.17
+    ]
+   },
+   "FRK24": {
+    "name": "Isère",
+    "parent": "ARA",
+    "latlon": [
+     45.26,
+     5.57
+    ]
+   },
+   "FRK25": {
+    "name": "Loire",
+    "parent": "ARA",
+    "latlon": [
+     45.73,
+     4.16
+    ]
+   },
+   "FRK26": {
+    "name": "Rhône",
+    "parent": "ARA",
+    "latlon": [
+     45.87,
+     4.64
+    ]
+   },
+   "FRK27": {
+    "name": "Savoie",
+    "parent": "ARA",
+    "latlon": [
+     45.48,
+     6.44
+    ]
+   },
+   "FRK28": {
+    "name": "Haute-Savoie",
+    "parent": "ARA",
+    "latlon": [
+     46.05,
+     6.43
+    ]
+   },
+   "FRL01": {
+    "name": "Alpes-de-Haute-Provence",
+    "parent": "PAC",
+    "latlon": [
+     44.11,
+     6.25
+    ]
+   },
+   "FRL02": {
+    "name": "Hautes-Alpes",
+    "parent": "PAC",
+    "latlon": [
+     44.66,
+     6.27
+    ]
+   },
+   "FRL03": {
+    "name": "Alpes-Maritimes",
+    "parent": "PAC",
+    "latlon": [
+     43.94,
+     7.12
+    ]
+   },
+   "FRL04": {
+    "name": "Bouches-du-Rhône",
+    "parent": "PAC",
+    "latlon": [
+     43.54,
+     5.09
+    ]
+   },
+   "FRL05": {
+    "name": "Var",
+    "parent": "PAC",
+    "latlon": [
+     43.44,
+     6.25
+    ]
+   },
+   "FRL06": {
+    "name": "Vaucluse",
+    "parent": "PAC",
+    "latlon": [
+     43.99,
+     5.19
+    ]
+   },
+   "FRM01": {
+    "name": "Corse-du-Sud",
+    "parent": "COR",
+    "latlon": [
+     41.87,
+     8.99
+    ]
+   },
+   "FRM02": {
+    "name": "Haute-Corse",
+    "parent": "COR",
+    "latlon": [
+     42.4,
+     9.21
+    ]
+   }
+  },
+  "IT": {
+   "ITC11": {
+    "name": "Torino",
+    "parent": "PIE",
+    "latlon": [
+     45.14,
+     7.44
+    ]
+   },
+   "ITC12": {
+    "name": "Vercelli",
+    "parent": "PIE",
+    "latlon": [
+     45.56,
+     8.34
+    ]
+   },
+   "ITC13": {
+    "name": "Biella",
+    "parent": "PIE",
+    "latlon": [
+     45.58,
+     8.09
+    ]
+   },
+   "ITC14": {
+    "name": "Verbano-Cusio-Ossola",
+    "parent": "PIE",
+    "latlon": [
+     46.09,
+     8.34
+    ]
+   },
+   "ITC15": {
+    "name": "Novara",
+    "parent": "PIE",
+    "latlon": [
+     45.56,
+     8.55
+    ]
+   },
+   "ITC16": {
+    "name": "Cuneo",
+    "parent": "PIE",
+    "latlon": [
+     44.48,
+     7.59
+    ]
+   },
+   "ITC17": {
+    "name": "Asti",
+    "parent": "PIE",
+    "latlon": [
+     44.88,
+     8.19
+    ]
+   },
+   "ITC18": {
+    "name": "Alessandria",
+    "parent": "PIE",
+    "latlon": [
+     44.83,
+     8.66
+    ]
+   },
+   "ITC20": {
+    "name": "Valle d’Aosta/Vallée d’Aoste",
+    "parent": "VDA",
+    "latlon": [
+     45.73,
+     7.39
+    ]
+   },
+   "ITC31": {
+    "name": "Imperia",
+    "parent": "LIG",
+    "latlon": [
+     43.95,
+     7.81
+    ]
+   },
+   "ITC32": {
+    "name": "Savona",
+    "parent": "LIG",
+    "latlon": [
+     44.28,
+     8.29
+    ]
+   },
+   "ITC33": {
+    "name": "Genova",
+    "parent": "LIG",
+    "latlon": [
+     44.47,
+     9.12
+    ]
+   },
+   "ITC34": {
+    "name": "La Spezia",
+    "parent": "LIG",
+    "latlon": [
+     44.23,
+     9.73
+    ]
+   },
+   "ITC41": {
+    "name": "Varese",
+    "parent": "LOM",
+    "latlon": [
+     45.81,
+     8.78
+    ]
+   },
+   "ITC42": {
+    "name": "Como",
+    "parent": "LOM",
+    "latlon": [
+     45.93,
+     9.15
+    ]
+   },
+   "ITC43": {
+    "name": "Lecco",
+    "parent": "LOM",
+    "latlon": [
+     45.9,
+     9.39
+    ]
+   },
+   "ITC44": {
+    "name": "Sondrio",
+    "parent": "LOM",
+    "latlon": [
+     46.3,
+     9.91
+    ]
+   },
+   "ITC46": {
+    "name": "Bergamo",
+    "parent": "LOM",
+    "latlon": [
+     45.8,
+     9.79
+    ]
+   },
+   "ITC47": {
+    "name": "Brescia",
+    "parent": "LOM",
+    "latlon": [
+     45.7,
+     10.31
+    ]
+   },
+   "ITC48": {
+    "name": "Pavia",
+    "parent": "LOM",
+    "latlon": [
+     45.11,
+     9.04
+    ]
+   },
+   "ITC49": {
+    "name": "Lodi",
+    "parent": "LOM",
+    "latlon": [
+     45.23,
+     9.58
+    ]
+   },
+   "ITC4A": {
+    "name": "Cremona",
+    "parent": "LOM",
+    "latlon": [
+     45.22,
+     9.99
+    ]
+   },
+   "ITC4B": {
+    "name": "Mantova",
+    "parent": "LOM",
+    "latlon": [
+     45.12,
+     10.76
+    ]
+   },
+   "ITC4C": {
+    "name": "Milano",
+    "parent": "LOM",
+    "latlon": [
+     45.46,
+     9.12
+    ]
+   },
+   "ITC4D": {
+    "name": "Monza e della Brianza",
+    "parent": "LOM",
+    "latlon": [
+     45.63,
+     9.27
+    ]
+   },
+   "ITF11": {
+    "name": "L’Aquila",
+    "parent": "ABR",
+    "latlon": [
+     42.1,
+     13.6
+    ]
+   },
+   "ITF12": {
+    "name": "Teramo",
+    "parent": "ABR",
+    "latlon": [
+     42.65,
+     13.73
+    ]
+   },
+   "ITF13": {
+    "name": "Pescara",
+    "parent": "ABR",
+    "latlon": [
+     42.33,
+     13.98
+    ]
+   },
+   "ITF14": {
+    "name": "Chieti",
+    "parent": "ABR",
+    "latlon": [
+     42.1,
+     14.38
+    ]
+   },
+   "ITF21": {
+    "name": "Isernia",
+    "parent": "MOL",
+    "latlon": [
+     41.65,
+     14.25
+    ]
+   },
+   "ITF22": {
+    "name": "Campobasso",
+    "parent": "MOL",
+    "latlon": [
+     41.7,
+     14.78
+    ]
+   },
+   "ITF31": {
+    "name": "Caserta",
+    "parent": "CAM",
+    "latlon": [
+     41.22,
+     14.16
+    ]
+   },
+   "ITF32": {
+    "name": "Benevento",
+    "parent": "CAM",
+    "latlon": [
+     41.24,
+     14.75
+    ]
+   },
+   "ITF33": {
+    "name": "Napoli",
+    "parent": "CAM",
+    "latlon": [
+     40.85,
+     14.36
+    ]
+   },
+   "ITF34": {
+    "name": "Avellino",
+    "parent": "CAM",
+    "latlon": [
+     40.98,
+     15.08
+    ]
+   },
+   "ITF35": {
+    "name": "Salerno",
+    "parent": "CAM",
+    "latlon": [
+     40.44,
+     15.23
+    ]
+   },
+   "ITF43": {
+    "name": "Taranto",
+    "parent": "PUG",
+    "latlon": [
+     40.54,
+     17.2
+    ]
+   },
+   "ITF44": {
+    "name": "Brindisi",
+    "parent": "PUG",
+    "latlon": [
+     40.61,
+     17.69
+    ]
+   },
+   "ITF45": {
+    "name": "Lecce",
+    "parent": "PUG",
+    "latlon": [
+     40.17,
+     18.18
+    ]
+   },
+   "ITF46": {
+    "name": "Foggia",
+    "parent": "PUG",
+    "latlon": [
+     41.54,
+     15.56
+    ]
+   },
+   "ITF47": {
+    "name": "Bari",
+    "parent": "PUG",
+    "latlon": [
+     40.93,
+     16.75
+    ]
+   },
+   "ITF48": {
+    "name": "Barletta-Andria-Trani",
+    "parent": "PUG",
+    "latlon": [
+     41.17,
+     16.17
+    ]
+   },
+   "ITF51": {
+    "name": "Potenza",
+    "parent": "BAS",
+    "latlon": [
+     40.52,
+     15.89
+    ]
+   },
+   "ITF52": {
+    "name": "Matera",
+    "parent": "BAS",
+    "latlon": [
+     40.47,
+     16.45
+    ]
+   },
+   "ITF61": {
+    "name": "Cosenza",
+    "parent": "CAL",
+    "latlon": [
+     39.56,
+     16.32
+    ]
+   },
+   "ITF62": {
+    "name": "Crotone",
+    "parent": "CAL",
+    "latlon": [
+     39.18,
+     16.95
+    ]
+   },
+   "ITF63": {
+    "name": "Catanzaro",
+    "parent": "CAL",
+    "latlon": [
+     38.9,
+     16.49
+    ]
+   },
+   "ITF64": {
+    "name": "Vibo Valentia",
+    "parent": "CAL",
+    "latlon": [
+     38.62,
+     16.16
+    ]
+   },
+   "ITF65": {
+    "name": "Reggio di Calabria",
+    "parent": "CAL",
+    "latlon": [
+     38.24,
+     16.03
+    ]
+   },
+   "ITG11": {
+    "name": "Trapani",
+    "parent": "SIC",
+    "latlon": [
+     37.85,
+     12.74
+    ]
+   },
+   "ITG12": {
+    "name": "Palermo",
+    "parent": "SIC",
+    "latlon": [
+     37.87,
+     13.59
+    ]
+   },
+   "ITG13": {
+    "name": "Messina",
+    "parent": "SIC",
+    "latlon": [
+     38.02,
+     14.94
+    ]
+   },
+   "ITG14": {
+    "name": "Agrigento",
+    "parent": "SIC",
+    "latlon": [
+     37.44,
+     13.52
+    ]
+   },
+   "ITG15": {
+    "name": "Caltanissetta",
+    "parent": "SIC",
+    "latlon": [
+     37.35,
+     14.07
+    ]
+   },
+   "ITG16": {
+    "name": "Enna",
+    "parent": "SIC",
+    "latlon": [
+     37.58,
+     14.43
+    ]
+   },
+   "ITG17": {
+    "name": "Catania",
+    "parent": "SIC",
+    "latlon": [
+     37.51,
+     14.83
+    ]
+   },
+   "ITG18": {
+    "name": "Ragusa",
+    "parent": "SIC",
+    "latlon": [
+     36.91,
+     14.68
+    ]
+   },
+   "ITG19": {
+    "name": "Siracusa",
+    "parent": "SIC",
+    "latlon": [
+     37.08,
+     15.03
+    ]
+   },
+   "ITG2D": {
+    "name": "Sassari",
+    "parent": "SAR",
+    "latlon": [
+     40.74,
+     8.96
+    ]
+   },
+   "ITG2E": {
+    "name": "Nuoro",
+    "parent": "SAR",
+    "latlon": [
+     40.18,
+     9.37
+    ]
+   },
+   "ITG2F": {
+    "name": "Cagliari",
+    "parent": "SAR",
+    "latlon": [
+     39.17,
+     8.94
+    ]
+   },
+   "ITG2G": {
+    "name": "Oristano",
+    "parent": "SAR",
+    "latlon": [
+     39.99,
+     8.72
+    ]
+   },
+   "ITG2H": {
+    "name": "Sud Sardegna",
+    "parent": "SAR",
+    "latlon": [
+     39.44,
+     8.96
+    ]
+   },
+   "ITH10": {
+    "name": "Bolzano-Bozen",
+    "parent": "TAA",
+    "latlon": [
+     46.7,
+     11.42
+    ]
+   },
+   "ITH20": {
+    "name": "Trento",
+    "parent": "TAA",
+    "latlon": [
+     46.13,
+     11.12
+    ]
+   },
+   "ITH31": {
+    "name": "Verona",
+    "parent": "VEN",
+    "latlon": [
+     45.42,
+     11.04
+    ]
+   },
+   "ITH32": {
+    "name": "Vicenza",
+    "parent": "VEN",
+    "latlon": [
+     45.67,
+     11.49
+    ]
+   },
+   "ITH33": {
+    "name": "Belluno",
+    "parent": "VEN",
+    "latlon": [
+     46.31,
+     12.17
+    ]
+   },
+   "ITH34": {
+    "name": "Treviso",
+    "parent": "VEN",
+    "latlon": [
+     45.79,
+     12.22
+    ]
+   },
+   "ITH35": {
+    "name": "Venezia",
+    "parent": "VEN",
+    "latlon": [
+     45.6,
+     12.55
+    ]
+   },
+   "ITH36": {
+    "name": "Padova",
+    "parent": "VEN",
+    "latlon": [
+     45.35,
+     11.8
+    ]
+   },
+   "ITH37": {
+    "name": "Rovigo",
+    "parent": "VEN",
+    "latlon": [
+     45.01,
+     11.88
+    ]
+   },
+   "ITH41": {
+    "name": "Pordenone",
+    "parent": "FVG",
+    "latlon": [
+     46.11,
+     12.68
+    ]
+   },
+   "ITH42": {
+    "name": "Udine",
+    "parent": "FVG",
+    "latlon": [
+     46.23,
+     13.16
+    ]
+   },
+   "ITH43": {
+    "name": "Gorizia",
+    "parent": "FVG",
+    "latlon": [
+     45.87,
+     13.51
+    ]
+   },
+   "ITH44": {
+    "name": "Trieste",
+    "parent": "FVG",
+    "latlon": [
+     45.69,
+     13.76
+    ]
+   },
+   "ITH51": {
+    "name": "Piacenza",
+    "parent": "EMR",
+    "latlon": [
+     44.87,
+     9.62
+    ]
+   },
+   "ITH52": {
+    "name": "Parma",
+    "parent": "EMR",
+    "latlon": [
+     44.67,
+     10.05
+    ]
+   },
+   "ITH53": {
+    "name": "Reggio nell’Emilia",
+    "parent": "EMR",
+    "latlon": [
+     44.61,
+     10.55
+    ]
+   },
+   "ITH54": {
+    "name": "Modena",
+    "parent": "EMR",
+    "latlon": [
+     44.54,
+     10.89
+    ]
+   },
+   "ITH55": {
+    "name": "Bologna",
+    "parent": "EMR",
+    "latlon": [
+     44.43,
+     11.35
+    ]
+   },
+   "ITH56": {
+    "name": "Ferrara",
+    "parent": "EMR",
+    "latlon": [
+     44.79,
+     11.85
+    ]
+   },
+   "ITH57": {
+    "name": "Ravenna",
+    "parent": "EMR",
+    "latlon": [
+     44.37,
+     12.0
+    ]
+   },
+   "ITH58": {
+    "name": "Forlì-Cesena",
+    "parent": "EMR",
+    "latlon": [
+     44.04,
+     12.04
+    ]
+   },
+   "ITH59": {
+    "name": "Rimini",
+    "parent": "EMR",
+    "latlon": [
+     43.95,
+     12.63
+    ]
+   },
+   "ITI11": {
+    "name": "Massa-Carrara",
+    "parent": "TOS",
+    "latlon": [
+     44.25,
+     10.01
+    ]
+   },
+   "ITI12": {
+    "name": "Lucca",
+    "parent": "TOS",
+    "latlon": [
+     44.01,
+     10.44
+    ]
+   },
+   "ITI13": {
+    "name": "Pistoia",
+    "parent": "TOS",
+    "latlon": [
+     43.97,
+     10.85
+    ]
+   },
+   "ITI14": {
+    "name": "Firenze",
+    "parent": "TOS",
+    "latlon": [
+     43.82,
+     11.29
+    ]
+   },
+   "ITI15": {
+    "name": "Prato",
+    "parent": "TOS",
+    "latlon": [
+     43.95,
+     11.09
+    ]
+   },
+   "ITI16": {
+    "name": "Livorno",
+    "parent": "TOS",
+    "latlon": [
+     43.25,
+     10.54
+    ]
+   },
+   "ITI17": {
+    "name": "Pisa",
+    "parent": "TOS",
+    "latlon": [
+     43.5,
+     10.67
+    ]
+   },
+   "ITI18": {
+    "name": "Arezzo",
+    "parent": "TOS",
+    "latlon": [
+     43.53,
+     11.85
+    ]
+   },
+   "ITI19": {
+    "name": "Siena",
+    "parent": "TOS",
+    "latlon": [
+     43.19,
+     11.46
+    ]
+   },
+   "ITI1A": {
+    "name": "Grosseto",
+    "parent": "TOS",
+    "latlon": [
+     42.79,
+     11.25
+    ]
+   },
+   "ITI21": {
+    "name": "Perugia",
+    "parent": "UMB",
+    "latlon": [
+     43.07,
+     12.53
+    ]
+   },
+   "ITI22": {
+    "name": "Terni",
+    "parent": "UMB",
+    "latlon": [
+     42.66,
+     12.37
+    ]
+   },
+   "ITI31": {
+    "name": "Pesaro e Urbino",
+    "parent": "MAR",
+    "latlon": [
+     43.7,
+     12.67
+    ]
+   },
+   "ITI32": {
+    "name": "Ancona",
+    "parent": "MAR",
+    "latlon": [
+     43.5,
+     13.16
+    ]
+   },
+   "ITI33": {
+    "name": "Macerata",
+    "parent": "MAR",
+    "latlon": [
+     43.19,
+     13.24
+    ]
+   },
+   "ITI34": {
+    "name": "Ascoli Piceno",
+    "parent": "MAR",
+    "latlon": [
+     42.89,
+     13.56
+    ]
+   },
+   "ITI35": {
+    "name": "Fermo",
+    "parent": "MAR",
+    "latlon": [
+     43.1,
+     13.58
+    ]
+   },
+   "ITI41": {
+    "name": "Viterbo",
+    "parent": "LAZ",
+    "latlon": [
+     42.42,
+     11.99
+    ]
+   },
+   "ITI42": {
+    "name": "Rieti",
+    "parent": "LAZ",
+    "latlon": [
+     42.38,
+     12.96
+    ]
+   },
+   "ITI43": {
+    "name": "Roma",
+    "parent": "LAZ",
+    "latlon": [
+     41.92,
+     12.57
+    ]
+   },
+   "ITI44": {
+    "name": "Latina",
+    "parent": "LAZ",
+    "latlon": [
+     41.43,
+     13.14
+    ]
+   },
+   "ITI45": {
+    "name": "Frosinone",
+    "parent": "LAZ",
+    "latlon": [
+     41.62,
+     13.54
+    ]
+   }
+  }
+ }
+}

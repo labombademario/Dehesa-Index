@@ -65,6 +65,17 @@ check("el aviso se calcula con la cifra redondeada (35,04 -> 35,0: sin aviso)", 
 r = m.daily(doc(now, days=4), tz, now)
 check("prevision de 4 dias: no se inventan dias", len(r) <= 4 and r[-1][0] <= "2026-12-16", [x[0] for x in r])
 
+# 4b. departamentos de Francia y provincias de Italia
+regs = json.loads((ROOT / "scripts" / "ref" / "forecast-points.json").read_text(encoding="utf-8"))["points"]
+fr, it = dict(m.sub_points("FR")), dict(m.sub_points("IT"))
+check("96 departamentos de Francia metropolitana", len(fr) == 96, len(fr))
+check("107 provincias de Italia", len(it) == 107, len(it))
+check("toda region padre existe en region.html", all(p["parent"] in regs["FR"] for p in fr.values()) and all(p["parent"] in regs["IT"] for p in it.values()))
+check("las 13 regiones francesas tienen departamentos", {p["parent"] for p in fr.values()} == set(regs["FR"]), set(regs["FR"]) - {p["parent"] for p in fr.values()})
+check("Trentino-Alto Adige con Bolzano y Trento", sorted(k for k, p in it.items() if p["parent"] == "TAA") == ["ITH10", "ITH20"])
+check("alta montaña sustituida por la capital (Hautes-Alpes -> Gap, Bolzano)", fr["FRL02"].get("place") == "Gap" and it["ITH10"].get("place") == "Bolzano")
+check("punto interior sin capital donde no hace falta (Gironde)", "place" not in fr["FRI12"], fr["FRI12"])
+
 # 5. fallo cerrado y punto suelto con la prevision anterior
 with tempfile.TemporaryDirectory() as tmp:
     tmp = Path(tmp); loc = tmp / "loc"; loc.mkdir(); out = tmp / "wf.json"

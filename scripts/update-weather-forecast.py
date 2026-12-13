@@ -15,7 +15,8 @@ Avisos (umbrales propios de Dehesa Index, NO son avisos oficiales): helada si la
 lluvia intensa si el dia suma 20 mm o mas.
 Fallo cerrado: si fallan mas del 10 % de los puntos no se escribe nada (se conserva el fichero anterior). Si falla un punto suelto se conserva
 su prevision anterior quitando los dias ya pasados (y se marca), o se omite si no la habia.
-En España, ademas, un punto por provincia (su capital, el mismo de la pagina de clima) dentro de la ficha de cada comunidad.
+En España, ademas, un punto por provincia (su capital, el mismo de la pagina de clima) dentro de la ficha de cada comunidad;
+en Francia uno por departamento y en Italia uno por provincia (scripts/ref/forecast-subpoints.json).
 Uso: python3 scripts/update-weather-forecast.py [--only ES,US] [--out FICHERO] [--local carpeta con <CC>-<ID>.json] [--now 2026-12-13T08:00:00Z]"""
 import argparse, datetime, json, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -148,6 +149,19 @@ def es_provinces():
     if len(out) != 50: raise ValueError("se esperaban 50 provincias y hay %d" % len(out))
     return out
 
+SUBPOINTS = ROOT / "scripts" / "ref" / "forecast-subpoints.json"   # departamentos de Francia y provincias de Italia (NUTS 3)
+
+def sub_points(cc):
+    """[(id, punto)] de los departamentos (FR) o provincias (IT): punto interior NUTS 3, o la capital si caia en alta montaña (override «sub»)."""
+    pts = json.loads(SUBPOINTS.read_text(encoding="utf-8"))["points"][cc]
+    ov = json.loads(OVERRIDE.read_text(encoding="utf-8")).get("sub", {}).get(cc, {})
+    out = []
+    for i, p in sorted(pts.items()):
+        q = {"latlon": p["latlon"], "name": p["name"], "parent": p["parent"]}
+        if i in ov: q.update(latlon=ov[i]["latlon"], place=ov[i]["place"])
+        out.append((i, q))
+    return out
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--only"); ap.add_argument("--out", default=str(OUT)); ap.add_argument("--local"); ap.add_argument("--now")
     a = ap.parse_args()
@@ -162,6 +176,8 @@ def main():
     # trabajos: (capa, pais, id, punto). Capa «points» = region de region.html; «provinces» = provincia de España dentro de su comunidad.
     jobs = [("points", cc, rid, p) for cc in sorted(pts) if not only or cc in only for rid, p in sorted(pts[cc].items())]
     if not only or "ES" in only: jobs += [("provinces", "ES", pid, p) for pid, p in es_provinces()]
+    for cc in ("FR", "IT"):
+        if not only or cc in only: jobs += [("provinces", cc, pid, p) for pid, p in sub_points(cc)]
     res, total, failed, kept = {"points": {}, "provinces": {}}, 0, 0, 0
     for layer, cc, rid, p in jobs:
         total += 1; lat, lon = p["latlon"]; tz = tz_of(cc, p.get("parent") or rid) if layer == "provinces" else tz_of(cc, rid)
@@ -176,6 +192,7 @@ def main():
             if len([d for d in days if len(d) == 5]) < 5: raise ValueError("solo %d dias completos" % len(days))
             r = {"lat": lat, "lon": lon, "tz": str(tz), "place": p.get("place"), "alt": (doc.get("geometry", {}).get("coordinates") or [None, None, None])[2], "updatedAt": doc["properties"]["meta"]["updated_at"], "days": days}
             if layer == "provinces": r = {"name": p["name"], "parent": p["parent"], **r}
+            if layer == "provinces" and cc != "ES": r["capital"] = bool(p.get("place"))  # False: punto interior del departamento o provincia
             res[layer].setdefault(cc, {})[rid] = r
         except Exception as e:
             failed += 1; log("FALLO %s %s-%s: %s" % (layer, cc, rid, str(e)[:160]))
@@ -195,13 +212,13 @@ def main():
            "source": {"id": "met_norway", "name": "MET Norway (Norwegian Meteorological Institute), Locationforecast 2.0", "url": "https://api.met.no/weatherapi/locationforecast/2.0/documentation",
                       "license": "CC BY 4.0", "licenseUrl": "https://api.met.no/doc/License"},
            "thresholds": {"frostC": FROST_C, "heatC": HEAT_C, "rainMm": RAIN_MM},
-           "methodology": "Un punto representativo por region (no una media de toda la region); en España tambien un punto por provincia (su capital). Maxima, minima y lluvia por dia en hora local; el primer dia es parcial (desde la hora indicada). Avisos con umbrales propios de Dehesa Index, no son avisos oficiales.",
+           "methodology": "Un punto representativo por region (no una media de toda la region); en España un punto por provincia (su capital) y en Francia e Italia uno por departamento o provincia (punto interior NUTS 3, o la capital si cae en alta montaña). Maxima, minima y lluvia por dia en hora local; el primer dia es parcial (desde la hora indicada). Avisos con umbrales propios de Dehesa Index, no son avisos oficiales.",
            "points": {cc: dict(sorted(v.items())) for cc, v in sorted(res["points"].items())},
            "provinces": {cc: dict(sorted(v.items())) for cc, v in sorted(res["provinces"].items())},
            "log": LOG[-50:]}
     out_path.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     n = sum(len(v) for v in doc["points"].values()); m = sum(len(v) for v in doc["provinces"].values())
-    log("weather-forecast.json: %d regiones y %d provincias (%d fallos, %d con la prevision anterior)" % (n, m, failed, kept))
+    log("weather-forecast.json: %d regiones y %d provincias/departamentos (%d fallos, %d con la prevision anterior)" % (n, m, failed, kept))
 
 if __name__ == "__main__":
     main()
