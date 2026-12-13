@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T13:18:00Z",
+ "generatedAt": "2026-12-13T14:14:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
-  "late": 3,
+  "ok": 333,
+  "late": 2,
   "error": 16,
-  "not_run": 0,
-  "unknown": 1
+  "not_run": 1,
+  "unknown": 0
  },
  "global": "error",
  "deploy": {
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-13T07:32:49.989466+00:00",
   "repoGeneratedAt": "2026-12-13T07:32:49.989466+00:00",
-  "checkedAt": "2026-12-13T13:18:00Z"
+  "checkedAt": "2026-12-13T14:14:00Z"
  },
  "pipelines": [
   {
@@ -1560,7 +1560,7 @@
    ],
    "last": null,
    "recent": null,
-   "status": "unknown",
+   "status": "not_run",
    "expectedEveryHours": 744.0
   },
   {
@@ -1929,7 +1929,7 @@
    "crons": [
     "25 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-13T13:25:00Z",
+   "nextRun": "2026-12-13T21:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5245,16 +5245,16 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-12T22:44:26Z",
-    "durationSec": 168,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49036049075"
+    "startedAt": "2026-12-13T13:53:43Z",
+    "durationSec": 92,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49118018406"
    },
    "recent": {
     "runs": 10,
     "success": 10,
     "failed": 0
    },
-   "status": "late",
+   "status": "ok",
    "expectedEveryHours": 3.0
   },
   {
@@ -5640,19 +5640,19 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-13T10:24:09Z"
+     "lastChange": "2026-12-13T13:23:21Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-13T02:52:56Z"
+     "lastChange": "2026-12-13T13:23:21Z"
     },
     {
      "path": "data/commercial-catalog.json",
-     "lastChange": "2026-12-13T02:51:42Z"
+     "lastChange": "2026-12-13T13:23:21Z"
     },
     {
      "path": "data/commercial-summary.json",
-     "lastChange": "2026-12-13T02:51:42Z"
+     "lastChange": "2026-12-13T13:23:21Z"
     },
     {
      "path": "data/pack"
@@ -5729,8 +5729,8 @@
     "reason": "no se pudo publicar el estado · no se pudo publicar tras 10 intentos"
    },
    "recent": {
-    "runs": 10,
-    "success": 8,
+    "runs": 9,
+    "success": 7,
     "failed": 1
    },
    "status": "error",
@@ -6157,7 +6157,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-13T13:40:00Z",
+   "nextRun": "2026-12-13T21:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
