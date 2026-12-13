@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T14:32:00Z",
+ "generatedAt": "2026-12-13T16:41:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-13T07:32:49.989466+00:00",
   "repoGeneratedAt": "2026-12-13T07:32:49.989466+00:00",
-  "checkedAt": "2026-12-13T14:32:00Z"
+  "checkedAt": "2026-12-13T16:41:00Z"
  },
  "pipelines": [
   {
@@ -1547,7 +1547,7 @@
   },
   {
    "workflow": "update-companies.yml",
-   "name": "Update company directory by region (USDA FSIS, AESAN RGSEAA, MAPA SILUM, DGAL)",
+   "name": "Update company directory by region (USDA FSIS, FDA, AESAN RGSEAA, MAPA SILUM, DGAL, FSA, Ministero della Salute)",
    "crons": [
     "17 3 14 * *"
    ],
@@ -1836,7 +1836,7 @@
    "crons": [
     "40 16 13 * *"
    ],
-   "nextRun": "2026-12-13T16:40:00Z",
+   "nextRun": "2027-01-13T16:40:00Z",
    "files": [],
    "last": {
     "conclusion": "failure",
@@ -5240,7 +5240,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-13T15:47:00Z",
+   "nextRun": "2026-12-13T18:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5263,7 +5263,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-13T15:17:00Z",
+   "nextRun": "2026-12-13T18:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5589,7 +5589,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-13T15:10:00Z",
+   "nextRun": "2026-12-13T18:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5640,7 +5640,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-13T14:18:50Z"
+     "lastChange": "2026-12-13T14:35:18Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7974,9 +7974,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-12T17:13:12Z",
-    "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49002355767"
+    "startedAt": "2026-12-13T16:31:00Z",
+    "durationSec": 31,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49134533241"
    },
    "recent": {
     "runs": 10,
@@ -8084,7 +8084,7 @@
    "crons": [
     "0 16 13,17 * *"
    ],
-   "nextRun": "2026-12-13T16:00:00Z",
+   "nextRun": "2026-12-17T16:00:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8130,7 +8130,7 @@
    "crons": [
     "37 2,8,14,20 * * *"
    ],
-   "nextRun": "2026-12-13T14:37:00Z",
+   "nextRun": "2026-12-13T20:37:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
