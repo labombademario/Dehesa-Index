@@ -15,6 +15,7 @@ Avisos (umbrales propios de Dehesa Index, NO son avisos oficiales): helada si la
 lluvia intensa si el dia suma 20 mm o mas.
 Fallo cerrado: si fallan mas del 10 % de los puntos no se escribe nada (se conserva el fichero anterior). Si falla un punto suelto se conserva
 su prevision anterior quitando los dias ya pasados (y se marca), o se omite si no la habia.
+En España, ademas, un punto por provincia (su capital, el mismo de la pagina de clima) dentro de la ficha de cada comunidad.
 Uso: python3 scripts/update-weather-forecast.py [--only ES,US] [--out FICHERO] [--local carpeta con <CC>-<ID>.json] [--now 2026-12-13T08:00:00Z]"""
 import argparse, datetime, json, sys, time, urllib.error, urllib.request
 from pathlib import Path
@@ -124,6 +125,29 @@ def fetch(lat, lon):
             if i < 2: time.sleep(5 * (i + 1)); continue
             raise
 
+# Provincias de España (segunda capa dentro de la ficha de cada comunidad): mismo punto que la pagina de clima (capital de provincia,
+# data/es-climate-provinces.json). Codigo INE de provincia -> comunidad de region.html y nombre de la provincia.
+ES_PROV = {"01": ("PV", "Álava"), "02": ("CM", "Albacete"), "03": ("VC", "Alicante"), "04": ("AN", "Almería"), "05": ("CL", "Ávila"), "06": ("EX", "Badajoz"),
+    "07": ("IB", "Illes Balears"), "08": ("CT", "Barcelona"), "09": ("CL", "Burgos"), "10": ("EX", "Cáceres"), "11": ("AN", "Cádiz"), "12": ("VC", "Castellón"),
+    "13": ("CM", "Ciudad Real"), "14": ("AN", "Córdoba"), "15": ("GA", "A Coruña"), "16": ("CM", "Cuenca"), "17": ("CT", "Girona"), "18": ("AN", "Granada"),
+    "19": ("CM", "Guadalajara"), "20": ("PV", "Gipuzkoa"), "21": ("AN", "Huelva"), "22": ("AR", "Huesca"), "23": ("AN", "Jaén"), "24": ("CL", "León"),
+    "25": ("CT", "Lleida"), "26": ("RI", "La Rioja"), "27": ("GA", "Lugo"), "28": ("MD", "Madrid"), "29": ("AN", "Málaga"), "30": ("MC", "Murcia"),
+    "31": ("NC", "Navarra"), "32": ("GA", "Ourense"), "33": ("AS", "Asturias"), "34": ("CL", "Palencia"), "35": ("CN", "Las Palmas"), "36": ("GA", "Pontevedra"),
+    "37": ("CL", "Salamanca"), "38": ("CN", "Santa Cruz de Tenerife"), "39": ("CB", "Cantabria"), "40": ("CL", "Segovia"), "41": ("AN", "Sevilla"), "42": ("CL", "Soria"),
+    "43": ("CT", "Tarragona"), "44": ("AR", "Teruel"), "45": ("CM", "Toledo"), "46": ("VC", "Valencia"), "47": ("CL", "Valladolid"), "48": ("PV", "Bizkaia"),
+    "49": ("CL", "Zamora"), "50": ("AR", "Zaragoza")}
+ES_PROV_POINTS = ROOT / "data" / "es-climate-provinces.json"
+
+def es_provinces():
+    """[(id, punto)] de las 50 provincias con su capital como punto de prevision."""
+    out = []
+    for p in json.loads(ES_PROV_POINTS.read_text(encoding="utf-8"))["provinces"]:
+        if p["id"] not in ES_PROV: raise KeyError("provincia sin comunidad: %s" % p["id"])
+        parent, name = ES_PROV[p["id"]]
+        out.append((p["id"], {"latlon": [round(p["lat"], 2), round(p["lon"], 2)], "place": p["city"], "name": name, "parent": parent}))
+    if len(out) != 50: raise ValueError("se esperaban 50 provincias y hay %d" % len(out))
+    return out
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--only"); ap.add_argument("--out", default=str(OUT)); ap.add_argument("--local"); ap.add_argument("--now")
     a = ap.parse_args()
@@ -133,45 +157,51 @@ def main():
         for rid, o in v.items(): pts[cc][rid] = dict(pts[cc][rid], latlon=o["latlon"], place=o["place"])
     only = set(a.only.split(",")) if a.only else None
     out_path = Path(a.out)
-    try: prev = json.loads(out_path.read_text(encoding="utf-8")).get("points", {})
-    except (OSError, ValueError): prev = {}
-    res, total, failed, kept = {}, 0, 0, 0
-    for cc in sorted(pts):
-        if only and cc not in only: continue
-        for rid, p in sorted(pts[cc].items()):
-            total += 1; lat, lon = p["latlon"]; tz = tz_of(cc, rid)
-            old = prev.get(cc, {}).get(rid)
-            try:
-                if a.local:
-                    doc = json.loads((Path(a.local) / ("%s-%s.json" % (cc, rid))).read_text(encoding="utf-8"))
-                else:
-                    doc = fetch(lat, lon); time.sleep(0.3)
-                days = daily(doc, tz, now)
-                if len([d for d in days if len(d) == 5]) < 5: raise ValueError("solo %d dias completos" % len(days))
-                res.setdefault(cc, {})[rid] = {"lat": lat, "lon": lon, "tz": str(tz), "place": p.get("place"), "alt": (doc.get("geometry", {}).get("coordinates") or [None, None, None])[2], "updatedAt": doc["properties"]["meta"]["updated_at"], "days": days}
-            except Exception as e:
-                failed += 1; log("FALLO %s-%s: %s" % (cc, rid, str(e)[:160]))
-                if old and old.get("days"):
-                    today = now.astimezone(tz).date().isoformat()
-                    days = [d[:5] for d in old["days"] if d[0] > today]
-                    if days:
-                        kept += 1; o = dict(old); o["days"] = days; o["stale"] = True; res.setdefault(cc, {})[rid] = o
+    try: prev_doc = json.loads(out_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError): prev_doc = {}
+    # trabajos: (capa, pais, id, punto). Capa «points» = region de region.html; «provinces» = provincia de España dentro de su comunidad.
+    jobs = [("points", cc, rid, p) for cc in sorted(pts) if not only or cc in only for rid, p in sorted(pts[cc].items())]
+    if not only or "ES" in only: jobs += [("provinces", "ES", pid, p) for pid, p in es_provinces()]
+    res, total, failed, kept = {"points": {}, "provinces": {}}, 0, 0, 0
+    for layer, cc, rid, p in jobs:
+        total += 1; lat, lon = p["latlon"]; tz = tz_of(cc, p.get("parent") or rid) if layer == "provinces" else tz_of(cc, rid)
+        old = (prev_doc.get(layer) or {}).get(cc, {}).get(rid)
+        try:
+            if a.local:
+                f = Path(a.local) / ("%s-%s.json" % (cc, rid if layer == "points" else "P" + rid))
+                doc = json.loads(f.read_text(encoding="utf-8"))
+            else:
+                doc = fetch(lat, lon); time.sleep(0.3)
+            days = daily(doc, tz, now)
+            if len([d for d in days if len(d) == 5]) < 5: raise ValueError("solo %d dias completos" % len(days))
+            r = {"lat": lat, "lon": lon, "tz": str(tz), "place": p.get("place"), "alt": (doc.get("geometry", {}).get("coordinates") or [None, None, None])[2], "updatedAt": doc["properties"]["meta"]["updated_at"], "days": days}
+            if layer == "provinces": r = {"name": p["name"], "parent": p["parent"], **r}
+            res[layer].setdefault(cc, {})[rid] = r
+        except Exception as e:
+            failed += 1; log("FALLO %s %s-%s: %s" % (layer, cc, rid, str(e)[:160]))
+            if old and old.get("days"):
+                today = now.astimezone(tz).date().isoformat()
+                days = [d[:5] for d in old["days"] if d[0] > today]
+                if days:
+                    kept += 1; o = dict(old); o["days"] = days; o["stale"] = True; res[layer].setdefault(cc, {})[rid] = o
     if not total: log("sin puntos"); sys.exit(1)
     if failed > MAX_FAIL * total:
         log("fallaron %d de %d puntos (> %d %%): no se escribe nada" % (failed, total, MAX_FAIL * 100)); sys.exit(1)
-    if only and prev:  # ejecucion parcial: se conservan los demas paises tal cual
-        for cc in prev:
-            if cc not in res and cc not in only: res[cc] = prev[cc]
+    if only:  # ejecucion parcial: se conservan los demas paises tal cual
+        for layer in res:
+            for cc, v in (prev_doc.get(layer) or {}).items():
+                if cc not in res[layer] and cc not in only: res[layer][cc] = v
     doc = {"schemaVersion": 1, "generatedAt": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
            "source": {"id": "met_norway", "name": "MET Norway (Norwegian Meteorological Institute), Locationforecast 2.0", "url": "https://api.met.no/weatherapi/locationforecast/2.0/documentation",
                       "license": "CC BY 4.0", "licenseUrl": "https://api.met.no/doc/License"},
            "thresholds": {"frostC": FROST_C, "heatC": HEAT_C, "rainMm": RAIN_MM},
-           "methodology": "Un punto representativo por region (no una media de toda la region). Maxima, minima y lluvia por dia en hora local; el primer dia es parcial (desde la hora indicada). Avisos con umbrales propios de Dehesa Index, no son avisos oficiales.",
-           "points": {cc: dict(sorted(v.items())) for cc, v in sorted(res.items())},
+           "methodology": "Un punto representativo por region (no una media de toda la region); en España tambien un punto por provincia (su capital). Maxima, minima y lluvia por dia en hora local; el primer dia es parcial (desde la hora indicada). Avisos con umbrales propios de Dehesa Index, no son avisos oficiales.",
+           "points": {cc: dict(sorted(v.items())) for cc, v in sorted(res["points"].items())},
+           "provinces": {cc: dict(sorted(v.items())) for cc, v in sorted(res["provinces"].items())},
            "log": LOG[-50:]}
     out_path.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    n = sum(len(v) for v in doc["points"].values())
-    log("weather-forecast.json: %d regiones (%d fallos, %d con la prevision anterior)" % (n, failed, kept))
+    n = sum(len(v) for v in doc["points"].values()); m = sum(len(v) for v in doc["provinces"].values())
+    log("weather-forecast.json: %d regiones y %d provincias (%d fallos, %d con la prevision anterior)" % (n, m, failed, kept))
 
 if __name__ == "__main__":
     main()

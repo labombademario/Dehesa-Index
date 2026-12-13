@@ -58,6 +58,9 @@
   },
   "log": {
    "type": "array"
+  },
+  "provinces": {
+   "type": "object"
   }
  }
 }

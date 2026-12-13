@@ -6725,25 +6725,30 @@ def poland_zsrir(doc, errs, warns, stats):
 
 def weather_forecast(doc, errs, warns, stats):
     """Prevision MET Norway: dias consecutivos y ordenados, maxima >= minima, temperaturas y lluvias posibles, avisos coherentes con los umbrales,
-    puntos dentro de su rango y al menos 300 regiones; aviso si la pasada tiene mas de 30 h."""
+    puntos dentro de su rango, al menos 300 regiones y, si hay provincias de España, las 50 con su comunidad; aviso si la pasada tiene mas de 30 h."""
     import datetime as _dt
     th = doc["thresholds"]; n = 0
-    for cc, regs in doc["points"].items():
-        for rid, p in regs.items():
-            n += 1; days = p.get("days") or []; prev = None
-            if not all(k in p for k in ("lat", "lon", "tz", "updatedAt")) or not (-90 <= p["lat"] <= 90 and -180 <= p["lon"] <= 180): errs.append("prevision %s-%s: punto sin lat/lon/tz/updatedAt validos" % (cc, rid)); continue
-            if any(not isinstance(r, list) or len(r) not in (5, 6) or not isinstance(r[0], str) or not all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in r[1:4]) or not isinstance(r[4], str) for r in days): errs.append("prevision %s-%s: fila de dia con forma incorrecta" % (cc, rid)); continue
-            if not 3 <= len(days) <= 9: errs.append("prevision %s-%s: %d dias" % (cc, rid, len(days))); continue
-            for i, r in enumerate(days):
-                d, hi, lo, rain, fl = r[:5]
-                if len(r) == 6 and i: errs.append("prevision %s-%s: dia parcial que no es el primero" % (cc, rid)); break
-                dd = _dt.date.fromisoformat(d)
-                if prev and (dd - prev).days != 1: errs.append("prevision %s-%s: dias no consecutivos en %s" % (cc, rid, d)); break
-                prev = dd
-                if not (-60 < lo <= hi < 60): errs.append("prevision %s-%s %s: max %s min %s" % (cc, rid, d, hi, lo)); break
-                if not 0 <= rain < 600: errs.append("prevision %s-%s %s: lluvia %s" % (cc, rid, d, rain)); break
-                want = ("F" if lo <= th["frostC"] else "") + ("H" if hi > th["heatC"] else "") + ("R" if rain >= th["rainMm"] else "")
-                if fl != want: errs.append("prevision %s-%s %s: avisos %r y deberian ser %r" % (cc, rid, d, fl, want)); break
+    provs = (doc.get("provinces") or {}).get("ES") or {}
+    if provs:
+        if len(provs) != 50: errs.append("prevision: %d provincias de España (se esperan 50)" % len(provs))
+        bad = sorted(k for k, v in provs.items() if v.get("parent") not in (doc["points"].get("ES") or {}) or not v.get("name"))
+        if bad: errs.append("prevision: provincias sin comunidad o sin nombre: %s" % bad[:5])
+    layers = [(cc, rid, p) for cc, regs in doc["points"].items() for rid, p in regs.items()] + [("ES", "prov-" + k, v) for k, v in provs.items()]
+    for cc, rid, p in layers:
+        n += not rid.startswith("prov-"); days = p.get("days") or []; prev = None
+        if not all(k in p for k in ("lat", "lon", "tz", "updatedAt")) or not (-90 <= p["lat"] <= 90 and -180 <= p["lon"] <= 180): errs.append("prevision %s-%s: punto sin lat/lon/tz/updatedAt validos" % (cc, rid)); continue
+        if any(not isinstance(r, list) or len(r) not in (5, 6) or not isinstance(r[0], str) or not all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in r[1:4]) or not isinstance(r[4], str) for r in days): errs.append("prevision %s-%s: fila de dia con forma incorrecta" % (cc, rid)); continue
+        if not 3 <= len(days) <= 9: errs.append("prevision %s-%s: %d dias" % (cc, rid, len(days))); continue
+        for i, r in enumerate(days):
+            d, hi, lo, rain, fl = r[:5]
+            if len(r) == 6 and i: errs.append("prevision %s-%s: dia parcial que no es el primero" % (cc, rid)); break
+            dd = _dt.date.fromisoformat(d)
+            if prev and (dd - prev).days != 1: errs.append("prevision %s-%s: dias no consecutivos en %s" % (cc, rid, d)); break
+            prev = dd
+            if not (-60 < lo <= hi < 60): errs.append("prevision %s-%s %s: max %s min %s" % (cc, rid, d, hi, lo)); break
+            if not 0 <= rain < 600: errs.append("prevision %s-%s %s: lluvia %s" % (cc, rid, d, rain)); break
+            want = ("F" if lo <= th["frostC"] else "") + ("H" if hi > th["heatC"] else "") + ("R" if rain >= th["rainMm"] else "")
+            if fl != want: errs.append("prevision %s-%s %s: avisos %r y deberian ser %r" % (cc, rid, d, fl, want)); break
     if n < 300: errs.append("prevision: solo %d regiones" % n)
     try:
         age = (_dt.datetime.now(_dt.timezone.utc) - _dt.datetime.strptime(doc["generatedAt"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=_dt.timezone.utc)).total_seconds() / 3600
