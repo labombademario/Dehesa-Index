@@ -26,10 +26,10 @@ escrito dairy.json 4 KB
 prices output ultimo año 2026 celdas 2860
 prices input ultimo año 2026 celdas 1980
 escrito prices.json 27 KB
-balance cereals ultimo año 2024 celdas 1155
-balance oilseeds ultimo año 2024 celdas 495
-balance rice ultimo año 2024 celdas 540
-balance sugar ultimo año 2024 celdas 390
+balance cereals ultimo año 2025 celdas 1232
+balance oilseeds ultimo año 2025 celdas 528
+balance rice ultimo año 2025 celdas 576
+balance sugar ultimo año 2025 celdas 416
 balance fert_active ultimo año 2025 celdas 32
 balance fert_tonnes ultimo año 2025 celdas 60
-escrito balance.json 18 KB
+escrito balance.json 19 KB
