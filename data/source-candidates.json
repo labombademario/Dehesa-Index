@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T14:48:44Z",
+ "generatedAt": "2026-12-13T01:38:35Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -2477,32 +2477,22 @@
    "country": "CH",
    "scope": "integrated",
    "institution": "Switzerland — FSO/BFS (Federal Statistical Office): economic accounts for agriculture (unit value statistics) and Agristat price indices",
-   "dataset": "Ya integrada (87 series en el catalogo unificado)",
+   "dataset": "Ya integrada (27 series en el catalogo unificado)",
    "products": [
-    "barley",
     "cattle",
     "eggs",
     "energy",
     "fertilizer",
     "fruit",
-    "maize",
     "milk",
-    "oats",
     "pigs",
     "potato",
     "poultry",
-    "rapeseed",
-    "rye",
-    "sheep",
-    "sugar",
-    "wheat",
-    "wine"
+    "sheep"
    ],
    "productsConfirmed": true,
    "metrics": [
-    "price",
-    "price_index",
-    "production"
+    "price_index"
    ],
    "frequency": "annual",
    "access": {
