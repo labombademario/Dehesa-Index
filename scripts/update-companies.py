@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 UA = "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"
 PAUSE = 0.35
 KEEP_RATIO = 0.6          # un pais que baja de este porcentaje de lo anterior no se acepta
-MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600}          # minimo de mataderos para aceptar un pais
+MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400}          # minimo de mataderos para aceptar un pais
 TYPES = ("m", "l", "p")   # m mataderos, l lacteas, p piensos
 
 def nrm(s): return re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
@@ -499,10 +499,63 @@ def it():
     for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
     return {"regions": regions, "hidden": hid, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": {"file": f.rsplit("/", 1)[-1]}}
 
+# ---------------------------------------------------------------- POLONIA (GIW, Lista de establecimientos aprobados Reg. 853/2004)
+PL_BASE = "https://zywnosc.wetgiw.gov.pl/spi/zatw/index.php?kodwoj=&kodpow=&szukanaNazwa=&szukanaMiejsc=&szukanyWni=&onpage=20&sekcja=%d&poprzedniaSekcja=%d&wyzn=0&gatunek=&kategoria=&lng=0&pagenbr=%d"
+PL_PAGE = "https://www.wetgiw.gov.pl/handel-eksport-import/listy-zakladow"
+PL_VOIV = {"02": "DS", "04": "KP", "06": "LU", "08": "LB", "10": "LD", "12": "MA", "14": "MZ", "16": "OP", "18": "PK", "20": "PD", "22": "PM", "24": "SL", "26": "SK", "28": "WN", "30": "WP", "32": "ZP"}
+PL_LEGAL = re.compile(r"(?<![a-z])(sp ?z ?o ?o|spolka|sp ?[jkpc]|s ?a|s ?c|spoldzielnia|spoldz|sm|osm|zm|grupa|holding|gmbh|ltd|bv|srl|sas|kombinat|polska|poland)(?![a-z])", re.I)
+def pl_entity(name):
+    """Solo personas juridicas o sociedades (el nombre trae la forma: sp. z o.o., S.A., sp. j., spoldzielnia...); lo demas puede ser un autonomo (nombre y apellido) y solo se cuenta."""
+    return bool(PL_LEGAL.search(re.sub(r"\s+", " ", nrm(name.replace("ł", "l").replace("Ł", "L")))))
+def pl_name(name):
+    """El registro mete a veces la direccion dentro del nombre: se corta en «ul.», en el codigo postal o en la coma que precede a una direccion con numero."""
+    n = re.split(r"\s+(?i:ul|al|pl|os)\.?\s*[A-ZŁŚŻŹĆŃÓa-ząćęłńóśźż]|\s\d{2}\s?-\s?\d{3}\b", name)[0].strip(" ,;-")
+    if "," in n:
+        pre, post = n.split(",", 1)
+        if re.search(r"\d", post) and pl_entity(pre): n = pre.strip()
+    return n.strip(" ,;-") or name
+def pl_rows(o, sec):
+    out = []; page = 1; pages = 1
+    while page <= pages:
+        t = fetch(o, PL_BASE % (sec, sec, page), t=60)
+        if page == 1:
+            m = re.search(r"(\d+)/(\d+)", re.sub(r"<[^>]+>", " ", t[t.find("ilosc:"):][:400]))
+            pages = int(m.group(2)) if m else 1
+        for r in re.findall(r"<tr[^>]*>(.*?)</tr>", t, re.S):
+            c = [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)]
+            if len(c) >= 6 and re.fullmatch(r"\d{8}", c[1]): out.append(c)
+        page += 1; time.sleep(0.4)
+    return out
+def pl():
+    o = opener(); seen = {}; hidden = {}
+    gn = geo_gn("PL")
+    for sec in (2, 3, 4, 10):
+        rows = pl_rows(o, sec)
+        if len(rows) < {2: 300, 10: 100}.get(sec, 1): raise ValueError("GIW: seccion %d con solo %d filas" % (sec, len(rows)))
+        for c in rows:
+            wni, name, addr, kat, sp = c[1], pl_name(clean(c[2])), clean(c[3]), c[4], c[5]
+            t = "l" if sec == 10 else ("m" if kat == "SH" else None)
+            rid = PL_VOIV.get(wni[:2])
+            if not t or not rid: continue
+            key = (t, wni)
+            if key in seen: continue
+            if not pl_entity(name): hidden.setdefault((rid, t), 0); hidden[(rid, t)] += 1; seen[key] = None; continue
+            m = re.match(r"^(\d\d-\d{3})\s+(.*)$", addr); cp = m.group(1) if m else ""; rest = m.group(2) if m else addr
+            town = re.split(r"\s+(ul\.|al\.|pl\.|os\.)|\s\d", rest)[0].strip() if rest else ""
+            det = "".join(sorted({{"S": "E"}.get(x, x) for x in sp if x in "BCOPSA"})) if t == "m" else ""
+            row = {"t": t, "n": name if name != name.upper() else title(name), "c": title(town) if town == town.upper() else town, "p": "", "d": det, "i": wni, "r": rid}
+            ll = gn[0].get(cp) or gn[0].get(cp.replace("-", ""))
+            put_geo(row, ll, "PL"); seen[key] = row
+    regions = {}; hid = {}
+    for v in seen.values():
+        if v: regions.setdefault(v.pop("r"), []).append(v)
+    for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
+    return {"regions": regions, "hidden": hid, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": {}}
+
 # ---------------------------------------------------------------- COORDENADAS (posicion aproximada: centro del municipio o del codigo postal)
 CENSUS_GAZ = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/%d_Gazetteer/%d_Gaz_place_national.zip"
 GN_ZIP = "https://download.geonames.org/export/zip/%s.zip"
-BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0)}
+BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3)}
 def in_bbox(cc, lat, lon): b = BBOX[cc]; return b[0] <= lat <= b[1] and (b[2] <= lon <= b[3] or (cc == "US" and lon >= 172.0))
 def gkey(s):
     k = nrm(s)
@@ -602,6 +655,7 @@ def put_geo(row, ll, cc):
 SRC = {"US": {"id": "usda_fsis_mpi", "url": US_PAGE, "name": "USDA FSIS, Meat, Poultry and Egg Product Inspection Directory"},
        "ES": {"id": "aesan_rgseaa", "url": ES_FORM, "name": "AESAN, Registro General Sanitario de Empresas Alimentarias (RGSEAA); MAPA, SILUM (alimentación animal)", "url2": SILUM},
        "FR": {"id": "dgal_agrements", "url": FR_PAGE, "name": "Ministère de l'Agriculture (DGAL), listes des établissements agréés CE"},
+       "PL": {"id": "giw_zaklady_zatwierdzone", "url": PL_PAGE, "name": "Główny Inspektorat Weterynarii, Wykaz zakładów zatwierdzonych (Reg. 853/2004)"},
        "IT": {"id": "salute_stabilimenti_poa", "url": IT_PAGE, "name": "Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (IODL 2.0)"},
        "UK": {"id": "fsa_approved_establishments", "url": UK_PAGE, "name": "Food Standards Agency, Approved Establishments (England and Wales)"}}
 def pack(cc, res, now):
@@ -646,7 +700,7 @@ def main():
                 for rows in res["regions"].values():
                     for r in rows:
                         if "g" not in r and r["t"] != "p": put_geo(r, es_place(gn, r["p"], r["c"]), "ES")
-            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it}[cc]()
+            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl}[cc]()
             if opt("--save-raw"): Path(opt("--save-raw") + "." + cc).write_text(json.dumps(res, ensure_ascii=False))
             files, idx = pack(cc, res, now)
             tot = sum(f["counts"]["m"] for f in files.values())

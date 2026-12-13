@@ -6494,6 +6494,32 @@
    "evidence": "Ficha de GeoNames y ficheros zip leídos el 13 dic 2026.",
    "notes": "Coordenadas aproximadas de los puntos del mapa de empresas (ES, FR, UK, IT).",
    "short": "GeoNames"
+  },
+  "giw_zaklady_zatwierdzone": {
+   "name": "Główny Inspektorat Weterynarii (PL) — Wykaz zakładów zatwierdzonych (Reg. 853/2004)",
+   "url": "https://www.wetgiw.gov.pl/handel-eksport-import/listy-zakladow",
+   "country": "PL",
+   "licenseId": "PL-PSI-UNSPECIFIED",
+   "licenseName": "Sin licencia explícita: el pie de la web dice «Wszelkie prawa zastrzeżone»; registro público de un organismo oficial (reutilización de información del sector público)",
+   "licenseUrl": "https://www.wetgiw.gov.pl/handel-eksport-import/listy-zakladow",
+   "attributionText": "Fuente: Główny Inspektorat Weterynarii, wykaz zakładów zatwierdzonych",
+   "additionalRestrictions": "Pendiente de decisión de Mario antes de publicar datos: la web reserva derechos y no declara licencia abierta. Pipeline listo pero desactivado por defecto (opt-in con --only PL).",
+   "commercialUse": "unclear",
+   "derivatives": "unclear",
+   "redistribution": "unclear",
+   "attributionRequired": true,
+   "thirdPartyExceptions": false,
+   "thirdPartyNote": null,
+   "verifiedAt": "2026-12-13",
+   "status": "PENDING",
+   "used": false,
+   "aliases": [],
+   "confidence": "low",
+   "legalConfidence": "PENDING",
+   "legalConfidenceReason": "Registro público obligatorio, pero sin declaración de licencia y con reserva general de derechos en el pie.",
+   "evidence": "Páginas de la lista (zywnosc.wetgiw.gov.pl/spi/zatw) y del GIW leídas el 13 dic 2026: tablas HTML sin aviso de licencia; pie «© Copyright Główny Inspektorat Weterynarii. Wszelkie prawa zastrzeżone».",
+   "notes": "Extractor en scripts/update-companies.py (pl()); datos generados en local sin publicar.",
+   "short": "GIW PL"
   }
  },
  "files": {

@@ -49,7 +49,10 @@ eq("in_bbox GB", m.in_bbox("GB", 51.5, -0.1), True); eq("in_bbox GB fuera", m.in
 for n, e in [("LES SALOIRS DE LOUIS", False), ("FERRARI SABINE", True), ("NESTLE FRANCE", False), ("GAEC LES 4 SAISONS", False), ("DUPONT JEAN", True), ("SAVOIE FROMAGES", False), ("PRADAL & FILS", False)]:
     eq("fr_person " + n, m.fr_person(n), e)
 eq("FR_FARM", bool(m.FR_FARM.search(m.nrm("GAEC LES PRES"))), True); eq("FR_FARM no", bool(m.FR_FARM.search(m.nrm("LACTALIS"))), False)
+for n, e in [("Skup i Ubój Zwierząt Rzeźnych, Sprzedaż Mięsa Leszek Wroński", False), ("Smolarek S.A.", True), ("Zakład Przetwórstwa Mięsa \"Matthias\" Sp. z o.o.", True), ("Okręgowa Spółdzielnia Mleczarska w Bidzinach", True), ("Jan Kowalski Ubój", False)]:
+    eq("pl_entity " + n[:30], m.pl_entity(n), e)
+eq("in_bbox PL", m.in_bbox("PL", 52.2, 21.0), True)
 # IMS (FDA): parser de plantas, nombres
 eq("ims_name", m.ims_name("ACME DY"), "Acme Dairy")
 if fails: print("FALLOS:"); [print(" -", x) for x in fails]; sys.exit(1)
-print("OK: test-companies (%d comprobaciones)" % 71)
+print("OK: test-companies (%d comprobaciones)" % 77)
