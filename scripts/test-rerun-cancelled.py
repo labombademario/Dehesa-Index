@@ -43,6 +43,8 @@ late_cases = [
     ("sin cron -> no", DOC(FRESH, [L("update-y.yml", crons=())]), [], []),
     ("no es workflow update- -> no", DOC(FRESH, [L("quality.yml")]), [], []),
     ("ya lanzada 3 veces hoy -> no", DOC(FRESH, [L("update-news.yml")]), [run(310 + k, "update-news.yml", "2026-10-09T1%d:00:00Z" % k, concl="success", event="workflow_dispatch") for k in range(3)], []),
+    ("nuevo sin ejecutar con ciclo de 6 h -> lanzar", DOC(FRESH, [L("update-weather-forecast.yml", status="not_run", expectedEveryHours=6.0)]), [], ["update-weather-forecast.yml"]),
+    ("nuevo sin ejecutar mensual -> esperar a su cron", DOC(FRESH, [L("update-z.yml", status="not_run", expectedEveryHours=720.0)]), [], []),
     ("estado con mas de 6 h -> lanzar el del estado", DOC("2026-10-09T10:00:00Z", []), [], ["update-pipeline-status.yml"]),
     ("estado reciente -> no", DOC(FRESH, []), [], []),
     ("estado reciente (observatorio) pero derivados «late» -> lanzar el del estado", DOC(FRESH, [L("update-pipeline-status.yml", last={"startedAt": "2026-10-09T20:00:00Z"})]), [], ["update-pipeline-status.yml"]),

@@ -58,7 +58,10 @@ def decide_late(doc, runs, now):
     if stale and not blocked(STATUS, 2): out.append(("dispatch", ".github/workflows/" + STATUS, 0))
     for it in doc.get("pipelines", []):
         wf = it.get("workflow", "")
-        if it.get("status") != "late" or not wf.startswith("update-") or wf == STATUS: continue
+        # «not_run»: un workflow nuevo cuyo primer cron GitHub se salto se queda asi para siempre (nunca pasa a «late»). Si su ciclo es de un dia
+        # o menos, ya le toco correr al menos una vez: se lanza igual que lo atrasado. Los de ciclo largo (semanal, mensual) esperan a su cron.
+        first = it.get("status") == "not_run" and (it.get("expectedEveryHours") or 999) <= 24
+        if (it.get("status") != "late" and not first) or not wf.startswith("update-") or wf == STATUS: continue
         if not it.get("crons") or it.get("sourceUnavailable"): continue
         if blocked(wf, 2): continue
         out.append(("dispatch", ".github/workflows/" + wf, 0))
