@@ -687,7 +687,7 @@ def write_search(out, now):
 def main():
     a = sys.argv[1:]
     def opt(k, d=None): return a[a.index(k) + 1] if k in a else d
-    only = (opt("--only") or "US,ES,FR,UK,IT").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
+    only = (opt("--only") or "US,ES,FR,UK,IT,PL").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     try: index = json.loads((out / "index.json").read_text())
     except Exception: index = {}

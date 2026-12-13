@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T13:53:27Z",
+ "generatedAt": "2026-12-13T17:29:57Z",
  "summary": {
-  "sources": 218,
+  "sources": 219,
   "sourcesApto": 202,
-  "sourcesCondiciones": 9,
+  "sourcesCondiciones": 10,
   "sourcesNoApto": 7,
   "datasets": 445,
-  "datasets_apto": 304,
-  "datasets_condiciones": 129,
+  "datasets_apto": 303,
+  "datasets_condiciones": 130,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
-  "datasets_reviewBeforeSelling": 0,
+  "datasets_reviewBeforeSelling": 1,
   "derived": 50
  },
  "sources": {
@@ -382,6 +382,10 @@
   "gisco_nuts": {
    "name": "Eurostat GISCO — NUTS 2021 administrative boundaries (© EuroGeographics)",
    "verdict": "apto"
+  },
+  "giw_zaklady_zatwierdzone": {
+   "name": "Główny Inspektorat Weterynarii (PL) — Wykaz zakładów zatwierdzonych (Reg. 853/2004)",
+   "verdict": "condiciones"
   },
   "gov_ie_dafm": {
    "name": "Department of Agriculture, Food and the Marine (gov.ie) — BISS, CRISS y CISYF",

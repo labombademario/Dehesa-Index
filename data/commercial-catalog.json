@@ -1,21 +1,21 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T13:53:27Z",
+ "generatedAt": "2026-12-13T17:29:57Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
  },
  "summary": {
-  "sources": 218,
+  "sources": 219,
   "sourcesApto": 202,
-  "sourcesCondiciones": 9,
+  "sourcesCondiciones": 10,
   "sourcesNoApto": 7,
   "datasets": 445,
-  "datasets_apto": 304,
-  "datasets_condiciones": 129,
+  "datasets_apto": 303,
+  "datasets_condiciones": 130,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
-  "datasets_reviewBeforeSelling": 0,
+  "datasets_reviewBeforeSelling": 1,
   "derived": 50
  },
  "sources": [
@@ -1589,6 +1589,24 @@
    "redistribution": "yes",
    "attribution": "Administrative boundaries: © EuroGeographics, © UN-FAO, © Turkstat; source: Eurostat GISCO",
    "conditions": "The administrative boundaries are free to use for any purpose with the attribution above (GISCO statistical units terms). We simplify the polygons."
+  },
+  {
+   "id": "giw_zaklady_zatwierdzone",
+   "name": "Główny Inspektorat Weterynarii (PL) — Wykaz zakładów zatwierdzonych (Reg. 853/2004)",
+   "url": "https://www.wetgiw.gov.pl/handel-eksport-import/listy-zakladow",
+   "country": "PL",
+   "licenseId": "PL-PSI-UNSPECIFIED",
+   "licenseName": "Sin licencia explícita: el pie de la web dice «Wszelkie prawa zastrzeżone»; registro público de un organismo oficial (reutilización de información del sector público)",
+   "licenseUrl": "https://www.wetgiw.gov.pl/handel-eksport-import/listy-zakladow",
+   "verdict": "condiciones",
+   "status": "VERIFIED",
+   "legalConfidence": "MEDIUM",
+   "commercialUse": "conditional",
+   "derivatives": "conditional",
+   "redistribution": "conditional",
+   "attribution": "Fuente: Główny Inspektorat Weterynarii, wykaz zakładów zatwierdzonych",
+   "conditions": "Decisión de Mario (13 dic 2026): publicar. El pie de la web del GIW reserva los derechos y no declara licencia abierta; se trata de un registro público oficial, citado con atribución y sin contactos. Revisable: si el GIW lo pide, se retira.",
+   "reviewBeforeSelling": true
   },
   {
    "id": "gov_ie_dafm",
@@ -4532,7 +4550,7 @@
   {
    "path": "data/companies/",
    "scope": "carpeta",
-   "verdict": "apto",
+   "verdict": "condiciones",
    "sources": [
     "aesan_rgseaa",
     "dgal_agrements",
@@ -4540,10 +4558,14 @@
     "fda_medicated_feed",
     "fsa_approved_establishments",
     "geonames_postal",
+    "giw_zaklady_zatwierdzone",
     "mapa_es",
     "salute_stabilimenti_poa",
     "us_census_gazetteer",
     "usda_fsis_mpi"
+   ],
+   "reviewBeforeSelling": [
+    "giw_zaklady_zatwierdzone"
    ]
   },
   {

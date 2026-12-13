@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T17:01:55Z",
+ "generatedAt": "2026-12-13T17:29:58Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -14,9 +14,9 @@
   "gate": "READY solo si el registro dice VERIFIED con uso comercial y derivados = yes. licenseClaim recoge lo que dicen las notas del proyecto y nunca cuenta como licencia."
  },
  "summary": {
-  "total": 248,
+  "total": 249,
   "byStatus": {
-   "ACTIVE": 218,
+   "ACTIVE": 219,
    "BLOCKED": 8,
    "DISCOVERED": 18,
    "LICENSE_REVIEW": 2,
@@ -5445,6 +5445,45 @@
     "result": "READY",
     "reasons": [
      "Registro: VERIFIED, uso comercial y derivados permitidos"
+    ]
+   },
+   "ingestionStatus": "ACTIVE",
+   "technicalBlockers": [],
+   "canStart": false,
+   "evidence": [
+    "data/license-registry.json"
+   ]
+  },
+  {
+   "sourceId": "giw_zaklady_zatwierdzone",
+   "registryId": "giw_zaklady_zatwierdzone",
+   "country": "PL",
+   "scope": "integrated",
+   "institution": "Główny Inspektorat Weterynarii (PL) — Wykaz zakładów zatwierdzonych (Reg. 853/2004)",
+   "dataset": "Ya integrada (ficheros propios fuera del catalogo unificado)",
+   "products": [],
+   "productsConfirmed": false,
+   "metrics": [],
+   "frequency": "unknown",
+   "access": {
+    "api": null,
+    "csv": null,
+    "json": null
+   },
+   "licenseStatus": "VERIFIED",
+   "licenseId": "PL-PSI-UNSPECIFIED",
+   "commercialReuse": "conditional",
+   "derivatives": "conditional",
+   "attribution": "Fuente: Główny Inspektorat Weterynarii, wykaz zakładów zatwierdzonych",
+   "lastChecked": "2026-12-13",
+   "verification": "REGISTRY",
+   "legalConfidence": "MEDIUM",
+   "registryAlignment": "ALIGNED",
+   "datasetIdentified": true,
+   "gate": {
+    "result": "NOT_READY",
+    "reasons": [
+     "VERIFIED pero con condiciones no inequivocas: uso comercial conditional, derivados conditional"
     ]
    },
    "ingestionStatus": "ACTIVE",
