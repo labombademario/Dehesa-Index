@@ -36,9 +36,12 @@ def num(s): return round(float(s.replace(",", ".")), 2)
 def parse(x):
     """Texto de una nota de la Vlada -> (fecha de entrada en vigor, [gasolina, gasoleo, gasoleo azul], [gasoleo sin medidas, azul sin medidas]) o None."""
     cut = x.find("Da nema mjera"); a, b = (x[:cut], x[cut:]) if cut > 0 else (x, "")
+    # Antes de los precios la nota cita las primas y la trosarina por litro («... 0,01 EUR/l za benzinsko gorivo ...»): esas cifras NO son precios.
+    # Los precios finales solo cuentan desde «Nove cijene iznosit će» (si la frase falta, la nota no sirve y se salta).
+    ini = a.find("Nove cijene iznosit"); pa = a[ini:] if ini >= 0 else a      # pa = tramo con los precios; la fecha («stupa na snagu») va antes, en a
     def pr(s, k):
         m = re.search(r"(\d+,\d{2}) EUR/l za " + k, s); return num(m.group(1)) if m else None
-    cur = [pr(a, "benzinsko gorivo"), pr(a, "dizelsko gorivo"), pr(a, "plavi dizel")]
+    cur = [pr(pa, "benzinsko gorivo"), pr(pa, "dizelsko gorivo"), pr(pa, "plavi dizel")]
     if cur[1] is None or cur[2] is None: return None
     sn = re.search(r"stupa na snagu (\d{1,2})\. (\w+) (20\d\d)", a)
     if sn and sn.group(2) in MES: d = datetime.date(int(sn.group(3)), MES[sn.group(2)], int(sn.group(1)))
@@ -78,8 +81,7 @@ def official(old):
         p = parse(x)
         if not p: continue
         d, cur, nm = p
-        for v in cur + nm:
-            if v is not None and not 0.3 < v < 3.5: raise ValueError("precio fuera de rango en %s: %s %s" % (u, cur, nm))
+        if any(v is not None and not 0.3 < v < 3.5 for v in cur + nm): print("AVISO: precio fuera de rango, nota saltada:", u, cur, nm); continue
         if cur[2] >= cur[1]: print("AVISO: azul >= gasoleo en", u, cur); continue
         row = [d, cur[0], cur[1], cur[2], nm[0], nm[1]]
         if d not in rows or rows[d][4] is None and row[4] is not None: rows[d] = row; new += 1
