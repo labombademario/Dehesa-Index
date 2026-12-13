@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T14:45:06Z",
+ "generatedAt": "2026-12-13T01:34:10Z",
  "summary": {
   "files": 104,
   "errors": 0,
@@ -475,23 +475,23 @@
     "DE/de-mo-pcatlhs-a4100-thshd: salto 696601 -> 831344 en 2019-S2 (mediana previa 856)",
     "DE/de-mo-pcatlhs-a4200-thshd: salto 10.3 -> 10155 en 2019-S1 (mediana previa 12.2)",
     "DE/de-mo-pcatlhs-a4200-thshd: salto 10155 -> 12735 en 2019-S2 (mediana previa 12.2)",
-    "BE/be-mo-irspec-exp-ncbir-thsm3: salto 15.8 -> 55.76 en 2022 (mediana previa 2.09)",
     "BE/be-mo-tebio-r5220p-thst: salto 229.1 -> 517.9 en 2021 (mediana previa 20.2)",
     "PT/pt-mo-aq4b-mio: salto 0 -> 58.09 en 2022 (mediana previa 1.38)",
     "PT/pt-mo-irspec-imp-cfir-thsm3: salto 5.5 -> 66.71 en 2015 (mediana previa 1.78)",
-    "PT/pt-mo-tebio-r5220p-thst: salto 0.007 -> 20.051 en 2013 (mediana previa 0.069)"
+    "PT/pt-mo-tebio-r5220p-thst: salto 0.007 -> 20.051 en 2013 (mediana previa 0.069)",
+    "PT/pt-mo-tebio-r5220p-thst: salto 20.051 -> 32.202 en 2014 (mediana previa 0.069)"
    ],
    "stats": {
     "series": 1867,
-    "points": 67128,
+    "points": 67605,
     "lines": 0
    },
-   "generatedAt": "2026-11-12T07:45:35Z",
+   "generatedAt": "2026-12-12T22:32:46Z",
    "info": [
     "ES/es-mo-irspec-exp-cfir-thsm3: salto 24.87 -> 117.29 en 2014 (mediana previa 1.46) [KNOWN_VERIFIED_ANOMALY]",
     "ES/es-mo-irspec-exp-cfir-thsm3: salto 42.32 -> 1271.18 en 2024 (mediana previa 24.9) [KNOWN_VERIFIED_ANOMALY]"
    ],
-   "nWarnings": 116,
+   "nWarnings": 115,
    "nErrors": 0
   },
   {
@@ -1052,7 +1052,7 @@
     "points": 9086,
     "lines": 0
    },
-   "generatedAt": "2026-12-11T23:48:00Z",
+   "generatedAt": "2026-12-12T22:31:40Z",
    "info": [],
    "nWarnings": 11,
    "nErrors": 0
@@ -1441,11 +1441,11 @@
    "errors": [],
    "warnings": [],
    "stats": {
-    "series": 87,
-    "points": 3150,
+    "series": 27,
+    "points": 750,
     "lines": 0
    },
-   "generatedAt": "2026-11-12T07:59:39Z",
+   "generatedAt": "2026-12-12T22:46:50Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1845,10 +1845,10 @@
    "warnings": [],
    "stats": {
     "series": 149,
-    "points": 30098,
+    "points": 30247,
     "lines": 0
    },
-   "generatedAt": "2026-11-12T09:06:52Z",
+   "generatedAt": "2026-12-13T00:01:43Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0

@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T00:52:00Z",
+ "generatedAt": "2026-12-13T01:34:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 334,
-  "late": 2,
+  "ok": 333,
+  "late": 3,
   "error": 14,
   "not_run": 0,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-12T18:02:25.443551+00:00",
   "repoGeneratedAt": "2026-12-12T18:02:25.443551+00:00",
-  "checkedAt": "2026-12-13T00:52:00Z"
+  "checkedAt": "2026-12-13T01:34:00Z"
  },
  "pipelines": [
   {
@@ -1925,7 +1925,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 8.0
   },
   {
@@ -4553,13 +4553,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-26T19:09:57Z",
-    "durationSec": 259,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45881559715"
+    "startedAt": "2026-12-13T01:22:20Z",
+    "durationSec": 277,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49050718481"
    },
    "recent": {
-    "runs": 3,
-    "success": 3,
+    "runs": 4,
+    "success": 4,
     "failed": 0
    },
    "status": "ok",
@@ -5622,7 +5622,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-13T00:39:04Z"
+     "lastChange": "2026-12-13T00:54:47Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5710,8 +5710,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48987046907"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
@@ -6743,13 +6743,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-04T07:01:09Z",
-    "durationSec": 49,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47285840571"
+    "startedAt": "2026-12-13T01:36:00Z",
+    "durationSec": 48,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49051942416"
    },
    "recent": {
-    "runs": 5,
-    "success": 5,
+    "runs": 6,
+    "success": 6,
     "failed": 0
    },
    "status": "ok",
