@@ -4,9 +4,9 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 209 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
+Resumen: 215 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
 
-## VERIFIED (209)
+## VERIFIED (215)
 
 una pagina oficial concede explicitamente la reutilizacion (uso comercial y derivados) con o sin atribucion.
 
@@ -89,6 +89,8 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `eurostat` | Eurostat | EU | EU-REUSE-2011-833 | conditional/si | si | 17680 | Modified data must be flagged prominently with a note that Eurostat is not responsible for the changes. Logos and trademarks excluded. |
 | `eurostat_comext` | Eurostat — Comext international trade in goods | EU | EU-REUSE-2011-833 | conditional/si | si | 2240 | Modified data must be flagged. Not commercially redisseminable: EFTA reporters' trade data and Austria trade data at CN 8-digit level (keep … |
 | `fadn_fsdn` | European Commission - FADN/FSDN public database (standard results) | EU | EU-REUSE-2011-833 | si/si | si | 0 | Reuse allowed with acknowledgement of the source; changes must be indicated. The agridata pages themselves state no licence and point to a d… |
+| `fda_ims` | FDA — Interstate Milk Shippers (IMS) List | US | US-PD | si/si | si | 0 | No usar el nombre ni el logotipo de la FDA para sugerir respaldo. Solo plantas de leche de Grado A de la lista trimestral; no es el censo de… |
+| `fda_medicated_feed` | FDA — Medicated Feed Mill Licences by State (CVM) | US | US-PD | si/si | si | 0 | No usar el nombre ni el logotipo de la FDA para sugerir respaldo. Solo fábricas con licencia de pienso medicado: una parte de las fábricas d… |
 | `fed_board` | Federal Reserve Board (H.15 Selected Interest Rates, effective federal funds rate) | US | US-PD | si/si | si | 10 | Cite the Board as the source. Board seals, logos and insignia need its written permission and are not used. No endorsement implied. Third-pa… |
 | `fek_gr` | Εφημερίς της Κυβερνήσεως (ΦΕΚ) — Υ.Α. 519/135068/2023 και 520/135074/2023 | EL | PUBLIC-LAW | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el ΦΕΚ. Los textos se leyeron en copias de prensa jurídica (forin.gr), no en et.gr, y e… |
 | `finlex_fi` | Ley 1332/2022 (viljelijätuet) y ley 1334/2022 (toimeenpano), decretos 77/2023, 1384/2022, 65/2023, 86/2026 y 1431/2025; guía Ruokavirasto 2026 | FI | CC-BY-4.0 | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el texto oficial. Las guías, fichas y tablas de tasas de los ministerios y agencias pag… |
@@ -96,6 +98,8 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `foag_ch` | Switzerland — FOAG/BLW (Federal Office for Agriculture), Agricultural market data (Marktzahlen) | CH | OPENDATA-SWISS-BY | si/si | si | 118 | Cite author, title and link to the dataset. Only FOAG-produced Swiss series are used; the foreign comparison series that appear in the same … |
 | `forest_research` | Forest Research (UK), Timber Price Indices (official statistics) | GB | OGL-UK-3.0 | si/si | si | 0 |  |
 | `franceagrimer` | FranceAgriMer (VISIONet) | FR | LO-2.0 | si/si | si | 214 | Citar siempre la fuente (FranceAgriMer) y la fecha; mantener la integridad de los datos; no implica respaldo oficial. La licencia no cubre d… |
+| `fsa_approved_establishments` | Food Standards Agency (UK) — Approved Establishments (England and Wales) | UK | OGL-UK-3.0 | si/si | si | 0 | No sugerir respaldo de la FSA. Solo Inglaterra y Gales (Escocia e Irlanda del Norte tienen otros registros). No se muestran nombres que pare… |
+| `geonames_postal` | GeoNames — postal codes | INT | CC-BY-4.0 | si/si | si | 0 | Atribución obligatoria; sin garantías. Solo centros de municipio o código postal. |
 | `geosphere_austria` | GeoSphere Austria — Data Hub (WINFORE v2, SPEI) | AT | CC-BY-4.0 | si/si | si | 0 | Citar la fuente e indicar los cambios. |
 | `gesetze_im_internet` | Gesetze im Internet (BMJ / Bundesamt für Justiz) — GAPDZG and GAPDZV | DE | CUSTOM | si/si | si | 0 | The site's Impressum (read 2026-10-08) states no licence or reuse terms and disclaims liability for completeness and correctness; the basis … |
 | `gisco_nuts` | Eurostat GISCO — NUTS 2021 administrative boundaries (© EuroGeographics) | EU | EC-REUSE-EUROGEOGRAPHICS | si/si | si | 0 | The administrative boundaries are free to use for any purpose with the attribution above (GISCO statistical units terms). We simplify the po… |
@@ -167,6 +171,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `rivm_lmm` | RIVM — Landelijk Meetnet effecten Mestbeleid (LMM), datatool waterkwaliteit | NL | CC-BY-4.0 | si/si | si | 0 |  |
 | `rivm_stikstof` | RIVM — Monitor Stikstofdepositie in Natura 2000-gebieden | NL | CC0-1.0 | si/si | no | 0 |  |
 | `rvo` | RVO (Rijksdienst voor Ondernemend Nederland) — market statistics (pigs, calves, cattle, milk) | NL | CUSTOM | si/si | si | 0 | No formal licence name (not CC0/CC BY); the open-data page states re-use is allowed and lists the market-ordering statistics for cereals, ca… |
+| `salute_stabilimenti_poa` | Italy — Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (Reg. CE 853/2004) | IT | IODL-2.0 | si/si | si | 0 | Atribución obligatoria. El fichero indica que algunas coordenadas proceden de OpenStreetMap: no se usan; la posición del mapa sale de GeoNam… |
 | `scb_se` | Sweden — Statistics Sweden (SCB): statistical database (CPI, PPI, fertiliser sales) | SE | CC0-1.0 | si/si | si | 39 | SCB publishes its statistics database under CC0; credit is given anyway. API limit 10 calls per 10 s. |
 | `scottish_government` | Scottish Government (RESAS) — agricultural statistics | UK | OGL-UK-3.0 | si/si | si | 143 | Excluye logotipos y elementos gráficos. |
 | `sejm_eli` | Sejm de la República de Polonia — API ELI del Dziennik Ustaw (ustawy y rozporządzenia) | PL | PUBLIC-LAW | si/si | si | 0 | Cifras y reglas son extractos transcritos a mano; manda el texto publicado en el Dziennik Ustaw. No se leyeron los términos de uso de la API… |
@@ -191,6 +196,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `ttb` | Alcohol and Tobacco Tax and Trade Bureau, U.S. Department of the Treasury (wine statistics) | US | US-PD | si/si | no | 7 | La excepcion del aviso son los sellos oficiales, nombres y simbolos de TTB; no se usan. Las estadisticas son agregadas (sin datos de empresa… |
 | `uradni_list_rs` | Uredba o neposrednih plačilih iz strateškega načrta skupne kmetijske politike 2023–2027 (Ur. l. RS 17/23) con sus reformas 63/23, 113/23, 2/24, 30/24, 83/24, 2/25, 36/25 y 107/25; Uredba o izvedbi intervencij kmetijske politike za leto 2026 | SI | PUBLIC-LAW | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el texto oficial. Las guías, fichas y tablas de tasas de los ministerios y agencias pag… |
 | `uruguay_datos_abiertos` | Uruguay - Catalogo de datos abiertos (INIA, MGAP, URSEA, Ministerio de Ambiente) | UY | odc-uy | si/si | si | 43 | Identificar proveedor, licencia y conjunto; declarar las modificaciones. No extender a logos ni a materiales de terceros. |
+| `us_census_gazetteer` | US Census Bureau — Gazetteer Files (places) | US | US-PD | si/si | si | 0 | Solo centros de municipio para la posición aproximada en el mapa. |
 | `us_drought_monitor` | U.S. Drought Monitor (NDMC, USDA, NOAA) | US | CUSTOM | unclear/unclear | si | 0 | Footer shows an NDMC (University of Nebraska-Lincoln) copyright notice; no terms for the statistics web service. Written confirmation advisa… |
 | `us_tariffs` | USITC Harmonized Tariff Schedule, CBP trade remedies, USTR | US | US-PD | si/si | no | 0 | The HTS is legally binding only in its official publication: label derived rates as informational. |
 | `usbr_rise` | U.S. Bureau of Reclamation — RISE (Reclamation Information Sharing Environment) | US | US-PD | si/si | no | 0 |  |
