@@ -6,7 +6,7 @@
   "ok": 333,
   "late": 3,
   "error": 14,
-  "not_run": 0,
+  "not_run": 1,
   "unknown": 0
  },
  "global": "error",
@@ -8105,6 +8105,23 @@
    },
    "status": "ok",
    "expectedEveryHours": 744.0
+  },
+  {
+   "workflow": "update-weather-forecast.yml",
+   "name": "Update 7-day weather forecast by region (MET Norway Locationforecast, CC BY 4.0)",
+   "crons": [
+    "37 2,8,14,20 * * *"
+   ],
+   "nextRun": "2026-12-13T08:37:00Z",
+   "files": [
+    {
+     "path": "data/weather-forecast.json"
+    }
+   ],
+   "last": null,
+   "recent": null,
+   "status": "not_run",
+   "expectedEveryHours": 6.0
   },
   {
    "workflow": "update-weekly-blog.yml",

@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T16:27:00Z",
+ "generatedAt": "2026-12-13T02:29:31Z",
  "summary": {
-  "sources": 208,
-  "sourcesApto": 192,
+  "sources": 209,
+  "sourcesApto": 193,
   "sourcesCondiciones": 9,
   "sourcesNoApto": 7,
-  "datasets": 443,
-  "datasets_apto": 302,
+  "datasets": 444,
+  "datasets_apto": 303,
   "datasets_condiciones": 129,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
@@ -493,6 +493,10 @@
   },
   "mb_agri": {
    "name": "Manitoba Agriculture — Cattle, Sheep and Goat Prices (subastas de Manitoba)",
+   "verdict": "apto"
+  },
+  "met_norway": {
+   "name": "MET Norway (Norwegian Meteorological Institute) — Locationforecast 2.0 (previsión del tiempo)",
    "verdict": "apto"
   },
   "met_office": {

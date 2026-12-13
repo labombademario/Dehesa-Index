@@ -2115,6 +2115,12 @@
   "source-watch.json": [
    "source-watch",
    []
+  ],
+  "weather-forecast.json": [
+   "weather-forecast",
+   [
+    "weather_forecast"
+   ]
   ]
  },
  "globs": {

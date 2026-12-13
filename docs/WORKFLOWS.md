@@ -2,7 +2,7 @@
 
 Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estado, la duracion y la proxima ejecucion de cada uno estan en `data/pipeline-status.json`.
 
-363 workflows (312 generados desde `sources.yml`, 51 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
+364 workflows (313 generados desde `sources.yml`, 51 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
 
 ## Hallazgos a revisar (no son fallos: un script o una salida compartida puede ser intencionado)
 
@@ -380,6 +380,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-usda-calendar.yml | generado | semanal (1-5) | detect-revisions.py, gen-workflows.py, update-usda-calendar.py | usda-calendar.json | finish, validate-files |
 | update-usda-psd.yml | a mano | mensual | update-usda-psd.mjs | supply-demand-map.json, supply-demand.json, world-production.json | finish, validate-files |
 | update-wb-panel-prices.yml | a mano | mensual | build-wb-panel-obs.py | - | price-engine, publish |
+| update-weather-forecast.yml | generado | varias veces al dia | detect-revisions.py, gen-workflows.py, update-weather-forecast.py | weather-forecast.json | finish, validate-files |
 | update-wine-prices.yml | generado | semanal (4) | detect-revisions.py, gen-workflows.py, update-wine-prices.py | france-extras-stats.json, wine-prices.json | finish, validate-files |
 | update-wood-energy.yml | generado | semanal (3) | detect-revisions.py, gen-workflows.py, update-wood-energy.py | wood-energy.json | finish, validate-files |
 | update-wood-prices-de.yml | generado | semanal (3) | detect-revisions.py, gen-workflows.py, update-wood-prices-de.py | wood-prices-de.json | finish, validate-files |

@@ -6234,6 +6234,32 @@
    "short": "Pesca de Galicia (Xunta)",
    "legalConfidence": "HIGH",
    "legalConfidenceReason": "Texto oficial explícito que concede la reutilización (también comercial y con modificación) con dos condiciones."
+  },
+  "met_norway": {
+   "name": "MET Norway (Norwegian Meteorological Institute) — Locationforecast 2.0 (previsión del tiempo)",
+   "url": "https://api.met.no/weatherapi/locationforecast/2.0/documentation",
+   "country": "NO",
+   "licenseId": "CC-BY-4.0",
+   "licenseName": "Creative Commons Attribution 4.0 International y Norwegian Licence for Open Government Data (NLOD) 2.0",
+   "licenseUrl": "https://api.met.no/doc/License",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attributionRequired": true,
+   "attributionText": "Datos de MET Norway (CC BY 4.0), procesados por Dehesa Index",
+   "additionalRestrictions": "Condiciones de la API (https://api.met.no/doc/TermsOfService): identificarse con un User-Agent con contacto, no pasar de 20 peticiones por segundo, coordenadas con 4 decimales como máximo y no repetir peticiones antes de que caduque la respuesta. Los iconos del tiempo (MIT) no se usan.",
+   "thirdPartyExceptions": false,
+   "thirdPartyNote": null,
+   "verifiedAt": "2026-12-13",
+   "status": "VERIFIED",
+   "confidence": "high",
+   "evidence": "Página de licencia de api.met.no leída el 13 dic 2026: «all data and products are licensed under the NLOD 2.0 and Creative Commons 4.0 BY International licences»; pide citar a MET Norway («Data from MET Norway»).",
+   "used": true,
+   "aliases": [],
+   "notes": "data/weather-forecast.json (scripts/update-weather-forecast.py): previsión a 7 días de un punto por región para region.html.",
+   "short": "MET Norway",
+   "legalConfidence": "HIGH",
+   "legalConfidenceReason": "VERIFIED: licencia explícita CC BY 4.0 / NLOD 2.0 en la documentación oficial de la API."
   }
  },
  "files": {
@@ -9141,6 +9167,12 @@
     "luke_fi"
    ],
    "notes": "Finlandia por gran región NUTS 2: explotaciones por orientación productiva (2011-último año) y vacas lecheras y cerdos de cebo por tamaño del rebaño, de las bases de Luke por maakunta (yrirak 0400, kotlkm 0300 y 0500; scripts/update-fi-sector.py), sumadas por región. Los valores ocultos por secreto estadístico quedan vacíos y arrastran el hueco a la suma. Cita: Luke."
+  },
+  "data/weather-forecast.json": {
+   "sources": [
+    "met_norway"
+   ],
+   "notes": "Previsión a 7 días por región (scripts/update-weather-forecast.py) de la API Locationforecast de MET Norway: máxima, mínima, lluvia y avisos con umbrales propios de Dehesa Index."
   }
  },
  "derived": [

@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T16:27:00Z",
+ "generatedAt": "2026-12-13T02:29:31Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
  },
  "summary": {
-  "sources": 208,
-  "sourcesApto": 192,
+  "sources": 209,
+  "sourcesApto": 193,
   "sourcesCondiciones": 9,
   "sourcesNoApto": 7,
-  "datasets": 443,
-  "datasets_apto": 302,
+  "datasets": 444,
+  "datasets_apto": 303,
   "datasets_condiciones": 129,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
@@ -2065,6 +2065,23 @@
    "redistribution": "yes",
    "attribution": "Contains information from the Government of Manitoba, licensed under the OpenMB Information and Data Use License (Manitoba.ca/OpenMB)",
    "conditions": "No suggestion of official status or endorsement; excludes official symbols and logos, personal information and third-party rights."
+  },
+  {
+   "id": "met_norway",
+   "name": "MET Norway (Norwegian Meteorological Institute) — Locationforecast 2.0 (previsión del tiempo)",
+   "url": "https://api.met.no/weatherapi/locationforecast/2.0/documentation",
+   "country": "NO",
+   "licenseId": "CC-BY-4.0",
+   "licenseName": "Creative Commons Attribution 4.0 International y Norwegian Licence for Open Government Data (NLOD) 2.0",
+   "licenseUrl": "https://api.met.no/doc/License",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "HIGH",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "Datos de MET Norway (CC BY 4.0), procesados por Dehesa Index",
+   "conditions": "Condiciones de la API (https://api.met.no/doc/TermsOfService): identificarse con un User-Agent con contacto, no pasar de 20 peticiones por segundo, coordenadas con 4 decimales como máximo y no repetir peticiones antes de que caduque la respuesta. Los iconos del tiempo (MIT) no se usan."
   },
   {
    "id": "met_office",
@@ -9288,6 +9305,14 @@
    "scope": "carpeta",
    "verdict": "derivado",
    "sources": []
+  },
+  {
+   "path": "data/weather-forecast.json",
+   "scope": "fichero",
+   "verdict": "apto",
+   "sources": [
+    "met_norway"
+   ]
   },
   {
    "path": "data/wine-prices.json",

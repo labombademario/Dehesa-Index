@@ -8,11 +8,21 @@ from shapely.ops import transform
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("d", ROOT / "scripts" / "update-canada-drought.py"); D = importlib.util.module_from_spec(spec); spec.loader.exec_module(D)
 W = 975.0
+# Punto representativo (lon/lat) de cada region para la prevision del tiempo (scripts/update-weather-forecast.py): el centroide del poligono mayor
+# si cae dentro de el; si no (region con forma de media luna), un punto interior cualquiera. Se escribe en scripts/ref/forecast-points.json.
+POINTS = {}
+def rep_point(g):
+    polys = list(g.geoms) if isinstance(g, MultiPolygon) else [g]
+    big = max(polys, key=lambda q: q.area); c = big.centroid
+    if not big.contains(c): c = big.representative_point()
+    return [round(c.y, 2), round(c.x, 2)]
 fc = json.loads((ROOT / "scripts" / "ref" / "ne-provinces-ca.json").read_text(encoding="utf-8"))
 geo = {}
 for f in fc["features"]:
     n = f["properties"]["name"]
-    if n in D.CODES: geo[D.CODES[n]] = (n, transform(D.tr_ll, shape(f["geometry"])).simplify(2500, preserve_topology=True))
+    if n in D.CODES:
+        geo[D.CODES[n]] = (n, transform(D.tr_ll, shape(f["geometry"])).simplify(2500, preserve_topology=True))
+        POINTS.setdefault("CA", {})[D.CODES[n]] = {"name": n, "latlon": rep_point(shape(f["geometry"]).buffer(0))}
 minx = min(g.bounds[0] for _, g in geo.values()); maxx = max(g.bounds[2] for _, g in geo.values()); miny = min(g.bounds[1] for _, g in geo.values()); maxy = max(g.bounds[3] for _, g in geo.values())
 k = W / (maxx - minx); H = round((maxy - miny) * k, 1)
 def path(g):
@@ -42,6 +52,7 @@ def europe_map(cc, feats, codes, key, var, label, tol, canarias=False, W2=900.0,
     c = math.cos(math.radians(lat)); out = {}
     for r, gs in byreg.items():
         g = unary_union([x.buffer(0.004, join_style=2) for x in gs]).buffer(-0.004, join_style=2)  # cierra las rendijas entre unidades vecinas antes de disolver
+        if cc not in ("ESP", "CL"): POINTS.setdefault(cc, {})[codes[r]] = {"name": r, "latlon": rep_point(g)}
         if shifts and r in shifts: g = translate(g, xoff=shifts[r][0], yoff=shifts[r][1])  # islas lejanas acercadas al continente (solo para que quepan en el mapa)
         if canarias and r in ("Canary Is.", "Las Palmas", "Santa Cruz de Tenerife"): g = translate(g, xoff=9.0, yoff=6.0)
         g = transform(lambda x, y, z=None: ([v * c for v in x], list(y)) if hasattr(x, "__iter__") else (x * c, y), g)
@@ -120,3 +131,11 @@ def _cl_cont(g):
     return {"type": "MultiPolygon", "coordinates": keep}
 _cl = [{"properties": {"name": f["properties"]["iso"].split("-")[1]}, "geometry": _cl_cont(f["geometry"])} for f in json.loads((ROOT / "scripts" / "ref" / "ne-admin1-arcl.json").read_text(encoding="utf-8"))["CHL"]]
 europe_map("CL", _cl, {f["properties"]["name"]: f["properties"]["name"] for f in _cl}, "name", "DEHESA_CL_REGIONS", "las 16 regiones de Chile (continental)", 0.04)
+
+# ---------- Puntos de prevision: EE. UU. (Natural Earth 1:50m admin-1, dominio publico; scripts/ref/ne-admin1-us.json) y Uruguay (scripts/ref/ne-admin1-uy.json) ----------
+for f in json.loads((ROOT / "scripts" / "ref" / "ne-admin1-us.json").read_text(encoding="utf-8"))["USA"]:
+    POINTS.setdefault("US", {})[f["properties"]["postal"]] = {"name": f["properties"]["name"], "latlon": rep_point(shape(f["geometry"]).buffer(0))}
+for f in json.loads((ROOT / "scripts" / "ref" / "ne-admin1-uy.json").read_text(encoding="utf-8"))["URY"]:
+    POINTS.setdefault("UY", {})[f["properties"]["iso_3166_2"].split("-")[1]] = {"name": f["properties"]["name"], "latlon": rep_point(shape(f["geometry"]).buffer(0))}
+(ROOT / "scripts" / "ref" / "forecast-points.json").write_text(json.dumps({"note": "Punto representativo (lat, lon) de cada region de region.html para la prevision del tiempo. Generado por scripts/build-region-maps.py; no editar a mano.", "points": {k: dict(sorted(v.items())) for k, v in sorted(POINTS.items())}}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+print("scripts/ref/forecast-points.json", sum(len(v) for v in POINTS.values()), "puntos en", len(POINTS), "paises")

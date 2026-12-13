@@ -1371,6 +1371,16 @@ sources:
     check: python3 scripts/validate-data.py --no-report --files data/be-weather.json
     data: [be-weather.json]
     message: Meteorología observada y déficit de precipitación de Bélgica (KMI-IRM)
+  - id: weather-forecast
+    name: Update 7-day weather forecast by region (MET Norway Locationforecast, CC BY 4.0)
+    cron: ['37 2,8,14,20 * * *']
+    script: scripts/update-weather-forecast.py
+    timeout: 25
+    script_timeout: 20
+    continue: true
+    check: python3 scripts/validate-data.py --no-report --files data/weather-forecast.json
+    data: [weather-forecast.json]
+    message: Previsión del tiempo a 7 días por región (MET Norway)
   - id: be-wallonia-crops
     name: Update Wallonia crop areas (SPW anonymised SIGEC parcel register, CAP)
     cron: ['20 7 8 * *']

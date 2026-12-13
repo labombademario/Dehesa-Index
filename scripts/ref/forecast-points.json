@@ -1,0 +1,2380 @@
+{
+ "note": "Punto representativo (lat, lon) de cada region de region.html para la prevision del tiempo. Generado por scripts/build-region-maps.py; no editar a mano.",
+ "points": {
+  "AR": {
+   "A": {
+    "name": "A",
+    "latlon": [
+     -24.19,
+     -63.25
+    ]
+   },
+   "B": {
+    "name": "B",
+    "latlon": [
+     -36.68,
+     -60.56
+    ]
+   },
+   "C": {
+    "name": "C",
+    "latlon": [
+     -34.64,
+     -58.45
+    ]
+   },
+   "D": {
+    "name": "D",
+    "latlon": [
+     -33.76,
+     -66.03
+    ]
+   },
+   "E": {
+    "name": "E",
+    "latlon": [
+     -32.04,
+     -59.21
+    ]
+   },
+   "F": {
+    "name": "F",
+    "latlon": [
+     -29.67,
+     -67.2
+    ]
+   },
+   "G": {
+    "name": "G",
+    "latlon": [
+     -27.73,
+     -63.29
+    ]
+   },
+   "H": {
+    "name": "H",
+    "latlon": [
+     -26.39,
+     -60.76
+    ]
+   },
+   "J": {
+    "name": "J",
+    "latlon": [
+     -30.83,
+     -68.88
+    ]
+   },
+   "K": {
+    "name": "K",
+    "latlon": [
+     -27.32,
+     -66.98
+    ]
+   },
+   "L": {
+    "name": "L",
+    "latlon": [
+     -37.13,
+     -65.45
+    ]
+   },
+   "M": {
+    "name": "M",
+    "latlon": [
+     -34.61,
+     -68.61
+    ]
+   },
+   "N": {
+    "name": "N",
+    "latlon": [
+     -26.87,
+     -54.66
+    ]
+   },
+   "P": {
+    "name": "P",
+    "latlon": [
+     -24.9,
+     -59.93
+    ]
+   },
+   "Q": {
+    "name": "Q",
+    "latlon": [
+     -38.64,
+     -70.12
+    ]
+   },
+   "R": {
+    "name": "R",
+    "latlon": [
+     -40.4,
+     -67.24
+    ]
+   },
+   "S": {
+    "name": "S",
+    "latlon": [
+     -30.7,
+     -60.95
+    ]
+   },
+   "T": {
+    "name": "T",
+    "latlon": [
+     -26.95,
+     -65.37
+    ]
+   },
+   "U": {
+    "name": "U",
+    "latlon": [
+     -43.79,
+     -68.53
+    ]
+   },
+   "V": {
+    "name": "V",
+    "latlon": [
+     -54.31,
+     -67.5
+    ]
+   },
+   "W": {
+    "name": "W",
+    "latlon": [
+     -28.76,
+     -57.8
+    ]
+   },
+   "X": {
+    "name": "X",
+    "latlon": [
+     -32.09,
+     -63.77
+    ]
+   },
+   "Y": {
+    "name": "Y",
+    "latlon": [
+     -23.32,
+     -65.78
+    ]
+   },
+   "Z": {
+    "name": "Z",
+    "latlon": [
+     -48.8,
+     -69.93
+    ]
+   }
+  },
+  "AT": {
+   "B": {
+    "name": "Burgenland",
+    "latlon": [
+     47.55,
+     16.51
+    ]
+   },
+   "K": {
+    "name": "Kärnten",
+    "latlon": [
+     46.77,
+     13.91
+    ]
+   },
+   "NO": {
+    "name": "Niederösterreich",
+    "latlon": [
+     48.27,
+     15.74
+    ]
+   },
+   "OO": {
+    "name": "Oberösterreich",
+    "latlon": [
+     48.14,
+     13.96
+    ]
+   },
+   "S": {
+    "name": "Salzburg",
+    "latlon": [
+     47.39,
+     13.09
+    ]
+   },
+   "ST": {
+    "name": "Steiermark",
+    "latlon": [
+     47.27,
+     15.0
+    ]
+   },
+   "T": {
+    "name": "Tirol",
+    "latlon": [
+     47.25,
+     11.3
+    ]
+   },
+   "V": {
+    "name": "Vorarlberg",
+    "latlon": [
+     47.24,
+     9.88
+    ]
+   },
+   "W": {
+    "name": "Wien",
+    "latlon": [
+     48.22,
+     16.38
+    ]
+   }
+  },
+  "AU": {
+   "ACT": {
+    "name": "Australian Capital Territory",
+    "latlon": [
+     -35.5,
+     149.0
+    ]
+   },
+   "NSW": {
+    "name": "New South Wales",
+    "latlon": [
+     -32.17,
+     147.02
+    ]
+   },
+   "NT": {
+    "name": "Northern Territory",
+    "latlon": [
+     -19.48,
+     133.37
+    ]
+   },
+   "QLD": {
+    "name": "Queensland",
+    "latlon": [
+     -22.58,
+     144.54
+    ]
+   },
+   "SA": {
+    "name": "South Australia",
+    "latlon": [
+     -30.08,
+     135.82
+    ]
+   },
+   "TAS": {
+    "name": "Tasmania",
+    "latlon": [
+     -42.01,
+     146.59
+    ]
+   },
+   "VIC": {
+    "name": "Victoria",
+    "latlon": [
+     -36.86,
+     144.3
+    ]
+   },
+   "WA": {
+    "name": "Western Australia",
+    "latlon": [
+     -25.47,
+     122.18
+    ]
+   }
+  },
+  "BE": {
+   "BRU": {
+    "name": "Brussels",
+    "latlon": [
+     50.84,
+     4.37
+    ]
+   },
+   "VAN": {
+    "name": "Antwerp",
+    "latlon": [
+     51.23,
+     4.72
+    ]
+   },
+   "VBR": {
+    "name": "Flemish Brabant",
+    "latlon": [
+     50.87,
+     4.59
+    ]
+   },
+   "VLI": {
+    "name": "Limburg",
+    "latlon": [
+     50.99,
+     5.42
+    ]
+   },
+   "VOV": {
+    "name": "East Flanders",
+    "latlon": [
+     51.04,
+     3.82
+    ]
+   },
+   "VWV": {
+    "name": "West Flanders",
+    "latlon": [
+     51.01,
+     3.04
+    ]
+   },
+   "WBR": {
+    "name": "Walloon Brabant",
+    "latlon": [
+     50.67,
+     4.58
+    ]
+   },
+   "WHT": {
+    "name": "Hainaut",
+    "latlon": [
+     50.46,
+     3.97
+    ]
+   },
+   "WLG": {
+    "name": "Liege",
+    "latlon": [
+     50.52,
+     5.72
+    ]
+   },
+   "WLX": {
+    "name": "Luxembourg",
+    "latlon": [
+     49.96,
+     5.51
+    ]
+   },
+   "WNA": {
+    "name": "Namur",
+    "latlon": [
+     50.25,
+     4.85
+    ]
+   }
+  },
+  "BG": {
+   "BG31": {
+    "name": "BG31",
+    "latlon": [
+     43.42,
+     23.86
+    ]
+   },
+   "BG32": {
+    "name": "BG32",
+    "latlon": [
+     43.44,
+     25.59
+    ]
+   },
+   "BG33": {
+    "name": "BG33",
+    "latlon": [
+     43.37,
+     27.34
+    ]
+   },
+   "BG34": {
+    "name": "BG34",
+    "latlon": [
+     42.47,
+     26.54
+    ]
+   },
+   "BG41": {
+    "name": "BG41",
+    "latlon": [
+     42.32,
+     23.34
+    ]
+   },
+   "BG42": {
+    "name": "BG42",
+    "latlon": [
+     41.94,
+     25.02
+    ]
+   }
+  },
+  "CA": {
+   "AB": {
+    "name": "Alberta",
+    "latlon": [
+     55.17,
+     -114.51
+    ]
+   },
+   "BC": {
+    "name": "British Columbia",
+    "latlon": [
+     54.96,
+     -124.61
+    ]
+   },
+   "MB": {
+    "name": "Manitoba",
+    "latlon": [
+     54.92,
+     -97.44
+    ]
+   },
+   "NB": {
+    "name": "New Brunswick",
+    "latlon": [
+     46.63,
+     -66.39
+    ]
+   },
+   "NL": {
+    "name": "Newfoundland and Labrador",
+    "latlon": [
+     54.27,
+     -61.95
+    ]
+   },
+   "NS": {
+    "name": "Nova Scotia",
+    "latlon": [
+     44.91,
+     -63.95
+    ]
+   },
+   "NT": {
+    "name": "Northwest Territories",
+    "latlon": [
+     64.37,
+     -119.63
+    ]
+   },
+   "NU": {
+    "name": "Nunavut",
+    "latlon": [
+     65.91,
+     -98.6
+    ]
+   },
+   "ON": {
+    "name": "Ontario",
+    "latlon": [
+     50.07,
+     -85.83
+    ]
+   },
+   "PE": {
+    "name": "Prince Edward Island",
+    "latlon": [
+     46.4,
+     -63.24
+    ]
+   },
+   "QC": {
+    "name": "Québec",
+    "latlon": [
+     53.74,
+     -71.93
+    ]
+   },
+   "SK": {
+    "name": "Saskatchewan",
+    "latlon": [
+     54.42,
+     -105.9
+    ]
+   },
+   "YT": {
+    "name": "Yukon",
+    "latlon": [
+     63.63,
+     -135.51
+    ]
+   }
+  },
+  "CH": {
+   "LEM": {
+    "name": "CH01",
+    "latlon": [
+     46.34,
+     7.21
+    ]
+   },
+   "MIT": {
+    "name": "CH02",
+    "latlon": [
+     46.9,
+     7.43
+    ]
+   },
+   "NWS": {
+    "name": "CH03",
+    "latlon": [
+     47.42,
+     8.04
+    ]
+   },
+   "OST": {
+    "name": "CH05",
+    "latlon": [
+     46.89,
+     9.47
+    ]
+   },
+   "TIC": {
+    "name": "CH07",
+    "latlon": [
+     46.3,
+     8.8
+    ]
+   },
+   "ZEN": {
+    "name": "CH06",
+    "latlon": [
+     46.97,
+     8.42
+    ]
+   },
+   "ZUR": {
+    "name": "CH04",
+    "latlon": [
+     47.41,
+     8.65
+    ]
+   }
+  },
+  "CZ": {
+   "CZ01": {
+    "name": "CZ01",
+    "latlon": [
+     50.07,
+     14.47
+    ]
+   },
+   "CZ02": {
+    "name": "CZ02",
+    "latlon": [
+     50.0,
+     14.55
+    ]
+   },
+   "CZ03": {
+    "name": "CZ03",
+    "latlon": [
+     49.31,
+     13.92
+    ]
+   },
+   "CZ04": {
+    "name": "CZ04",
+    "latlon": [
+     50.4,
+     13.43
+    ]
+   },
+   "CZ05": {
+    "name": "CZ05",
+    "latlon": [
+     50.29,
+     15.76
+    ]
+   },
+   "CZ06": {
+    "name": "CZ06",
+    "latlon": [
+     49.24,
+     16.17
+    ]
+   },
+   "CZ07": {
+    "name": "CZ07",
+    "latlon": [
+     49.54,
+     17.43
+    ]
+   },
+   "CZ08": {
+    "name": "CZ08",
+    "latlon": [
+     49.82,
+     17.98
+    ]
+   }
+  },
+  "DE": {
+   "BB": {
+    "name": "Brandenburg",
+    "latlon": [
+     52.45,
+     12.68
+    ]
+   },
+   "BE": {
+    "name": "Berlin",
+    "latlon": [
+     52.5,
+     13.41
+    ]
+   },
+   "BW": {
+    "name": "Baden-Württemberg",
+    "latlon": [
+     48.54,
+     9.05
+    ]
+   },
+   "BY": {
+    "name": "Bayern",
+    "latlon": [
+     48.94,
+     11.41
+    ]
+   },
+   "HB": {
+    "name": "Bremen",
+    "latlon": [
+     53.12,
+     8.79
+    ]
+   },
+   "HE": {
+    "name": "Hessen",
+    "latlon": [
+     50.6,
+     9.04
+    ]
+   },
+   "HH": {
+    "name": "Hamburg",
+    "latlon": [
+     53.54,
+     10.03
+    ]
+   },
+   "MV": {
+    "name": "Mecklenburg-Vorpommern",
+    "latlon": [
+     53.72,
+     12.48
+    ]
+   },
+   "NI": {
+    "name": "Niedersachsen",
+    "latlon": [
+     52.76,
+     9.15
+    ]
+   },
+   "NW": {
+    "name": "Nordrhein-Westfalen",
+    "latlon": [
+     51.47,
+     7.55
+    ]
+   },
+   "RP": {
+    "name": "Rheinland-Pfalz",
+    "latlon": [
+     49.91,
+     7.44
+    ]
+   },
+   "SH": {
+    "name": "Schleswig-Holstein",
+    "latlon": [
+     54.17,
+     9.84
+    ]
+   },
+   "SL": {
+    "name": "Saarland",
+    "latlon": [
+     49.38,
+     6.94
+    ]
+   },
+   "SN": {
+    "name": "Sachsen",
+    "latlon": [
+     51.04,
+     13.34
+    ]
+   },
+   "ST": {
+    "name": "Sachsen-Anhalt",
+    "latlon": [
+     52.0,
+     11.7
+    ]
+   },
+   "TH": {
+    "name": "Thüringen",
+    "latlon": [
+     50.9,
+     11.02
+    ]
+   }
+  },
+  "DK": {
+   "HOV": {
+    "name": "Hovedstaden",
+    "latlon": [
+     55.88,
+     12.31
+    ]
+   },
+   "MID": {
+    "name": "Midtjylland",
+    "latlon": [
+     56.25,
+     9.38
+    ]
+   },
+   "NJY": {
+    "name": "Nordjylland",
+    "latlon": [
+     57.15,
+     9.88
+    ]
+   },
+   "SJA": {
+    "name": "Sjaælland",
+    "latlon": [
+     55.3,
+     11.69
+    ]
+   },
+   "SYD": {
+    "name": "Syddanmark",
+    "latlon": [
+     55.4,
+     9.06
+    ]
+   }
+  },
+  "EL": {
+   "ATT": {
+    "name": "EL30",
+    "latlon": [
+     38.05,
+     23.69
+    ]
+   },
+   "CGR": {
+    "name": "EL64",
+    "latlon": [
+     38.66,
+     22.8
+    ]
+   },
+   "DMA": {
+    "name": "EL53",
+    "latlon": [
+     40.36,
+     21.48
+    ]
+   },
+   "EMT": {
+    "name": "EL51",
+    "latlon": [
+     41.19,
+     25.15
+    ]
+   },
+   "ION": {
+    "name": "EL62",
+    "latlon": [
+     38.22,
+     20.57
+    ]
+   },
+   "IPE": {
+    "name": "EL54",
+    "latlon": [
+     39.6,
+     20.78
+    ]
+   },
+   "KMA": {
+    "name": "EL52",
+    "latlon": [
+     40.76,
+     22.95
+    ]
+   },
+   "KRI": {
+    "name": "EL43",
+    "latlon": [
+     35.23,
+     24.84
+    ]
+   },
+   "NAE": {
+    "name": "EL41",
+    "latlon": [
+     39.17,
+     26.24
+    ]
+   },
+   "PEL": {
+    "name": "EL65",
+    "latlon": [
+     37.34,
+     22.46
+    ]
+   },
+   "SAE": {
+    "name": "EL42",
+    "latlon": [
+     36.18,
+     27.95
+    ]
+   },
+   "THS": {
+    "name": "EL61",
+    "latlon": [
+     39.54,
+     22.18
+    ]
+   },
+   "WGR": {
+    "name": "EL63",
+    "latlon": [
+     37.91,
+     21.75
+    ]
+   }
+  },
+  "ES": {
+   "AN": {
+    "name": "Andalucía",
+    "latlon": [
+     37.46,
+     -4.57
+    ]
+   },
+   "AR": {
+    "name": "Aragón",
+    "latlon": [
+     41.52,
+     -0.66
+    ]
+   },
+   "AS": {
+    "name": "Asturias",
+    "latlon": [
+     43.3,
+     -5.99
+    ]
+   },
+   "CB": {
+    "name": "Cantabria",
+    "latlon": [
+     43.2,
+     -4.04
+    ]
+   },
+   "CL": {
+    "name": "Castilla y León",
+    "latlon": [
+     41.75,
+     -4.79
+    ]
+   },
+   "CM": {
+    "name": "Castilla-La Mancha",
+    "latlon": [
+     39.58,
+     -3.0
+    ]
+   },
+   "CN": {
+    "name": "Canary Is.",
+    "latlon": [
+     28.29,
+     -16.56
+    ]
+   },
+   "CT": {
+    "name": "Cataluña",
+    "latlon": [
+     41.79,
+     1.53
+    ]
+   },
+   "EX": {
+    "name": "Extremadura",
+    "latlon": [
+     39.19,
+     -6.16
+    ]
+   },
+   "GA": {
+    "name": "Galicia",
+    "latlon": [
+     42.76,
+     -7.91
+    ]
+   },
+   "IB": {
+    "name": "Islas Baleares",
+    "latlon": [
+     39.62,
+     2.96
+    ]
+   },
+   "MC": {
+    "name": "Murcia",
+    "latlon": [
+     38.0,
+     -1.48
+    ]
+   },
+   "MD": {
+    "name": "Madrid",
+    "latlon": [
+     40.5,
+     -3.72
+    ]
+   },
+   "NC": {
+    "name": "Foral de Navarra",
+    "latlon": [
+     42.67,
+     -1.64
+    ]
+   },
+   "PV": {
+    "name": "País Vasco",
+    "latlon": [
+     43.05,
+     -2.61
+    ]
+   },
+   "RI": {
+    "name": "La Rioja",
+    "latlon": [
+     42.28,
+     -2.49
+    ]
+   },
+   "VC": {
+    "name": "Valenciana",
+    "latlon": [
+     39.39,
+     -0.54
+    ]
+   }
+  },
+  "FI": {
+   "FI19": {
+    "name": "FI19",
+    "latlon": [
+     62.33,
+     23.72
+    ]
+   },
+   "FI1B": {
+    "name": "FI1B",
+    "latlon": [
+     60.37,
+     24.75
+    ]
+   },
+   "FI1C": {
+    "name": "FI1C",
+    "latlon": [
+     60.91,
+     25.3
+    ]
+   },
+   "FI1D": {
+    "name": "FI1D",
+    "latlon": [
+     65.65,
+     27.08
+    ]
+   },
+   "FI20": {
+    "name": "FI20",
+    "latlon": [
+     60.23,
+     19.95
+    ]
+   }
+  },
+  "FR": {
+   "ARA": {
+    "name": "Auvergne-Rhône-Alpes",
+    "latlon": [
+     45.51,
+     4.53
+    ]
+   },
+   "BFC": {
+    "name": "Bourgogne-Franche-Comté",
+    "latlon": [
+     47.23,
+     4.8
+    ]
+   },
+   "BRE": {
+    "name": "Bretagne",
+    "latlon": [
+     48.19,
+     -2.84
+    ]
+   },
+   "COR": {
+    "name": "Corse",
+    "latlon": [
+     42.16,
+     9.1
+    ]
+   },
+   "CVL": {
+    "name": "Centre-Val de Loire",
+    "latlon": [
+     47.48,
+     1.68
+    ]
+   },
+   "GES": {
+    "name": "Grand Est",
+    "latlon": [
+     48.68,
+     5.6
+    ]
+   },
+   "HDF": {
+    "name": "Hauts-de-France",
+    "latlon": [
+     49.96,
+     2.76
+    ]
+   },
+   "IDF": {
+    "name": "Île-de-France",
+    "latlon": [
+     48.71,
+     2.5
+    ]
+   },
+   "NAQ": {
+    "name": "Nouvelle-Aquitaine",
+    "latlon": [
+     45.2,
+     0.21
+    ]
+   },
+   "NOR": {
+    "name": "Normandie",
+    "latlon": [
+     49.12,
+     0.1
+    ]
+   },
+   "OCC": {
+    "name": "Occitanie",
+    "latlon": [
+     43.7,
+     2.15
+    ]
+   },
+   "PAC": {
+    "name": "Provence-Alpes-Côte-d'Azur",
+    "latlon": [
+     43.95,
+     6.06
+    ]
+   },
+   "PDL": {
+    "name": "Pays de la Loire",
+    "latlon": [
+     47.49,
+     -0.8
+    ]
+   }
+  },
+  "HR": {
+   "HR02": {
+    "name": "HR02",
+    "latlon": [
+     45.43,
+     17.27
+    ]
+   },
+   "HR03": {
+    "name": "HR03",
+    "latlon": [
+     44.44,
+     15.51
+    ]
+   },
+   "HR05": {
+    "name": "HR05",
+    "latlon": [
+     45.81,
+     16.01
+    ]
+   },
+   "HR06": {
+    "name": "HR06",
+    "latlon": [
+     46.02,
+     16.29
+    ]
+   }
+  },
+  "HU": {
+   "HU11": {
+    "name": "HU11",
+    "latlon": [
+     47.48,
+     19.12
+    ]
+   },
+   "HU12": {
+    "name": "HU12",
+    "latlon": [
+     47.41,
+     19.36
+    ]
+   },
+   "HU21": {
+    "name": "HU21",
+    "latlon": [
+     47.23,
+     18.14
+    ]
+   },
+   "HU22": {
+    "name": "HU22",
+    "latlon": [
+     47.18,
+     17.0
+    ]
+   },
+   "HU23": {
+    "name": "HU23",
+    "latlon": [
+     46.33,
+     18.04
+    ]
+   },
+   "HU31": {
+    "name": "HU31",
+    "latlon": [
+     48.05,
+     20.49
+    ]
+   },
+   "HU32": {
+    "name": "HU32",
+    "latlon": [
+     47.58,
+     21.34
+    ]
+   },
+   "HU33": {
+    "name": "HU33",
+    "latlon": [
+     46.59,
+     20.08
+    ]
+   }
+  },
+  "IE": {
+   "EM": {
+    "name": "IE06",
+    "latlon": [
+     53.35,
+     -7.0
+    ]
+   },
+   "NW": {
+    "name": "IE04",
+    "latlon": [
+     54.01,
+     -8.47
+    ]
+   },
+   "SO": {
+    "name": "IE05",
+    "latlon": [
+     52.34,
+     -8.42
+    ]
+   }
+  },
+  "IT": {
+   "ABR": {
+    "name": "Abruzzo",
+    "latlon": [
+     42.23,
+     13.85
+    ]
+   },
+   "BAS": {
+    "name": "Basilicata",
+    "latlon": [
+     40.5,
+     16.08
+    ]
+   },
+   "CAL": {
+    "name": "Calabria",
+    "latlon": [
+     39.07,
+     16.35
+    ]
+   },
+   "CAM": {
+    "name": "Campania",
+    "latlon": [
+     40.86,
+     14.84
+    ]
+   },
+   "EMR": {
+    "name": "Emilia-Romagna",
+    "latlon": [
+     44.53,
+     11.03
+    ]
+   },
+   "FVG": {
+    "name": "Friuli-Venezia Giulia",
+    "latlon": [
+     46.17,
+     13.03
+    ]
+   },
+   "LAZ": {
+    "name": "Lazio",
+    "latlon": [
+     41.98,
+     12.76
+    ]
+   },
+   "LIG": {
+    "name": "Liguria",
+    "latlon": [
+     44.23,
+     9.68
+    ]
+   },
+   "LOM": {
+    "name": "Lombardia",
+    "latlon": [
+     45.62,
+     9.77
+    ]
+   },
+   "MAR": {
+    "name": "Marche",
+    "latlon": [
+     43.35,
+     13.13
+    ]
+   },
+   "MOL": {
+    "name": "Molise",
+    "latlon": [
+     41.69,
+     14.6
+    ]
+   },
+   "PIE": {
+    "name": "Piemonte",
+    "latlon": [
+     45.06,
+     7.91
+    ]
+   },
+   "PUG": {
+    "name": "Apulia",
+    "latlon": [
+     40.98,
+     16.62
+    ]
+   },
+   "SAR": {
+    "name": "Sardegna",
+    "latlon": [
+     40.09,
+     9.03
+    ]
+   },
+   "SIC": {
+    "name": "Sicily",
+    "latlon": [
+     37.59,
+     14.15
+    ]
+   },
+   "TAA": {
+    "name": "Trentino-Alto Adige",
+    "latlon": [
+     46.44,
+     11.28
+    ]
+   },
+   "TOS": {
+    "name": "Toscana",
+    "latlon": [
+     43.46,
+     11.13
+    ]
+   },
+   "UMB": {
+    "name": "Umbria",
+    "latlon": [
+     42.96,
+     12.49
+    ]
+   },
+   "VDA": {
+    "name": "Valle d'Aosta",
+    "latlon": [
+     45.73,
+     7.37
+    ]
+   },
+   "VEN": {
+    "name": "Veneto",
+    "latlon": [
+     45.66,
+     11.85
+    ]
+   }
+  },
+  "LT": {
+   "LT01": {
+    "name": "LT01",
+    "latlon": [
+     54.82,
+     25.23
+    ]
+   },
+   "LT02": {
+    "name": "LT02",
+    "latlon": [
+     55.43,
+     23.66
+    ]
+   }
+  },
+  "NL": {
+   "DR": {
+    "name": "Drenthe",
+    "latlon": [
+     52.86,
+     6.62
+    ]
+   },
+   "FL": {
+    "name": "Flevoland",
+    "latlon": [
+     52.56,
+     5.52
+    ]
+   },
+   "FR": {
+    "name": "Friesland",
+    "latlon": [
+     53.07,
+     5.81
+    ]
+   },
+   "GE": {
+    "name": "Gelderland",
+    "latlon": [
+     52.06,
+     5.94
+    ]
+   },
+   "GR": {
+    "name": "Groningen",
+    "latlon": [
+     53.22,
+     6.73
+    ]
+   },
+   "LI": {
+    "name": "Limburg",
+    "latlon": [
+     51.2,
+     5.92
+    ]
+   },
+   "NB": {
+    "name": "Noord-Brabant",
+    "latlon": [
+     51.56,
+     5.19
+    ]
+   },
+   "NH": {
+    "name": "Noord-Holland",
+    "latlon": [
+     52.58,
+     4.93
+    ]
+   },
+   "OV": {
+    "name": "Overijssel",
+    "latlon": [
+     52.45,
+     6.43
+    ]
+   },
+   "UT": {
+    "name": "Utrecht",
+    "latlon": [
+     52.1,
+     5.17
+    ]
+   },
+   "ZE": {
+    "name": "Zeeland",
+    "latlon": [
+     51.31,
+     3.77
+    ]
+   },
+   "ZH": {
+    "name": "Zuid-Holland",
+    "latlon": [
+     51.94,
+     4.5
+    ]
+   }
+  },
+  "PL": {
+   "DS": {
+    "name": "Lower Silesian",
+    "latlon": [
+     51.07,
+     16.37
+    ]
+   },
+   "KP": {
+    "name": "Kuyavian-Pomeranian",
+    "latlon": [
+     53.02,
+     18.5
+    ]
+   },
+   "LB": {
+    "name": "Lubusz",
+    "latlon": [
+     52.2,
+     15.34
+    ]
+   },
+   "LD": {
+    "name": "Łódź",
+    "latlon": [
+     51.56,
+     19.41
+    ]
+   },
+   "LU": {
+    "name": "Lublin",
+    "latlon": [
+     51.24,
+     22.9
+    ]
+   },
+   "MA": {
+    "name": "Lesser Poland",
+    "latlon": [
+     49.84,
+     20.31
+    ]
+   },
+   "MZ": {
+    "name": "Masovian",
+    "latlon": [
+     52.31,
+     21.08
+    ]
+   },
+   "OP": {
+    "name": "Opole",
+    "latlon": [
+     50.62,
+     17.87
+    ]
+   },
+   "PD": {
+    "name": "Podlachian",
+    "latlon": [
+     53.28,
+     22.88
+    ]
+   },
+   "PK": {
+    "name": "Subcarpathian",
+    "latlon": [
+     49.97,
+     22.21
+    ]
+   },
+   "PM": {
+    "name": "Pomeranian",
+    "latlon": [
+     54.14,
+     18.04
+    ]
+   },
+   "SK": {
+    "name": "Świętokrzyskie",
+    "latlon": [
+     50.74,
+     20.77
+    ]
+   },
+   "SL": {
+    "name": "Silesian",
+    "latlon": [
+     50.31,
+     19.0
+    ]
+   },
+   "WN": {
+    "name": "Warmian-Masurian",
+    "latlon": [
+     53.85,
+     20.77
+    ]
+   },
+   "WP": {
+    "name": "Greater Poland",
+    "latlon": [
+     52.28,
+     17.25
+    ]
+   },
+   "ZP": {
+    "name": "West Pomeranian",
+    "latlon": [
+     53.59,
+     15.61
+    ]
+   }
+  },
+  "PT": {
+   "ALE": {
+    "name": "PT18",
+    "latlon": [
+     38.49,
+     -8.02
+    ]
+   },
+   "ALG": {
+    "name": "PT15",
+    "latlon": [
+     37.25,
+     -8.14
+    ]
+   },
+   "AZO": {
+    "name": "PT20",
+    "latlon": [
+     37.8,
+     -25.48
+    ]
+   },
+   "CEN": {
+    "name": "PT16",
+    "latlon": [
+     40.13,
+     -7.99
+    ]
+   },
+   "LIS": {
+    "name": "PT17",
+    "latlon": [
+     38.74,
+     -9.05
+    ]
+   },
+   "MAD": {
+    "name": "PT30",
+    "latlon": [
+     32.75,
+     -17.0
+    ]
+   },
+   "NOR": {
+    "name": "PT11",
+    "latlon": [
+     41.46,
+     -7.68
+    ]
+   }
+  },
+  "RO": {
+   "RO11": {
+    "name": "RO11",
+    "latlon": [
+     47.23,
+     23.35
+    ]
+   },
+   "RO12": {
+    "name": "RO12",
+    "latlon": [
+     46.19,
+     24.81
+    ]
+   },
+   "RO21": {
+    "name": "RO21",
+    "latlon": [
+     47.1,
+     26.68
+    ]
+   },
+   "RO22": {
+    "name": "RO22",
+    "latlon": [
+     45.12,
+     27.82
+    ]
+   },
+   "RO31": {
+    "name": "RO31",
+    "latlon": [
+     44.61,
+     25.89
+    ]
+   },
+   "RO32": {
+    "name": "RO32",
+    "latlon": [
+     44.51,
+     26.14
+    ]
+   },
+   "RO41": {
+    "name": "RO41",
+    "latlon": [
+     44.6,
+     23.67
+    ]
+   },
+   "RO42": {
+    "name": "RO42",
+    "latlon": [
+     45.72,
+     21.99
+    ]
+   }
+  },
+  "SE": {
+   "SE11": {
+    "name": "SE11",
+    "latlon": [
+     59.48,
+     18.14
+    ]
+   },
+   "SE12": {
+    "name": "SE12",
+    "latlon": [
+     59.23,
+     16.14
+    ]
+   },
+   "SE21": {
+    "name": "SE21",
+    "latlon": [
+     57.23,
+     15.01
+    ]
+   },
+   "SE22": {
+    "name": "SE22",
+    "latlon": [
+     56.02,
+     13.95
+    ]
+   },
+   "SE23": {
+    "name": "SE23",
+    "latlon": [
+     58.1,
+     12.83
+    ]
+   },
+   "SE31": {
+    "name": "SE31",
+    "latlon": [
+     60.75,
+     14.54
+    ]
+   },
+   "SE32": {
+    "name": "SE32",
+    "latlon": [
+     63.21,
+     15.2
+    ]
+   },
+   "SE33": {
+    "name": "SE33",
+    "latlon": [
+     66.24,
+     19.32
+    ]
+   }
+  },
+  "SI": {
+   "SI03": {
+    "name": "SI03",
+    "latlon": [
+     46.15,
+     15.26
+    ]
+   },
+   "SI04": {
+    "name": "SI04",
+    "latlon": [
+     46.07,
+     14.12
+    ]
+   }
+  },
+  "SK": {
+   "SK01": {
+    "name": "SK01",
+    "latlon": [
+     48.31,
+     17.18
+    ]
+   },
+   "SK02": {
+    "name": "SK02",
+    "latlon": [
+     48.42,
+     18.06
+    ]
+   },
+   "SK03": {
+    "name": "SK03",
+    "latlon": [
+     48.79,
+     19.37
+    ]
+   },
+   "SK04": {
+    "name": "SK04",
+    "latlon": [
+     48.94,
+     21.24
+    ]
+   }
+  },
+  "UK": {
+   "UKC": {
+    "name": "UKC",
+    "latlon": [
+     55.02,
+     -1.91
+    ]
+   },
+   "UKD": {
+    "name": "UKD",
+    "latlon": [
+     54.06,
+     -2.72
+    ]
+   },
+   "UKE": {
+    "name": "UKE",
+    "latlon": [
+     53.97,
+     -1.23
+    ]
+   },
+   "UKF": {
+    "name": "UKF",
+    "latlon": [
+     52.93,
+     -0.81
+    ]
+   },
+   "UKG": {
+    "name": "UKG",
+    "latlon": [
+     52.48,
+     -2.27
+    ]
+   },
+   "UKH": {
+    "name": "UKH",
+    "latlon": [
+     52.25,
+     0.54
+    ]
+   },
+   "UKI": {
+    "name": "UKI",
+    "latlon": [
+     51.49,
+     -0.37
+    ]
+   },
+   "UKJ": {
+    "name": "UKJ",
+    "latlon": [
+     51.29,
+     -0.52
+    ]
+   },
+   "UKK": {
+    "name": "UKK",
+    "latlon": [
+     51.0,
+     -3.13
+    ]
+   },
+   "UKL": {
+    "name": "UKL",
+    "latlon": [
+     52.34,
+     -3.77
+    ]
+   },
+   "UKM": {
+    "name": "UKM",
+    "latlon": [
+     56.7,
+     -4.08
+    ]
+   },
+   "UKN": {
+    "name": "UKN",
+    "latlon": [
+     54.61,
+     -6.7
+    ]
+   }
+  },
+  "US": {
+   "AK": {
+    "name": "Alaska",
+    "latlon": [
+     64.58,
+     -152.73
+    ]
+   },
+   "AL": {
+    "name": "Alabama",
+    "latlon": [
+     32.8,
+     -86.83
+    ]
+   },
+   "AR": {
+    "name": "Arkansas",
+    "latlon": [
+     34.9,
+     -92.44
+    ]
+   },
+   "AZ": {
+    "name": "Arizona",
+    "latlon": [
+     34.29,
+     -111.66
+    ]
+   },
+   "CA": {
+    "name": "California",
+    "latlon": [
+     37.25,
+     -119.6
+    ]
+   },
+   "CO": {
+    "name": "Colorado",
+    "latlon": [
+     39.0,
+     -105.53
+    ]
+   },
+   "CT": {
+    "name": "Connecticut",
+    "latlon": [
+     41.63,
+     -72.73
+    ]
+   },
+   "DC": {
+    "name": "District of Columbia",
+    "latlon": [
+     38.92,
+     -77.02
+    ]
+   },
+   "DE": {
+    "name": "Delaware",
+    "latlon": [
+     38.99,
+     -75.51
+    ]
+   },
+   "FL": {
+    "name": "Florida",
+    "latlon": [
+     28.67,
+     -82.5
+    ]
+   },
+   "GA": {
+    "name": "Georgia",
+    "latlon": [
+     32.66,
+     -83.46
+    ]
+   },
+   "HI": {
+    "name": "Hawaii",
+    "latlon": [
+     19.61,
+     -155.51
+    ]
+   },
+   "IA": {
+    "name": "Iowa",
+    "latlon": [
+     42.09,
+     -93.5
+    ]
+   },
+   "ID": {
+    "name": "Idaho",
+    "latlon": [
+     44.39,
+     -114.65
+    ]
+   },
+   "IL": {
+    "name": "Illinois",
+    "latlon": [
+     40.13,
+     -89.15
+    ]
+   },
+   "IN": {
+    "name": "Indiana",
+    "latlon": [
+     39.92,
+     -86.28
+    ]
+   },
+   "KS": {
+    "name": "Kansas",
+    "latlon": [
+     38.49,
+     -98.37
+    ]
+   },
+   "KY": {
+    "name": "Kentucky",
+    "latlon": [
+     37.53,
+     -85.28
+    ]
+   },
+   "LA": {
+    "name": "Louisiana",
+    "latlon": [
+     31.09,
+     -92.02
+    ]
+   },
+   "MA": {
+    "name": "Massachusetts",
+    "latlon": [
+     42.27,
+     -71.82
+    ]
+   },
+   "MD": {
+    "name": "Maryland",
+    "latlon": [
+     39.07,
+     -76.8
+    ]
+   },
+   "ME": {
+    "name": "Maine",
+    "latlon": [
+     45.4,
+     -69.24
+    ]
+   },
+   "MI": {
+    "name": "Michigan",
+    "latlon": [
+     44.88,
+     -85.74
+    ]
+   },
+   "MN": {
+    "name": "Minnesota",
+    "latlon": [
+     46.34,
+     -94.2
+    ]
+   },
+   "MO": {
+    "name": "Missouri",
+    "latlon": [
+     38.38,
+     -92.49
+    ]
+   },
+   "MS": {
+    "name": "Mississippi",
+    "latlon": [
+     32.77,
+     -89.67
+    ]
+   },
+   "MT": {
+    "name": "Montana",
+    "latlon": [
+     47.03,
+     -109.63
+    ]
+   },
+   "NC": {
+    "name": "North Carolina",
+    "latlon": [
+     35.56,
+     -79.41
+    ]
+   },
+   "ND": {
+    "name": "North Dakota",
+    "latlon": [
+     47.44,
+     -100.46
+    ]
+   },
+   "NE": {
+    "name": "Nebraska",
+    "latlon": [
+     41.53,
+     -99.79
+    ]
+   },
+   "NH": {
+    "name": "New Hampshire",
+    "latlon": [
+     43.69,
+     -71.58
+    ]
+   },
+   "NJ": {
+    "name": "New Jersey",
+    "latlon": [
+     40.2,
+     -74.67
+    ]
+   },
+   "NM": {
+    "name": "New Mexico",
+    "latlon": [
+     34.42,
+     -106.11
+    ]
+   },
+   "NV": {
+    "name": "Nevada",
+    "latlon": [
+     39.36,
+     -116.65
+    ]
+   },
+   "NY": {
+    "name": "New York",
+    "latlon": [
+     43.05,
+     -75.76
+    ]
+   },
+   "OH": {
+    "name": "Ohio",
+    "latlon": [
+     40.42,
+     -82.71
+    ]
+   },
+   "OK": {
+    "name": "Oklahoma",
+    "latlon": [
+     35.59,
+     -97.51
+    ]
+   },
+   "OR": {
+    "name": "Oregon",
+    "latlon": [
+     43.94,
+     -120.54
+    ]
+   },
+   "PA": {
+    "name": "Pennsylvania",
+    "latlon": [
+     40.9,
+     -77.84
+    ]
+   },
+   "RI": {
+    "name": "Rhode Island",
+    "latlon": [
+     41.7,
+     -71.6
+    ]
+   },
+   "SC": {
+    "name": "South Carolina",
+    "latlon": [
+     33.92,
+     -80.9
+    ]
+   },
+   "SD": {
+    "name": "South Dakota",
+    "latlon": [
+     44.44,
+     -100.22
+    ]
+   },
+   "TN": {
+    "name": "Tennessee",
+    "latlon": [
+     35.85,
+     -86.34
+    ]
+   },
+   "TX": {
+    "name": "Texas",
+    "latlon": [
+     31.51,
+     -99.36
+    ]
+   },
+   "UT": {
+    "name": "Utah",
+    "latlon": [
+     39.33,
+     -111.67
+    ]
+   },
+   "VA": {
+    "name": "Virginia",
+    "latlon": [
+     37.53,
+     -78.89
+    ]
+   },
+   "VT": {
+    "name": "Vermont",
+    "latlon": [
+     44.08,
+     -72.67
+    ]
+   },
+   "WA": {
+    "name": "Washington",
+    "latlon": [
+     47.38,
+     -120.41
+    ]
+   },
+   "WI": {
+    "name": "Wisconsin",
+    "latlon": [
+     44.65,
+     -89.74
+    ]
+   },
+   "WV": {
+    "name": "West Virginia",
+    "latlon": [
+     38.65,
+     -80.61
+    ]
+   },
+   "WY": {
+    "name": "Wyoming",
+    "latlon": [
+     43.0,
+     -107.54
+    ]
+   }
+  },
+  "UY": {
+   "AR": {
+    "name": "Artigas",
+    "latlon": [
+     -30.62,
+     -56.97
+    ]
+   },
+   "CA": {
+    "name": "Canelones",
+    "latlon": [
+     -34.54,
+     -55.92
+    ]
+   },
+   "CL": {
+    "name": "Cerro Largo",
+    "latlon": [
+     -32.44,
+     -54.34
+    ]
+   },
+   "CO": {
+    "name": "Colonia",
+    "latlon": [
+     -34.13,
+     -57.65
+    ]
+   },
+   "DU": {
+    "name": "Durazno",
+    "latlon": [
+     -33.03,
+     -56.02
+    ]
+   },
+   "FD": {
+    "name": "Florida",
+    "latlon": [
+     -33.78,
+     -55.86
+    ]
+   },
+   "FS": {
+    "name": "Flores",
+    "latlon": [
+     -33.58,
+     -56.89
+    ]
+   },
+   "LA": {
+    "name": "Lavalleja",
+    "latlon": [
+     -33.92,
+     -54.97
+    ]
+   },
+   "MA": {
+    "name": "Maldonado",
+    "latlon": [
+     -34.57,
+     -54.85
+    ]
+   },
+   "MO": {
+    "name": "Montevideo",
+    "latlon": [
+     -34.82,
+     -56.22
+    ]
+   },
+   "PA": {
+    "name": "Paysandú",
+    "latlon": [
+     -32.08,
+     -57.35
+    ]
+   },
+   "RN": {
+    "name": "Río Negro",
+    "latlon": [
+     -32.78,
+     -57.43
+    ]
+   },
+   "RO": {
+    "name": "Rocha",
+    "latlon": [
+     -33.95,
+     -54.0
+    ]
+   },
+   "RV": {
+    "name": "Rivera",
+    "latlon": [
+     -31.48,
+     -55.26
+    ]
+   },
+   "SA": {
+    "name": "Salto",
+    "latlon": [
+     -31.33,
+     -57.03
+    ]
+   },
+   "SJ": {
+    "name": "San José",
+    "latlon": [
+     -34.32,
+     -56.72
+    ]
+   },
+   "SO": {
+    "name": "Soriano",
+    "latlon": [
+     -33.52,
+     -57.75
+    ]
+   },
+   "TA": {
+    "name": "Tacuarembó",
+    "latlon": [
+     -32.12,
+     -55.78
+    ]
+   },
+   "TT": {
+    "name": "Treinta y Tres",
+    "latlon": [
+     -33.06,
+     -54.25
+    ]
+   }
+  }
+ }
+}

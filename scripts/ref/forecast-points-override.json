@@ -1,0 +1,463 @@
+{
+ "note": "Sustituye el punto representativo de scripts/ref/forecast-points.json por una localidad agrícola de la región cuando ese punto cae en alta montaña (más de ~900 m) o en zonas sin agricultura (norte de Canadá, interior de Australia, desierto o sierra). Lo lee scripts/update-weather-forecast.py y la ficha muestra el nombre de la localidad.",
+ "points": {
+  "AR": {
+   "F": {
+    "place": "La Rioja",
+    "latlon": [
+     -29.41,
+     -66.86
+    ]
+   },
+   "J": {
+    "place": "San Juan",
+    "latlon": [
+     -31.54,
+     -68.54
+    ]
+   },
+   "K": {
+    "place": "San Fernando del Valle de Catamarca",
+    "latlon": [
+     -28.47,
+     -65.78
+    ]
+   },
+   "M": {
+    "place": "Mendoza",
+    "latlon": [
+     -32.89,
+     -68.83
+    ]
+   },
+   "Q": {
+    "place": "Neuquén",
+    "latlon": [
+     -38.95,
+     -68.06
+    ]
+   },
+   "Y": {
+    "place": "San Salvador de Jujuy",
+    "latlon": [
+     -24.19,
+     -65.3
+    ]
+   }
+  },
+  "AT": {
+   "K": {
+    "place": "Klagenfurt",
+    "latlon": [
+     46.62,
+     14.31
+    ]
+   },
+   "S": {
+    "place": "Salzburg",
+    "latlon": [
+     47.8,
+     13.04
+    ]
+   },
+   "ST": {
+    "place": "Graz",
+    "latlon": [
+     47.07,
+     15.44
+    ]
+   },
+   "T": {
+    "place": "Innsbruck",
+    "latlon": [
+     47.26,
+     11.39
+    ]
+   },
+   "V": {
+    "place": "Dornbirn",
+    "latlon": [
+     47.41,
+     9.74
+    ]
+   }
+  },
+  "AU": {
+   "ACT": {
+    "place": "Canberra",
+    "latlon": [
+     -35.28,
+     149.13
+    ]
+   },
+   "NSW": {
+    "place": "Dubbo",
+    "latlon": [
+     -32.25,
+     148.6
+    ]
+   },
+   "NT": {
+    "place": "Katherine",
+    "latlon": [
+     -14.47,
+     132.26
+    ]
+   },
+   "QLD": {
+    "place": "Toowoomba",
+    "latlon": [
+     -27.56,
+     151.95
+    ]
+   },
+   "SA": {
+    "place": "Murray Bridge",
+    "latlon": [
+     -35.12,
+     139.27
+    ]
+   },
+   "TAS": {
+    "place": "Launceston",
+    "latlon": [
+     -41.44,
+     147.14
+    ]
+   },
+   "WA": {
+    "place": "Northam",
+    "latlon": [
+     -31.65,
+     116.67
+    ]
+   }
+  },
+  "BG": {
+   "BG41": {
+    "place": "Sofia",
+    "latlon": [
+     42.7,
+     23.32
+    ]
+   }
+  },
+  "CA": {
+   "AB": {
+    "place": "Red Deer",
+    "latlon": [
+     52.27,
+     -113.81
+    ]
+   },
+   "BC": {
+    "place": "Abbotsford",
+    "latlon": [
+     49.05,
+     -122.31
+    ]
+   },
+   "MB": {
+    "place": "Brandon",
+    "latlon": [
+     49.85,
+     -99.95
+    ]
+   },
+   "NL": {
+    "place": "St. John's",
+    "latlon": [
+     47.56,
+     -52.71
+    ]
+   },
+   "NT": {
+    "place": "Hay River",
+    "latlon": [
+     60.82,
+     -115.8
+    ]
+   },
+   "ON": {
+    "place": "Guelph",
+    "latlon": [
+     43.55,
+     -80.25
+    ]
+   },
+   "QC": {
+    "place": "Saint-Hyacinthe",
+    "latlon": [
+     45.63,
+     -72.96
+    ]
+   },
+   "SK": {
+    "place": "Saskatoon",
+    "latlon": [
+     52.13,
+     -106.67
+    ]
+   },
+   "YT": {
+    "place": "Whitehorse",
+    "latlon": [
+     60.72,
+     -135.06
+    ]
+   }
+  },
+  "CH": {
+   "LEM": {
+    "place": "Yverdon-les-Bains",
+    "latlon": [
+     46.78,
+     6.64
+    ]
+   },
+   "MIT": {
+    "place": "Bern",
+    "latlon": [
+     46.95,
+     7.45
+    ]
+   },
+   "OST": {
+    "place": "Frauenfeld",
+    "latlon": [
+     47.56,
+     8.9
+    ]
+   },
+   "TIC": {
+    "place": "Cadenazzo",
+    "latlon": [
+     46.15,
+     8.95
+    ]
+   },
+   "ZEN": {
+    "place": "Luzern",
+    "latlon": [
+     47.05,
+     8.31
+    ]
+   }
+  },
+  "EL": {
+   "ION": {
+    "place": "Kerkyra",
+    "latlon": [
+     39.62,
+     19.92
+    ]
+   },
+   "IPE": {
+    "place": "Arta",
+    "latlon": [
+     39.16,
+     20.99
+    ]
+   },
+   "KRI": {
+    "place": "Heraklion",
+    "latlon": [
+     35.34,
+     25.13
+    ]
+   },
+   "PEL": {
+    "place": "Kalamata",
+    "latlon": [
+     37.04,
+     22.11
+    ]
+   },
+   "WGR": {
+    "place": "Pyrgos",
+    "latlon": [
+     37.67,
+     21.44
+    ]
+   }
+  },
+  "ES": {
+   "CN": {
+    "place": "Santa Cruz de Tenerife",
+    "latlon": [
+     28.47,
+     -16.25
+    ]
+   },
+   "PV": {
+    "place": "Vitoria-Gasteiz",
+    "latlon": [
+     42.85,
+     -2.67
+    ]
+   },
+   "RI": {
+    "place": "Logroño",
+    "latlon": [
+     42.47,
+     -2.45
+    ]
+   }
+  },
+  "FR": {
+   "COR": {
+    "place": "Aléria",
+    "latlon": [
+     42.11,
+     9.51
+    ]
+   }
+  },
+  "IT": {
+   "ABR": {
+    "place": "Pescara",
+    "latlon": [
+     42.46,
+     14.21
+    ]
+   },
+   "BAS": {
+    "place": "Policoro",
+    "latlon": [
+     40.21,
+     16.68
+    ]
+   },
+   "CAL": {
+    "place": "Lamezia Terme",
+    "latlon": [
+     38.97,
+     16.31
+    ]
+   },
+   "MOL": {
+    "place": "Termoli",
+    "latlon": [
+     42.0,
+     14.99
+    ]
+   },
+   "SAR": {
+    "place": "Oristano",
+    "latlon": [
+     39.9,
+     8.59
+    ]
+   },
+   "VDA": {
+    "place": "Aosta",
+    "latlon": [
+     45.74,
+     7.32
+    ]
+   }
+  },
+  "PT": {
+   "MAD": {
+    "place": "Funchal",
+    "latlon": [
+     32.65,
+     -16.91
+    ]
+   }
+  },
+  "US": {
+   "AK": {
+    "place": "Palmer",
+    "latlon": [
+     61.6,
+     -149.11
+    ]
+   },
+   "AZ": {
+    "place": "Yuma",
+    "latlon": [
+     32.69,
+     -114.63
+    ]
+   },
+   "CA": {
+    "place": "Fresno",
+    "latlon": [
+     36.74,
+     -119.79
+    ]
+   },
+   "CO": {
+    "place": "Greeley",
+    "latlon": [
+     40.42,
+     -104.71
+    ]
+   },
+   "HI": {
+    "place": "Hilo",
+    "latlon": [
+     19.72,
+     -155.08
+    ]
+   },
+   "ID": {
+    "place": "Twin Falls",
+    "latlon": [
+     42.56,
+     -114.46
+    ]
+   },
+   "MT": {
+    "place": "Great Falls",
+    "latlon": [
+     47.5,
+     -111.3
+    ]
+   },
+   "NM": {
+    "place": "Las Cruces",
+    "latlon": [
+     32.32,
+     -106.76
+    ]
+   },
+   "NV": {
+    "place": "Fallon",
+    "latlon": [
+     39.47,
+     -118.78
+    ]
+   },
+   "OR": {
+    "place": "Salem",
+    "latlon": [
+     44.94,
+     -123.04
+    ]
+   },
+   "UT": {
+    "place": "Logan",
+    "latlon": [
+     41.74,
+     -111.83
+    ]
+   },
+   "WA": {
+    "place": "Yakima",
+    "latlon": [
+     46.6,
+     -120.51
+    ]
+   },
+   "WY": {
+    "place": "Torrington",
+    "latlon": [
+     42.06,
+     -104.18
+    ]
+   }
+  }
+ }
+}
