@@ -4,7 +4,7 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 215 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
+Resumen: 215 VERIFIED, 20 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
 
 ## VERIFIED (215)
 
@@ -228,7 +228,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `xunta_pesca` | Xunta de Galicia — Consellería do Mar, Pesca de Galicia (primera venta de pesca fresca en lonja) | ES | CUSTOM | si/si | si | 0 | Citar la fuente; prohibido desnaturalizar el contenido de la información (las sumas por lonja, especie y mes de Dehesa Index se rotulan como… |
 | `zoll_agrardiesel` | Generalzolldirektion (Zoll) — Steuerentlastung für Betriebe der Land- und Forstwirtschaft (Agrardiesel) | DE | PUBLIC-LAW | si/si | si | 0 | Solo se reproduce el importe por litro, citando la página de la aduana. |
 
-## PENDING (19)
+## PENDING (20)
 
 licencia poco clara, silenciosa o no verificable: se sigue usando solo si ya estaba, y se muestra como pendiente; nunca se inventa un permiso.
 
@@ -241,6 +241,7 @@ licencia poco clara, silenciosa o no verificable: se sigue usando solo si ya est
 | `defra_rpa_land` | RPA Land Parcels / Land Covers / Hedge Control | UK | CUSTOM | no/no | si | 0 | Defra indica que no están disponibles para «otros usuarios»; agricultores y agentes tienen condiciones propias. No se ingiere como dataset g… |
 | `france_bois_foret` | France Bois Forêt / ONF, prix des bois sur pied (communiqué annuel) | FR | UNKNOWN | unclear/unclear | si | 0 | Cifras de un comunicado de prensa difundido para su publicación; no hay licencia abierta declarada. |
 | `gep_pt` | GEP — Gabinete de Estratégia e Planeamento (MTSSS, Portugal) | PT | UNKNOWN | unclear/unclear | si | 0 | Los «Termos e Condições» del BTE Online (leídos 2026-10-01) solo tratan privacidad y estadísticas de acceso; no dicen nada sobre reutilizaci… |
+| `giw_zaklady_zatwierdzone` | Główny Inspektorat Weterynarii (PL) — Wykaz zakładów zatwierdzonych (Reg. 853/2004) | PL | PL-PSI-UNSPECIFIED | unclear/unclear | si | 0 | Pendiente de decisión de Mario antes de publicar datos: la web reserva derechos y no declara licencia abierta. Pipeline listo pero desactiva… |
 | `kansas_city_fed` | Federal Reserve Bank of Kansas City (Agricultural Credit Survey, Tenth District) | US | KCFED-NOT-COMMERCIAL | no/unclear | si | 47 | Sin uso comercial por decisión del propietario. No implied endorsement by the Federal Reserve. |
 | `nsi_bg` | Bulgaria — NSI (National Statistical Institute): statistical information and databases | BG | NSI-LICENSE | si/unclear | si | 0 | Clause 2.1: the author must be named with each use and 'you may not disseminate derivative or collective works'; data must not be used in a … |
 | `pepacc_pt` | PEPAC Continente (pepacc.pt) | PT | UNKNOWN | unclear/unclear | si | 0 | Solo se guardan títulos y enlaces de las entradas del RSS y su fecha; no se copia texto. |
