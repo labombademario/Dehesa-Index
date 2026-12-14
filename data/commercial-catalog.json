@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T22:43:50Z",
+ "generatedAt": "2026-12-14T22:56:57Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
@@ -8,12 +8,12 @@
  "summary": {
   "sources": 221,
   "sourcesApto": 202,
-  "sourcesCondiciones": 11,
-  "sourcesNoApto": 8,
+  "sourcesCondiciones": 12,
+  "sourcesNoApto": 7,
   "datasets": 445,
   "datasets_apto": 303,
-  "datasets_condiciones": 129,
-  "datasets_parcial": 6,
+  "datasets_condiciones": 130,
+  "datasets_parcial": 5,
   "datasets_no-apto": 3,
   "datasets_reviewBeforeSelling": 1,
   "derived": 50
@@ -3634,18 +3634,18 @@
    "name": "Sozialministerium / Statistik Austria — VIS, zugelassene Betriebe (Sektionen I, II, IX)",
    "url": "https://vis.statistik.at/zugelassene-betriebe/zugelassene-betriebe",
    "country": "AT",
-   "licenseId": "UNKNOWN",
-   "licenseName": "Sin licencia explícita; registro público oficial",
+   "licenseId": "AT-PSI-UNSPECIFIED",
+   "licenseName": "Sin licencia explícita; registro público oficial (reutilización de información del sector público)",
    "licenseUrl": "https://vis.statistik.at/rechtlicher-hinweis",
-   "verdict": "no-apto",
-   "status": "PENDING",
-   "legalConfidence": "PENDING",
-   "commercialUse": "unclear",
-   "derivatives": "unclear",
-   "redistribution": "unclear",
+   "verdict": "condiciones",
+   "status": "VERIFIED",
+   "legalConfidence": "MEDIUM",
+   "commercialUse": "conditional",
+   "derivatives": "conditional",
+   "redistribution": "conditional",
    "attribution": "Fuente: Sozialministerium / Statistik Austria, VIS: zugelassene Betriebe",
-   "conditions": "Solo nombre, localidad y n.º de aprobación de sociedades; sin contactos. La página legal solo contiene una exención de responsabilidad y datos de protección de datos, sin condiciones de reutilización.",
-   "why": "licencia PENDING en el registro"
+   "conditions": "Decisión de Mario (14 dic 2026): publicar. La página y el aviso legal no declaran licencia; se trata de un registro público oficial, citado con atribución y sin contactos. Revisable: si Statistik Austria / el Ministerio lo pide, se retira.",
+   "reviewBeforeSelling": true
   },
   {
    "id": "vlada_hr",
@@ -4586,7 +4586,7 @@
   {
    "path": "data/companies/",
    "scope": "carpeta",
-   "verdict": "parcial",
+   "verdict": "condiciones",
    "sources": [
     "aesan_rgseaa",
     "dafm_approved_establishments",
@@ -4602,26 +4602,10 @@
     "usda_fsis_mpi",
     "vis_zugelassene_betriebe"
    ],
-   "commercialSources": [
-    "aesan_rgseaa",
-    "dafm_approved_establishments",
-    "dgal_agrements",
-    "fda_ims",
-    "fda_medicated_feed",
-    "fsa_approved_establishments",
-    "geonames_postal",
-    "giw_zaklady_zatwierdzone",
-    "mapa_es",
-    "salute_stabilimenti_poa",
-    "us_census_gazetteer",
-    "usda_fsis_mpi"
-   ],
-   "excludedSources": [
-    "vis_zugelassene_betriebe"
-   ],
    "reviewBeforeSelling": [
     "dafm_approved_establishments",
-    "giw_zaklady_zatwierdzone"
+    "giw_zaklady_zatwierdzone",
+    "vis_zugelassene_betriebe"
    ]
   },
   {
