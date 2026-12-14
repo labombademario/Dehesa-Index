@@ -63,6 +63,7 @@
       var sp = { cattle: 'cattle', sheep: 'sheep', dairy: 'dairy-cattle' }[id], tab = sp ? d.livestock && d.livestock[sp] : d.land && d.land[id === 'landsale' ? 'sale' : 'rent'], ys = tab ? Object.keys(tab).sort() : [], y = ys[ys.length - 1]; if (!y) return null;
       Object.keys(tab[y]).forEach(function (k) { var x = tab[y][k]; v[k] = sp ? x / 1000 : x.usdHa; }); return { vals: v, period: y }; });
     if (cc === 'AU') return get('data/au-states.json').then(function (d) { if (!d || !d.states) return null; Object.keys(d.states).forEach(function (k) { var p = d.states[k][id] && last(d.states[k][id]); if (p) { v[k] = p[1]; if (String(p[0]) > per) per = String(p[0]); } }); return { vals: v, period: per }; });
+    if (/^cos_/.test(id)) return companyMetric(cc, id);
     var f = EU_FILE[cc] || cc.toLowerCase();
     return get('data/eu-regions-' + f + '.json').then(function (d) { if (!d || !d.regions) return null;
       Object.keys(d.regions).forEach(function (k) { var b = d.regions[k], o = b.eaa && b.eaa.AM180000, ua = b.crops && b.crops.UAA && b.crops.UAA.area;
@@ -73,6 +74,20 @@
         else if (id === 'mgr65') { var mg = b.managers, ys = mg ? Object.keys(mg).sort() : [], yy = ys[ys.length - 1], e = yy && mg[yy]; if (e && e.TOTAL && e.Y_GE65 != null) { v[k] = e.Y_GE65 / e.TOTAL * 100; if (yy > per) per = yy; } }
         else if (id === 'perha') { var p2 = last(o), u2 = p2 && at(ua, p2[0]); if (p2 && p2[1] > 0 && u2) { v[k] = p2[1] / u2 * 1000; if (String(p2[0]) > per) per = String(p2[0]); } } });
       return { vals: v, period: per }; });
+  }
+  // empresas del sector (data/companies/index.json) por region; los cocientes usan la cabaña o la leche de Eurostat (data/eu-regions-XX.json)
+  function companyMetric(cc, id) {
+    return get('data/companies/index.json').then(function (ix) {
+      var C = ix && ix.countries && ix.countries[cc], R = C && C.regions; if (!R) return null; var v = {}, per = String(C.asOf || '').slice(0, 10), k = id.slice(4, 5);
+      if (id === 'cos_m' || id === 'cos_l' || id === 'cos_p') { Object.keys(R).forEach(function (r) { var n = R[r].counts && R[r].counts[k]; if (n > 0) v[r] = n; }); return { vals: v, period: per }; }
+      return get('data/eu-regions-' + (EU_FILE[cc] || cc.toLowerCase()) + '.json').then(function (d) {
+        if (!d || !d.regions) return null;
+        Object.keys(R).forEach(function (r) { var n = R[r].counts && R[r].counts[id === 'cos_mr' ? 'm' : 'l'], b = d.regions[r]; if (!(n > 0) || !b) return;
+          if (id === 'cos_mr') { var y = last(b.animals && b.animals.A2000), tot = 0, ok = !!y; if (ok) ['A2000', 'A3100', 'A4100', 'A4200'].forEach(function (c) { var q = at(b.animals[c], y[0]); if (q != null) tot += q; }); if (ok && tot > 0) v[r] = n / tot * 100; }
+          else { var mk = last(b.milk); if (mk && mk[1] > 0) v[r] = n / mk[1] * 100; } });
+        return { vals: v, period: per };
+      });
+    });
   }
   function distinct(a) { var o = {}, c = 0; a.forEach(function (x) { if (!o[x]) { o[x] = 1; c++; } }); return c; }
   function breaks(vals, n) { var a = vals.slice().sort(function (x, y) { return x - y; }), b = []; for (var i = 1; i < n; i++) b.push(a[Math.min(a.length - 1, Math.floor(a.length * i / n))]); return b; }
@@ -85,6 +100,17 @@
     { id: 'landsale', sec: 'agri', ramp: G, unit: ' USD/ha', label: ['Land sales: average price (USD/ha, MGAP)', 'Compraventas de tierra: precio medio (USD/ha, MGAP)', 'Ventes de terres : prix moyen (USD/ha, MGAP)', 'Compravendite di terreni: prezzo medio (USD/ha, MGAP)'], dec: 0 },
     { id: 'landrent', sec: 'agri', ramp: G, unit: ' USD/ha/yr', label: ['Land rents: average annual rent (USD/ha/year, MGAP)', 'Arrendamientos de tierra: renta anual media (USD/ha/año, MGAP)', 'Locations de terres : loyer annuel moyen (USD/ha/an, MGAP)', 'Affitti di terreni: canone annuo medio (USD/ha/anno, MGAP)'], dec: 0 },
     { id: 'forest', sec: 'agri', ramp: G, unit: ' k ha', label: ['Planted forest (thousand ha, MGAP forestry map)', 'Bosque plantado (miles de ha, cartografía forestal del MGAP)', 'Forêt plantée (milliers d’ha, carte forestière du MGAP)', 'Foresta piantata (migliaia di ha, cartografia forestale del MGAP)'], dec: 0 }];
+  // empresas del sector: recuentos por region y cocientes con la cabaña y la leche (los cocientes solo donde hay datos regionales de Eurostat)
+  (function () {
+    var SUF = [' — companies only, sole traders not counted', ' — solo sociedades, sin autónomos', ' — sociétés seulement, hors entrepreneurs individuels', ' — solo società, senza ditte individuali'];
+    var suf = function (a) { return a.map(function (t, i) { return t + SUF[i]; }); };
+    var cnt = function (k, es, en, fr, it) { return { id: 'cos_' + k, sec: 'live', ramp: G, unit: '', label: suf([en, es, fr, it]), dec: 0 }; };
+    var base = [cnt('m', 'Mataderos (registros oficiales)', 'Slaughterhouses (official registers)', 'Abattoirs (registres officiels)', 'Macelli (registri ufficiali)'), cnt('l', 'Lácteas (registros oficiales)', 'Dairies (official registers)', 'Laiteries (registres officiels)', 'Caseifici (registri ufficiali)')];
+    var feed = cnt('p', 'Fábricas de pienso (registros oficiales)', 'Feed mills (official registers)', 'Usines d’aliments (registres officiels)', 'Mangimifici (registri ufficiali)');
+    var ratio = [{ id: 'cos_mr', sec: 'live', ramp: O, unit: '', label: suf(['Slaughterhouses per 100,000 cattle, pigs, sheep and goats', 'Mataderos por cada 100.000 bovinos, porcinos, ovinos y caprinos', 'Abattoirs pour 100 000 bovins, porcins, ovins et caprins', 'Macelli ogni 100.000 bovini, suini, ovini e caprini']), dec: 1 },
+      { id: 'cos_lr', sec: 'live', ramp: O, unit: '', label: suf(['Dairies per 100 kt of milk', 'Lácteas por cada 100 kt de leche', 'Laiteries pour 100 kt de lait', 'Caseifici ogni 100 kt di latte']), dec: 1 }];
+    ['US', 'ES', 'FR', 'UK', 'IT', 'PL', 'IE'].forEach(function (c) { var extra = base.slice(); if (c === 'US' || c === 'ES' || c === 'FR') extra.push(feed); if (c !== 'US') extra = extra.concat(ratio); M[c] = (M[c] || []).concat(extra); });
+  })();
   var TXT = { es: { none: 'Sin dato', by: 'Colorear por', as: 'dato de', hl: 'Solo resaltar' }, en: { none: 'No data', by: 'Colour by', as: 'data for', hl: 'Highlight only' }, fr: { none: 'Pas de donnée', by: 'Colorier par', as: 'donnée de', hl: 'Surligner seulement' }, it: { none: 'Nessun dato', by: 'Colora per', as: 'dato del', hl: 'Solo evidenzia' } };
   /* pinta los <path> del svg (cada uno dentro de <a href="...r=ID">) y devuelve el HTML de la leyenda */
   function paint(svg, cc, id, lg, selected) {
