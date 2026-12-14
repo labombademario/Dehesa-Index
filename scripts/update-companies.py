@@ -676,6 +676,21 @@ def pack(cc, res, now):
         if geo: files[rid]["geo"] = geo; files[rid]["geoMissing"] = len(rows) - len(geo)
         idx[rid] = {"counts": cnt, "hidden": sum(hid.values())}
     return files, idx
+def add_changes(out, cc, files, now):
+    """Altas y bajas: compara cada region con su fichero anterior y acumula los cambios (12 meses, max. 300) en files[rid]["changes"] = [fecha, a|b, tipo, nombre, localidad, n.o registro].
+    Si cambian mas del 30 % de las filas (cambio de formato de la fuente, no de empresas) no se anota nada: esa ejecucion solo renueva la referencia."""
+    day = now[:10]; limit = (datetime.datetime.strptime(day, "%Y-%m-%d") - datetime.timedelta(days=366)).strftime("%Y-%m-%d")
+    for rid, f in files.items():
+        try: old = json.loads((out / ("%s-%s.json" % (cc, rid))).read_text(encoding="utf-8"))
+        except Exception: continue
+        hist = [c for c in old.get("changes", []) if c[0] >= limit]
+        o = {(r[3], r[5]): r for r in old.get("rows", [])}; n = {(r[3], r[5]): r for r in f["rows"]}
+        add = [k for k in n if k not in o]; rem = [k for k in o if k not in n]
+        if o and (len(add) + len(rem)) <= 0.3 * max(len(o), len(n)):
+            for k in add: hist.append([day, "a", k[0], n[k][0], n[k][1], k[1]])
+            for k in rem: hist.append([day, "b", k[0], o[k][0], o[k][1], k[1]])
+        hist.sort(key=lambda c: c[0], reverse=True)
+        if hist: f["changes"] = hist[:300]
 def write_search(out, now):
     """data/companies/search.json: indice de nombres para el buscador global (se descarga solo cuando alguien escribe). Fila: [nombre, municipio, pais, region, tipo, provincia]."""
     rows = []
@@ -709,6 +724,7 @@ def main():
             prev = index["countries"].get(cc, {}).get("found") or index["countries"].get(cc, {}).get("slaughter") or 0
             if found < MIN[cc]: raise ValueError("%s: solo %d mataderos encontrados (minimo %d)" % (cc, found, MIN[cc]))
             if prev and found < prev * KEEP_RATIO: raise ValueError("%s: %d mataderos frente a %d de antes" % (cc, found, prev))
+            add_changes(out, cc, files, now)
             for old in out.glob(cc + "-*.json"): old.unlink()
             for rid, f in files.items(): (out / ("%s-%s.json" % (cc, rid))).write_text(json.dumps(f, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
             index["countries"][cc] = {"updatedAt": now, "asOf": res["asOf"], "source": SRC[cc]["id"], "slaughter": tot, "found": found, "dairies": sum(f["counts"]["l"] for f in files.values()), "feedMills": sum(f["counts"]["p"] for f in files.values()), "regions": idx}

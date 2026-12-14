@@ -6801,6 +6801,10 @@ def companies(doc, errs, warns, stats):
         if k not in keys: errs.append("companies %s-%s: coordenadas de una fila que no existe (%s)" % (cc, rid, k)); continue
         if not (isinstance(g, list) and len(g) == 2 and all(isinstance(v, (int, float)) for v in g)): errs.append("companies %s-%s: coordenadas mal formadas en %s" % (cc, rid, k)); continue
         if not cm.in_bbox(cm_cc(cc), g[0], g[1]): errs.append("companies %s-%s: %s fuera del pais (%s)" % (cc, rid, k, g))
+    for c in doc.get("changes", []):
+        if not (isinstance(c, list) and len(c) == 6 and re.match(r"^\d{4}-\d{2}-\d{2}$", str(c[0])) and c[1] in ("a", "b") and c[2] in ("m", "l", "p") and isinstance(c[3], str) and c[3].strip()):
+            errs.append("companies %s-%s: entrada de altas y bajas mal formada %r" % (cc, rid, c)); break
+    if len(doc.get("changes", [])) > 300: errs.append("companies %s-%s: demasiadas altas y bajas guardadas" % (cc, rid))
     if doc.get("geo") is not None and doc.get("geoMissing") != len(doc["rows"]) - len(doc["geo"]): errs.append("companies %s-%s: geoMissing no cuadra" % (cc, rid))
     stats["empresas"] = len(doc["rows"])
 

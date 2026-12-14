@@ -6,6 +6,12 @@
 (function (global) {
   'use strict';
   var MAX_AGE_D = 180, PAGE = 10, uid = 0, inst = {};
+  var CH = {
+    es: { t: 'Altas y bajas recientes', a: 'Alta', b: 'Baja', n: 'Diferencias entre descargas sucesivas del registro oficial (últimos 12 meses). Una baja puede ser un cierre, un cambio de número o una corrección del registro.' },
+    en: { t: 'Recent additions and removals', a: 'Added', b: 'Removed', n: 'Differences between successive downloads of the official register (last 12 months). A removal may be a closure, a change of number or a correction in the register.' },
+    fr: { t: 'Entrées et sorties récentes', a: 'Entrée', b: 'Sortie', n: 'Différences entre téléchargements successifs du registre officiel (12 derniers mois). Une sortie peut être une fermeture, un changement de numéro ou une correction du registre.' },
+    it: { t: 'Ingressi e uscite recenti', a: 'Ingresso', b: 'Uscita', n: 'Differenze tra scaricamenti successivi del registro ufficiale (ultimi 12 mesi). Un’uscita può essere una chiusura, un cambio di numero o una correzione del registro.' }
+  };
   var T = {
     es: { farmHide: 'Ocultar queserías de explotación (GAEC, EARL, granjas…)', farmTag: 'Explotación', cty: 'Condado', fdaFeed: 'Molinos medicados (FDA)', idL: 'N.º de planta (IMS)', idP: 'N.º de licencia (FDA)', vList: 'Lista', vMap: 'Mapa', mapNote: 'Posición aproximada: centro del municipio o del código postal; los puntos de un mismo municipio se separan un poco para poder verlos. No es la dirección de la planta.', noPos: '{n} empresas sin posición en el mapa (no hemos localizado su municipio); siguen en la lista.', mapHint: 'Toca un punto para ver la empresa.', mapLbl: 'Mapa de empresas de la región', t: 'Empresas del sector', sub: 'Mataderos, lácteas y fábricas de pienso de la región, de los registros oficiales.', all: 'Todas', m: 'Mataderos', l: 'Lácteas', p: 'Piensos', prov: 'Provincia', dep: 'Departamento', allProv: 'Toda la región', search: 'Buscar por nombre o municipio', more: 'Ver {n} más', none: 'Ninguna empresa con esos filtros.',
       count: '{n} empresas', hid: 'Hay además {n} establecimientos de autónomos o comunidades de bienes que no mostramos aquí; están en el registro oficial.', hidFr: 'Hay además {n} establecimientos a nombre de una persona que no mostramos aquí; están en la lista oficial.',
@@ -155,8 +161,12 @@
         var links = LINK[c].map(function (u, i) { return '<a href="' + u + '" rel="noopener">' + H.esc(i === 0 ? s.reg[c] : c === 'US' ? (i === 1 ? 'IMS (FDA)' : s.fdaFeed) : 'SILUM (MAPA)') + '</a>'; }).join(' · ');
         var hasGeo = d.geo && Object.keys(d.geo).length > 0;
         var tog = hasGeo ? '<div style="margin:0 0 6px">' + ['list', 'map'].map(function (v) { return '<button type="button" data-co-view="' + id + '" data-co-v="' + v + '" aria-pressed="' + (v === 'list') + '" style="' + BTN + '">' + H.esc(v === 'list' ? s.vList : s.vMap) + '</button>'; }).join('') + '</div>' : '';
+        var chg = ''; if (d.changes && d.changes.length) { var ch = CH[H.lang()] || CH.es, kn = t().kind;
+          chg = '<details style="margin:10px 0 0"><summary style="cursor:pointer;font-size:13px">' + H.esc(ch.t) + ' (' + d.changes.length + ')</summary><ul style="margin:6px 0 0;padding:0;list-style:none;font-size:13px">' +
+            d.changes.slice(0, 40).map(function (r) { return '<li style="padding:2px 0"><b>' + H.esc(r[1] === 'a' ? ch.a : ch.b) + '</b> ' + H.esc(r[0]) + ' · ' + H.esc(r[3]) + (r[4] ? ' (' + H.esc(r[4]) + ')' : '') + ' · ' + H.esc(kn[r[2]] || '') + '</li>'; }).join('') +
+            '</ul><p class="di-movers-hint" style="margin:6px 0 0;font-size:12px">' + H.esc(ch.n) + '</p></details>'; }
         var body = tog + '<div>' + tabs + '</div><div style="margin:2px 0 4px">' + sel + search.replace('<input ', '<input value="' + H.esc(co) + '" ') + '</div>' + farmBox + '<div id="co-list-' + id + '"></div><div id="co-map-' + id + '" style="display:none"></div>' +
-          (hid ? '<p class="di-movers-hint" style="margin:10px 0 0;font-size:12px">' + H.esc(fill(c === 'ES' ? s.hid : s.hidFr, { n: H.nf(hid, 0) })) + '</p>' : '') +
+          chg + (hid ? '<p class="di-movers-hint" style="margin:10px 0 0;font-size:12px">' + H.esc(fill(c === 'ES' ? s.hid : s.hidFr, { n: H.nf(hid, 0) })) + '</p>' : '') +
           '<p class="di-movers-hint" style="margin:8px 0 0;font-size:12px">' + H.esc(s.note[c] + ' ' + fill(s.upd, { d: run })) + ' ' + links + '</p>';
         var html = H.card(s.t, s.sub, body, CITE[c].map(function (k) { return H.cite(k); }).join(''));
         // se pinta la lista cuando el bloque ya está en la página

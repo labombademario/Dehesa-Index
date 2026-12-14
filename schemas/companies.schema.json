@@ -13,6 +13,7 @@
   "provinces": {"type": "array"},
   "counts": {"type": "object", "required": ["m", "l", "p"]},
   "hidden": {"type": "object"},
+  "changes": {"type": "array", "items": {"type": "array", "minItems": 6, "maxItems": 6}},
   "rows": {"type": "array"}
  }
 }

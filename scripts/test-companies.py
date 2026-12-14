@@ -2,7 +2,7 @@
 """Test sin red de scripts/update-companies.py: capitalizacion de nombres, filtro de privacidad (ES solo personas juridicas, FR sin titulos civiles),
 parser de las filas del RGSEAA, lectura del CSV de FSIS y empaquetado por region (indices de provincia, contadores, ocultos).
 Uso: python3 scripts/test-companies.py"""
-import importlib.util, sys, tempfile, datetime
+import json, importlib.util, sys, tempfile, datetime
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sp = importlib.util.spec_from_file_location("m", ROOT / "scripts" / "update-companies.py"); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
@@ -52,7 +52,14 @@ eq("FR_FARM", bool(m.FR_FARM.search(m.nrm("GAEC LES PRES"))), True); eq("FR_FARM
 for n, e in [("Skup i Ubój Zwierząt Rzeźnych, Sprzedaż Mięsa Leszek Wroński", False), ("Smolarek S.A.", True), ("Zakład Przetwórstwa Mięsa \"Matthias\" Sp. z o.o.", True), ("Okręgowa Spółdzielnia Mleczarska w Bidzinach", True), ("Jan Kowalski Ubój", False)]:
     eq("pl_entity " + n[:30], m.pl_entity(n), e)
 eq("in_bbox PL", m.in_bbox("PL", 52.2, 21.0), True)
+# altas y bajas
+od = Path(tempfile.mkdtemp()); (od / "ES-EX.json").write_text(json.dumps({"rows": [["A SL", "X", 0, "m", "", "1"], ["B SL", "Y", 0, "m", "", "2"], ["C SL", "Z", 0, "l", "", "3"], ["D SL", "Z", 0, "l", "", "4"]] + [["F%d" % i, "", 0, "p", "", "f%d" % i] for i in range(8)], "changes": [["2020-01-01", "a", "m", "VIEJA", "", "0"]]}), encoding="utf-8")
+nf = {"EX": {"rows": [["A SL", "X", 0, "m", "", "1"], ["C SL", "Z", 0, "l", "", "3"], ["D SL", "Z", 0, "l", "", "4"], ["E SL", "W", 0, "m", "", "5"]] + [["F%d" % i, "", 0, "p", "", "f%d" % i] for i in range(8)]}}
+m.add_changes(od, "ES", nf, "2026-12-14T00:00:00Z")
+eq("cambios altas/bajas", sorted((c[1], c[5]) for c in nf["EX"]["changes"]), [("a", "5"), ("b", "2")]); eq("cambios descarta >12 meses", any(c[3] == "VIEJA" for c in nf["EX"]["changes"]), False)
+nf2 = {"EX": {"rows": [["Z%d" % i, "", 0, "m", "", "9%d" % i] for i in range(6)]}}; m.add_changes(od, "ES", nf2, "2026-12-14T00:00:00Z")
+eq("cambio masivo no se anota", "changes" in nf2["EX"], False)
 # IMS (FDA): parser de plantas, nombres
 eq("ims_name", m.ims_name("ACME DY"), "Acme Dairy")
 if fails: print("FALLOS:"); [print(" -", x) for x in fails]; sys.exit(1)
-print("OK: test-companies (%d comprobaciones)" % 77)
+print("OK: test-companies (%d comprobaciones)" % 80)
