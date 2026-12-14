@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T05:39:00Z",
+ "generatedAt": "2026-12-14T06:28:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 334,
-  "late": 3,
+  "ok": 335,
+  "late": 2,
   "error": 14,
   "not_run": 1,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-14T00:51:11.339482+00:00",
   "repoGeneratedAt": "2026-12-14T00:51:11.339482+00:00",
-  "checkedAt": "2026-12-14T05:39:00Z"
+  "checkedAt": "2026-12-14T06:28:00Z"
  },
  "pipelines": [
   {
@@ -2832,7 +2832,7 @@
    "crons": [
     "20 6 14 * *"
    ],
-   "nextRun": "2026-12-14T06:20:00Z",
+   "nextRun": "2027-01-14T06:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4215,7 +4215,7 @@
    "crons": [
     "15 6 * * 1,3,5"
    ],
-   "nextRun": "2026-12-14T06:15:00Z",
+   "nextRun": "2026-12-16T06:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4400,7 +4400,7 @@
    "crons": [
     "17 6 * * *"
    ],
-   "nextRun": "2026-12-14T06:17:00Z",
+   "nextRun": "2026-12-15T06:17:00Z",
    "files": [
     {
      "path": "data/gats.json",
@@ -5072,7 +5072,7 @@
    "crons": [
     "10 6 * * *"
    ],
-   "nextRun": "2026-12-14T06:10:00Z",
+   "nextRun": "2026-12-15T06:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5245,16 +5245,16 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-13T13:53:43Z",
-    "durationSec": 92,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49118018406"
+    "startedAt": "2026-12-14T05:54:18Z",
+    "durationSec": 63,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49222907376"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
-   "status": "late",
+   "status": "ok",
    "expectedEveryHours": 3.0
   },
   {
@@ -5263,7 +5263,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-14T06:17:00Z",
+   "nextRun": "2026-12-14T09:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5589,7 +5589,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-14T06:10:00Z",
+   "nextRun": "2026-12-14T09:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5608,11 +5608,11 @@
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-13T21:30:45Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/product-compare.json",
-     "lastChange": "2026-12-11T14:54:36Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/catalog"
@@ -5625,26 +5625,26 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-14T04:07:18Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-14T04:07:18Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/products"
     },
     {
      "path": "data/relationships.json",
-     "lastChange": "2026-12-12T14:27:49Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-14T05:23:06Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-13T21:30:45Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -5668,30 +5668,30 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-13T21:30:45Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2026-12-13T01:39:20Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-13T21:30:45Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-13T21:30:45Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-13T21:30:45Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-13T21:30:45Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -5699,7 +5699,7 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-13T21:30:45Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/home-explore.json",
@@ -5707,7 +5707,7 @@
     },
     {
      "path": "data/cap/index.json",
-     "lastChange": "2026-12-13T01:39:20Z"
+     "lastChange": "2026-12-14T05:43:40Z"
     },
     {
      "path": "data/blog/posts.json",
@@ -5722,14 +5722,14 @@
    ],
    "last": {
     "conclusion": "success",
-    "event": "schedule",
-    "startedAt": "2026-12-13T21:23:16Z",
-    "durationSec": 454,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49165684553"
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-14T05:37:39Z",
+    "durationSec": 367,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49220831224"
    },
    "recent": {
-    "runs": 9,
-    "success": 7,
+    "runs": 10,
+    "success": 8,
     "failed": 1
    },
    "status": "ok",
@@ -6156,7 +6156,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-14T05:40:00Z",
+   "nextRun": "2026-12-14T13:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8089,9 +8089,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-17T23:26:21Z",
-    "durationSec": 48,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/44199366045"
+    "startedAt": "2026-12-14T06:17:35Z",
+    "durationSec": 41,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49225839951"
    },
    "recent": {
     "runs": 10,
