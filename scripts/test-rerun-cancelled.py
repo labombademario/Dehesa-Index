@@ -34,6 +34,7 @@ n = len(rc.decide(many, jobs, NOW)); ok = n == rc.MAX_PER_RUN; bad += not ok; pr
 def L(wf, status="late", crons=("17 */3 * * *",), **k): d = {"workflow": wf, "status": status, "crons": list(crons)}; d.update(k); return d
 DOC = lambda gen, items: {"generatedAt": gen, "pipelines": items}
 FRESH = "2026-10-09T21:00:00Z"
+AT = lambda ts: datetime.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
 late_cases = [
     ("late sin ejecucion reciente -> lanzar", DOC(FRESH, [L("update-news.yml")]), [run(300, "update-news.yml", "2026-10-09T10:00:00Z", concl="success")], ["update-news.yml"]),
     ("late pero ejecutada hace menos de 2 h -> no", DOC(FRESH, [L("update-news.yml")]), [run(301, "update-news.yml", "2026-10-09T21:30:00Z", concl="success")], []),
@@ -45,6 +46,12 @@ late_cases = [
     ("ya lanzada 3 veces hoy -> no", DOC(FRESH, [L("update-news.yml")]), [run(310 + k, "update-news.yml", "2026-10-09T1%d:00:00Z" % k, concl="success", event="workflow_dispatch") for k in range(3)], []),
     ("nuevo sin ejecutar con ciclo de 6 h -> lanzar", DOC(FRESH, [L("update-weather-forecast.yml", status="not_run", expectedEveryHours=6.0)]), [], ["update-weather-forecast.yml"]),
     ("nuevo sin ejecutar mensual -> esperar a su cron", DOC(FRESH, [L("update-z.yml", status="not_run", expectedEveryHours=720.0)]), [], []),
+    ("mensual dado de alta antes de su primer cron, que ya paso y GitHub se salto -> lanzar", DOC(FRESH, [L("update-companies.yml", status="not_run", crons=("17 3 9 * *",), expectedEveryHours=720.0)]), [], ["update-companies.yml"], {"update-companies.yml": AT("2026-10-08T20:00:00Z")}),
+    ("mensual dado de alta despues de su cron del mes -> esperar", DOC(FRESH, [L("update-companies.yml", status="not_run", crons=("17 3 9 * *",), expectedEveryHours=720.0)]), [], [], {"update-companies.yml": AT("2026-10-09T05:00:00Z")}),
+    ("semanal cuyo primer cron paso hace menos de 2 h -> esperar", DOC(FRESH, [L("update-w.yml", status="not_run", crons=("30 21 * * 5",), expectedEveryHours=168.0)]), [], [], {"update-w.yml": AT("2026-10-08T00:00:00Z")}),
+    ("semanal cuyo primer cron paso hace 3 h -> lanzar", DOC(FRESH, [L("update-w.yml", status="not_run", crons=("0 20 * * 5",), expectedEveryHours=168.0)]), [], ["update-w.yml"], {"update-w.yml": AT("2026-10-08T00:00:00Z")}),
+    ("mensual sin fecha de alta conocida -> esperar", DOC(FRESH, [L("update-companies.yml", status="not_run", crons=("17 3 9 * *",), expectedEveryHours=720.0)]), [], [], {}),
+    ("mensual con primer cron perdido pero fuente caida -> no", DOC(FRESH, [L("update-companies.yml", status="not_run", crons=("17 3 9 * *",), expectedEveryHours=720.0, sourceUnavailable={"since": "x"})]), [], [], {"update-companies.yml": AT("2026-10-08T20:00:00Z")}),
     ("estado con mas de 6 h -> lanzar el del estado", DOC("2026-10-09T10:00:00Z", []), [], ["update-pipeline-status.yml"]),
     ("estado reciente -> no", DOC(FRESH, []), [], []),
     ("estado reciente (observatorio) pero derivados «late» -> lanzar el del estado", DOC(FRESH, [L("update-pipeline-status.yml", last={"startedAt": "2026-10-09T20:00:00Z"})]), [], ["update-pipeline-status.yml"]),
@@ -52,8 +59,8 @@ late_cases = [
     ("derivados al dia -> no", DOC(FRESH, [L("update-pipeline-status.yml", status="ok", last={"startedAt": "2026-10-09T20:00:00Z"})]), [], []),
     ("derivados viejos pero lanzados hace menos de 2 h -> no", DOC(FRESH, [L("update-pipeline-status.yml", last={"startedAt": "2026-10-09T08:00:00Z"})]), [run(320, "update-pipeline-status.yml", "2026-10-09T22:00:00Z", concl="cancelled", event="workflow_dispatch")], []),
 ]
-for name, doc, runs, want in late_cases:
-    got = [p.split("/")[-1] for _, p, _ in rc.decide_late(doc, runs, NOW)]
+for name, doc, runs, want, *cr in late_cases:
+    got = [p.split("/")[-1] for _, p, _ in rc.decide_late(doc, runs, NOW, *cr)]
     ok = got == want; bad += not ok; print(("OK   " if ok else "FALLO"), "late:", name, got)
 
 # gh(): un POST que sale bien responde sin cuerpo (204/201) y se hace UNA sola vez; una lectura vacia se reintenta y acaba en error

@@ -7,7 +7,7 @@ termino cancelada SIN haber ejecutado ni un job (cancelacion por cola, no un fal
 Salvaguardas: maximo MAX_PER_RUN relanzamientos por pasada, maximo MAX_PER_DAY por workflow y dia, y nada si ya hay una ejecucion suya en curso.
 Uso: GH_TOKEN=... python3 scripts/rerun-cancelled.py [--dry-run]   (repo por GITHUB_REPOSITORY)"""
 import time, datetime, json, os, subprocess, sys
-MAX_PER_RUN, MAX_PER_DAY, WINDOW_H, RETRY_H, STATUS_STALE_H = 4, 3, 30, 6, 6
+MAX_PER_RUN, MAX_PER_DAY, WINDOW_H, RETRY_H, STATUS_STALE_H, FIRST_GRACE_H = 4, 3, 30, 6, 6, 2
 def parse(ts): return datetime.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
 def decide(runs, jobs_of, now):
     """runs: ejecuciones (dict de la API). jobs_of(run_id) -> n.º de jobs. Devuelve [(accion, path, run_id)] con accion 'dispatch' o 'retry'."""
@@ -30,10 +30,42 @@ def decide(runs, jobs_of, now):
         if sum(1 for r in rs if r["event"] == "workflow_dispatch" and parse(r["created_at"]) > since and r["actor"]["login"].endswith("[bot]")) >= MAX_PER_DAY: continue
         out.append(("dispatch", path, last["id"]))
     return out[:MAX_PER_RUN]
-def decide_late(doc, runs, now):
+def _field(f, lo, hi):
+    out = set()
+    for part in f.split(","):
+        step = 1
+        if "/" in part: part, st = part.split("/"); step = int(st)
+        if part == "*": a, b = lo, hi
+        elif "-" in part: a, b = map(int, part.split("-"))
+        else: a = int(part); b = hi if step > 1 else a
+        out.update(range(a, b + 1, step))
+    return out
+def next_cron(cron, after):
+    """Primera hora (UTC, sin zona) en que toca el cron despues de «after». Mismo calculo que next_run() de build-pipeline-status.py."""
+    try: mi, ho, dom, mo, dow = cron.split()
+    except ValueError: return None
+    M, H, D, MO = _field(mi, 0, 59), _field(ho, 0, 23), _field(dom, 1, 31), _field(mo, 1, 12)
+    W = {x % 7 for x in _field(dow, 0, 7)}
+    t = after.replace(second=0, microsecond=0) + datetime.timedelta(minutes=1)
+    for _ in range(60 * 24 * 400):
+        wd = (t.weekday() + 1) % 7
+        day_ok = (t.day in D and wd in W) if (dom == "*" or dow == "*") else (t.day in D or wd in W)
+        if t.month in MO and day_ok and t.hour in H and t.minute in M: return t
+        t += datetime.timedelta(minutes=1)
+    return None
+def first_cron_missed(crons, created, now):
+    """created: cuando GitHub registro el workflow. True si su PRIMER cron desde entonces ya paso hace mas de FIRST_GRACE_H horas
+    (GitHub se lo salto: un «not_run» de ciclo largo, semanal o mensual, se quedaria asi hasta el ciclo siguiente)."""
+    if not created or not crons: return False
+    utc = datetime.timezone.utc
+    c = created.astimezone(utc).replace(tzinfo=None)
+    firsts = [x for x in (next_cron(cr, c) for cr in crons) if x]
+    return bool(firsts) and min(firsts).replace(tzinfo=utc) <= now - datetime.timedelta(hours=FIRST_GRACE_H)
+def decide_late(doc, runs, now, created=None):
     """Crons que GitHub se salta: la ejecucion programada simplemente no existe, asi que no hay nada que relanzar ni cancelado que detectar.
     Con el estado publicado (data/pipeline-status.json) se lanza a mano lo que esta «late» y no tiene ninguna ejecucion reciente ni en curso.
     No toca lo que esta en pausa por fuente caida (sourceUnavailable) ni lo que no tiene cron. Maximo MAX_PER_DAY lanzamientos manuales por workflow y dia.
+    Lo «not_run» (nunca ejecutado) se lanza si su ciclo es de un dia o menos, o si su primer cron desde el alta del workflow (created) ya paso.
     Si el propio estado tiene mas de STATUS_STALE_H horas, o su workflow (update-pipeline-status.yml, que tambien reconstruye los derivados) esta «late» o
     no corre desde hace mas de STATUS_STALE_H horas, lo lanza."""
     out = []; STATUS = "update-pipeline-status.yml"
@@ -59,8 +91,10 @@ def decide_late(doc, runs, now):
     for it in doc.get("pipelines", []):
         wf = it.get("workflow", "")
         # «not_run»: un workflow nuevo cuyo primer cron GitHub se salto se queda asi para siempre (nunca pasa a «late»). Si su ciclo es de un dia
-        # o menos, ya le toco correr al menos una vez: se lanza igual que lo atrasado. Los de ciclo largo (semanal, mensual) esperan a su cron.
-        first = it.get("status") == "not_run" and (it.get("expectedEveryHours") or 999) <= 24
+        # o menos, ya le toco correr al menos una vez: se lanza igual que lo atrasado. Los de ciclo largo (semanal, mensual) se lanzan cuando su
+        # primer cron desde que GitHub registro el workflow (created: {workflow: fecha}) paso hace mas de FIRST_GRACE_H horas sin ejecutarse.
+        first = it.get("status") == "not_run" and ((it.get("expectedEveryHours") or 999) <= 24
+                                                   or first_cron_missed(it.get("crons"), (created or {}).get(wf), now))
         if (it.get("status") != "late" and not first) or not wf.startswith("update-") or wf == STATUS: continue
         if not it.get("crons") or it.get("sourceUnavailable"): continue
         if blocked(wf, 2): continue
@@ -92,8 +126,14 @@ def main():
     todo = decide(runs, jobs_of, now)
     try: doc = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "pipeline-status.json")))
     except Exception as e: doc = {}; print("::warning::sin pipeline-status.json:", e)
+    created = {}
+    for it in doc.get("pipelines", []):                                             # fecha de alta de los «not_run» (para saber si su primer cron ya paso)
+        if it.get("status") != "not_run" or not it.get("crons"): continue
+        rc, out, err = gh("repos/%s/actions/workflows/%s" % (repo, it.get("workflow", "")))
+        try: created[it["workflow"]] = datetime.datetime.fromisoformat(json.loads(out)["created_at"].replace("Z", "+00:00"))
+        except Exception: pass                                                      # ante la duda, no se lanza
     seen = {p for _, p, _ in todo}
-    todo += [t for t in decide_late(doc, runs, now) if t[1] not in seen]
+    todo += [t for t in decide_late(doc, runs, now, created) if t[1] not in seen]
     todo = todo[:MAX_PER_RUN]
     print("acciones:", [(a, p.split("/")[-1]) for a, p, _ in todo] or "nada")
     bad = 0
