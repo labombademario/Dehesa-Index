@@ -4,9 +4,9 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 217 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
+Resumen: 218 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
 
-## VERIFIED (217)
+## VERIFIED (218)
 
 una pagina oficial concede explicitamente la reutilizacion (uso comercial y derivados) con o sin atribucion.
 
@@ -221,6 +221,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `usgs_water` | U.S. Geological Survey, National Water Information System (daily values) | US | US-PD | si/si | si | 0 | No implied USGS endorsement; provisional data are subject to revision. |
 | `vgrdl` | Arbeitskreis Volkswirtschaftliche Gesamtrechnungen der Länder (VGRdL), Statistische Ämter des Bundes und der Länder | DE | CUSTOM-ATTRIBUTION | si/si | si | 68 | Employment figures may not be published more precisely than thousands of persons with one decimal (Arbeitskreis Erwerbstätigenrechnung); Deh… |
 | `vigieau` | VigiEau — Ministère de la Transition écologique (restrictions d'usage de l'eau) | FR | LO-2.0 | si/si | si | 0 | LO 2.0 requires citing the source and the date of last update and not suggesting official endorsement. The data are provided 'à titre indica… |
+| `vis_zugelassene_betriebe` | Sozialministerium / Statistik Austria — VIS, zugelassene Betriebe (Sektionen I, II, IX) | AT | AT-PSI-UNSPECIFIED | conditional/conditional | si | 0 | Decisión de Mario (14 dic 2026): publicar. La página y el aviso legal no declaran licencia; se trata de un registro público oficial, citado … |
 | `vlada_hr` | Vlada Republike Hrvatske — notas de prensa sobre los precios máximos de los derivados del petróleo | HR | HR-VLADA-REUSE | si/si | si | 0 | Se aconseja revisar los avisos de derechos de autor de documentos concretos; se usan solo cifras de precios de la nota de prensa. |
 | `vmm_waterinfo` | Vlaamse Milieumaatschappij (VMM) — waterinfo.be y feiten & cijfers | BE | VL-MODELLICENTIE-GRATIS-HERGEBRUIK-1.0 | si/si | si | 0 | Citar la fuente. |
 | `wetten_nl` | Wetten.overheid.nl / Staatscourant — Uitvoeringsregeling GLB 2023 (BWBR0047444) | NL | PUBLIC-LAW | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el Staatscourant. Parte de los artículos se leyó en copias de InView (no oficial) y los… |
