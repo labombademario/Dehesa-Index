@@ -359,6 +359,22 @@ def fr():
             if "SH" in c[7].split(";"): add("m", c[0], c)
         time.sleep(PAUSE)
     for c in fr_csv(o, "SSA1_LAIT"): add("l", c[0], c)
+    # fabricas de pienso agrupadas (Reg. 183/2005): CSV distinto (9 columnas; nombre en la 3.a, SIRET en la 4.a, direccion en varias lineas en la 5.a)
+    ftxt = fetch(o, FR_BASE + "SPA2_AGRRG183_VAL.txt"); frows = list(csv.reader(io.StringIO(ftxt)))
+    if not frows or len(frows[0]) < 9 or "agr" not in nrm(frows[0][0]): raise ValueError("DGAL SPA2_AGRRG183_VAL: columnas inesperadas")
+    nfeed = 0
+    for c in frows[1:]:
+        if len(c) < 6 or not c[5].startswith("Fabrication"): continue
+        lines = [x.strip() for x in c[4].split("\n") if x.strip()]; cp = next((x for x in lines if re.fullmatch(r"\d{5}", x)), "")
+        if not cp: continue
+        dep = cp[:3] if cp[:2] == "97" else ("2A" if cp[:3] in ("200", "201") else "2B" if cp[:2] == "20" else cp[:2]); rid = FR_REG.get(dep)
+        num = re.sub(r"^α\s*", "", c[0]).strip() or re.sub(r"\D", "", c[3])
+        if not rid or not num or ("p", num) in seen: continue
+        name = clean(c[2]); nfeed += 1
+        if FR_CIVIL.match(name) or fr_person(name): hidden[(rid, "p")] = hidden.get((rid, "p"), 0) + 1; seen[("p", num)] = None; continue
+        town = lines[lines.index(cp) + 1] if lines.index(cp) + 1 < len(lines) else ""
+        seen[("p", num)] = {"t": "p", "n": title(name), "c": title(town), "p": FR_NAMES.get(dep, dep), "d": "", "i": num, "s": re.sub(r"\D", "", c[3])[:14], "r": rid, "cp": cp, "dep": dep}
+    if nfeed < 150: raise ValueError("DGAL piensos: solo %d filas" % nfeed)
     try:
         gn = geo_gn("FR")
         for v in seen.values():
