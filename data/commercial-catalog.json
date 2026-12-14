@@ -1,19 +1,19 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T21:30:09Z",
+ "generatedAt": "2026-12-14T22:43:50Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
  },
  "summary": {
-  "sources": 220,
+  "sources": 221,
   "sourcesApto": 202,
   "sourcesCondiciones": 11,
-  "sourcesNoApto": 7,
+  "sourcesNoApto": 8,
   "datasets": 445,
   "datasets_apto": 303,
-  "datasets_condiciones": 130,
-  "datasets_parcial": 5,
+  "datasets_condiciones": 129,
+  "datasets_parcial": 6,
   "datasets_no-apto": 3,
   "datasets_reviewBeforeSelling": 1,
   "derived": 50
@@ -3630,6 +3630,24 @@
    "conditions": "LO 2.0 requires citing the source and the date of last update and not suggesting official endorsement. The data are provided 'à titre indicatif' by the departmental services; only the prefectural orders are authentic. We read the service's public REST API; the licence is the one declared for the dataset."
   },
   {
+   "id": "vis_zugelassene_betriebe",
+   "name": "Sozialministerium / Statistik Austria — VIS, zugelassene Betriebe (Sektionen I, II, IX)",
+   "url": "https://vis.statistik.at/zugelassene-betriebe/zugelassene-betriebe",
+   "country": "AT",
+   "licenseId": "UNKNOWN",
+   "licenseName": "Sin licencia explícita; registro público oficial",
+   "licenseUrl": "https://vis.statistik.at/rechtlicher-hinweis",
+   "verdict": "no-apto",
+   "status": "PENDING",
+   "legalConfidence": "PENDING",
+   "commercialUse": "unclear",
+   "derivatives": "unclear",
+   "redistribution": "unclear",
+   "attribution": "Fuente: Sozialministerium / Statistik Austria, VIS: zugelassene Betriebe",
+   "conditions": "Solo nombre, localidad y n.º de aprobación de sociedades; sin contactos. La página legal solo contiene una exención de responsabilidad y datos de protección de datos, sin condiciones de reutilización.",
+   "why": "licencia PENDING en el registro"
+  },
+  {
    "id": "vlada_hr",
    "name": "Vlada Republike Hrvatske — notas de prensa sobre los precios máximos de los derivados del petróleo",
    "url": "https://vlada.gov.hr/vijesti",
@@ -4568,7 +4586,7 @@
   {
    "path": "data/companies/",
    "scope": "carpeta",
-   "verdict": "condiciones",
+   "verdict": "parcial",
    "sources": [
     "aesan_rgseaa",
     "dafm_approved_establishments",
@@ -4581,7 +4599,25 @@
     "mapa_es",
     "salute_stabilimenti_poa",
     "us_census_gazetteer",
+    "usda_fsis_mpi",
+    "vis_zugelassene_betriebe"
+   ],
+   "commercialSources": [
+    "aesan_rgseaa",
+    "dafm_approved_establishments",
+    "dgal_agrements",
+    "fda_ims",
+    "fda_medicated_feed",
+    "fsa_approved_establishments",
+    "geonames_postal",
+    "giw_zaklady_zatwierdzone",
+    "mapa_es",
+    "salute_stabilimenti_poa",
+    "us_census_gazetteer",
     "usda_fsis_mpi"
+   ],
+   "excludedSources": [
+    "vis_zugelassene_betriebe"
    ],
    "reviewBeforeSelling": [
     "dafm_approved_establishments",

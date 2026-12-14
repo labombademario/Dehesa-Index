@@ -6546,6 +6546,32 @@
    "evidence": "Página de la publicación leída el 14 dic 2026 (última actualización 1 dic 2026): enlaces a tres Excel, sin aviso de licencia. Cabecera del Excel de lácteas: «Updated 02.11.26».",
    "notes": "Extractor en scripts/update-companies.py (ie()); los datos publicados llevan la fecha de la cabecera del Excel de lácteas.",
    "short": "DAFM IE"
+  },
+  "vis_zugelassene_betriebe": {
+   "country": "AT",
+   "commercialUse": "unclear",
+   "derivatives": "unclear",
+   "redistribution": "unclear",
+   "attributionRequired": true,
+   "thirdPartyExceptions": false,
+   "thirdPartyNote": null,
+   "verifiedAt": "2026-12-14",
+   "status": "PENDING",
+   "confidence": "low",
+   "used": true,
+   "aliases": [],
+   "notes": "Extractor en scripts/update-companies.py (at()): PDF de los apartados I, II y IX leídos con pdftotext -bbox. Pendiente de decisión de Mario sobre la licencia antes de publicar.",
+   "name": "Sozialministerium / Statistik Austria — VIS, zugelassene Betriebe (Sektionen I, II, IX)",
+   "url": "https://vis.statistik.at/zugelassene-betriebe/zugelassene-betriebe",
+   "licenseId": "UNKNOWN",
+   "licenseName": "Sin licencia explícita; registro público oficial",
+   "licenseUrl": "https://vis.statistik.at/rechtlicher-hinweis",
+   "attributionText": "Fuente: Sozialministerium / Statistik Austria, VIS: zugelassene Betriebe",
+   "additionalRestrictions": "Solo nombre, localidad y n.º de aprobación de sociedades; sin contactos. La página legal solo contiene una exención de responsabilidad y datos de protección de datos, sin condiciones de reutilización.",
+   "evidence": "Página de la lista y aviso legal leídos el 14 dic 2026: sin aviso de licencia ni condiciones de reutilización.",
+   "short": "VIS Austria",
+   "legalConfidence": "PENDING",
+   "legalConfidenceReason": "Licencia no declarada; decisión del titular del sitio pendiente."
   }
  },
  "files": {
@@ -9473,9 +9499,10 @@
     "us_census_gazetteer",
     "geonames_postal",
     "giw_zaklady_zatwierdzone",
-    "dafm_approved_establishments"
+    "dafm_approved_establishments",
+    "vis_zugelassene_betriebe"
    ],
-   "notes": "Directorio de empresas del sector por región (scripts/update-companies.py): mataderos, lácteas y fábricas de pienso de registros oficiales de EE. UU., España, Francia, Reino Unido, Italia, Polonia e Irlanda, con posición aproximada en el mapa. Sin teléfonos ni correos; solo empresas (las personas físicas se cuentan, no se muestran)."
+   "notes": "Directorio de empresas del sector por región (scripts/update-companies.py): mataderos, lácteas y fábricas de pienso de registros oficiales de EE. UU., España, Francia, Reino Unido, Italia, Polonia, Irlanda y Austria, con posición aproximada en el mapa. Sin teléfonos ni correos; solo empresas (las personas físicas se cuentan, no se muestran)."
   }
  },
  "derived": [

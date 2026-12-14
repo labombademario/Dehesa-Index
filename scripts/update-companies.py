@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 UA = "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"
 PAUSE = 0.35
 KEEP_RATIO = 0.6          # un pais que baja de este porcentaje de lo anterior no se acepta
-MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400, "IE": 30}          # minimo de mataderos para aceptar un pais
+MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400, "IE": 30, "AT": 1000}          # minimo de mataderos para aceptar un pais
 TYPES = ("m", "l", "p")   # m mataderos, l lacteas, p piensos
 
 def nrm(s): return re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
@@ -681,10 +681,79 @@ def ie():
     for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
     return {"regions": regions, "hidden": hid, "provs": {}, "asOf": asof, "notes": {}}
 
+# ---------------------------------------------------------------- AUSTRIA (VIS, Statistik Austria por encargo del Ministerio de Asuntos Sociales; listas en PDF actualizadas a diario)
+AT_PAGE = "https://vis.statistik.at/zugelassene-betriebe/zugelassene-betriebe"
+AT_PDF = "https://vis.statistik.at/fileadmin/ovis/pdf/%s.pdf"
+AT_REG = {"burgenland": "B", "niederosterreich": "NO", "wien": "W", "karnten": "K", "steiermark": "ST", "oberosterreich": "OO", "salzburg": "S", "tirol": "T", "vorarlberg": "V"}
+AT_LEGAL = set("gmbh gesmbh mbh og oeg kg keg ag se egen genossenschaft verein stiftung gesellschaft ug ltd srl spa sas sa bv nv kft doo sro gemeinde marktgemeinde bundeslehranstalt fachschule schule".split())
+def at_entity(name):
+    """Solo sociedades y entidades (GmbH, OG, KG, AG, eGen, asociaciones...); personas fisicas y e.U. (empresa individual) no se muestran, solo se cuentan."""
+    s = clean(name).lower().replace("ö", "o").replace("ä", "a").replace("ü", "u")
+    if re.search(r"(?<![a-z])e\.\s?u\b", s) or re.search(r"\bein?zelunternehm", s): return False
+    if re.search(r"ges\.?\s?m\.?\s?b\.?\s?h|&\s?co\b|registrierte genossenschaft", s): return True
+    return any(t in AT_LEGAL for t in re.findall(r"[a-z]+", s))
+def at_bbox_rows(path):
+    """pdftotext -bbox: las columnas del PDF van centradas, asi que se reconstruyen por posicion. Devuelve (n.o de aprobacion, nombre, direccion, categorias)."""
+    import subprocess
+    r = subprocess.run(["pdftotext", "-bbox", str(path), "-"], capture_output=True, text=True, timeout=300)
+    if r.returncode != 0 or "<page" not in r.stdout: raise ValueError("pdftotext -bbox fallo: %s" % r.stderr[:100])
+    out = []; hdr = None
+    for pg in r.stdout.split("<page ")[1:]:
+        ws = [(float(a), float(b), float(c), float(d), html.unescape(w)) for a, b, c, d, w in re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)</word>', pg)]
+        def cen(label):
+            c = [(w[0] + w[2]) / 2 for w in ws if w[4] == label and w[1] < 130]; return c[-1] if c else None
+        cn, ca, cp, cc, cv, cact, cas = cen("Name"), cen("Adress"), cen("Products"), cen("Category"), cen("VIS"), cen("Activities"), cen("Associated")
+        if cn and ca and cp and cc and cv and cact: hdr = (cn, ca, cp, cact, cc, cas or cc + 57, cv)
+        if not hdr: continue
+        cn, ca, cp, cact, cc, cas, cv = hdr
+        bn = ((cv + cn) / 2, (cn + ca) / 2); ba = ((cn + ca) / 2, (ca + cp) / 2); bc = ((cact + cc) / 2, (cc + cas) / 2)
+        body = [w for w in ws if w[1] > 105]; starts = sorted(w[1] for w in body if w[4] == "AT" and w[0] < 60)
+        for i, y0 in enumerate(starts):
+            y1 = starts[i + 1] if i + 1 < len(starts) else 1e9
+            rw = [w for w in body if y0 - 1 <= w[1] < y1 - 1]
+            num = " ".join(w[4] for w in sorted((w for w in rw if w[1] < y0 + 3 and w[0] < 115), key=lambda w: w[0]))
+            def col(lo, hi):
+                sel = [w for w in rw if lo <= (w[0] + w[2]) / 2 < hi]; sel.sort(key=lambda w: (round(w[1]), w[0])); return " ".join(w[4] for w in sel)
+            out.append((num, col(*bn), col(*ba), col(*bc)))
+    return out
+def at():
+    o = opener(); tmp = Path(tempfile.mkdtemp(prefix="at-"))
+    zip_ = zipped_text(fetch_bytes(o, GN_ZIP % "AT"), "AT.txt"); pc = {}
+    for ln in zip_.splitlines():
+        c = ln.split("\t")
+        if len(c) < 11: continue
+        try: pc.setdefault(c[1], []).append((AT_REG.get(gkey(c[3]).replace(" ", "")), float(c[9]), float(c[10]), gkey(c[2])))
+        except ValueError: pass
+    if len(pc) < 1000: raise ValueError("GeoNames AT: %d codigos postales" % len(pc))
+    seen = {}; hidden = {}; n_m = 0
+    for code, t, cat in (("I21", "m", "SH"), ("II22", "m", "SH"), ("IX29", "l", "PP")):
+        f = tmp / (code + ".pdf"); f.write_bytes(fetch_bytes(o, AT_PDF % code)); rows = at_bbox_rows(f)
+        if len(rows) < 80: raise ValueError("VIS %s: solo %d filas" % (code, len(rows)))
+        for num, name, addr, cats in rows:
+            if not re.search(r"\b%s\b" % cat, cats): continue
+            m = re.findall(r"\b([1-9]\d{3})\s+(\S.*)$", addr)
+            if not m: continue
+            zc, town = m[-1]; opts = pc.get(zc)
+            if not opts: continue
+            tk = gkey(town); best = next((x for x in opts if x[3] == tk), None) or opts[0]; rid = best[0]
+            if not rid: continue
+            key = (t, num)
+            if key in seen: continue
+            if t == "m": n_m += 1
+            if not at_entity(name): hidden[(rid, t)] = hidden.get((rid, t), 0) + 1; seen[key] = None; continue
+            nm = clean(name); nm = nm if nm != nm.upper() else title(nm)
+            row = {"t": t, "n": nm, "c": clean(town), "p": "", "d": "", "i": num.replace("AT ", "").replace(" EU", "").replace(" ", ""), "r": rid}; put_geo(row, (best[1], best[2]), "AT"); seen[key] = row
+    if n_m < 500: raise ValueError("VIS: solo %d mataderos" % n_m)
+    regions = {}; hid = {}
+    for v in seen.values():
+        if v: regions.setdefault(v.pop("r"), []).append(v)
+    for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
+    return {"regions": regions, "hidden": hid, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": {}}
+
 # ---------------------------------------------------------------- COORDENADAS (posicion aproximada: centro del municipio o del codigo postal)
 CENSUS_GAZ = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/%d_Gazetteer/%d_Gaz_place_national.zip"
 GN_ZIP = "https://download.geonames.org/export/zip/%s.zip"
-BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3), "IE": (51.3, 55.5, -10.8, -5.9)}
+BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3), "IE": (51.3, 55.5, -10.8, -5.9), "AT": (46.3, 49.1, 9.5, 17.2)}
 def in_bbox(cc, lat, lon): b = BBOX[cc]; return b[0] <= lat <= b[1] and (b[2] <= lon <= b[3] or (cc == "US" and lon >= 172.0))
 def gkey(s):
     k = nrm(s)
@@ -786,6 +855,7 @@ SRC = {"US": {"id": "usda_fsis_mpi", "url": US_PAGE, "name": "USDA FSIS, Meat, P
        "FR": {"id": "dgal_agrements", "url": FR_PAGE, "name": "Ministère de l'Agriculture (DGAL), listes des établissements agréés CE"},
        "PL": {"id": "giw_zaklady_zatwierdzone", "url": PL_PAGE, "name": "Główny Inspektorat Weterynarii, Wykaz zakładów zatwierdzonych (Reg. 853/2004)"},
        "IE": {"id": "dafm_approved_establishments", "url": IE_PAGE, "name": "Department of Agriculture, Food and the Marine (DAFM), Approved Establishments"},
+       "AT": {"id": "vis_zugelassene_betriebe", "url": AT_PAGE, "name": "Sozialministerium / Statistik Austria, VIS: zugelassene Betriebe (Sektionen I, II und IX)"},
        "IT": {"id": "salute_stabilimenti_poa", "url": IT_PAGE, "name": "Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (IODL 2.0)"},
        "UK": {"id": "fsa_approved_establishments", "url": UK_PAGE, "name": "Food Standards Agency, Approved Establishments (England and Wales)"}}
 def pack(cc, res, now):
@@ -832,7 +902,7 @@ def write_search(out, now):
 def main():
     a = sys.argv[1:]
     def opt(k, d=None): return a[a.index(k) + 1] if k in a else d
-    only = (opt("--only") or "US,ES,FR,UK,IT,PL,IE").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
+    only = (opt("--only") or "US,ES,FR,UK,IT,PL,IE,AT").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     try: index = json.loads((out / "index.json").read_text())
     except Exception: index = {}
@@ -845,7 +915,7 @@ def main():
                 for rows in res["regions"].values():
                     for r in rows:
                         if "g" not in r and r["t"] != "p": put_geo(r, es_place(gn, r["p"], r["c"]), "ES")
-            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl, "IE": ie}[cc]()
+            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl, "IE": ie, "AT": at}[cc]()
             if opt("--save-raw"): Path(opt("--save-raw") + "." + cc).write_text(json.dumps(res, ensure_ascii=False))
             files, idx = pack(cc, res, now)
             tot = sum(f["counts"]["m"] for f in files.values())

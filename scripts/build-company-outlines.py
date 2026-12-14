@@ -16,9 +16,10 @@ FR1 = {"FR1": "IDF", "FRB": "CVL", "FRC": "BFC", "FRD": "NOR", "FRE": "HDF", "FR
 IT2 = {"ITC1": "PIE", "ITC2": "VDA", "ITC3": "LIG", "ITC4": "LOM", "ITH1": "TAA", "ITH2": "TAA", "ITH3": "VEN", "ITH4": "FVG", "ITH5": "EMR", "ITI1": "TOS", "ITI2": "UMB",
        "ITI3": "MAR", "ITI4": "LAZ", "ITF1": "ABR", "ITF2": "MOL", "ITF3": "CAM", "ITF4": "PUG", "ITF5": "BAS", "ITF6": "CAL", "ITG1": "SIC", "ITG2": "SAR"}
 ES2 = {"ES11": "GA", "ES12": "AS", "ES13": "CB", "ES21": "PV", "ES22": "NC", "ES23": "RI", "ES24": "AR", "ES30": "MD", "ES41": "CL", "ES42": "CM", "ES43": "EX", "ES51": "CT", "ES52": "VC", "ES53": "IB", "ES61": "AN", "ES62": "MC", "ES70": "CN"}
-TOL = {"US": 0.04, "ES": 0.012, "FR": 0.012, "IT": 0.012, "UK": 0.012, "PL": 0.012, "IE": 0.012}
+TOL = {"US": 0.04, "ES": 0.012, "FR": 0.012, "IT": 0.012, "UK": 0.012, "PL": 0.012, "IE": 0.012, "AT": 0.012}
 PL2 = {"PL51": "DS", "PL61": "KP", "PL43": "LB", "PL71": "LD", "PL81": "LU", "PL21": "MA", "PL91": "MZ", "PL92": "MZ", "PL52": "OP", "PL82": "PK", "PL84": "PD", "PL63": "PM", "PL72": "SK", "PL22": "SL", "PL62": "WN", "PL41": "WP", "PL42": "ZP"}
 IE2 = {"IE04": "NW", "IE05": "SO", "IE06": "EM"}
+AT2 = {"AT11": "B", "AT12": "NO", "AT13": "W", "AT21": "K", "AT22": "ST", "AT31": "OO", "AT32": "S", "AT33": "T", "AT34": "V"}
 UKR = {"UKC", "UKD", "UKE", "UKF", "UKG", "UKH", "UKI", "UKJ", "UKK", "UKL"}
 
 def rings(g, tol, flip_am=False):
@@ -60,7 +61,7 @@ def nuts(cc, f, key):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True); n = 0; pts = 0
-    for cc, by in (("ES", nuts("ES", "nuts3-es.json", lambda i: ES2.get(i[:4]))), ("FR", nuts("FR", "nuts3-fr.json", lambda i: FR1.get(i[:3]))), ("IT", nuts("IT", "nuts3-it.json", lambda i: IT2.get(i[:4]))), ("PL", nuts("PL", "nuts3-pl.json", lambda i: PL2.get(i[:4]))), ("IE", nuts("IE", "nuts3-ie.json", lambda i: IE2.get(i[:4]))), ("UK", nuts("UK", "nuts3-uk.json", lambda i: i[:3] if i[:3] in UKR else None))):
+    for cc, by in (("ES", nuts("ES", "nuts3-es.json", lambda i: ES2.get(i[:4]))), ("FR", nuts("FR", "nuts3-fr.json", lambda i: FR1.get(i[:3]))), ("IT", nuts("IT", "nuts3-it.json", lambda i: IT2.get(i[:4]))), ("PL", nuts("PL", "nuts3-pl.json", lambda i: PL2.get(i[:4]))), ("IE", nuts("IE", "nuts3-ie.json", lambda i: IE2.get(i[:4]))), ("AT", nuts("AT", "nuts3-at.json", lambda i: AT2.get(i[:4]))), ("UK", nuts("UK", "nuts3-uk.json", lambda i: i[:3] if i[:3] in UKR else None))):
         for rid, gs in sorted(by.items()): pts += write(cc, rid, gs, TOL[cc]); n += 1
     us = json.loads((REF / "ne-admin1-us.json").read_text(encoding="utf-8"))["USA"]
     for ft in us:

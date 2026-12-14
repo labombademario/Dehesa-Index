@@ -54,7 +54,10 @@ for n, e in [("Skup i Ubój Zwierząt Rzeźnych, Sprzedaż Mięsa Leszek Wrońsk
 eq("in_bbox PL", m.in_bbox("PL", 52.2, 21.0), True)
 for n, e in [("Anglo Beef Processors Ireland UC T/A ABP Bandon", True), ("Ed & Duncan Harper", False), ("Walsh Butchers", True), ("Anne Barrett CMA Farm Partnership", False), ("Lakeland Dairies Co-op Society Ltd", True), ("John Murphy T/A Murphy Meats", False), ("Tirlán Limited", True)]:
     eq("ie_entity " + n[:30], m.ie_entity(n), e)
-eq("in_bbox IE", m.in_bbox("IE", 53.3, -6.2), True)
+for n, e in [("Fröch GmbH", True), ("Brüder Strobl OG", True), ("Fleischerei Karlo e.U.", False), ("NACHTMANN GABRIELE", False), ("Berglandmilch eGen", True), ("Tauernﬂeisch Vertriebs Ges.m.b.H.", True), ("FEITL TINA UND CHRISTOPHER", False), ("Huber & Co", True)]:
+    eq("at_entity " + n[:30], m.at_entity(n), e)
+eq("in_bbox AT", m.in_bbox("AT", 48.2, 16.4), True)
+eq("in_bbox AT fuera", m.in_bbox("AT", 40.0, 16.4), False)
 # altas y bajas
 od = Path(tempfile.mkdtemp()); (od / "ES-EX.json").write_text(json.dumps({"rows": [["A SL", "X", 0, "m", "", "1"], ["B SL", "Y", 0, "m", "", "2"], ["C SL", "Z", 0, "l", "", "3"], ["D SL", "Z", 0, "l", "", "4"]] + [["F%d" % i, "", 0, "p", "", "f%d" % i] for i in range(8)], "changes": [["2020-01-01", "a", "m", "VIEJA", "", "0"]]}), encoding="utf-8")
 nf = {"EX": {"rows": [["A SL", "X", 0, "m", "", "1"], ["C SL", "Z", 0, "l", "", "3"], ["D SL", "Z", 0, "l", "", "4"], ["E SL", "W", 0, "m", "", "5"]] + [["F%d" % i, "", 0, "p", "", "f%d" % i] for i in range(8)]}}
@@ -65,4 +68,4 @@ eq("cambio masivo no se anota", "changes" in nf2["EX"], False)
 # IMS (FDA): parser de plantas, nombres
 eq("ims_name", m.ims_name("ACME DY"), "Acme Dairy")
 if fails: print("FALLOS:"); [print(" -", x) for x in fails]; sys.exit(1)
-print("OK: test-companies (%d comprobaciones)" % 88)
+print("OK: test-companies (%d comprobaciones)" % 98)

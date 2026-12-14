@@ -1,15 +1,15 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T21:30:09Z",
+ "generatedAt": "2026-12-14T22:43:50Z",
  "summary": {
-  "sources": 220,
+  "sources": 221,
   "sourcesApto": 202,
   "sourcesCondiciones": 11,
-  "sourcesNoApto": 7,
+  "sourcesNoApto": 8,
   "datasets": 445,
   "datasets_apto": 303,
-  "datasets_condiciones": 130,
-  "datasets_parcial": 5,
+  "datasets_condiciones": 129,
+  "datasets_parcial": 6,
   "datasets_no-apto": 3,
   "datasets_reviewBeforeSelling": 1,
   "derived": 50
@@ -862,6 +862,10 @@
   "vigieau": {
    "name": "VigiEau — Ministère de la Transition écologique (restrictions d'usage de l'eau)",
    "verdict": "apto"
+  },
+  "vis_zugelassene_betriebe": {
+   "name": "Sozialministerium / Statistik Austria — VIS, zugelassene Betriebe (Sektionen I, II, IX)",
+   "verdict": "no-apto"
   },
   "vlada_hr": {
    "name": "Vlada Republike Hrvatske — notas de prensa sobre los precios máximos de los derivados del petróleo",
