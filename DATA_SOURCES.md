@@ -4,9 +4,9 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 216 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
+Resumen: 217 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
 
-## VERIFIED (216)
+## VERIFIED (217)
 
 una pagina oficial concede explicitamente la reutilizacion (uso comercial y derivados) con o sin atribucion.
 
@@ -55,6 +55,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `csu_cz` | Czechia — CSU (Czech Statistical Office): open data catalogue DataStat (agricultural prices, input prices, price indices, harvest, sown area) | CZ | CZ-OPENDATA-FREE | si/si | si | 75 | None declared. Credit is given anyway. |
 | `dacc_cat` | Generalitat de Catalunya — Departament d'Agricultura (DACC), Observatori Agroalimentari de Preus | ES | LOUI-CAT | si/si | si | 24 | Citar la fuente e indicar la fecha de la última actualización; no alterar el contenido ni desnaturalizar su sentido. |
 | `daera_ni` | DAERA (Northern Ireland) — Agricultural Market Report | UK | OGL-UK-3.0 | si/si | si | 23 | Excluye logotipos, datos personales y mapas de OSNI. |
+| `dafm_approved_establishments` | Department of Agriculture, Food and the Marine (IE) — DAFM Approved Establishments (S.I. 22 of 2020) | IE | IE-PSI-UNSPECIFIED | conditional/conditional | si | 0 | Decisión de Mario (14 dic 2026): publicar. La página no declara licencia; se trata de un registro público oficial, citado con atribución y s… |
 | `defra` | UK Defra (gov.uk agricultural statistics) | UK | OGL-UK-3.0 | si/si | si | 793 | Sin respaldo oficial implícito; excluye datos personales, logotipos y derechos de terceros. Verificado dataset a dataset (4 oct 2026): Agric… |
 | `desnz_fuel_prices` | UK Department for Energy Security and Net Zero (DESNZ) — Weekly road fuel prices | UK | OGL-UK-3.0 | si/si | si | 6 | Sin respaldo oficial implícito. |
 | `destatis` | Destatis (GENESIS-Online) | DE | DL-DE-BY-2.0 | si/si | si | 340 | Modifications must be marked as such. |
