@@ -715,9 +715,12 @@ def main():
             print("%s: %d regiones, mataderos %d, lacteas %d, piensos %d, ocultos %d" % (cc, len(files), tot, index["countries"][cc]["dairies"], index["countries"][cc]["feedMills"], sum(v["hidden"] for v in idx.values()))); ok += 1
         except Exception as e:
             print("AVISO %s: %s (se conservan los datos anteriores)" % (cc, e))
-            index["countries"].setdefault(cc, {})["lastError"] = {"at": now, "msg": str(e)[:200]}
+            prev_err = index["countries"].get(cc, {}).get("lastError") or {}
+            index["countries"].setdefault(cc, {})["lastError"] = {"at": now, "msg": str(e)[:200], "count": int(prev_err.get("count", 1 if prev_err else 0)) + 1}      # fallos seguidos: se reinicia solo al volver a publicar el pais
+            if index["countries"][cc]["lastError"]["count"] >= 2: print("::error title=Directorio de empresas %s::%d ejecuciones seguidas sin poder actualizar (%s)" % (cc, index["countries"][cc]["lastError"]["count"], str(e)[:120]))
     index.update({"schemaVersion": 1, "generatedAt": now, "sources": SRC})
     write_search(out, now)
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    if any((v.get("lastError") or {}).get("count", 0) >= 2 for v in index["countries"].values()): return 1          # dos fallos seguidos: la ejecucion queda en rojo (los datos buenos se publican igualmente)
     return 0 if ok or not only else 1
 if __name__ == "__main__": sys.exit(main())

@@ -2679,7 +2679,7 @@ sources:
     message: Tasas ARC/PLC de EE. UU. (USDA FSA)
   - id: companies
     name: Update company directory by region (USDA FSIS, FDA, AESAN RGSEAA, MAPA SILUM, DGAL, FSA, Ministero della Salute, GIW)
-    cron: ['17 3 14 * *']
+    cron: ['17 3 14,28 * *']
     pre: ['sudo apt-get update -q >/dev/null', 'sudo apt-get install -y -q poppler-utils >/dev/null']
     script: scripts/update-companies.py
     failsafe: true

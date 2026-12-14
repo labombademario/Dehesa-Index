@@ -2,7 +2,7 @@
 name: Update company directory by region (USDA FSIS, FDA, AESAN RGSEAA, MAPA SILUM, DGAL, FSA, Ministero della Salute, GIW)
 on:
   schedule:
-    - cron: '17 3 14 * *'
+    - cron: '17 3 14,28 * *'
   workflow_dispatch:
 permissions:
   contents: write
