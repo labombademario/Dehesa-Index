@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 UA = "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"
 PAUSE = 0.35
 KEEP_RATIO = 0.6          # un pais que baja de este porcentaje de lo anterior no se acepta
-MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400}          # minimo de mataderos para aceptar un pais
+MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400, "IE": 30}          # minimo de mataderos para aceptar un pais
 TYPES = ("m", "l", "p")   # m mataderos, l lacteas, p piensos
 
 def nrm(s): return re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
@@ -552,10 +552,123 @@ def pl():
     for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
     return {"regions": regions, "hidden": hid, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": {}}
 
+# ---------------------------------------------------------------- IRLANDA (DAFM: Excel de establecimientos aprobados)
+IE_PAGE = "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/dafm-approved-establishments/"
+# NUTS 2: Northern and Western (NW), Southern (SO), Eastern and Midland (EM)
+IE_REG = {}
+for _r, _cs in (("NW", "Cavan Donegal Leitrim Monaghan Sligo Galway Mayo Roscommon"), ("SO", "Clare Limerick Tipperary Carlow Kilkenny Waterford Wexford Cork Kerry"), ("EM", "Dublin Kildare Meath Wicklow Louth Laois Longford Offaly Westmeath")):
+    for _c in _cs.split(): IE_REG[_c.lower()] = _r
+IE_ADM2 = {"01": "carlow", "02": "cavan", "03": "clare", "04": "cork", "32": "cork", "06": "donegal", "10": "galway", "36": "galway", "11": "kerry", "12": "kildare", "13": "kilkenny", "14": "leitrim", "15": "laois", "18": "longford", "19": "louth", "20": "mayo",
+           "21": "meath", "22": "monaghan", "23": "offaly", "24": "roscommon", "25": "sligo", "26": "tipperary", "29": "westmeath", "30": "wexford", "31": "wicklow", "33": "dublin", "34": "dublin", "35": "dublin", "39": "dublin", "42": "limerick", "44": "waterford"}
+IE_PINNED = ["https://assets.gov.ie/static/documents/09fe3ad4/AllApprovedPlants_2026_1.xlsx", "https://assets.gov.ie/static/documents/09fe3ad4/AllApprovedPlants_2026_Formerly_LA_Plants_1.xlsx",
+             "https://assets.gov.ie/static/documents/09fe3ad4/1._Milk_Dairy_Establishments_Registered_and_or_Approved_3rd_December_2026.xlsx"]       # enlaces de la pagina del DAFM a 14-12-2026
+IE_LEGAL = (UK_LEGAL - {"partnership", "lp"}) | set("dac uc unlimited teo teoranta clg ulc".split())
+def xlsx_rows(data):
+    """Lee la primera hoja de un .xlsx solo con la libreria estandar (zip + xml): lista de filas, cada una lista de textos (o None)."""
+    import zipfile, io, xml.etree.ElementTree as ET
+    z = zipfile.ZipFile(io.BytesIO(data)); ns = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main"}
+    ss = []
+    if "xl/sharedStrings.xml" in z.namelist():
+        for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall("m:si", ns): ss.append("".join(t.text or "" for t in si.iter("{%s}t" % ns["m"])))
+    sheet = sorted(n for n in z.namelist() if re.match(r"xl/worksheets/sheet\d+\.xml$", n))[0]
+    out = []
+    for row in ET.fromstring(z.read(sheet)).iter("{%s}row" % ns["m"]):
+        r = {}
+        for c in row.findall("m:c", ns):
+            col = re.match(r"[A-Z]+", c.get("r")).group(0); idx = 0
+            for ch in col: idx = idx * 26 + ord(ch) - 64
+            v = c.find("m:v", ns); t = c.get("t")
+            if t == "s" and v is not None: val = ss[int(v.text)]
+            elif t == "inlineStr": val = "".join(x.text or "" for x in c.iter("{%s}t" % ns["m"]))
+            else: val = v.text if v is not None else None
+            r[idx - 1] = val
+        out.append([r.get(i) for i in range(max(r) + 1)] if r else [])
+    return out
+def ie_entity(name):
+    n = nrm(re.split(r"\bt\s*/\s*a\b|\btrading as\b", name, flags=re.I)[0].replace("&", " and ").replace("/", " ")); toks = n.split()
+    return any(t in IE_LEGAL or (t in UK_BIZ and t not in ("farm", "farms", "produce")) for t in toks)
+def geo_ie_places():
+    """GeoNames (CC BY 4.0), volcado de Irlanda: (condado, lugar) -> coordenadas y lugar -> lista de coordenadas."""
+    txt = zipped_text(fetch_bytes(opener(), "https://download.geonames.org/export/dump/IE.zip"), "IE.txt"); by = {}; byname = {}
+    for ln in txt.splitlines():
+        c = ln.split("\t")
+        if len(c) < 15 or c[6] != "P": continue
+        try: ll = (float(c[4]), float(c[5]))
+        except ValueError: continue
+        for nm in (c[1], c[2]):
+            k = gkey(nm)
+            by.setdefault((IE_ADM2.get(c[11], ""), k), ll); byname.setdefault(k, []).append(ll)
+    if len(by) < 5000: raise ValueError("GeoNames IE: %d lugares" % len(by))
+    return by, byname
+def ie():
+    o = opener()
+    try: urls = re.findall(r'https://assets\.gov\.ie/[^"\s<>]+?\.xlsx', fetch(o, IE_PAGE))
+    except RuntimeError: urls = []                  # gov.ie bloquea a los robots (403): no se esquiva; se usan los enlaces fijados a mano, que el servidor de ficheros si sirve
+    if not urls: urls = list(IE_PINNED)
+    meat = [u for u in urls if "AllApprovedPlants" in u]; dairy = [u for u in urls if "Dairy" in u or "Milk" in u]
+    if not meat or not dairy: raise ValueError("DAFM: no encuentro los Excel de carne y de lacteas en la pagina")
+    by, byname = geo_ie_places(); seen = {}
+    rk = {}
+    for ln in zipped_text(fetch_bytes(o, GN_ZIP % "IE"), "IE.txt").splitlines():
+        c = ln.split("\t")
+        if len(c) >= 11:
+            try: rk.setdefault(c[1].replace(" ", "").upper(), (float(c[9]), float(c[10])))
+            except ValueError: pass
+    hidden = {}; asof = datetime.date.today().isoformat()
+    def add(t, num, name, town, county, det, alts=(), eir=""):
+        cty = clean(county).lower().replace("co.", "").replace("county", "").strip(); rid = IE_REG.get(cty)
+        if not rid: return
+        key = (t, num)
+        if key in seen: return
+        if not ie_entity(name): hidden[(rid, t)] = hidden.get((rid, t), 0) + 1; seen[key] = None; return
+        nm = clean(name); nm = nm if nm != nm.upper() else title(nm)
+        ll = None
+        for tw in (town,) + tuple(alts):
+            ll = by.get((cty, gkey(tw)))
+            if not ll and len(set(byname.get(gkey(tw), []))) == 1: ll = byname[gkey(tw)][0]
+            if ll: break
+        if not ll and eir: ll = rk.get(eir)
+        row = {"t": t, "n": nm, "c": clean(town), "p": "", "d": det, "i": num, "r": rid}; put_geo(row, ll, "IE"); seen[key] = row
+    n_m = 0
+    for u in meat:
+        rows = xlsx_rows(fetch_bytes(o, u)); hdr = next((i for i, r in enumerate(rows) if r and r[0] and "IE No" in str(r[0])), None)
+        if hdr is None: raise ValueError("DAFM: formato inesperado en " + u[-40:])
+        for r in rows[hdr + 1:]:
+            if len(r) < 6 or not r[1] or not r[3]: continue
+            sl = clean(r[5]).upper()
+            if sl in ("", "N/A"): continue
+            num = re.sub(r"\.0$", "", clean(r[0])); det = "".join(sorted({"S": "E"}.get(x, x) for x in re.findall(r"\b(B|O|P|A|C|S)\b", sl)))
+            add("m", num, r[1], r[2] or "", r[3], det); n_m += 1
+    if n_m < 30: raise ValueError("DAFM: solo %d filas de mataderos" % n_m)
+    for u in dairy[:1]:
+        rows = xlsx_rows(fetch_bytes(o, u)); hdr = next((i for i, r in enumerate(rows) if r and r[0] and "APP/REG" in str(r[0])), None)
+        md = re.search(r"Updated\s+(\d\d)\.(\d\d)\.(\d\d)", " ".join(str(x) for r in rows[:4] for x in r if x))
+        if md: asof = "20%s-%s-%s" % (md.group(3), md.group(2), md.group(1))
+        if hdr is None: raise ValueError("DAFM: formato inesperado en " + u[-40:])
+        for r in rows[hdr + 1:]:
+            if len(r) < 8 or not r[0] or not r[1] or str(r[4] or "").strip() != "PP": continue
+            ty = clean(r[7]).upper()
+            if ty in ("MILK PURCHASER (NON PROCESSING)", "TRADER", "COLD STORE"): continue
+            lines = [x.strip() for x in str(r[3] or "").split("\n") if x.strip()]
+            cty = next((re.sub(r"^(co\.?|county)\s*", "", x, flags=re.I) for x in lines if re.match(r"^(co\.?|county)\s", x, re.I)), "")
+            if not cty:
+                for x in lines:
+                    if x.lower() in IE_REG: cty = x; break
+            ci = next((i for i, x in enumerate(lines) if re.match(r"^(co\.?|county)\s", x, re.I) or x.lower() in IE_REG), len(lines))
+            pre = [x.strip(" ,") for x in lines[:ci] if not re.match(r"^[A-Z]\d{2}\s?[A-Z0-9]{4}$|^D6W", x.strip())]
+            em = re.search(r"\b([ACDEFHKNPRTVWXY]\d{2}|D6W)\s?([0-9ACDEFHKNPRTVWXY]{4})\b", " ".join(lines).upper())
+            town = pre[-1] if pre else (lines[0] if lines else "")
+            add("l", clean(r[0]), r[1], town, cty, "", alts=tuple(reversed(pre[:-1])), eir=em.group(1) if em else "")
+    regions = {}; hid = {}
+    for v in seen.values():
+        if v: regions.setdefault(v.pop("r"), []).append(v)
+    for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
+    return {"regions": regions, "hidden": hid, "provs": {}, "asOf": asof, "notes": {}}
+
 # ---------------------------------------------------------------- COORDENADAS (posicion aproximada: centro del municipio o del codigo postal)
 CENSUS_GAZ = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/%d_Gazetteer/%d_Gaz_place_national.zip"
 GN_ZIP = "https://download.geonames.org/export/zip/%s.zip"
-BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3)}
+BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3), "IE": (51.3, 55.5, -10.8, -5.9)}
 def in_bbox(cc, lat, lon): b = BBOX[cc]; return b[0] <= lat <= b[1] and (b[2] <= lon <= b[3] or (cc == "US" and lon >= 172.0))
 def gkey(s):
     k = nrm(s)
@@ -656,6 +769,7 @@ SRC = {"US": {"id": "usda_fsis_mpi", "url": US_PAGE, "name": "USDA FSIS, Meat, P
        "ES": {"id": "aesan_rgseaa", "url": ES_FORM, "name": "AESAN, Registro General Sanitario de Empresas Alimentarias (RGSEAA); MAPA, SILUM (alimentación animal)", "url2": SILUM},
        "FR": {"id": "dgal_agrements", "url": FR_PAGE, "name": "Ministère de l'Agriculture (DGAL), listes des établissements agréés CE"},
        "PL": {"id": "giw_zaklady_zatwierdzone", "url": PL_PAGE, "name": "Główny Inspektorat Weterynarii, Wykaz zakładów zatwierdzonych (Reg. 853/2004)"},
+       "IE": {"id": "dafm_approved_establishments", "url": IE_PAGE, "name": "Department of Agriculture, Food and the Marine (DAFM), Approved Establishments"},
        "IT": {"id": "salute_stabilimenti_poa", "url": IT_PAGE, "name": "Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (IODL 2.0)"},
        "UK": {"id": "fsa_approved_establishments", "url": UK_PAGE, "name": "Food Standards Agency, Approved Establishments (England and Wales)"}}
 def pack(cc, res, now):
@@ -702,7 +816,7 @@ def write_search(out, now):
 def main():
     a = sys.argv[1:]
     def opt(k, d=None): return a[a.index(k) + 1] if k in a else d
-    only = (opt("--only") or "US,ES,FR,UK,IT,PL").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
+    only = (opt("--only") or "US,ES,FR,UK,IT,PL,IE").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     try: index = json.loads((out / "index.json").read_text())
     except Exception: index = {}
@@ -715,7 +829,7 @@ def main():
                 for rows in res["regions"].values():
                     for r in rows:
                         if "g" not in r and r["t"] != "p": put_geo(r, es_place(gn, r["p"], r["c"]), "ES")
-            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl}[cc]()
+            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl, "IE": ie}[cc]()
             if opt("--save-raw"): Path(opt("--save-raw") + "." + cc).write_text(json.dumps(res, ensure_ascii=False))
             files, idx = pack(cc, res, now)
             tot = sum(f["counts"]["m"] for f in files.values())

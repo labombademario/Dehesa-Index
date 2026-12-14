@@ -6520,6 +6520,32 @@
    "evidence": "Páginas de la lista (zywnosc.wetgiw.gov.pl/spi/zatw) y del GIW leídas el 13 dic 2026: tablas HTML sin aviso de licencia; pie «© Copyright Główny Inspektorat Weterynarii. Wszelkie prawa zastrzeżone».",
    "notes": "Extractor en scripts/update-companies.py (pl()); datos generados en local sin publicar.",
    "short": "GIW PL"
+  },
+  "dafm_approved_establishments": {
+   "name": "Department of Agriculture, Food and the Marine (IE) — DAFM Approved Establishments (S.I. 22 of 2020)",
+   "url": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/dafm-approved-establishments/",
+   "country": "IE",
+   "licenseId": "IE-PSI-UNSPECIFIED",
+   "licenseName": "Sin licencia explícita en la página de la publicación; registro público oficial (reutilización de información del sector público)",
+   "licenseUrl": "https://www.gov.ie/en/department-of-agriculture-food-and-the-marine/publications/dafm-approved-establishments/",
+   "attributionText": "Fuente: Department of Agriculture, Food and the Marine (Irlanda), DAFM Approved Establishments",
+   "additionalRestrictions": "Decisión de Mario (14 dic 2026): publicar. La página no declara licencia; se trata de un registro público oficial, citado con atribución y sin contactos. Revisable: si el DAFM lo pide, se retira. gov.ie bloquea a los robots (403) en la página; los Excel se descargan del servidor de ficheros y los enlaces están fijados en el script.",
+   "commercialUse": "conditional",
+   "derivatives": "conditional",
+   "redistribution": "conditional",
+   "attributionRequired": true,
+   "thirdPartyExceptions": false,
+   "thirdPartyNote": null,
+   "verifiedAt": "2026-12-14",
+   "status": "VERIFIED",
+   "used": true,
+   "aliases": [],
+   "confidence": "medium",
+   "legalConfidence": "MEDIUM",
+   "legalConfidenceReason": "Registro público obligatorio de un organismo oficial, sin licencia explícita; publicación decidida por el titular del sitio.",
+   "evidence": "Página de la publicación leída el 14 dic 2026 (última actualización 1 dic 2026): enlaces a tres Excel, sin aviso de licencia. Cabecera del Excel de lácteas: «Updated 02.11.26».",
+   "notes": "Extractor en scripts/update-companies.py (ie()); los datos publicados llevan la fecha de la cabecera del Excel de lácteas.",
+   "short": "DAFM IE"
   }
  },
  "files": {
@@ -9446,9 +9472,10 @@
     "salute_stabilimenti_poa",
     "us_census_gazetteer",
     "geonames_postal",
-    "giw_zaklady_zatwierdzone"
+    "giw_zaklady_zatwierdzone",
+    "dafm_approved_establishments"
    ],
-   "notes": "Directorio de empresas del sector por región (scripts/update-companies.py): mataderos, lácteas y fábricas de pienso de registros oficiales de EE. UU., España, Francia, Reino Unido, Italia y Polonia, con posición aproximada en el mapa. Sin teléfonos ni correos; solo empresas (las personas físicas se cuentan, no se muestran)."
+   "notes": "Directorio de empresas del sector por región (scripts/update-companies.py): mataderos, lácteas y fábricas de pienso de registros oficiales de EE. UU., España, Francia, Reino Unido, Italia, Polonia e Irlanda, con posición aproximada en el mapa. Sin teléfonos ni correos; solo empresas (las personas físicas se cuentan, no se muestran)."
   }
  },
  "derived": [

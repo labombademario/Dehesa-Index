@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T17:29:57Z",
+ "generatedAt": "2026-12-14T21:30:09Z",
  "summary": {
-  "sources": 219,
+  "sources": 220,
   "sourcesApto": 202,
-  "sourcesCondiciones": 10,
+  "sourcesCondiciones": 11,
   "sourcesNoApto": 7,
   "datasets": 445,
   "datasets_apto": 303,
@@ -190,6 +190,10 @@
   "daera_ni": {
    "name": "DAERA (Northern Ireland) — Agricultural Market Report",
    "verdict": "apto"
+  },
+  "dafm_approved_establishments": {
+   "name": "Department of Agriculture, Food and the Marine (IE) — DAFM Approved Establishments (S.I. 22 of 2020)",
+   "verdict": "condiciones"
   },
   "defra": {
    "name": "UK Defra (gov.uk agricultural statistics)",
