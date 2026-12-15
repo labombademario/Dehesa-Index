@@ -3,7 +3,7 @@
  "country": "DE",
  "source": "bmleh_de",
  "status": "OK",
- "checkedAt": "2026-12-07",
+ "checkedAt": "2026-12-15",
  "baseline": {
   "fingerprints": {
    "anpassungen": {
@@ -50,13 +50,13 @@
     "label": "BMLEH: Anpassungen der Direktzahlungen"
    },
    "oeko": {
-    "sha256": "7fae1d81c1fb3e6834c239360adbfeaf0ba310f7879165b86f6baea5fc22640e",
-    "chars": 28054,
+    "sha256": "924a25a803e17a0a245937f2dfe78c09049f2d20fe23ae21d43d2c48a26a0b9c",
+    "chars": 28334,
     "label": "BMLEH: Öko-Regelungen"
    },
    "gap": {
-    "sha256": "f1afebb77655cef34003f060eb3ce2ad3372f29a3ced551f7cc235a50ac69ebc",
-    "chars": 9286,
+    "sha256": "5f5ba8df5a3983850d3474729d1ec4c43838c8c601e6b77cb6fbe20d5bdeb25f",
+    "chars": 9335,
     "label": "BMLEH: Gemeinsame Agrarpolitik (GAP)"
    }
   },
