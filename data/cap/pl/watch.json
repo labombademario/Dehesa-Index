@@ -3,7 +3,7 @@
  "country": "PL",
  "source": "sejm_eli",
  "status": "OK",
- "checkedAt": "2026-12-07",
+ "checkedAt": "2026-12-15",
  "baseline": {
   "fingerprints": {
    "DU/2023/412": {
@@ -31,7 +31,7 @@
  "current": {
   "fingerprints": {
    "DU/2023/412": {
-    "sha256": "48a5b9b377b3c79f5bd81d8b471e87381e53367c3461e850709639406c7a1128",
+    "sha256": "25f020364e725911e30b23d42a5732f2879c61c84fe3e9d9c70867de8220e479",
     "label": "ley del Plan Estratégico, metadatos y referencias (DU/2023/412)"
    },
    "DU/2024/1741": {
