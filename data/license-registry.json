@@ -6572,6 +6572,32 @@
    "short": "VIS Austria",
    "legalConfidence": "MEDIUM",
    "legalConfidenceReason": "Registro público obligatorio de un organismo oficial, sin licencia explícita; publicación decidida por el titular del sitio."
+  },
+  "mps_upisnik_odobrenih_objekata": {
+   "country": "HR",
+   "commercialUse": "conditional",
+   "derivatives": "conditional",
+   "redistribution": "conditional",
+   "attributionRequired": true,
+   "thirdPartyExceptions": false,
+   "thirdPartyNote": null,
+   "verifiedAt": "2026-12-15",
+   "status": "VERIFIED",
+   "confidence": "medium",
+   "used": true,
+   "aliases": [],
+   "notes": "Extractor en scripts/update-companies.py (hr()): .xls por sección leídos con xlrd; el enlace cambia en cada actualización y se lee de la página.",
+   "name": "Ministarstvo poljoprivrede (HR) — Upisnik odobrenih objekata u poslovanju s hranom životinjskog podrijetla (odjeljci I, II i IX)",
+   "url": "https://veterinarstvo.mps.hr/hr/naslovna/hrana-zivotinjskog-podrijetla-food-of-animal-origin/upisnici-objekata-u-poslovanju-s-hranom-zivotinjskog-podrijetla-svi-objekti-establishments-deal/upisnik-odobrenih-objekata-u-poslovanju-s-hranom-zivotinjskog-podrijetla/",
+   "licenseId": "HR-OPEN-DATA-UNSPECIFIED",
+   "licenseName": "Sin licencia explícita en la página; el Ministerio lista el registro en su página «Otvoreni podaci» (datos abiertos, reutilización comercial y no comercial)",
+   "licenseUrl": "https://poljoprivreda.gov.hr/print.aspx?id=5139&url=print",
+   "attributionText": "Fuente: Ministarstvo poljoprivrede (Croacia), Upisnik odobrenih objekata",
+   "additionalRestrictions": "Decisión de Mario (15 dic 2026): publicar. Solo nombre, localidad y n.º de aprobación de sociedades; sin contactos. Revisable si el Ministerio lo pide.",
+   "evidence": "Página del registro leída el 15 dic 2026: sin aviso de licencia; la página de datos abiertos del Ministerio incluye el registro en su lista de «otvoreni podaci».",
+   "short": "Registro Croacia",
+   "legalConfidence": "MEDIUM",
+   "legalConfidenceReason": "Registro público oficial incluido en la página de datos abiertos del Ministerio; sin licencia explícita; publicación decidida por el titular del sitio."
   }
  },
  "files": {
@@ -9500,7 +9526,8 @@
     "geonames_postal",
     "giw_zaklady_zatwierdzone",
     "dafm_approved_establishments",
-    "vis_zugelassene_betriebe"
+    "vis_zugelassene_betriebe",
+    "mps_upisnik_odobrenih_objekata"
    ],
    "notes": "Directorio de empresas del sector por región (scripts/update-companies.py): mataderos, lácteas y fábricas de pienso de registros oficiales de EE. UU., España, Francia, Reino Unido, Italia, Polonia, Irlanda y Austria, con posición aproximada en el mapa. Sin teléfonos ni correos; solo empresas (las personas físicas se cuentan, no se muestran)."
   }

@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T22:56:57Z",
+ "generatedAt": "2026-12-15T00:51:06Z",
  "summary": {
-  "sources": 221,
+  "sources": 222,
   "sourcesApto": 202,
-  "sourcesCondiciones": 12,
+  "sourcesCondiciones": 13,
   "sourcesNoApto": 7,
   "datasets": 445,
   "datasets_apto": 303,
@@ -582,6 +582,10 @@
   "monitorul_ro": {
    "name": "Monitorul Oficial al României — HG 1.571/2022 y ordinele MADR de pagos directos",
    "verdict": "apto"
+  },
+  "mps_upisnik_odobrenih_objekata": {
+   "name": "Ministarstvo poljoprivrede (HR) — Upisnik odobrenih objekata u poslovanju s hranom životinjskog podrijetla (odjeljci I, II i IX)",
+   "verdict": "condiciones"
   },
   "mrirw_zsrir": {
    "name": "MRiRW / ZSRIR — boletines de precios agrarios en dane.gov.pl",

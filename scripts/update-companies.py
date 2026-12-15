@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 UA = "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"
 PAUSE = 0.35
 KEEP_RATIO = 0.6          # un pais que baja de este porcentaje de lo anterior no se acepta
-MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400, "IE": 30, "AT": 1000}          # minimo de mataderos para aceptar un pais
+MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400, "IE": 30, "AT": 1000, "HR": 80}          # minimo de mataderos para aceptar un pais
 TYPES = ("m", "l", "p")   # m mataderos, l lacteas, p piensos
 
 def nrm(s): return re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
@@ -750,10 +750,61 @@ def at():
     for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
     return {"regions": regions, "hidden": hid, "provs": {}, "asOf": datetime.date.today().isoformat(), "notes": {}}
 
+# ---------------------------------------------------------------- CROACIA (Ministerio de Agricultura, registro de objetos aprobados; un .xls por seccion)
+HR_PAGE = "https://veterinarstvo.mps.hr/hr/naslovna/hrana-zivotinjskog-podrijetla-food-of-animal-origin/upisnici-objekata-u-poslovanju-s-hranom-zivotinjskog-podrijetla-svi-objekti-establishments-deal/upisnik-odobrenih-objekata-u-poslovanju-s-hranom-zivotinjskog-podrijetla/"
+HR_REG = {"bjelovarsko": "HR02", "virovitičko": "HR02", "virovitisko": "HR02", "požeško": "HR02", "pozesko": "HR02", "brodsko": "HR02", "osječko": "HR02", "osjecko": "HR02", "vukovarsko": "HR02", "karlovačka": "HR02", "karlovacka": "HR02", "sisačko": "HR02", "sisacko": "HR02",
+          "primorsko": "HR03", "ličko": "HR03", "licko": "HR03", "zadarska": "HR03", "šibensko": "HR03", "sibensko": "HR03", "splitsko": "HR03", "istarska": "HR03", "dubrovačko": "HR03", "dubrovacko": "HR03",
+          "grad": "HR05", "međimurska": "HR06", "medimurska": "HR06", "varaždinska": "HR06", "varazdinska": "HR06", "koprivničko": "HR06", "koprivnicko": "HR06", "krapinsko": "HR06", "zagrebačka": "HR06", "zagrebacka": "HR06"}
+HR_LEGAL = re.compile(r"(?<![a-zčćžšđ])(d\.\s?o\.\s?o\.?|j\.\s?d\.\s?o\.\s?o\.?|d\.\s?d\.?|k\.\s?d\.?|zadruga|ustanova|udruga|d\.\s?n\.?)(?![a-zčćžšđ])", re.I)
+HR_PERSON = re.compile(r"(?<![a-zčćžšđ])(opg|obrt|vl\.|vlasnik|j\.t\.d|obrta|obrtnik)(?![a-zčćžšđ])", re.I)
+def hr_entity(name):
+    """Solo sociedades (d.o.o., d.d., j.d.o.o., cooperativas...); obrt, OPG y 'vl. <persona>' son autonomos o explotaciones familiares: se cuentan, no se muestran."""
+    s = clean(name)
+    return bool(HR_LEGAL.search(s)) and not HR_PERSON.search(s)
+def hr():
+    import xlrd
+    o = opener(); page = fetch_bytes(o, HR_PAGE).decode("utf-8", "replace"); pick = {}
+    for m in re.finditer(r'href="(/media/[a-z0-9]+/(\d{2})-(\d{2})-(\d{4})-sekcija-(i|ii|ix)\.xls)"', page):
+        d = m.group(4) + m.group(3) + m.group(2)
+        if m.group(5) not in pick or d > pick[m.group(5)][0]: pick[m.group(5)] = (d, m.group(1))
+    if set(pick) != {"i", "ii", "ix"}: raise ValueError("HR: faltan enlaces de seccion: %s" % sorted(pick))
+    zip_ = zipped_text(fetch_bytes(o, GN_ZIP % "HR"), "HR.txt"); pc = {}; pn = {}
+    for ln in zip_.splitlines():
+        c = ln.split("\t")
+        if len(c) >= 11:
+            try: pc.setdefault(c[1], (float(c[9]), float(c[10]))); pn.setdefault(gkey(c[2]), (float(c[9]), float(c[10])))
+            except ValueError: pass
+    if len(pc) < 200: raise ValueError("GeoNames HR: %d codigos postales" % len(pc))
+    seen = {}; hidden = {}; n_m = 0
+    for sec, t, cats in (("i", "m", "SH"), ("ii", "m", "SH"), ("ix", "l", "PP")):
+        wb = xlrd.open_workbook(file_contents=fetch_bytes(o, "https://veterinarstvo.mps.hr" + pick[sec][1])); sh = wb.sheet_by_index(0); n = 0
+        for r in range(5, sh.nrows):
+            v = [clean(str(sh.cell_value(r, c))) for c in range(min(sh.ncols, 10))]
+            if len(v) < 9 or not v[1]: continue
+            if not re.search(r"(?<![A-Z])%s(?![A-Z])" % cats, v[8]): continue
+            num = re.sub(r"\.0$", "", v[1]); key = (t, num)
+            if key in seen: continue
+            rid = HR_REG.get(re.split(r"[\s-]", v[5].lower())[0].strip()) if v[5] else None
+            m = re.match(r"(.*?),?\s*(\d{5})$", v[4]); town = clean(m.group(1)) if m else clean(v[4]); zc = m.group(2) if m else ""
+            if not rid: continue
+            n += 1
+            if t == "m": n_m += 1
+            if not hr_entity(v[2]): hidden[(rid, t)] = hidden.get((rid, t), 0) + 1; seen[key] = None; continue
+            nm = v[2] if v[2] != v[2].upper() else title(v[2])
+            row = {"t": t, "n": nm, "c": town, "p": "", "d": "", "i": num, "r": rid}; put_geo(row, pn.get(gkey(town)) or pc.get(zc), "HR"); seen[key] = row
+        if n < 20: raise ValueError("HR seccion %s: solo %d filas" % (sec, n))
+    if n_m < 80: raise ValueError("HR: solo %d mataderos" % n_m)
+    regions = {}; hid = {}
+    for v in seen.values():
+        if v: regions.setdefault(v.pop("r"), []).append(v)
+    for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
+    asof = max(x[0] for x in pick.values()); asof = "%s-%s-%s" % (asof[:4], asof[4:6], asof[6:])
+    return {"regions": regions, "hidden": hid, "provs": {}, "asOf": asof, "notes": {}}
+
 # ---------------------------------------------------------------- COORDENADAS (posicion aproximada: centro del municipio o del codigo postal)
 CENSUS_GAZ = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/%d_Gazetteer/%d_Gaz_place_national.zip"
 GN_ZIP = "https://download.geonames.org/export/zip/%s.zip"
-BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3), "IE": (51.3, 55.5, -10.8, -5.9), "AT": (46.3, 49.1, 9.5, 17.2)}
+BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3), "IE": (51.3, 55.5, -10.8, -5.9), "AT": (46.3, 49.1, 9.5, 17.2), "HR": (42.3, 46.6, 13.4, 19.5)}
 def in_bbox(cc, lat, lon): b = BBOX[cc]; return b[0] <= lat <= b[1] and (b[2] <= lon <= b[3] or (cc == "US" and lon >= 172.0))
 def gkey(s):
     k = nrm(s)
@@ -856,6 +907,7 @@ SRC = {"US": {"id": "usda_fsis_mpi", "url": US_PAGE, "name": "USDA FSIS, Meat, P
        "PL": {"id": "giw_zaklady_zatwierdzone", "url": PL_PAGE, "name": "Główny Inspektorat Weterynarii, Wykaz zakładów zatwierdzonych (Reg. 853/2004)"},
        "IE": {"id": "dafm_approved_establishments", "url": IE_PAGE, "name": "Department of Agriculture, Food and the Marine (DAFM), Approved Establishments"},
        "AT": {"id": "vis_zugelassene_betriebe", "url": AT_PAGE, "name": "Sozialministerium / Statistik Austria, VIS: zugelassene Betriebe (Sektionen I, II und IX)"},
+       "HR": {"id": "mps_upisnik_odobrenih_objekata", "url": HR_PAGE, "name": "Ministarstvo poljoprivrede, Uprava za veterinarstvo i sigurnost hrane: Upisnik odobrenih objekata u poslovanju s hranom životinjskog podrijetla"},
        "IT": {"id": "salute_stabilimenti_poa", "url": IT_PAGE, "name": "Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (IODL 2.0)"},
        "UK": {"id": "fsa_approved_establishments", "url": UK_PAGE, "name": "Food Standards Agency, Approved Establishments (England and Wales)"}}
 def pack(cc, res, now):
@@ -902,7 +954,7 @@ def write_search(out, now):
 def main():
     a = sys.argv[1:]
     def opt(k, d=None): return a[a.index(k) + 1] if k in a else d
-    only = (opt("--only") or "US,ES,FR,UK,IT,PL,IE,AT").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
+    only = (opt("--only") or "US,ES,FR,UK,IT,PL,IE,AT,HR").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     try: index = json.loads((out / "index.json").read_text())
     except Exception: index = {}
@@ -915,7 +967,7 @@ def main():
                 for rows in res["regions"].values():
                     for r in rows:
                         if "g" not in r and r["t"] != "p": put_geo(r, es_place(gn, r["p"], r["c"]), "ES")
-            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl, "IE": ie, "AT": at}[cc]()
+            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl, "IE": ie, "AT": at, "HR": hr}[cc]()
             if opt("--save-raw"): Path(opt("--save-raw") + "." + cc).write_text(json.dumps(res, ensure_ascii=False))
             files, idx = pack(cc, res, now)
             tot = sum(f["counts"]["m"] for f in files.values())

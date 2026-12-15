@@ -6770,7 +6770,7 @@ def companies(doc, errs, warns, stats):
     import datetime as _dt, re as _re
     cc, rid = doc["country"], doc["region"]; cm = _companies_mod()
     valid = {"US": set(cm.US_STATES), "ES": {"AN", "AR", "AS", "CB", "CL", "CM", "CN", "CT", "EX", "GA", "IB", "MC", "MD", "NC", "PV", "RI", "VC"}, "FR": set(cm.FR_DEP),
-             "UK": {"UKC", "UKD", "UKE", "UKF", "UKG", "UKH", "UKI", "UKJ", "UKK", "UKL"}, "IE": {"NW", "SO", "EM"}, "AT": {"B", "NO", "W", "K", "ST", "OO", "S", "T", "V"}, "PL": {"DS", "KP", "LB", "LD", "LU", "MA", "MZ", "OP", "PK", "PD", "PM", "SL", "SK", "WN", "WP", "ZP"}, "IT": {"PIE", "VDA", "LIG", "LOM", "TAA", "VEN", "FVG", "EMR", "TOS", "UMB", "MAR", "LAZ", "ABR", "MOL", "CAM", "PUG", "BAS", "CAL", "SIC", "SAR"}}
+             "UK": {"UKC", "UKD", "UKE", "UKF", "UKG", "UKH", "UKI", "UKJ", "UKK", "UKL"}, "IE": {"NW", "SO", "EM"}, "AT": {"B", "NO", "W", "K", "ST", "OO", "S", "T", "V"}, "HR": {"HR02", "HR03", "HR05", "HR06"}, "PL": {"DS", "KP", "LB", "LD", "LU", "MA", "MZ", "OP", "PK", "PD", "PM", "SL", "SK", "WN", "WP", "ZP"}, "IT": {"PIE", "VDA", "LIG", "LOM", "TAA", "VEN", "FVG", "EMR", "TOS", "UMB", "MAR", "LAZ", "ABR", "MOL", "CAM", "PUG", "BAS", "CAL", "SIC", "SAR"}}
     if cc not in valid: errs.append("companies: pais %r" % cc); return
     if rid not in valid[cc]: errs.append("companies %s: region %r no existe" % (cc, rid))
     seen = set(); cnt = {"m": 0, "l": 0, "p": 0}
@@ -6785,6 +6785,7 @@ def companies(doc, errs, warns, stats):
         seen.add((t, ident)); cnt[t] += 1
         if _re.search(r"[\w.+-]+@[\w-]+\.\w+|(?<!\d)(\+?\d[\d \-.]{8,}\d)(?!\d)", name + " " + str(town)): errs.append("companies %s-%s: telefono o correo en %r" % (cc, rid, name))
         if cc == "ES" and not cm.es_entity(name): errs.append("companies ES-%s: nombre que no parece persona juridica (privacidad): %r" % (rid, name))
+        if cc == "HR" and not cm.hr_entity(name): errs.append("companies HR-%s: nombre que no parece sociedad (privacidad): %r" % (rid, name))
         if cc == "AT" and not cm.at_entity(name): errs.append("companies AT-%s: nombre que no parece sociedad (privacidad): %r" % (rid, name))
         if cc == "IE" and not cm.ie_entity(name): errs.append("companies IE-%s: nombre que no parece sociedad (privacidad): %r" % (rid, name))
         if cc == "PL" and not cm.pl_entity(name): errs.append("companies PL-%s: nombre que no parece sociedad (privacidad): %r" % (rid, name))

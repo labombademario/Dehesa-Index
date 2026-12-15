@@ -1,14 +1,14 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T22:56:57Z",
+ "generatedAt": "2026-12-15T00:51:06Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
  },
  "summary": {
-  "sources": 221,
+  "sources": 222,
   "sourcesApto": 202,
-  "sourcesCondiciones": 12,
+  "sourcesCondiciones": 13,
   "sourcesNoApto": 7,
   "datasets": 445,
   "datasets_apto": 303,
@@ -2443,6 +2443,24 @@
    "conditions": "Las reglas son un resumen propio hecho a mano; manda el Monitorul Oficial. Todo se leyó en copias de terceros (legeaz.net, agrointel.ro, sitios de ayuntamientos, static.anaf.ro) porque legislatie.just.ro no se pudo abrir; el art. 9 se leyó también en copias (2010 y 2021), no en la versión oficial vigente. Hay contradicciones entre textos señaladas en las reglas."
   },
   {
+   "id": "mps_upisnik_odobrenih_objekata",
+   "name": "Ministarstvo poljoprivrede (HR) — Upisnik odobrenih objekata u poslovanju s hranom životinjskog podrijetla (odjeljci I, II i IX)",
+   "url": "https://veterinarstvo.mps.hr/hr/naslovna/hrana-zivotinjskog-podrijetla-food-of-animal-origin/upisnici-objekata-u-poslovanju-s-hranom-zivotinjskog-podrijetla-svi-objekti-establishments-deal/upisnik-odobrenih-objekata-u-poslovanju-s-hranom-zivotinjskog-podrijetla/",
+   "country": "HR",
+   "licenseId": "HR-OPEN-DATA-UNSPECIFIED",
+   "licenseName": "Sin licencia explícita en la página; el Ministerio lista el registro en su página «Otvoreni podaci» (datos abiertos, reutilización comercial y no comercial)",
+   "licenseUrl": "https://poljoprivreda.gov.hr/print.aspx?id=5139&url=print",
+   "verdict": "condiciones",
+   "status": "VERIFIED",
+   "legalConfidence": "MEDIUM",
+   "commercialUse": "conditional",
+   "derivatives": "conditional",
+   "redistribution": "conditional",
+   "attribution": "Fuente: Ministarstvo poljoprivrede (Croacia), Upisnik odobrenih objekata",
+   "conditions": "Decisión de Mario (15 dic 2026): publicar. Solo nombre, localidad y n.º de aprobación de sociedades; sin contactos. Revisable si el Ministerio lo pide.",
+   "reviewBeforeSelling": true
+  },
+  {
    "id": "mrirw_zsrir",
    "name": "MRiRW / ZSRIR — boletines de precios agrarios en dane.gov.pl",
    "url": "https://dane.gov.pl/pl/dataset/546",
@@ -4597,6 +4615,7 @@
     "geonames_postal",
     "giw_zaklady_zatwierdzone",
     "mapa_es",
+    "mps_upisnik_odobrenih_objekata",
     "salute_stabilimenti_poa",
     "us_census_gazetteer",
     "usda_fsis_mpi",
@@ -4605,6 +4624,7 @@
    "reviewBeforeSelling": [
     "dafm_approved_establishments",
     "giw_zaklady_zatwierdzone",
+    "mps_upisnik_odobrenih_objekata",
     "vis_zugelassene_betriebe"
    ]
   },
