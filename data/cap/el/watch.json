@@ -3,7 +3,7 @@
  "country": "EL",
  "source": "agrotikianaptixi_gr",
  "status": "OK",
- "checkedAt": "2026-12-07",
+ "checkedAt": "2026-12-15",
  "baseline": {
   "fingerprints": {},
   "acknowledged": []
@@ -46,6 +46,12 @@
     "title": "Επικαιροποίηση καταλόγου προμηθευτών και παρόχων υπηρεσιών της ΕΥΔ ΣΣ ΚΑΠ",
     "date": "2026-12-02",
     "url": "https://www.agrotikianaptixi.gr/epikairopoiisi-katalogou-promithefton-kai-parochon-ypiresion-tis-evd-ss-kap/"
+   },
+   {
+    "id": "https://www.agrotikianaptixi.gr/?p=27417",
+    "title": "Δημοσιεύθηκε η έκθεση του Εργαστηρίου Καλών Πρακτικών για την αξιολόγηση της στήριξης της βιολογικής γεωργίας από την ΚΑΠ",
+    "date": "2026-12-10",
+    "url": "https://www.agrotikianaptixi.gr/dimosiefthike-i-ekthesi-tou-ergastiriou-kalon-praktikon-gia-tin-axiologisi-tis-stirixis-tis-viologikis-georgias-apo-tin-kap/"
    }
   ],
   "lastScanned": "2026-10-25"
@@ -56,7 +62,8 @@
   "texto nuevo: 17η Γραπτή Διαδικασία Επιτροπή Παρακολούθησης ΣΣ ΚΑΠ (2026-11-06)",
   "texto nuevo: 8η Συνεδρίαση Επιτροπής Παρακολούθησης ΣΣ ΚΑΠ (19 ΝΟΕΜΒΡΙΟΥ 2026, ΠΤΟΛΕΜΑΪΔΑ) (2026-11-10)",
   "texto nuevo: Με επιτυχία ολοκληρώθηκε η 8η Συνεδρίαση της Επιτροπής Παρακολούθησης του ΣΣ ΚΑΠ 2023-2027 στην Πτολεμαΐδα (2026-11-20)",
-  "texto nuevo: Επικαιροποίηση καταλόγου προμηθευτών και παρόχων υπηρεσιών της ΕΥΔ ΣΣ ΚΑΠ (2026-12-02)"
+  "texto nuevo: Επικαιροποίηση καταλόγου προμηθευτών και παρόχων υπηρεσιών της ΕΥΔ ΣΣ ΚΑΠ (2026-12-02)",
+  "texto nuevo: Δημοσιεύθηκε η έκθεση του Εργαστηρίου Καλών Πρακτικών για την αξιολόγηση της στήριξης της βιολογικής γεωργίας από την ΚΑΠ (2026-12-10)"
  ],
  "note": "Vigilancia del RSS de la web oficial del Plan Estratégico de la PAC (agrotikianaptixi.gr) desde el 25 de octubre de 2026. Los textos que aparecen son candidatos: no se interpretan."
 }
