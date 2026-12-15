@@ -80,6 +80,9 @@ jobs:
       - name: Search answers (every figure shown must equal the source data)
         run: node scripts/test-answers.mjs
 
+      - name: Technical analysis and sector directory (pure functions and 4-language texts)
+        run: node scripts/test-analisis.mjs
+
       - name: Search ranking (54 consultas de scripts/search-cases.json traen la entrada esperada arriba)
         run: node scripts/test-search-ranking.mjs
       - name: Search bench (~17.500 preguntas generadas con los datos del día + ~110 escritas a mano; Enter debe abrir el dato que existe)
