@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T23:15:00Z",
+ "generatedAt": "2026-12-15T01:35:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 336,
-  "late": 2,
-  "error": 14,
+  "ok": 333,
+  "late": 3,
+  "error": 16,
   "not_run": 0,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-14T19:02:08.374813+00:00",
   "repoGeneratedAt": "2026-12-14T19:02:08.374813+00:00",
-  "checkedAt": "2026-12-14T23:15:00Z"
+  "checkedAt": "2026-12-15T01:35:00Z"
  },
  "pipelines": [
   {
@@ -100,14 +100,14 @@
     "45 23 * * 1-5",
     "30 13 * * 6"
    ],
-   "nextRun": "2026-12-14T23:45:00Z",
+   "nextRun": "2026-12-15T23:45:00Z",
    "files": [
     {
      "path": "data/ams"
     },
     {
      "path": "data/search-index.json",
-     "lastChange": "2026-12-13T06:01:46Z"
+     "lastChange": "2026-12-15T01:07:48Z"
     },
     {
      "path": "data/ams-grain-daily.json",
@@ -1060,7 +1060,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-14T23:40:00Z",
+   "nextRun": "2026-12-15T23:40:00Z",
    "files": [
     {
      "path": "data/ca"
@@ -1547,7 +1547,7 @@
   },
   {
    "workflow": "update-companies.yml",
-   "name": "Update company directory by region (USDA FSIS, FDA, AESAN RGSEAA, MAPA SILUM, DGAL, FSA, Ministero della Salute, GIW, DAFM, VIS Austria)",
+   "name": "Update company directory by region (USDA FSIS, FDA, AESAN RGSEAA, MAPA SILUM, DGAL, FSA, Ministero della Salute, GIW, DAFM, VIS Austria, Ministerio de Agricultura de Croacia, Ruokavirasto Finlandia)",
    "crons": [
     "17 3 14,28 * *"
    ],
@@ -1952,7 +1952,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 8.0
   },
   {
@@ -2080,18 +2080,19 @@
    "nextRun": "2026-12-21T05:35:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-07T17:28:47Z",
-    "durationSec": 90,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47879244016"
+    "startedAt": "2026-12-14T23:26:39Z",
+    "durationSec": 65,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49417837293",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · Traceback (most recent call last):"
    },
    "recent": {
     "runs": 10,
-    "success": 10,
-    "failed": 0
+    "success": 9,
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0
   },
   {
@@ -4227,18 +4228,19 @@
    "nextRun": "2026-12-16T06:15:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-11T23:21:11Z",
-    "durationSec": 40,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48897096981"
+    "startedAt": "2026-12-15T01:28:50Z",
+    "durationSec": 59,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49438578742",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError VigiEau: HTTP Error 404: Not Found"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 8,
+    "failed": 2
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 72.0
   },
   {
@@ -5086,9 +5088,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-13T21:21:20Z",
-    "durationSec": 38,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49165476765"
+    "startedAt": "2026-12-15T01:24:01Z",
+    "durationSec": 35,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49437881220"
    },
    "recent": {
     "runs": 10,
@@ -5249,7 +5251,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-15T00:47:00Z",
+   "nextRun": "2026-12-15T03:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5272,7 +5274,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-15T00:17:00Z",
+   "nextRun": "2026-12-15T03:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5598,7 +5600,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-15T00:10:00Z",
+   "nextRun": "2026-12-15T03:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5649,19 +5651,19 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-14T21:30:14Z"
+     "lastChange": "2026-12-14T23:18:44Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-14T22:58:44Z"
+     "lastChange": "2026-12-15T01:01:54Z"
     },
     {
      "path": "data/commercial-catalog.json",
-     "lastChange": "2026-12-14T22:58:44Z"
+     "lastChange": "2026-12-15T01:01:54Z"
     },
     {
      "path": "data/commercial-summary.json",
-     "lastChange": "2026-12-14T22:58:44Z"
+     "lastChange": "2026-12-15T01:01:54Z"
     },
     {
      "path": "data/pack"
@@ -7170,7 +7172,7 @@
     "15 14 * * 1-5",
     "30 23 * * 1-5"
    ],
-   "nextRun": "2026-12-14T23:30:00Z",
+   "nextRun": "2026-12-15T14:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7772,7 +7774,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-14T23:40:00Z",
+   "nextRun": "2026-12-15T23:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8164,7 +8166,7 @@
     "55 23 * * *",
     "40 6 * * 1"
    ],
-   "nextRun": "2026-12-14T23:55:00Z",
+   "nextRun": "2026-12-15T23:55:00Z",
    "files": [
     {
      "path": "data/news-archive"
