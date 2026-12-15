@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-14T21:31:02Z",
+ "generatedAt": "2026-12-15T12:08:12Z",
  "sourceIds": [
   "eu_agrifood",
   "european_commission",
@@ -47,11 +47,11 @@
    "product": "trigo",
    "region": "ca",
    "sourceId": "statcan",
-   "observationDate": "2026-09",
-   "value": 303.41,
+   "observationDate": "2026-10",
+   "value": 302.6,
    "currency": "CAD",
    "unit": "tonelada",
-   "changePct": 0.3805,
+   "changePct": -0.267,
    "market": [
     "Saskatchewan · precio pagado al productor",
     "Saskatchewan · price paid to farmers",
@@ -98,11 +98,11 @@
    "product": "maiz",
    "region": "ca",
    "sourceId": "statcan",
-   "observationDate": "2026-09",
-   "value": 275.38,
+   "observationDate": "2026-10",
+   "value": 254.75,
    "currency": "CAD",
    "unit": "tonelada",
-   "changePct": 2.8074,
+   "changePct": -8.1717,
    "market": [
     "Ontario · precio pagado al productor",
     "Ontario · price paid to farmers",
