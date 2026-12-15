@@ -782,7 +782,7 @@
     var K = window.DehesaRegionCompanies({ get: get, card: card, cite: cite, esc: esc, nf: nf, lang: lang });
     ['es', 'en', 'fr', 'it'].forEach(function (l) { if (T[l]) T[l].cos = K.T[l]; });
     MOD_NAME.cos = 'cos'; OPTIONAL.cos = true;
-    ['US', 'ES', 'FR', 'UK', 'IT', 'PL', 'IE', 'AT', 'HR'].forEach(function (c) { if (!MODS[c]) MODS[c] = []; MODS[c].push(['cos', K.mod]); });
+    ['US', 'ES', 'FR', 'UK', 'IT', 'PL', 'IE', 'AT', 'HR', 'FI'].forEach(function (c) { if (!MODS[c]) MODS[c] = []; MODS[c].push(['cos', K.mod]); });
   })();
   (function () {
     /* Orden unico en todos los paises: resumen, precios y mercado, costes, produccion (cuentas, cultivos, ganado, explotaciones), PAC y seguros, clima y comercio. Estable: dentro de cada grupo se respeta el orden de cada pais. */

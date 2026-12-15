@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T00:51:06Z",
+ "generatedAt": "2026-12-15T00:59:53Z",
  "summary": {
-  "sources": 222,
+  "sources": 223,
   "sourcesApto": 202,
-  "sourcesCondiciones": 13,
+  "sourcesCondiciones": 14,
   "sourcesNoApto": 7,
   "datasets": 445,
   "datasets_apto": 303,
@@ -670,6 +670,10 @@
   "rivm_stikstof": {
    "name": "RIVM — Monitor Stikstofdepositie in Natura 2000-gebieden",
    "verdict": "apto"
+  },
+  "ruokavirasto_hyvaksytyt_laitokset": {
+   "name": "Ruokavirasto (Finnish Food Authority) — Approved establishments: meat and milk (Excel)",
+   "verdict": "condiciones"
   },
   "rvo": {
    "name": "RVO (Rijksdienst voor Ondernemend Nederland) — market statistics (pigs, calves, cattle, milk)",

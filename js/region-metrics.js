@@ -109,7 +109,7 @@
     var feed = cnt('p', 'Fábricas de pienso (registros oficiales)', 'Feed mills (official registers)', 'Usines d’aliments (registres officiels)', 'Mangimifici (registri ufficiali)');
     var ratio = [{ id: 'cos_mr', sec: 'live', ramp: O, unit: '', label: suf(['Slaughterhouses per 100,000 cattle, pigs, sheep and goats', 'Mataderos por cada 100.000 bovinos, porcinos, ovinos y caprinos', 'Abattoirs pour 100 000 bovins, porcins, ovins et caprins', 'Macelli ogni 100.000 bovini, suini, ovini e caprini']), dec: 1 },
       { id: 'cos_lr', sec: 'live', ramp: O, unit: '', label: suf(['Dairies per 100 kt of milk', 'Lácteas por cada 100 kt de leche', 'Laiteries pour 100 kt de lait', 'Caseifici ogni 100 kt di latte']), dec: 1 }];
-    ['US', 'ES', 'FR', 'UK', 'IT', 'PL', 'IE', 'AT', 'HR'].forEach(function (c) { var extra = base.slice(); if (c === 'US' || c === 'ES' || c === 'FR') extra.push(feed); if (c !== 'US') extra = extra.concat(ratio); M[c] = (M[c] || []).concat(extra); });
+    ['US', 'ES', 'FR', 'UK', 'IT', 'PL', 'IE', 'AT', 'HR', 'FI'].forEach(function (c) { var extra = base.slice(); if (c === 'US' || c === 'ES' || c === 'FR') extra.push(feed); if (c !== 'US') extra = extra.concat(ratio); M[c] = (M[c] || []).concat(extra); });
   })();
   var TXT = { es: { none: 'Sin dato', by: 'Colorear por', as: 'dato de', hl: 'Solo resaltar' }, en: { none: 'No data', by: 'Colour by', as: 'data for', hl: 'Highlight only' }, fr: { none: 'Pas de donnée', by: 'Colorier par', as: 'donnée de', hl: 'Surligner seulement' }, it: { none: 'Nessun dato', by: 'Colora per', as: 'dato del', hl: 'Solo evidenzia' } };
   /* pinta los <path> del svg (cada uno dentro de <a href="...r=ID">) y devuelve el HTML de la leyenda */

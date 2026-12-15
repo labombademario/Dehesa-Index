@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 UA = "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"
 PAUSE = 0.35
 KEEP_RATIO = 0.6          # un pais que baja de este porcentaje de lo anterior no se acepta
-MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400, "IE": 30, "AT": 1000, "HR": 80}          # minimo de mataderos para aceptar un pais
+MIN = {"US": 1000, "ES": 500, "FR": 600, "UK": 150, "IT": 600, "PL": 400, "IE": 30, "AT": 1000, "HR": 80, "FI": 50}          # minimo de mataderos para aceptar un pais
 TYPES = ("m", "l", "p")   # m mataderos, l lacteas, p piensos
 
 def nrm(s): return re.sub(r"[^a-z0-9 ]+", " ", unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()).strip()
@@ -801,10 +801,72 @@ def hr():
     asof = max(x[0] for x in pick.values()); asof = "%s-%s-%s" % (asof[:4], asof[4:6], asof[6:])
     return {"regions": regions, "hidden": hid, "provs": {}, "asOf": asof, "notes": {}}
 
+# ---------------------------------------------------------------- FINLANDIA (Ruokavirasto: listas de establecimientos aprobados en Excel)
+FI_PAGE = "https://www.ruokavirasto.fi/en/foodstuffs/food-sector/setting-up-a-food-business/make-an-announcement-of-a-food-business-or-apply-for-an-approval/approved-establishments/"
+FI_BASE = "https://www.ruokavirasto.fi/globalassets/yritykset/elintarvikeala/toiminnan-aloittaminen/elintarvikehuoneistot/"
+FI_REG = {"Uusimaa": "FI1B", "Southwest Finland": "FI1C", "Kanta-Häme": "FI1C", "Päijänne Tavastia": "FI1C", "Kymenlaakso": "FI1C", "South Karelia": "FI1C",
+          "Satakunta": "FI19", "Pirkanmaa": "FI19", "Central Finland Region": "FI19", "South Ostrobothnia Region": "FI19", "Ostrobothnia Region": "FI19", "Central Ostrobothnia Region": "FI19",
+          "Southern Savonia": "FI1D", "Northern Savo": "FI1D", "North Karelia": "FI1D", "Kainuu": "FI1D", "North Ostrobothnia Region": "FI1D", "Lapland": "FI1D"}
+FI_LEGAL = set("oy oyj ab abp osk osuuskunta ltd gmbh as aps ry säätiö kommandiittiyhtiö".split()) - {"kommandiittiyhtiö"}
+def fi_entity(name):
+    """Solo sociedades (Oy, Oyj, Ab, cooperativas, asociaciones...); Tmi (toiminimi, empresario individual), Ky (sociedad en comandita) y nombres de persona se cuentan, no se muestran."""
+    s = clean(name).lower()
+    if re.search(r"(?<![a-zåäö])(tmi|toiminimi|ky|kb|firma)(?![a-zåäö])", s): return False
+    return any(t in FI_LEGAL for t in re.findall(r"[a-zåäö]+", s))
+def fi():
+    import xlrd, openpyxl
+    o = opener(); zip_ = zipped_text(fetch_bytes(o, GN_ZIP % "FI"), "FI.txt"); pc = {}
+    for ln in zip_.splitlines():
+        c = ln.split("\t")
+        if len(c) >= 11:
+            try: pc.setdefault(c[1], (FI_REG.get(c[3]), float(c[9]), float(c[10])))
+            except ValueError: pass
+    if len(pc) < 1500: raise ValueError("GeoNames FI: %d codigos postales" % len(pc))
+    def rid_of(zc):
+        zc = re.sub(r"\.0$", "", clean(str(zc or ""))).zfill(5); h = pc.get(zc)
+        if zc.startswith("22") and len(zc) == 5 and "22000" <= zc <= "22999": return "FI20", (h[1:] if h else None)
+        return (h[0], h[1:]) if h and h[0] else (None, None)
+    seen = {}; hidden = {}; n_m = 0; dates = []
+    meat = xlrd.open_workbook(file_contents=fetch_bytes(o, FI_BASE + "liha-alan_laitokset.xls")); sh = meat.sheet_by_name("Laitoslista")
+    try:
+        sc = meat.sheet_by_index(2); dates.append(xlrd.xldate_as_datetime(float(sc.cell_value(1, 2)), meat.datemode).date().isoformat())
+    except Exception: pass
+    for r in range(3, sh.nrows):
+        v = [sh.cell_value(r, c) for c in range(min(sh.ncols, 28))]
+        if not clean(str(v[1])) or not clean(str(v[0])): continue
+        if not any(clean(str(x)).lower() == "x" for x in v[5:14]): continue
+        num = re.sub(r"\.0$", "", clean(str(v[0]))); key = ("m", num)
+        rid, ll = rid_of(v[26])
+        if not rid or key in seen: continue
+        n_m += 1; name = clean(str(v[1]))
+        if not fi_entity(name): hidden[(rid, "m")] = hidden.get((rid, "m"), 0) + 1; seen[key] = None; continue
+        row = {"t": "m", "n": name, "c": clean(str(v[27])) or clean(str(v[2])), "p": "", "d": "", "i": num, "r": rid}; put_geo(row, ll, "FI"); seen[key] = row
+    wb = openpyxl.load_workbook(io.BytesIO(fetch_bytes(o, FI_BASE + "maitoalanlaitokset.xlsx")), read_only=True, data_only=True); n_l = 0
+    try:
+        for rr in wb["Etusivu "].iter_rows(values_only=True):
+            for x in rr:
+                if isinstance(x, datetime.datetime): dates.append(x.date().isoformat())
+    except KeyError: pass
+    for i, rr in enumerate(wb["Laitoslista"].iter_rows(min_row=5, values_only=True)):
+        if not rr or rr[0] is None or rr[1] is None: continue
+        num = re.sub(r"\.0$", "", clean(str(rr[0]))); key = ("l", num); name = clean(str(rr[1]))
+        if key in seen or not re.match(r"^\d+$", num): continue
+        rid, ll = rid_of(rr[9])
+        if not rid: continue
+        n_l += 1
+        if not fi_entity(name): hidden[(rid, "l")] = hidden.get((rid, "l"), 0) + 1; seen[key] = None; continue
+        row = {"t": "l", "n": name, "c": clean(str(rr[10] or "")), "p": "", "d": "", "i": num, "r": rid}; put_geo(row, ll, "FI"); seen[key] = row
+    if n_m < 30 or n_l < 50: raise ValueError("FI: solo %d mataderos y %d lacteas" % (n_m, n_l))
+    regions = {}; hid = {}
+    for v in seen.values():
+        if v: regions.setdefault(v.pop("r"), []).append(v)
+    for (rid, t), n in hidden.items(): hid.setdefault(rid, {})[t] = n
+    return {"regions": regions, "hidden": hid, "provs": {}, "asOf": max(dates) if dates else datetime.date.today().isoformat(), "notes": {}}
+
 # ---------------------------------------------------------------- COORDENADAS (posicion aproximada: centro del municipio o del codigo postal)
 CENSUS_GAZ = "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/%d_Gazetteer/%d_Gaz_place_national.zip"
 GN_ZIP = "https://download.geonames.org/export/zip/%s.zip"
-BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3), "IE": (51.3, 55.5, -10.8, -5.9), "AT": (46.3, 49.1, 9.5, 17.2), "HR": (42.3, 46.6, 13.4, 19.5)}
+BBOX = {"US": (17.5, 72.0, -180.0, -64.5), "ES": (27.0, 44.2, -19.0, 5.0), "FR": (41.0, 51.5, -5.6, 10.0), "IT": (35.3, 47.2, 6.4, 19.0), "GB": (49.8, 61.0, -8.8, 2.0), "PL": (48.9, 55.0, 14.0, 24.3), "IE": (51.3, 55.5, -10.8, -5.9), "AT": (46.3, 49.1, 9.5, 17.2), "HR": (42.3, 46.6, 13.4, 19.5), "FI": (59.7, 70.2, 19.0, 31.7)}
 def in_bbox(cc, lat, lon): b = BBOX[cc]; return b[0] <= lat <= b[1] and (b[2] <= lon <= b[3] or (cc == "US" and lon >= 172.0))
 def gkey(s):
     k = nrm(s)
@@ -908,6 +970,7 @@ SRC = {"US": {"id": "usda_fsis_mpi", "url": US_PAGE, "name": "USDA FSIS, Meat, P
        "IE": {"id": "dafm_approved_establishments", "url": IE_PAGE, "name": "Department of Agriculture, Food and the Marine (DAFM), Approved Establishments"},
        "AT": {"id": "vis_zugelassene_betriebe", "url": AT_PAGE, "name": "Sozialministerium / Statistik Austria, VIS: zugelassene Betriebe (Sektionen I, II und IX)"},
        "HR": {"id": "mps_upisnik_odobrenih_objekata", "url": HR_PAGE, "name": "Ministarstvo poljoprivrede, Uprava za veterinarstvo i sigurnost hrane: Upisnik odobrenih objekata u poslovanju s hranom životinjskog podrijetla"},
+       "FI": {"id": "ruokavirasto_hyvaksytyt_laitokset", "url": FI_PAGE, "name": "Ruokavirasto (Finnish Food Authority), Approved establishments: meat and milk"},
        "IT": {"id": "salute_stabilimenti_poa", "url": IT_PAGE, "name": "Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (IODL 2.0)"},
        "UK": {"id": "fsa_approved_establishments", "url": UK_PAGE, "name": "Food Standards Agency, Approved Establishments (England and Wales)"}}
 def pack(cc, res, now):
@@ -954,7 +1017,7 @@ def write_search(out, now):
 def main():
     a = sys.argv[1:]
     def opt(k, d=None): return a[a.index(k) + 1] if k in a else d
-    only = (opt("--only") or "US,ES,FR,UK,IT,PL,IE,AT,HR").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
+    only = (opt("--only") or "US,ES,FR,UK,IT,PL,IE,AT,HR,FI").split(","); out = Path(opt("--out") or ROOT / "data" / "companies"); out.mkdir(parents=True, exist_ok=True)
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     try: index = json.loads((out / "index.json").read_text())
     except Exception: index = {}
@@ -967,7 +1030,7 @@ def main():
                 for rows in res["regions"].values():
                     for r in rows:
                         if "g" not in r and r["t"] != "p": put_geo(r, es_place(gn, r["p"], r["c"]), "ES")
-            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl, "IE": ie, "AT": at, "HR": hr}[cc]()
+            else: res = {"US": lambda: us(opt("--us-csv"), opt("--us-ims"), opt("--us-feed"), out), "ES": lambda: es(int(opt("--es-max-pages", "400"))), "FR": fr, "UK": uk, "IT": it, "PL": pl, "IE": ie, "AT": at, "HR": hr, "FI": fi}[cc]()
             if opt("--save-raw"): Path(opt("--save-raw") + "." + cc).write_text(json.dumps(res, ensure_ascii=False))
             files, idx = pack(cc, res, now)
             tot = sum(f["counts"]["m"] for f in files.values())

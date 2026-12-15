@@ -6598,6 +6598,32 @@
    "short": "Registro Croacia",
    "legalConfidence": "MEDIUM",
    "legalConfidenceReason": "Registro público oficial incluido en la página de datos abiertos del Ministerio; sin licencia explícita; publicación decidida por el titular del sitio."
+  },
+  "ruokavirasto_hyvaksytyt_laitokset": {
+   "country": "FI",
+   "commercialUse": "conditional",
+   "derivatives": "conditional",
+   "redistribution": "conditional",
+   "attributionRequired": true,
+   "thirdPartyExceptions": false,
+   "thirdPartyNote": null,
+   "verifiedAt": "2026-12-15",
+   "status": "VERIFIED",
+   "confidence": "medium",
+   "used": true,
+   "aliases": [],
+   "notes": "Extractor en scripts/update-companies.py (fi()): liha-alan_laitokset.xls (xlrd) y maitoalanlaitokset.xlsx (openpyxl).",
+   "name": "Ruokavirasto (Finnish Food Authority) — Approved establishments: meat and milk (Excel)",
+   "url": "https://www.ruokavirasto.fi/en/foodstuffs/food-sector/setting-up-a-food-business/make-an-announcement-of-a-food-business-or-apply-for-an-approval/approved-establishments/",
+   "licenseId": "FI-OPEN-DATA-UNSPECIFIED",
+   "licenseName": "Sin licencia explícita en las listas; Ruokavirasto declara que sus datos abiertos son de libre uso citando la fuente",
+   "licenseUrl": "https://www.ruokavirasto.fi/en/about-us/published-datasets/",
+   "attributionText": "Fuente: Ruokavirasto (Autoridad Alimentaria de Finlandia), Approved establishments",
+   "additionalRestrictions": "Publicado el 15 dic 2026 por instrucción de Mario («si todo funciona, métalos»), sin que él haya visto la licencia concreta: pendiente de su confirmación. Solo nombre, localidad y n.º de aprobación de sociedades; sin contactos.",
+   "evidence": "Página de las listas leída el 15 dic 2026: sin aviso de licencia. La página de datos publicados de Ruokavirasto dice que los datos abiertos son de uso libre mencionando la fuente original (aplica expresamente a su servicio avointieto, no a estas listas).",
+   "short": "Registro Finlandia",
+   "legalConfidence": "MEDIUM",
+   "legalConfidenceReason": "Registro público oficial; la autoridad promueve la reutilización con atribución; sin licencia explícita en estas listas."
   }
  },
  "files": {
@@ -9527,7 +9553,8 @@
     "giw_zaklady_zatwierdzone",
     "dafm_approved_establishments",
     "vis_zugelassene_betriebe",
-    "mps_upisnik_odobrenih_objekata"
+    "mps_upisnik_odobrenih_objekata",
+    "ruokavirasto_hyvaksytyt_laitokset"
    ],
    "notes": "Directorio de empresas del sector por región (scripts/update-companies.py): mataderos, lácteas y fábricas de pienso de registros oficiales de EE. UU., España, Francia, Reino Unido, Italia, Polonia, Irlanda y Austria, con posición aproximada en el mapa. Sin teléfonos ni correos; solo empresas (las personas físicas se cuentan, no se muestran)."
   }

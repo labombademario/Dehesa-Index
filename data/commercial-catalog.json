@@ -1,14 +1,14 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T00:51:06Z",
+ "generatedAt": "2026-12-15T00:59:53Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
  },
  "summary": {
-  "sources": 222,
+  "sources": 223,
   "sourcesApto": 202,
-  "sourcesCondiciones": 13,
+  "sourcesCondiciones": 14,
   "sourcesNoApto": 7,
   "datasets": 445,
   "datasets_apto": 303,
@@ -2815,6 +2815,24 @@
    "attribution": "RIVM, Monitor Stikstofdepositie in Natura 2000-gebieden"
   },
   {
+   "id": "ruokavirasto_hyvaksytyt_laitokset",
+   "name": "Ruokavirasto (Finnish Food Authority) — Approved establishments: meat and milk (Excel)",
+   "url": "https://www.ruokavirasto.fi/en/foodstuffs/food-sector/setting-up-a-food-business/make-an-announcement-of-a-food-business-or-apply-for-an-approval/approved-establishments/",
+   "country": "FI",
+   "licenseId": "FI-OPEN-DATA-UNSPECIFIED",
+   "licenseName": "Sin licencia explícita en las listas; Ruokavirasto declara que sus datos abiertos son de libre uso citando la fuente",
+   "licenseUrl": "https://www.ruokavirasto.fi/en/about-us/published-datasets/",
+   "verdict": "condiciones",
+   "status": "VERIFIED",
+   "legalConfidence": "MEDIUM",
+   "commercialUse": "conditional",
+   "derivatives": "conditional",
+   "redistribution": "conditional",
+   "attribution": "Fuente: Ruokavirasto (Autoridad Alimentaria de Finlandia), Approved establishments",
+   "conditions": "Publicado el 15 dic 2026 por instrucción de Mario («si todo funciona, métalos»), sin que él haya visto la licencia concreta: pendiente de su confirmación. Solo nombre, localidad y n.º de aprobación de sociedades; sin contactos.",
+   "reviewBeforeSelling": true
+  },
+  {
    "id": "rvo",
    "name": "RVO (Rijksdienst voor Ondernemend Nederland) — market statistics (pigs, calves, cattle, milk)",
    "url": "https://www.rvo.nl/onderwerpen/marktinformatie/statistieken",
@@ -4616,6 +4634,7 @@
     "giw_zaklady_zatwierdzone",
     "mapa_es",
     "mps_upisnik_odobrenih_objekata",
+    "ruokavirasto_hyvaksytyt_laitokset",
     "salute_stabilimenti_poa",
     "us_census_gazetteer",
     "usda_fsis_mpi",
@@ -4625,6 +4644,7 @@
     "dafm_approved_establishments",
     "giw_zaklady_zatwierdzone",
     "mps_upisnik_odobrenih_objekata",
+    "ruokavirasto_hyvaksytyt_laitokset",
     "vis_zugelassene_betriebe"
    ]
   },

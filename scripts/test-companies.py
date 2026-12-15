@@ -58,6 +58,9 @@ for n, e in [("Fröch GmbH", True), ("Brüder Strobl OG", True), ("Fleischerei K
     eq("at_entity " + n[:30], m.at_entity(n), e)
 for n, e in [("VINDIJA d.o.o.", True), ("DUKAT d.d.", True), ("OPG Šurlan Igor", False), ("Obrt KUDE, vl. Ante Galić", False), ("JOSIP HERMAN", False), ("Mljekara j.d.o.o.", True), ("ZDENKA - mliječni proizvodi d.o.o., vl. X", False)]:
     eq("hr_entity " + n[:30], m.hr_entity(n), e)
+for n, e in [("Atria Suomi Oy", True), ("Arla Oy", True), ("Osuuskunta Maitojaloste", True), ("Kivikylän Kotipalvaamo Tmi", False), ("Liha Hietanen Ky", False), ("Matti Meikäläinen", False), ("W.J. Dahlman Ab", True)]:
+    eq("fi_entity " + n[:30], m.fi_entity(n), e)
+eq("in_bbox FI", m.in_bbox("FI", 60.2, 24.9), True)
 eq("in_bbox HR", m.in_bbox("HR", 45.8, 16.0), True)
 eq("in_bbox AT", m.in_bbox("AT", 48.2, 16.4), True)
 eq("in_bbox AT fuera", m.in_bbox("AT", 40.0, 16.4), False)
@@ -71,4 +74,4 @@ eq("cambio masivo no se anota", "changes" in nf2["EX"], False)
 # IMS (FDA): parser de plantas, nombres
 eq("ims_name", m.ims_name("ACME DY"), "Acme Dairy")
 if fails: print("FALLOS:"); [print(" -", x) for x in fails]; sys.exit(1)
-print("OK: test-companies (%d comprobaciones)" % 106)
+print("OK: test-companies (%d comprobaciones)" % 114)

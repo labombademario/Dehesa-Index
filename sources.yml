@@ -2678,9 +2678,9 @@ sources:
     extra: ['!data/us-arcplc']
     message: Tasas ARC/PLC de EE. UU. (USDA FSA)
   - id: companies
-    name: Update company directory by region (USDA FSIS, FDA, AESAN RGSEAA, MAPA SILUM, DGAL, FSA, Ministero della Salute, GIW, DAFM, VIS Austria, Ministerio de Agricultura de Croacia)
+    name: Update company directory by region (USDA FSIS, FDA, AESAN RGSEAA, MAPA SILUM, DGAL, FSA, Ministero della Salute, GIW, DAFM, VIS Austria, Ministerio de Agricultura de Croacia, Ruokavirasto Finlandia)
     cron: ['17 3 14,28 * *']
-    pre: ['sudo apt-get update -q >/dev/null', 'sudo apt-get install -y -q poppler-utils >/dev/null', 'pip install xlrd']
+    pre: ['sudo apt-get update -q >/dev/null', 'sudo apt-get install -y -q poppler-utils >/dev/null', 'pip install xlrd openpyxl']
     script: scripts/update-companies.py
     failsafe: true
     timeout: 95
@@ -2689,7 +2689,7 @@ sources:
     check: python3 scripts/validate-data.py --no-report --files $(git ls-files -m -o --exclude-standard -- 'data/companies/*.json')
     data: [companies/index.json]
     extra: ['!data/companies']
-    message: Directorio de empresas del sector por región (mataderos, lácteas, piensos; EE. UU., España, Francia, Reino Unido, Italia, Polonia, Irlanda, Austria, Croacia)
+    message: Directorio de empresas del sector por región (mataderos, lácteas, piensos; EE. UU., España, Francia, Reino Unido, Italia, Polonia, Irlanda, Austria, Croacia, Finlandia)
   - id: us-county-yields
     name: Update US county yields, harvested area and production (USDA NASS Quick Stats)
     cron: ['25 7 8 * *']

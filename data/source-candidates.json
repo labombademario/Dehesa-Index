@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T00:51:11Z",
+ "generatedAt": "2026-12-15T00:59:54Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -14,9 +14,9 @@
   "gate": "READY solo si el registro dice VERIFIED con uso comercial y derivados = yes. licenseClaim recoge lo que dicen las notas del proyecto y nunca cuenta como licencia."
  },
  "summary": {
-  "total": 252,
+  "total": 253,
   "byStatus": {
-   "ACTIVE": 222,
+   "ACTIVE": 223,
    "BLOCKED": 8,
    "DISCOVERED": 18,
    "LICENSE_REVIEW": 2,
@@ -8491,6 +8491,45 @@
     "result": "READY",
     "reasons": [
      "Registro: VERIFIED, uso comercial y derivados permitidos"
+    ]
+   },
+   "ingestionStatus": "ACTIVE",
+   "technicalBlockers": [],
+   "canStart": false,
+   "evidence": [
+    "data/license-registry.json"
+   ]
+  },
+  {
+   "sourceId": "ruokavirasto_hyvaksytyt_laitokset",
+   "registryId": "ruokavirasto_hyvaksytyt_laitokset",
+   "country": "FI",
+   "scope": "integrated",
+   "institution": "Ruokavirasto (Finnish Food Authority) — Approved establishments: meat and milk (Excel)",
+   "dataset": "Ya integrada (ficheros propios fuera del catalogo unificado)",
+   "products": [],
+   "productsConfirmed": false,
+   "metrics": [],
+   "frequency": "unknown",
+   "access": {
+    "api": null,
+    "csv": null,
+    "json": null
+   },
+   "licenseStatus": "VERIFIED",
+   "licenseId": "FI-OPEN-DATA-UNSPECIFIED",
+   "commercialReuse": "conditional",
+   "derivatives": "conditional",
+   "attribution": "Fuente: Ruokavirasto (Autoridad Alimentaria de Finlandia), Approved establishments",
+   "lastChecked": "2026-12-15",
+   "verification": "REGISTRY",
+   "legalConfidence": "MEDIUM",
+   "registryAlignment": "ALIGNED",
+   "datasetIdentified": true,
+   "gate": {
+    "result": "NOT_READY",
+    "reasons": [
+     "VERIFIED pero con condiciones no inequivocas: uso comercial conditional, derivados conditional"
     ]
    },
    "ingestionStatus": "ACTIVE",
