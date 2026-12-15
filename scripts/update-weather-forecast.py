@@ -101,7 +101,8 @@ def daily(doc, tz, now):
     out = []
     first = start_local.date()
     for k in sorted(days):
-        day_end = datetime.datetime.combine(k + datetime.timedelta(days=1), datetime.time(0), tz)
+        if k < first: continue  # el paso de la hora en curso puede caer en el dia local anterior (husos de media hora, p. ej. Adelaida justo tras medianoche): no es un dia
+        day_end =datetime.datetime.combine(k + datetime.timedelta(days=1), datetime.time(0), tz)
         if end < day_end.astimezone(UTC) - datetime.timedelta(hours=1): break  # dia sin cubrir entero (se admite 1 h por bloques que cruzan la medianoche)
         hi, lo, rain = days[k]
         if hi is None or lo is None: continue

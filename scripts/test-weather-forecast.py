@@ -44,6 +44,12 @@ check("dias completos (horarios): max 23 y min 0", r[1][1] == 23.0 and r[1][2] =
 check("dias completos (bloques de 6 h): max 23 y min 0", r[5][1] == 23.0 and r[5][2] == 0.0, r[5])
 check("dias consecutivos", all((datetime.date.fromisoformat(r[i][0]) - datetime.date.fromisoformat(r[i - 1][0])).days == 1 for i in range(1, len(r))))
 
+# 1b. huso de media hora justo tras la medianoche local (Adelaida, 13:40 UTC = 00:10 del dia siguiente): el paso de las 13:00 UTC
+# cae en el dia local anterior y no debe salir como un dia de una sola hora delante del dia parcial
+tz_ad = ZoneInfo("Australia/Adelaide"); now_ad = datetime.datetime(2026, 12, 15, 13, 40, tzinfo=UTC)
+r = m.daily(doc(now_ad), tz_ad, now_ad)
+check("Adelaida 00:10: el primer dia es el 16 y es el parcial", r[0][0] == "2026-12-16" and len(r[0]) == 6 and all(len(x) == 5 for x in r[1:]), [x[0] for x in r])
+
 # 2. lluvia: 1 mm cada hora -> 24 mm el dia completo, sin contar dos veces el bloque de 6 h mientras hay pasos horarios
 r = m.daily(doc(now, rain=lambda t: 1.0), tz, now)
 check("lluvia de un dia completo = 24 mm (horario)", r[1][3] == 24.0, r[1])
