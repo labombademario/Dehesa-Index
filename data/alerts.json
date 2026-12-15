@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-15T10:31:50.084Z",
+  "generatedAt": "2026-12-15T10:59:06.233Z",
   "status": "informational",
   "rules": [
     {
@@ -96,17 +96,8 @@
       "region": "ca",
       "sourceId": "statcan",
       "severity": "watch",
-      "changePct": -9.57,
-      "observationDate": "2026-09-01"
-    },
-    {
-      "type": "period_move",
-      "product": "colza",
-      "region": "ca",
-      "sourceId": "statcan",
-      "severity": "watch",
-      "changePct": -6.06,
-      "observationDate": "2026-09-01"
+      "changePct": -9.8,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -114,8 +105,17 @@
       "region": "ca",
       "sourceId": "statcan",
       "severity": "watch",
-      "changePct": 5.45,
-      "observationDate": "2026-09-01"
+      "changePct": 6.63,
+      "observationDate": "2026-10-01"
+    },
+    {
+      "type": "period_move",
+      "product": "maiz",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "watch",
+      "changePct": -8.17,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
@@ -128,12 +128,12 @@
     },
     {
       "type": "period_move",
-      "product": "lenteja",
+      "product": "guisante_seco",
       "region": "ca",
       "sourceId": "statcan",
-      "severity": "watch",
-      "changePct": 5.16,
-      "observationDate": "2026-09-01"
+      "severity": "high",
+      "changePct": 10.4,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",

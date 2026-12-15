@@ -1,32 +1,32 @@
 {
- "generatedAt": "2026-12-11T06:47:33Z",
+ "generatedAt": "2026-12-15T10:59:00Z",
  "table": 32100077,
- "tableMax": "2026-09",
+ "tableMax": "2026-10",
  "publicationDate": "2026-12-11",
  "products": {
   "trigo": {
    "statcanProduct": "Wheat (except durum wheat)",
    "candidates": {
     "Saskatchewan": {
-     "last": "2026-09",
-     "points": 170,
+     "last": "2026-10",
+     "points": 171,
      "last36m": 36
     },
     "Alberta": {
-     "last": "2026-09",
-     "points": 170,
+     "last": "2026-10",
+     "points": 171,
      "last36m": 36
     },
     "Manitoba": {
-     "last": "2026-09",
-     "points": 170,
+     "last": "2026-10",
+     "points": 171,
      "last36m": 36
     }
    },
    "result": {
     "province": "Saskatchewan",
-    "last": "2026-09",
-    "value": 303.41,
+    "last": "2026-10",
+    "value": 302.6,
     "unit": "tonelada"
    }
   },
@@ -34,25 +34,25 @@
    "statcanProduct": "Barley",
    "candidates": {
     "Alberta": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Saskatchewan": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Manitoba": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     }
    },
    "result": {
     "province": "Alberta",
-    "last": "2026-09",
-    "value": 258.55,
+    "last": "2026-10",
+    "value": 262.11,
     "unit": "tonelada"
    }
   },
@@ -60,25 +60,25 @@
    "statcanProduct": "Oats",
    "candidates": {
     "Saskatchewan": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Manitoba": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Alberta": {
-     "last": "2026-09",
-     "points": 470,
+     "last": "2026-10",
+     "points": 471,
      "last36m": 36
     }
    },
    "result": {
     "province": "Saskatchewan",
-    "last": "2026-09",
-    "value": 228.9,
+    "last": "2026-10",
+    "value": 236.18,
     "unit": "tonelada"
    }
   },
@@ -86,25 +86,25 @@
    "statcanProduct": "Canola (including rapeseed)",
    "candidates": {
     "Saskatchewan": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Alberta": {
-     "last": "2026-09",
-     "points": 500,
+     "last": "2026-10",
+     "points": 501,
      "last36m": 36
     },
     "Manitoba": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     }
    },
    "result": {
     "province": "Saskatchewan",
-    "last": "2026-09",
-    "value": 732.32,
+    "last": "2026-10",
+    "value": 727.76,
     "unit": "tonelada"
    }
   },
@@ -112,20 +112,20 @@
    "statcanProduct": "Corn for grain",
    "candidates": {
     "Ontario": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Quebec": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     }
    },
    "result": {
     "province": "Ontario",
-    "last": "2026-09",
-    "value": 275.38,
+    "last": "2026-10",
+    "value": 254.75,
     "unit": "tonelada"
    }
   },
@@ -133,9 +133,9 @@
    "statcanProduct": "Rye",
    "candidates": {
     "Saskatchewan": {
-     "last": "2026-09",
-     "points": 432,
-     "last36m": 17
+     "last": "2026-10",
+     "points": 433,
+     "last36m": 18
     },
     "Alberta": {
      "last": "2026-09",
@@ -154,25 +154,25 @@
    "statcanProduct": "Soybeans",
    "candidates": {
     "Ontario": {
-     "last": "2026-09",
-     "points": 417,
+     "last": "2026-10",
+     "points": 418,
      "last36m": 36
     },
     "Quebec": {
-     "last": "2026-09",
-     "points": 417,
+     "last": "2026-10",
+     "points": 418,
      "last36m": 36
     },
     "Manitoba": {
-     "last": "2026-09",
-     "points": 200,
+     "last": "2026-10",
+     "points": 201,
      "last36m": 36
     }
    },
    "result": {
     "province": "Ontario",
-    "last": "2026-09",
-    "value": 604.86,
+    "last": "2026-10",
+    "value": 602.69,
     "unit": "tonelada"
    }
   },
@@ -180,20 +180,20 @@
    "statcanProduct": "Lentils",
    "candidates": {
     "Saskatchewan": {
-     "last": "2026-09",
-     "points": 477,
+     "last": "2026-10",
+     "points": 478,
      "last36m": 36
     },
     "Alberta": {
-     "last": "2026-09",
-     "points": 443,
+     "last": "2026-10",
+     "points": 444,
      "last36m": 35
     }
    },
    "result": {
     "province": "Saskatchewan",
-    "last": "2026-09",
-    "value": 545.69,
+    "last": "2026-10",
+    "value": 560.81,
     "unit": "tonelada"
    }
   },
@@ -201,25 +201,25 @@
    "statcanProduct": "Dry peas",
    "candidates": {
     "Saskatchewan": {
-     "last": "2026-09",
-     "points": 475,
-     "last36m": 36
-    },
-    "Alberta": {
-     "last": "2026-09",
+     "last": "2026-10",
      "points": 476,
      "last36m": 36
     },
+    "Alberta": {
+     "last": "2026-10",
+     "points": 477,
+     "last36m": 36
+    },
     "Manitoba": {
-     "last": "2026-09",
-     "points": 456,
+     "last": "2026-10",
+     "points": 457,
      "last36m": 35
     }
    },
    "result": {
     "province": "Saskatchewan",
-    "last": "2026-09",
-    "value": 295.59,
+    "last": "2026-10",
+    "value": 326.33,
     "unit": "tonelada"
    }
   },
@@ -227,20 +227,20 @@
    "statcanProduct": "Flaxseed",
    "candidates": {
     "Saskatchewan": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Manitoba": {
      "last": "2026-07",
      "points": 467,
-     "last36m": 11
+     "last36m": 10
     }
    },
    "result": {
     "province": "Saskatchewan",
-    "last": "2026-09",
-    "value": 661.61,
+    "last": "2026-10",
+    "value": 665.33,
     "unit": "tonelada"
    }
   },
@@ -248,20 +248,20 @@
    "statcanProduct": "Unprocessed milk from bovine",
    "candidates": {
     "Quebec": {
-     "last": "2026-09",
-     "points": 362,
+     "last": "2026-10",
+     "points": 363,
      "last36m": 36
     },
     "Ontario": {
-     "last": "2026-09",
-     "points": 362,
+     "last": "2026-10",
+     "points": 363,
      "last36m": 36
     }
    },
    "result": {
     "province": "Quebec",
-    "last": "2026-09",
-    "value": 89.4252,
+    "last": "2026-10",
+    "value": 90.4806,
     "unit": "100kg"
    }
   },
@@ -269,20 +269,20 @@
    "statcanProduct": "Steers for slaughter",
    "candidates": {
     "Alberta": {
-     "last": "2026-09",
-     "points": 417,
+     "last": "2026-10",
+     "points": 418,
      "last36m": 36
     },
     "Ontario": {
-     "last": "2026-09",
-     "points": 417,
+     "last": "2026-10",
+     "points": 418,
      "last36m": 36
     }
    },
    "result": {
     "province": "Alberta",
-    "last": "2026-09",
-    "value": 295.95,
+    "last": "2026-10",
+    "value": 297.37,
     "unit": "cwt"
    }
   },
@@ -290,25 +290,25 @@
    "statcanProduct": "Hogs",
    "candidates": {
     "Ontario": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Quebec": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Manitoba": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     }
    },
    "result": {
     "province": "Ontario",
-    "last": "2026-09",
-    "value": 108.5,
+    "last": "2026-10",
+    "value": 97.87,
     "unit": "cwt"
    }
   },
@@ -316,25 +316,25 @@
    "statcanProduct": "Lambs",
    "candidates": {
     "Ontario": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Quebec": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Alberta": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     }
    },
    "result": {
     "province": "Ontario",
-    "last": "2026-09",
-    "value": 354.25,
+    "last": "2026-10",
+    "value": 377.72,
     "unit": "cwt"
    }
   },
@@ -342,20 +342,20 @@
    "statcanProduct": "Chickens for meat",
    "candidates": {
     "Ontario": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Quebec": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     }
    },
    "result": {
     "province": "Ontario",
-    "last": "2026-09",
-    "value": 2.82,
+    "last": "2026-10",
+    "value": 2.88,
     "unit": "kg"
    }
   },
@@ -363,19 +363,19 @@
    "statcanProduct": "Eggs in shell",
    "candidates": {
     "Ontario": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     },
     "Quebec": {
-     "last": "2026-09",
-     "points": 501,
+     "last": "2026-10",
+     "points": 502,
      "last36m": 36
     }
    },
    "result": {
     "province": "Ontario",
-    "last": "2026-09",
+    "last": "2026-10",
     "value": 2.19,
     "unit": "docena"
    }

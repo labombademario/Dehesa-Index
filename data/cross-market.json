@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-15T10:31:49.972Z",
+  "generatedAt": "2026-12-15T10:59:06.106Z",
   "methodology": {
     "method": "Pearson correlation of period returns on common dates after tested lag offsets.",
     "minimumPeriods": 6,
@@ -78,9 +78,9 @@
       },
       "frequency": "monthly",
       "lagPeriods": 2,
-      "commonPeriods": 500,
+      "commonPeriods": 501,
       "window": "24+ periods",
-      "correlationReturns": 0.1129,
+      "correlationReturns": 0.1131,
       "direction": "positive",
       "strength": "weak",
       "confidence": "low",
@@ -88,7 +88,7 @@
       "hypothesis": "La variación del coste del fertilizante y la variación del cereal pueden mostrar co-movimiento con rezagos, pero la relación depende de mercado, estructura de costes y otras variables.",
       "interpretation": "Asociación estadística descriptiva en cambios; no es una predicción ni demuestra causalidad.",
       "coverageStart": "1985-02-01",
-      "coverageEnd": "2026-09-01"
+      "coverageEnd": "2026-10-01"
     },
     {
       "id": "fertiliser_to_cereal__urea|eu|world_bank|monthly__trigo|ca|statcan|monthly",
@@ -105,9 +105,9 @@
       },
       "frequency": "monthly",
       "lagPeriods": 3,
-      "commonPeriods": 169,
+      "commonPeriods": 170,
       "window": "24+ periods",
-      "correlationReturns": 0.1873,
+      "correlationReturns": 0.1875,
       "direction": "positive",
       "strength": "weak",
       "confidence": "low",
@@ -115,7 +115,7 @@
       "hypothesis": "La variación del coste del fertilizante y la variación del cereal pueden mostrar co-movimiento con rezagos, pero la relación depende de mercado, estructura de costes y otras variables.",
       "interpretation": "Asociación estadística descriptiva en cambios; no es una predicción ni demuestra causalidad.",
       "coverageStart": "2012-09-01",
-      "coverageEnd": "2026-09-01"
+      "coverageEnd": "2026-10-01"
     },
     {
       "id": "energy_to_cereal__eurostat_energy_input_index|eu|eurostat|quarterly__eurostat_cereals_output_index|eu|eurostat|quarterly",
