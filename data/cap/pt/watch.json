@@ -3,16 +3,32 @@
  "country": "PT",
  "source": "pepacc_pt",
  "status": "OK",
- "checkedAt": "2026-12-07",
+ "checkedAt": "2026-12-15",
  "baseline": {
   "fingerprints": {},
   "acknowledged": []
  },
  "current": {
   "fingerprints": {},
-  "candidates": [],
+  "candidates": [
+   {
+    "id": "https://pepacc.pt/?p=14885",
+    "title": "Alteração ao Normativo Transversal PEPAC no Continente",
+    "date": "2026-12-11",
+    "url": "https://pepacc.pt/projetos-transitados-do-pdr2020-para-o-pepac-no-continente/"
+   },
+   {
+    "id": "https://pepacc.pt/?p=14867",
+    "title": "Apoio à instalação de Jovens Agricultores",
+    "date": "2026-12-10",
+    "url": "https://pepacc.pt/jovens-agricultores-candidaturas-abertas/"
+   }
+  ],
   "lastScanned": "2026-10-25"
  },
- "reviewNeeded": [],
+ "reviewNeeded": [
+  "texto nuevo: Alteração ao Normativo Transversal PEPAC no Continente (2026-12-11)",
+  "texto nuevo: Apoio à instalação de Jovens Agricultores (2026-12-10)"
+ ],
  "note": "Vigilancia del RSS de pepacc.pt (PEPAC no Continente) desde el 25 de octubre de 2026. Los textos que aparecen son candidatos: no se interpretan."
 }
