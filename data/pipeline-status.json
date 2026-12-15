@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T02:11:00Z",
+ "generatedAt": "2026-12-15T02:32:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
-  "late": 4,
+  "ok": 332,
+  "late": 5,
   "error": 15,
   "not_run": 0,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-14T19:02:08.374813+00:00",
   "repoGeneratedAt": "2026-12-14T19:02:08.374813+00:00",
-  "checkedAt": "2026-12-15T02:11:00Z"
+  "checkedAt": "2026-12-15T02:32:00Z"
  },
  "pipelines": [
   {
@@ -5650,7 +5650,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-15T01:57:46Z"
+     "lastChange": "2026-12-15T02:13:41Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5848,15 +5848,15 @@
    "last": {
     "conclusion": "failure",
     "event": "workflow_dispatch",
-    "startedAt": "2026-12-14T14:08:59Z",
-    "durationSec": 1397,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49305236742",
+    "startedAt": "2026-12-15T01:52:09Z",
+    "durationSec": 1386,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49441924351",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · clave BDL_CLIENT_ID: presente"
    },
    "recent": {
-    "runs": 4,
+    "runs": 5,
     "success": 1,
-    "failed": 2
+    "failed": 3
    },
    "status": "error",
    "expectedEveryHours": 744.0
@@ -6177,8 +6177,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49256829484"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "late",
@@ -7185,7 +7185,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 14.8
   },
   {
@@ -7685,9 +7685,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-13T21:59:48Z",
-    "durationSec": 50,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49169513311"
+    "startedAt": "2026-12-15T02:20:39Z",
+    "durationSec": 51,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49445936105"
    },
    "recent": {
     "runs": 10,
@@ -7980,7 +7980,7 @@
    "crons": [
     "30 2 * * *"
    ],
-   "nextRun": "2026-12-15T02:30:00Z",
+   "nextRun": "2026-12-16T02:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
