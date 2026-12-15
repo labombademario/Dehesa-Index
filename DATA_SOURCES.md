@@ -4,9 +4,9 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 219 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
+Resumen: 220 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
 
-## VERIFIED (219)
+## VERIFIED (220)
 
 una pagina oficial concede explicitamente la reutilizacion (uso comercial y derivados) con o sin atribucion.
 
@@ -173,6 +173,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `ris_at` | Rechtsinformationssystem des Bundes (RIS) — MOG 2021 y GAP-Strategieplan-Anwendungsverordnung | AT | PUBLIC-LAW | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el RIS. Parte del texto se leyó en copias (AMA, gesetzefinden.at, jusline.at) y los imp… |
 | `rivm_lmm` | RIVM — Landelijk Meetnet effecten Mestbeleid (LMM), datatool waterkwaliteit | NL | CC-BY-4.0 | si/si | si | 0 |  |
 | `rivm_stikstof` | RIVM — Monitor Stikstofdepositie in Natura 2000-gebieden | NL | CC0-1.0 | si/si | no | 0 |  |
+| `ruokavirasto_hyvaksytyt_laitokset` | Ruokavirasto (Finnish Food Authority) — Approved establishments: meat and milk (Excel) | FI | FI-OPEN-DATA-UNSPECIFIED | conditional/conditional | si | 0 | Publicado el 15 dic 2026 por instrucción de Mario («si todo funciona, métalos»), sin que él haya visto la licencia concreta: pendiente de su… |
 | `rvo` | RVO (Rijksdienst voor Ondernemend Nederland) — market statistics (pigs, calves, cattle, milk) | NL | CUSTOM | si/si | si | 0 | No formal licence name (not CC0/CC BY); the open-data page states re-use is allowed and lists the market-ordering statistics for cereals, ca… |
 | `salute_stabilimenti_poa` | Italy — Ministero della Salute, Stabilimenti italiani per gli alimenti di origine animale (Reg. CE 853/2004) | IT | IODL-2.0 | si/si | si | 0 | Atribución obligatoria. El fichero indica que algunas coordenadas proceden de OpenStreetMap: no se usan; la posición del mapa sale de GeoNam… |
 | `scb_se` | Sweden — Statistics Sweden (SCB): statistical database (CPI, PPI, fertiliser sales) | SE | CC0-1.0 | si/si | si | 39 | SCB publishes its statistics database under CC0; credit is given anyway. API limit 10 calls per 10 s. |
