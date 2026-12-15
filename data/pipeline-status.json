@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T11:57:00Z",
+ "generatedAt": "2026-12-15T12:03:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 333,
   "late": 4,
-  "error": 16,
+  "error": 15,
   "not_run": 0,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-14T19:02:08.374813+00:00",
   "repoGeneratedAt": "2026-12-14T19:02:08.374813+00:00",
-  "checkedAt": "2026-12-15T11:57:00Z"
+  "checkedAt": "2026-12-15T12:03:00Z"
  },
  "pipelines": [
   {
@@ -4832,19 +4832,18 @@
    "nextRun": "2026-12-21T12:10:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T09:58:49Z",
-    "durationSec": 29,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49513473028",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR: licencia inesperada en cerealicoli 2023"
+    "startedAt": "2026-12-08T01:51:15Z",
+    "durationSec": 146,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47966026652"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 7,
-    "failed": 3
+    "failed": 2
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0
   },
   {
@@ -5136,8 +5135,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-15T11:20:18Z",
-    "durationSec": 41,
+    "startedAt": "2026-12-15T12:03:25Z",
+    "durationSec": 78,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49528148566",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · SEMANA DESCARTADA cattle-sheep-goat-prices-2026-12-04.pdf: Killarney: fecha de venta 2153-10-31 fuera de la semana del informe 2026-12-04"
    },
@@ -5305,8 +5304,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49367032127"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "late",
@@ -5651,7 +5650,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-15T11:43:46Z"
+     "lastChange": "2026-12-15T12:00:49Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5848,16 +5847,16 @@
    "files": [],
    "last": {
     "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-15T07:01:40Z",
-    "durationSec": 1379,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49484292377",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-15T01:52:09Z",
+    "durationSec": 1386,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49441924351",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · clave BDL_CLIENT_ID: presente"
    },
    "recent": {
-    "runs": 6,
+    "runs": 5,
     "success": 1,
-    "failed": 4
+    "failed": 3
    },
    "status": "error",
    "expectedEveryHours": 744.0
@@ -7640,9 +7639,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-12T07:43:37Z",
-    "durationSec": 50,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48948463368"
+    "startedAt": "2026-12-15T12:01:11Z",
+    "durationSec": 51,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49535182474"
    },
    "recent": {
     "runs": 10,
