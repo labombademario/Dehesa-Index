@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T10:50:00Z",
+ "generatedAt": "2026-12-15T11:05:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 331,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-14T19:02:08.374813+00:00",
   "repoGeneratedAt": "2026-12-14T19:02:08.374813+00:00",
-  "checkedAt": "2026-12-15T10:50:00Z"
+  "checkedAt": "2026-12-15T11:05:00Z"
  },
  "pipelines": [
   {
@@ -1092,9 +1092,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-11T06:47:07Z",
-    "durationSec": 58,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48731030029"
+    "startedAt": "2026-12-15T10:58:18Z",
+    "durationSec": 64,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49524220734"
    },
    "recent": {
     "runs": 10,
@@ -1614,7 +1614,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-15T03:50:11Z"
+     "lastChange": "2026-12-15T10:59:13Z"
     }
    ],
    "last": {
@@ -1942,10 +1942,10 @@
    "files": [],
    "last": {
     "conclusion": "success",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-12-15T02:34:22Z",
-    "durationSec": 84,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49447857978"
+    "event": "schedule",
+    "startedAt": "2026-12-15T10:53:55Z",
+    "durationSec": 83,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49523452004"
    },
    "recent": {
     "runs": 10,
@@ -5576,7 +5576,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-15T03:50:11Z"
+     "lastChange": "2026-12-15T10:59:13Z"
     }
    ],
    "last": {
@@ -5636,11 +5636,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-15T10:32:00Z"
+     "lastChange": "2026-12-15T10:59:13Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-15T10:32:00Z"
+     "lastChange": "2026-12-15T10:59:13Z"
     },
     {
      "path": "data/products"
@@ -5651,7 +5651,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-15T10:37:28Z"
+     "lastChange": "2026-12-15T10:53:17Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6178,8 +6178,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49447860806"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
