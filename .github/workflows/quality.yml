@@ -80,6 +80,9 @@ jobs:
       - name: Search answers (every figure shown must equal the source data)
         run: node scripts/test-answers.mjs
 
+      - name: Google Sheets function (sheets/dehesa.gs against data/api/v1)
+        run: node scripts/test-sheets.mjs
+
       - name: Technical analysis and sector directory (pure functions and 4-language texts)
         run: node scripts/test-analisis.mjs
 

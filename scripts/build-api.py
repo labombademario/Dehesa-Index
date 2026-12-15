@@ -4,6 +4,7 @@
 Sale SOLO del paquete descargable (data/pack/), que ya excluye las fuentes cuya licencia no permite el uso comercial. Nada se estima ni se rellena.
   index.json                        catalogo de series (id region/producto), fuente, licencia, atribucion, rango y enlaces
   latest.json                       ultimo valor, anterior y variacion de TODAS las series, en un solo fichero
+  latest.csv                        lo mismo en CSV plano con el nombre de cada serie (Excel y hojas de calculo)
   series/<region>/<producto>.json   metadatos + puntos [fecha, valor] con todo el historico del paquete
   openapi.json                      descripcion OpenAPI 3.1 de lo anterior
 La fecha del fichero es la del paquete (no la hora de ejecucion): sin datos nuevos no cambia nada y no genera commits.
@@ -64,6 +65,14 @@ def build():
         'endpoints': {'index': '/data/api/v1/index.json', 'latest': '/data/api/v1/latest.json', 'series': '/data/api/v1/series/{region}/{product}.json', 'openapi': '/data/api/v1/openapi.json', 'water': '/data/api/v1/water/index.json'},
         'regions': ['us', 'eu', 'uk', 'ca'], 'summary': {'series': len(series_docs), 'rows': sum(s['rows'] for s in series_docs)}, 'terms': BASE + '/condiciones', 'series': series_docs})
     files['latest.json'] = jdump({'schemaVersion': 1, 'generatedAt': gen, 'policy': POLICY, 'series': latest})
+    # latest.csv: lo mismo que latest.json pero plano y con el nombre de cada serie, para Excel (Datos > Desde la web) y hojas de calculo
+    import csv, io
+    nm = {x['id']: x['name'] for x in series_docs}
+    buf = io.StringIO(); w = csv.writer(buf, lineterminator='\n')
+    w.writerow(['id', 'region', 'product', 'name_es', 'name_en', 'date', 'value', 'previousDate', 'previous', 'changePct', 'unit', 'currency', 'frequency', 'sourceName', 'attribution'])
+    for x in latest:
+        n = nm.get(x['id'], {}); w.writerow([x['id'], x['id'].split('/')[0], x['id'].split('/')[1], n.get('es', ''), n.get('en', ''), x['date'], x['value'], x['previousDate'] or '', '' if x['previous'] is None else x['previous'], '' if x['changePct'] is None else x['changePct'], x['unit'], x['currency'], x['frequency'], x['sourceName'], x['attribution']])
+    files['latest.csv'] = buf.getvalue()
     files['openapi.json'] = jdump(openapi(gen))
     return files
 
