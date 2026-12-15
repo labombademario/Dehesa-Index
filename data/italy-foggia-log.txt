@@ -7,7 +7,7 @@ descartado: ['semola-086-090', '2026-04-22', 455.0, 165.0, 'mínimo mayor que el
 descartado: ['semola-086-090', '2026-04-29', 455.0, 165.0, 'mínimo mayor que el máximo']
 descartado: ['semola-086-090', '2026-05-27', 455.0, 165.0, 'mínimo mayor que el máximo']
 descartado: ['semola-086-090', '2026-06-24', 455.0, 165.0, 'mínimo mayor que el máximo']
-descartado: ['oil-olio-extravergine-di-oliva-acidita-0-4', '2025-11-19', 7.0, 730.0, 'se aparta más de un 40 % de la mediana de sus vecinos (7.12)']
+descartado: ['oil-olio-extravergine-di-oliva-acidita-0-4', '2025-11-19', 7.0, 730.0, 'se aparta más de un 40 % de la mediana de sus vecinos (7.40)']
 descartado: ['oil-olio-extravergine-di-oliva-acidita-0-8', '2026-06-17', 5.0, 4.3, 'mínimo mayor que el máximo']
 descartado: ['oil-olio-extravergine-di-oliva-acidita-0-8', '2026-06-24', 5.0, 4.3, 'mínimo mayor que el máximo']
-escrito: 14 series de 69 ficheros; última sesión 2026-07-29; 10 valores descartados
+escrito: 14 series de 81 ficheros; última sesión 2026-11-25; 10 valores descartados
