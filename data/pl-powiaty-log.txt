@@ -1,2 +1,2 @@
 clave BDL_CLIENT_ID: presente
-ERROR (1633348, 5) https://bdl.stat.gov.pl/api/v1/data/by-variable/1633348?unit-level=5&year=2020&format=json&lang=en&page-size=100&page=1 -> HTTP Error 500: Internal Server Error
+ERROR (1633345, 5) https://bdl.stat.gov.pl/api/v1/data/by-variable/1633345?unit-level=5&year=2020&format=json&lang=en&page-size=100&page=3 -> HTTP Error 500: Internal Server Error
