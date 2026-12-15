@@ -4,9 +4,9 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 218 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
+Resumen: 219 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 41287 series en el catalogo unificado.
 
-## VERIFIED (218)
+## VERIFIED (219)
 
 una pagina oficial concede explicitamente la reutilizacion (uso comercial y derivados) con o sin atribucion.
 
@@ -152,6 +152,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `mmo_fish` | UK Marine Management Organisation (MMO) — UK Sea Fisheries Annual Statistics | UK | OGL-UK-3.0 | si/si | si | 0 | Sin respaldo oficial implícito; excluye datos personales, logotipos y derechos de terceros. Solo la Sección 2 (desembarques) de las estadíst… |
 | `moniteur_be` | Moniteur belge / Belgisch Staatsblad (decretos de pagos directos de Flandes y Valonia, PAC 2023-2027) | BE | CUSTOM | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el texto publicado en el Moniteur belge. Los textos se leyeron en copias consolidadas n… |
 | `monitorul_ro` | Monitorul Oficial al României — HG 1.571/2022 y ordinele MADR de pagos directos | RO | PUBLIC-LAW | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el Monitorul Oficial. Todo se leyó en copias de terceros (legeaz.net, agrointel.ro, sit… |
+| `mps_upisnik_odobrenih_objekata` | Ministarstvo poljoprivrede (HR) — Upisnik odobrenih objekata u poslovanju s hranom životinjskog podrijetla (odjeljci I, II i IX) | HR | HR-OPEN-DATA-UNSPECIFIED | conditional/conditional | si | 0 | Decisión de Mario (15 dic 2026): publicar. Solo nombre, localidad y n.º de aprobación de sociedades; sin contactos. Revisable si el Minister… |
 | `mrirw_zsrir` | MRiRW / ZSRIR — boletines de precios agrarios en dane.gov.pl | PL | CC-BY-4.0 | si/si | si | 12 |  |
 | `mzh_naredba_3_4_2023` | Наредба № 3 от 10.03.2023 г. за условията и реда за прилагане на интервенциите под формата на директни плащания (ДВ, бр. 23 от 2023 г.; copia consolidada de 21-01-2026 con reformas hasta ДВ, бр. 6 от 2026 г.) y Наредба № 4 от 30.03.2023 г.  | BG | PUBLIC-LAW | si/si | si | 0 | Las reglas son un resumen propio hecho a mano; manda el texto oficial. Las guías, fichas y tablas de tasas de los ministerios y agencias pag… |
 | `nasa_power` | NASA POWER (Prediction Of Worldwide Energy Resources) | US | CC-BY-4.0 | si/si | si | 0 | Do not imply NASA endorsement. The power.larc.nasa.gov services page states no licence; requests should not be finer than about 0.5 degrees. |
