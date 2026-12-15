@@ -788,9 +788,64 @@
     var region = cur || unit; if (!region) return null;
     return { region: region, q: words.filter(function (w) { return !drop[w]; }).join(' ') };
   }
+  /* ---------- Empresas del sector (data/companies/index.json): «mataderos en Croacia», «dairies in Finland»… Solo recuentos del registro oficial, sin cifras estimadas ---------- */
+  var CO_CC = [
+    ['US', { es: 'Estados Unidos', en: 'United States', fr: 'États-Unis', it: 'Stati Uniti' }, ['estados unidos', 'united states', 'etats unis', 'stati uniti', 'ee uu', 'eeuu', 'usa']],
+    ['ES', { es: 'España', en: 'Spain', fr: 'Espagne', it: 'Spagna' }, ['espana', 'spain', 'espagne', 'spagna']],
+    ['FR', { es: 'Francia', en: 'France', fr: 'France', it: 'Francia' }, ['francia', 'france']],
+    ['UK', { es: 'Reino Unido', en: 'United Kingdom', fr: 'Royaume-Uni', it: 'Regno Unito' }, ['reino unido', 'united kingdom', 'royaume uni', 'regno unito', 'uk']],
+    ['IT', { es: 'Italia', en: 'Italy', fr: 'Italie', it: 'Italia' }, ['italia', 'italy', 'italie']],
+    ['PL', { es: 'Polonia', en: 'Poland', fr: 'Pologne', it: 'Polonia' }, ['polonia', 'poland', 'pologne']],
+    ['IE', { es: 'Irlanda', en: 'Ireland', fr: 'Irlande', it: 'Irlanda' }, ['irlanda', 'ireland', 'irlande']],
+    ['AT', { es: 'Austria', en: 'Austria', fr: 'Autriche', it: 'Austria' }, ['austria', 'autriche']],
+    ['HR', { es: 'Croacia', en: 'Croatia', fr: 'Croatie', it: 'Croazia' }, ['croacia', 'croatia', 'croatie', 'croazia']],
+    ['FI', { es: 'Finlandia', en: 'Finland', fr: 'Finlande', it: 'Finlandia' }, ['finlandia', 'finland', 'finlande']]
+  ];
+  var CO_KINDS = [
+    ['m', /\b(matadero|mataderos|slaughterhouse|slaughterhouses|slaughter plants?|abattoir|abattoirs|macello|macelli)\b/],
+    ['l', /\b(lactea|lacteas|centrales? lecher[ao]s?|dairies|dairy plants?|dairy processors?|dairy establishments?|laiterie|laiteries|caseificio|caseifici)\b/],
+    ['p', /\b(fabricas? de pienso|piensos? compuestos?|feed mills?|feed plants?|compound feed|usines? d aliments?|fabriques? d aliments?|mangimificio|mangimifici)\b/]
+  ];
+  var CO_T = {
+    es: { m: 'mataderos', l: 'lácteas', p: 'fábricas de pienso', head: 'Empresas del sector', hid: 'más con nombre de persona o autónomo, que se cuentan pero no se muestran', note: 'Registro oficial descargado el {d}. Solo se muestran sociedades; los autónomos y las personas físicas se cuentan pero no se publican.', link: 'Ver empresas, buscador y mapa de {c}', total: 'con nombre' },
+    en: { m: 'slaughterhouses', l: 'dairies', p: 'feed mills', head: 'Companies in the sector', hid: 'more under a personal or sole-trader name, counted but not shown', note: 'Official register downloaded {d}. Only companies are shown; sole traders and individuals are counted but not published.', link: 'See companies, search and map for {c}', total: 'named' },
+    fr: { m: 'abattoirs', l: 'laiteries', p: 'usines d’aliments', head: 'Entreprises du secteur', hid: 'autres sous un nom de personne ou d’entrepreneur individuel, comptées mais non affichées', note: 'Registre officiel téléchargé le {d}. Seules les sociétés sont affichées ; les entrepreneurs individuels et les personnes physiques sont comptés mais non publiés.', link: 'Voir les entreprises, la recherche et la carte : {c}', total: 'nommés' },
+    it: { m: 'macelli', l: 'caseifici', p: 'mangimifici', head: 'Imprese del settore', hid: 'altri sotto nome di persona o ditta individuale, conteggiati ma non mostrati', note: 'Registro ufficiale scaricato il {d}. Sono mostrate solo le società; ditte individuali e persone fisiche sono conteggiate ma non pubblicate.', link: 'Vedi imprese, ricerca e mappa: {c}', total: 'con nome' }
+  };
+  var CO_PRICE = /\b(precio|precios|price|prices|prix|prezzo|prezzi|cotizacion|cotiza|cuesta|cost|costo|coste|euros?|dolares?)\b/;
+  function companyIntent(qn) {
+    if (CO_PRICE.test(qn)) return null;
+    var kinds = CO_KINDS.filter(function (k) { return k[1].test(qn); }).map(function (k) { return k[0]; }), cc = null, i, j;
+    if (!kinds.length) return null;
+    for (i = 0; i < CO_CC.length && !cc; i++) for (j = 0; j < CO_CC[i][2].length; j++) if (qn.indexOf(' ' + CO_CC[i][2][j] + ' ') >= 0) { cc = CO_CC[i][0]; break; }
+    return cc ? { kind: 'companies', cc: cc, kinds: kinds } : null;
+  }
+  function rCompanies(intent, lang, env) {
+    var t = CO_T[lang] || CO_T.es, row = CO_CC.filter(function (c) { return c[0] === intent.cc; })[0], name = row[1][lang];
+    return J(env, 'companies/index.json').then(function (idx) {
+      var c = idx && idx.countries && idx.countries[intent.cc]; if (!c || !c.regions) return null;
+      var RN = root.DehesaRegionNames && root.DehesaRegionNames[intent.cc], li = { en: 0, es: 1, fr: 2, it: 3 }[lang];
+      var rid = Object.keys(c.regions).filter(function (r) { var n = c.regions[r].counts || {}; return intent.kinds.some(function (k) { return n[k] > 0; }); });
+      if (!rid.length) return null;
+      var tot = { m: 0, l: 0, p: 0 }, hid = 0;
+      Object.keys(c.regions).forEach(function (r) { var x = c.regions[r]; ['m', 'l', 'p'].forEach(function (k) { tot[k] += (x.counts || {})[k] || 0; }); hid += x.hidden || 0; });
+      var sum = intent.kinds.reduce(function (a, k) { return a + tot[k]; }, 0);
+      rid.sort(function (a, b) { var f = function (r) { return intent.kinds.reduce(function (s, k) { return s + (c.regions[r].counts[k] || 0); }, 0); }; return f(b) - f(a); });
+      var src = idx.sources && idx.sources[intent.cc], d = String(c.asOf || '').slice(0, 10), Sh = root.DehesaShared;
+      var cards = rid.slice(0, 6).map(function (r) {
+        var n = c.regions[r].counts, rn = RN && RN[r] ? RN[r].split('|')[li] || RN[r].split('|')[0] : r, nn = intent.kinds.reduce(function (s, k) { return s + (n[k] || 0); }, 0);
+        return kv({ sid: src && src.id, title: rn, big: nf(nn, lang, 0), bigUnit: intent.kinds.map(function (k) { return t[k]; }).join(' + '), lines: [['m', 'l', 'p'].filter(function (k) { return n[k] > 0; }).map(function (k) { return nf(n[k], lang, 0) + ' ' + t[k]; }).join(' · ')], period: d, dateTxt: Sh && Sh.fmtDate ? Sh.fmtDate(d, lang) : d, source: src ? src.name : '', href: env.href('region.html?c=' + intent.cc + '&r=' + r), region: r, raw: n });
+      });
+      var heading = intent.kinds.map(function (k) { return nf(tot[k], lang, 0) + ' ' + t[k]; }).join(' · ') + ' · ' + name;
+      return { kind: 'companies', heading: heading, cards: cards, notes: [fmt(t.note, { d: d }) + (hid ? ' (' + nf(hid, lang, 0) + ' ' + t.hid + ').' : '')], link: { href: env.href('region.html?c=' + intent.cc + '&r=' + rid[0]), label: fmt(t.link, { c: name }) }, intent: { kind: 'companies', cc: intent.cc, kinds: intent.kinds, total: sum, regions: [], states: [], countries: [intent.cc] } };
+    }, function () { return null; });
+  }
+
   function answer(query, lang, env) {
     lang = LANGS.indexOf(lang) >= 0 ? lang : 'es';
-    var qn = ' ' + norm(query) + ' ', durum = DURUM_RE.test(qn) && !DURUM_NOT.test(qn);
+    var qn = ' ' + norm(query) + ' ', ci = companyIntent(qn);
+    if (ci) return rCompanies(ci, lang, env);
+    var durum = DURUM_RE.test(qn) && !DURUM_NOT.test(qn);
     if (durum) query = qn.replace(DURUM_RE, ' trigo ').replace(/ +/g, ' ').trim();
     var uh = unitHint(qn); if (uh && uh.q) query = uh.q; else uh = null;
     var intent; try { intent = parse(query, lang, env); } catch (e) { return Promise.resolve(null); }

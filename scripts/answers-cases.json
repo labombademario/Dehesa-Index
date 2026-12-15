@@ -1134,5 +1134,69 @@
     "us"
    ]
   }
+ },
+ {
+  "q": "mataderos en Croacia",
+  "lang": "es",
+  "expect": {
+   "kind": "companies",
+   "noCards": false
+  }
+ },
+ {
+  "q": "dairies in Finland",
+  "lang": "en",
+  "expect": {
+   "kind": "companies",
+   "noCards": false
+  }
+ },
+ {
+  "q": "abattoirs en Autriche",
+  "lang": "fr",
+  "expect": {
+   "kind": "companies",
+   "noCards": false
+  }
+ },
+ {
+  "q": "caseifici in Austria",
+  "lang": "it",
+  "expect": {
+   "kind": "companies",
+   "noCards": false
+  }
+ },
+ {
+  "q": "fábricas de pienso en España",
+  "lang": "es",
+  "expect": {
+   "kind": "companies",
+   "noCards": false
+  }
+ },
+ {
+  "q": "slaughterhouses in Poland",
+  "lang": "en",
+  "expect": {
+   "kind": "companies",
+   "noCards": false
+  }
+ },
+ {
+  "q": "matadero Irlanda",
+  "lang": "es",
+  "expect": {
+   "kind": "companies",
+   "noCards": false
+  }
+ },
+ {
+  "q": "laiteries en Finlande",
+  "lang": "fr",
+  "expect": {
+   "kind": "companies",
+   "noCards": false
+  }
  }
 ]
