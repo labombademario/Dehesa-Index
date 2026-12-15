@@ -1,16 +1,9 @@
-FPO cpi 22 ppi 16 null
-costes corn 759
-costes soybeans 825
-costes wheat 792
-costes cotton 764
-costes barley 605
-costes oats 616
-costes sorghum 479
-costes rice 583
-costes peanuts 595
-costes milk 781
-costes cow-calf 872
-costes hogs-all 624
-previsión costes 306
-renta agraria 4875 Data as of December 2, 2026.
+FPO error /data-products/food-price-outlook HTTP 403
+costes error /data-products/commodity-costs-and-returns HTTP 403
+previsión error /data-products/commodity-costs-and-returns HTTP 403
+renta error /data-products/farm-income-and-wealth-statistics/data-files-us-and-state-level-farm-income-and-wealth-statistics HTTP 403
+se conserva la última versión de fpo
+se conserva la última versión de costs
+se conserva la última versión de forecast
+se conserva la última versión de income
 bytes 1308278
