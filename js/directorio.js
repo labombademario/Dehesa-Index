@@ -1,11 +1,11 @@
 /* Dehesa Index — Directorio del sector: quién compra y quién vende. ES5.
-   Datos: data/companies/index.json (recuentos y fuente por país) + data/companies/search.json (nombre, municipio, país, región, tipo, provincia).
+   Datos: data/companies/index.json (recuentos y fuente por país); las empresas se descargan bajo demanda: los ficheros de región del país elegido (data/companies/XX-RR.json) o, al escribir sin país, data/companies/search.json.
    Solo sociedades de registros oficiales; nada de contactos ni de personas físicas (esas se cuentan en la ficha de la región pero no se muestran).
    Cada empresa enlaza a la ficha de su región (mapa, número de registro y fuente). */
 (function () {
   'use strict';
   var T = {
-    es: { title: 'Directorio del sector: quién compra y quién vende', sub: 'Mataderos, lácteas y fábricas de pienso de registros oficiales de 10 países. Sin contactos personales y con la fuente de cada país.',
+    es: { pick: 'Elige un país para ver sus empresas, o escribe un nombre o municipio para buscar en todos los países.', loading: 'Cargando…', title: 'Directorio del sector: quién compra y quién vende', sub: 'Mataderos, lácteas y fábricas de pienso de registros oficiales de 10 países. Sin contactos personales y con la fuente de cada país.',
       m: 'Mataderos', l: 'Lácteas', p: 'Fábricas de pienso',
       mRole: 'Compran ganado: vacuno, porcino, ovino, aves…', lRole: 'Compran la leche de las explotaciones y la transforman', pRole: 'Compran cereal y soja y venden pienso a las explotaciones',
       country: 'País', allC: 'Todos los países', region: 'Región', allR: 'Todas las regiones', search: 'Buscar por nombre o municipio', ph: 'Ej.: cooperativa, Girona…',
@@ -15,7 +15,7 @@
       cover: '«–» = ese país no publica ese dato en su registro. Cobertura: cada país publica su registro de forma distinta. En unos aparecen todos los establecimientos con autorización sanitaria y en otros solo una parte (por ejemplo, en EE. UU. los mataderos con inspección federal). Mira la nota de cada país en su ficha.',
       attrib: 'Atribución: cada lista procede de un registro oficial; los datos se actualizan dos veces al mes. Los registros públicos se reutilizan citando la fuente.',
       notFound: '¿Falta o sobra una empresa? Escríbenos desde la página de contacto con el nombre y el país y lo revisamos.', contact: 'Contacto', meth: 'Metodología', lead: 'Quién compra', kinds: 'Tipo de empresa', clear: 'Quitar filtros', loadErr: 'No se pudo cargar el directorio.' },
-    en: { title: 'Sector directory: who buys and who sells', sub: 'Slaughterhouses, dairies and feed mills from official registers in 10 countries. No personal contacts, and each country’s source shown.',
+    en: { pick: 'Choose a country to see its companies, or type a name or town to search all countries.', loading: 'Loading…', title: 'Sector directory: who buys and who sells', sub: 'Slaughterhouses, dairies and feed mills from official registers in 10 countries. No personal contacts, and each country’s source shown.',
       m: 'Slaughterhouses', l: 'Dairies', p: 'Feed mills',
       mRole: 'They buy livestock: cattle, pigs, sheep, poultry…', lRole: 'They buy milk from farms and process it', pRole: 'They buy grain and soy and sell feed to farms',
       country: 'Country', allC: 'All countries', region: 'Region', allR: 'All regions', search: 'Search by name or town', ph: 'E.g. cooperative, Girona…',
@@ -25,7 +25,7 @@
       cover: '“–” = that country does not publish this in its register. Coverage: each country publishes its register differently. Some list every establishment with sanitary approval and others only part of them (for example, in the US only slaughterhouses under federal inspection). See each country’s note on its page.',
       attrib: 'Attribution: each list comes from an official register; data is refreshed twice a month. Public registers are reused citing the source.',
       notFound: 'Is a company missing or wrong? Write to us from the contact page with its name and country and we will check it.', contact: 'Contact', meth: 'Methodology', lead: 'Who buys', kinds: 'Type of company', clear: 'Clear filters', loadErr: 'The directory could not be loaded.' },
-    fr: { title: 'Annuaire du secteur : qui achète et qui vend', sub: 'Abattoirs, laiteries et usines d’aliments issus de registres officiels de 10 pays. Sans contacts personnels, avec la source de chaque pays.',
+    fr: { pick: 'Choisissez un pays pour voir ses entreprises, ou saisissez un nom ou une commune pour chercher dans tous les pays.', loading: 'Chargement…', title: 'Annuaire du secteur : qui achète et qui vend', sub: 'Abattoirs, laiteries et usines d’aliments issus de registres officiels de 10 pays. Sans contacts personnels, avec la source de chaque pays.',
       m: 'Abattoirs', l: 'Laiteries', p: 'Usines d’aliments du bétail',
       mRole: 'Ils achètent des animaux : bovins, porcins, ovins, volailles…', lRole: 'Ils achètent le lait des exploitations et le transforment', pRole: 'Ils achètent des céréales et du soja et vendent de l’aliment aux exploitations',
       country: 'Pays', allC: 'Tous les pays', region: 'Région', allR: 'Toutes les régions', search: 'Rechercher par nom ou commune', ph: 'Ex. : coopérative, Girona…',
@@ -35,7 +35,7 @@
       cover: '« – » = ce pays ne publie pas cette donnée dans son registre. Couverture : chaque pays publie son registre à sa façon. Certains listent tous les établissements agréés, d’autres une partie seulement (par exemple, aux États-Unis, seuls les abattoirs sous inspection fédérale). Voir la note de chaque pays sur sa fiche.',
       attrib: 'Attribution : chaque liste provient d’un registre officiel ; les données sont actualisées deux fois par mois. Les registres publics sont réutilisés en citant la source.',
       notFound: 'Une entreprise manque ou est erronée ? Écrivez-nous depuis la page de contact avec son nom et son pays et nous vérifierons.', contact: 'Contact', meth: 'Méthodologie', lead: 'Qui achète', kinds: 'Type d’entreprise', clear: 'Effacer les filtres', loadErr: 'Impossible de charger l’annuaire.' },
-    it: { title: 'Elenco del settore: chi compra e chi vende', sub: 'Macelli, caseifici e mangimifici da registri ufficiali di 10 paesi. Senza contatti personali e con la fonte di ogni paese.',
+    it: { pick: 'Scegli un paese per vedere le sue imprese, oppure scrivi un nome o un comune per cercare in tutti i paesi.', loading: 'Caricamento…', title: 'Elenco del settore: chi compra e chi vende', sub: 'Macelli, caseifici e mangimifici da registri ufficiali di 10 paesi. Senza contatti personali e con la fonte di ogni paese.',
       m: 'Macelli', l: 'Caseifici', p: 'Mangimifici',
       mRole: 'Comprano animali: bovini, suini, ovini, avicoli…', lRole: 'Comprano il latte dalle aziende e lo trasformano', pRole: 'Comprano cereali e soia e vendono mangimi alle aziende',
       country: 'Paese', allC: 'Tutti i paesi', region: 'Regione', allR: 'Tutte le regioni', search: 'Cerca per nome o comune', ph: 'Es.: cooperativa, Girona…',
@@ -46,7 +46,7 @@
       attrib: 'Attribuzione: ogni elenco proviene da un registro ufficiale; i dati sono aggiornati due volte al mese. I registri pubblici sono riutilizzati citando la fonte.',
       notFound: 'Manca o è sbagliata un’impresa? Scrivici dalla pagina contatti con nome e paese e la verifichiamo.', contact: 'Contatto', meth: 'Metodologia', lead: 'Chi compra', kinds: 'Tipo di impresa', clear: 'Azzera i filtri', loadErr: 'Impossibile caricare l’elenco.' }
   };
-  var PAGE = 60, ST = { k: { m: true, l: true, p: true }, c: '', r: '', q: '', n: PAGE }, IX = null, ROWS = null;
+  var PAGE = 60, ST = { k: { m: true, l: true, p: true }, c: '', r: '', q: '', n: PAGE }, IX = null, ROWS = null, LOADED = {}, RC = {}, ALL = null, BUSY = 0, SEQ = 0;
   function lang() { return window.DehesaShared && window.DehesaShared.getLang ? window.DehesaShared.getLang() : 'es'; }
   function tt() { return T[lang()] || T.es; }
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -57,9 +57,30 @@
   function cname(c) { try { return new Intl.DisplayNames([lang()], { type: 'region' }).of(iso(c)) || c; } catch (e) { return c; } }
   function rname(c, r) { var N = window.DehesaRegionNames && window.DehesaRegionNames[c], v = N && N[r]; if (!v) return r; var a = v.split('|'); return a[{ en: 0, es: 1, fr: 2, it: 3 }[lang()]] || a[0]; }
   var ORDER = ['US', 'ES', 'FR', 'IT', 'UK', 'PL', 'IE', 'AT', 'HR', 'FI'];
+  function mkRow(e) { return { n: e[0], t: e[1], c: e[2], r: e[3], k: e[4], p: e[5], s: norm(e[0] + ' ' + e[1] + ' ' + e[5]) }; }
+  // Datos bajo demanda: un pais = los ficheros de sus regiones (los mismos de region.html); sin pais, solo al escribir, el indice global.
+  function regionsOf(c) { var x = IX && IX.countries[c]; return x && x.regions ? Object.keys(x.regions) : []; }
+  function getJson(u) { return fetch(u).then(function (r) { if (!r.ok) throw Error(u); return r.json(); }); }
+  function loadRegion(c, r) {
+    var key = c + '-' + r; if (LOADED[key]) return LOADED[key];
+    return LOADED[key] = getJson('data/companies/' + key + '.json').then(function (d) {
+      return RC[key] = (d.rows || []).map(function (x) { return mkRow([x[0], x[1], d.country, d.region, x[3], x[2] ? d.provinces[x[2] - 1] : '']); });
+    }).catch(function (e) { delete LOADED[key]; throw e; });
+  }
+  function loadAll() { return ALL ? Promise.resolve(ALL) : getJson('data/companies/search.json').then(function (d) { return (ALL = d.e.map(mkRow)); }); }
+  function keys() { return ST.c ? (ST.r ? [ST.r] : regionsOf(ST.c)).map(function (r) { return ST.c + '-' + r; }) : []; }
+  function cached() {   // filas ya descargadas para el filtro actual: undefined si falta algo, null si no hace falta nada
+    if (ST.c) { var out = [], ks = keys(); for (var i = 0; i < ks.length; i++) { if (!RC[ks[i]]) return undefined; out = out.concat(RC[ks[i]]); } return out; }
+    if (norm(ST.q).trim()) return ALL || undefined;
+    return null;
+  }
+  function need() {
+    if (ST.c) return Promise.all(keys().map(function (k) { return loadRegion(k.slice(0, k.indexOf('-')), k.slice(k.indexOf('-') + 1)); })).then(function (a) { return [].concat.apply([], a); });
+    return norm(ST.q).trim() ? loadAll() : Promise.resolve(null);
+  }
   function filtered() {
     var q = norm(ST.q).trim(), qs = q ? q.split(/\s+/) : [];
-    return ROWS.filter(function (e) {
+    return (ROWS || []).filter(function (e) {
       if (!ST.k[e.k]) return false; if (ST.c && e.c !== ST.c) return false; if (ST.r && e.r !== ST.r) return false;
       for (var i = 0; i < qs.length; i++) if (e.s.indexOf(qs[i]) < 0) return false;
       return true;
@@ -85,7 +106,7 @@
     var h = '<div class="di-card" style="padding:12px 14px;margin:0 0 12px"><div style="display:flex;gap:12px;flex-wrap:wrap;align-items:end">';
     h += '<label style="font-size:13px">' + esc(t.country) + '<br><select class="di-compare-select" id="dr-c"><option value="">' + esc(t.allC) + '</option>' + ORDER.map(function (c) { return '<option value="' + c + '"' + (c === ST.c ? ' selected' : '') + '>' + esc(cname(c)) + '</option>'; }).join('') + '</select></label>';
     if (ST.c) {
-      var rs = {}; ROWS.forEach(function (e) { if (e.c === ST.c) rs[e.r] = 1; });
+      var rs = {}; regionsOf(ST.c).forEach(function (r) { rs[r] = 1; });
       h += '<label style="font-size:13px">' + esc(t.region) + '<br><select class="di-compare-select" id="dr-r"><option value="">' + esc(t.allR) + '</option>' + Object.keys(rs).sort(function (a, b) { return rname(ST.c, a).localeCompare(rname(ST.c, b), lang()); }).map(function (r) { return '<option value="' + esc(r) + '"' + (r === ST.r ? ' selected' : '') + '>' + esc(rname(ST.c, r)) + '</option>'; }).join('') + '</select></label>';
     }
     h += '<label style="font-size:13px;flex:1;min-width:200px">' + esc(t.search) + '<br><input type="search" class="di-compare-select" id="dr-q" style="width:100%" value="' + esc(ST.q) + '" placeholder="' + esc(t.ph) + '"></label>';
@@ -93,6 +114,7 @@
     return h + '</div></div>';
   }
   function list(t) {
+    if (ROWS === null) return '<p class="di-movers-hint" id="dr-count" aria-live="polite">' + esc(BUSY ? t.loading : t.pick) + '</p>';
     var all = filtered(), shown = all.slice(0, ST.n), KL = { m: t.m, l: t.l, p: t.p };
     all.sort(function (a, b) { return a.n.localeCompare(b.n, lang()); });
     shown = all.slice(0, ST.n);
@@ -106,8 +128,8 @@
     if (all.length > shown.length) h += '<p style="margin:12px 0"><button type="button" class="di-compare-select" id="dr-more" style="cursor:pointer">' + esc(fmt(t.more, { n: Math.min(PAGE, all.length - shown.length) })) + '</button> <span class="di-movers-hint">' + esc(fmt(t.showing, { a: nf(shown.length), b: nf(all.length) })) + '</span></p>';
     return h;
   }
-  function render() {
-    var root = document.getElementById('dr-body'), t = tt(); if (!root || !IX || !ROWS) return;
+  function draw() {
+    var root = document.getElementById('dr-body'), t = tt(); if (!root || !IX) return;
     var h1 = document.getElementById('dr-h1'), sb = document.getElementById('dr-sub'); if (h1) h1.textContent = t.title; if (sb) sb.textContent = t.sub; document.title = t.title + ' | Dehesa Index';
     var focus = document.activeElement && document.activeElement.id === 'dr-q', pos = focus ? document.activeElement.selectionStart : 0;
     root.innerHTML = tiles(t) + controls(t) + '<div id="dr-list">' + list(t) + '</div>' + summary(t)
@@ -115,6 +137,14 @@
       + citesHtml();
     bind(root); if (focus) { var q = root.querySelector('#dr-q'); if (q) { q.focus(); try { q.setSelectionRange(pos, pos); } catch (e) { } } }
     try { var u = new URLSearchParams(); if (ST.c) u.set('c', ST.c); if (ST.r) u.set('r', ST.r); if (ST.q) u.set('q', ST.q); var ks = ['m', 'l', 'p'].filter(function (k) { return ST.k[k]; }); if (ks.length < 3) u.set('k', ks.join('')); history.replaceState(null, '', u.toString() ? '?' + u.toString() : location.pathname); } catch (e) { }
+  }
+  function render() {
+    if (!IX) return;
+    var c = cached(), tok = ++SEQ;
+    if (c !== undefined) { ROWS = c; BUSY = 0; draw(); return; }
+    ROWS = null; BUSY = 1; draw();
+    need().then(function (rows) { if (tok !== SEQ) return; ROWS = rows; BUSY = 0; draw(); })
+      .catch(function () { if (tok !== SEQ) return; var r = document.getElementById('dr-body'); if (r) r.innerHTML = '<p class="di-movers-hint">' + tt().loadErr + '</p>'; });
   }
   function citesHtml() {
     var Q = window.DICite, h = ''; if (!Q) return '';
@@ -143,11 +173,10 @@
   function script(src) { return new Promise(function (res) { var s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = res; document.head.appendChild(s); }); }
   Promise.all([
     fetch('data/companies/index.json').then(function (r) { return r.json(); }),
-    fetch('data/companies/search.json').then(function (r) { return r.json(); }),
     window.DehesaRegionNames ? 0 : script('js/region-names.js'),
     (window.DICite && window.DICite.load ? window.DICite.load().catch(function () { return 0; }) : 0)
   ]).then(function (a) {
-    IX = a[0]; ROWS = a[1].e.map(function (e) { return { n: e[0], t: e[1], c: e[2], r: e[3], k: e[4], p: e[5], s: norm(e[0] + ' ' + e[1] + ' ' + e[5]) }; });
+    IX = a[0];
     if (ST.c && !IX.countries[ST.c]) ST.c = '';
     render();
   }).catch(function () { var r = document.getElementById('dr-body'); if (r) r.innerHTML = '<p class="di-movers-hint">' + tt().loadErr + '</p>'; });
