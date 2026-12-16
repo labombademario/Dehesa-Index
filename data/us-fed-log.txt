@@ -1,1 +1,8 @@
-series 10
+falta RXI$US_N.M.EU
+falta RXI$US_N.M.UK
+falta RXI$US_N.M.AL
+falta RXI_N.M.CA
+falta RXI_N.M.DN
+falta RXI_N.M.SD
+falta RXI_N.M.SZ
+series 3
