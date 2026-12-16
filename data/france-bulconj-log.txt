@@ -1,4 +1,7 @@
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/BulConj/2612_Bulletin.zip
+agreste: intento 1/6 fallido (HTTP Error 400: Bad Request)
+agreste: intento 2/6 fallido (HTTP Error 400: Bad Request)
+agreste: intento 3/6 fallido (HTTP Error 400: Bad Request)
 ok Grandes cultures-Production 57 series 1704 puntos
 ok Céréales 35 series 2172 puntos
 ok Oléoprotéagineux 17 series 1065 puntos
@@ -39,7 +42,7 @@ ok Importations CPF rev21 26 series 1924 puntos
 ok IPPAPBruts 42 series 3335 puntos
 ok PrixConsommation (IPC) 58 series 4350 puntos
 ok PrixVenteDetail 25 series 1533 puntos
-series de catalogo: 87
+series de catalogo: 71
 candidatas de precio/indice con datos mensuales: 471
   CAND Céréales | cotations-des-cereales-marche-france-metropolitaine-base-juillet|1|euro-tonne | Euro / tonne | 2026-11 | 57
   CAND Céréales | cotations-des-cereales-marche-france-metropolitaine-base-juillet|2|euro-tonne | Euro / tonne | 2026-11 | 57
