@@ -1,4 +1,7 @@
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/COMEXCOP/FDS_COMEXCOP.zip
+agreste: intento 1/6 fallido (HTTP Error 400: Bad Request)
+agreste: intento 2/6 fallido (HTTP Error 400: Bad Request)
+agreste: intento 3/6 fallido (HTTP Error 400: Bad Request)
 ok cop 2007 series 2024 - 2026 parcial 2026-09
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/COMEXLAIT/FDS_COMEXLAIT.zip
 ok lait 1296 series 2024 - 2026 parcial 2026-09
