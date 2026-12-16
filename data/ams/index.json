@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0",
- "generatedAt": "2026-12-16T01:48:46.030Z",
+ "generatedAt": "2026-12-16T13:57:52.891Z",
  "source": "USDA AMS Market News (MARS API)",
  "reports": [
   {
@@ -404,9 +404,9 @@
    "title": "Topeka Hay Auction - Topeka, IN",
    "fam": "hay",
    "freq": "w",
-   "lastDate": "2026-12-08",
+   "lastDate": "2026-12-15",
    "series": 58,
-   "kb": 30
+   "kb": 31
   },
   {
    "id": 1651,
@@ -2150,7 +2150,7 @@
    "title": "Tennessee Daily Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
+   "lastDate": "2026-12-15",
    "series": 535,
    "kb": 333
   },
@@ -2205,7 +2205,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-12",
-   "series": 413,
+   "series": 412,
    "kb": 211
   },
   {
@@ -3707,9 +3707,9 @@
    "title": "Maryland Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-08",
+   "lastDate": "2026-12-15",
    "series": 23,
-   "kb": 6
+   "kb": 7
   },
   {
    "id": 2734,
@@ -4085,7 +4085,7 @@
    "title": "Dry Edible Beans Daily Grower Bids (ND/MN and NE-CO/WY/W-NE)",
    "fam": "pulse",
    "freq": "d",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-16",
    "series": 5,
    "kb": 10
   },
@@ -4112,9 +4112,9 @@
    "title": "Mississippi Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-14",
+   "lastDate": "2026-12-15",
    "series": 40,
-   "kb": 46
+   "kb": 47
   },
   {
    "id": 2929,
@@ -4274,7 +4274,7 @@
    "title": "Pennsylvania Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-08",
+   "lastDate": "2026-12-15",
    "series": 25,
    "kb": 14
   },
@@ -4688,9 +4688,9 @@
    "title": "National Daily Ethanol Report",
    "fam": "bio",
    "freq": "d",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-16",
    "series": 12,
-   "kb": 35
+   "kb": 36
   },
   {
    "id": 3618,
