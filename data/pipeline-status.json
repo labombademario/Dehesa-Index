@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T10:19:00Z",
+ "generatedAt": "2026-12-16T10:36:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 331,
   "late": 2,
-  "error": 18,
+  "error": 19,
   "not_run": 0,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-16T08:30:49.583049+00:00",
   "repoGeneratedAt": "2026-12-16T08:30:49.583049+00:00",
-  "checkedAt": "2026-12-16T10:19:00Z"
+  "checkedAt": "2026-12-16T10:36:00Z"
  },
  "pipelines": [
   {
@@ -1068,18 +1068,18 @@
     }
    ],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-15T17:02:06Z",
-    "durationSec": 154,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49597066188"
+    "startedAt": "2026-12-16T10:17:54Z",
+    "durationSec": 909,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49773282603"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 5,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 72.0
   },
   {
@@ -5652,7 +5652,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-16T10:05:35Z"
+     "lastChange": "2026-12-16T10:22:39Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6330,7 +6330,7 @@
    "crons": [
     "25 10 2,16,26 * *"
    ],
-   "nextRun": "2026-12-16T10:25:00Z",
+   "nextRun": "2026-12-26T10:25:00Z",
    "files": [],
    "last": {
     "conclusion": "failure",
@@ -8180,13 +8180,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T17:04:15Z",
-    "durationSec": 69,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49597549078"
+    "startedAt": "2026-12-16T10:19:30Z",
+    "durationSec": 859,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49773574808"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
