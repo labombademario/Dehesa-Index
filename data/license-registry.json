@@ -5451,7 +5451,7 @@
   },
   "rijkswaterstaat": {
    "name": "Rijkswaterstaat — WaterWebservices (DD-API 2.0, datos brutos de nivel y caudal)",
-   "url": "https://waterwebservices.rijkswaterstaat.nl/",
+   "url": "https://rijkswaterstaatdata.nl/onze-data/waterdata/",
    "country": "NL",
    "licenseId": "CC0-1.0",
    "licenseName": "Creative Commons Zero (CC0 1.0): dominio público",
