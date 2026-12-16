@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T03:47:00Z",
+ "generatedAt": "2026-12-16T04:04:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
+  "ok": 332,
   "late": 2,
-  "error": 17,
+  "error": 18,
   "not_run": 0,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-15T15:24:43.549001+00:00",
   "repoGeneratedAt": "2026-12-15T15:24:43.549001+00:00",
-  "checkedAt": "2026-12-16T03:47:00Z"
+  "checkedAt": "2026-12-16T04:04:00Z"
  },
  "pipelines": [
   {
@@ -948,18 +948,19 @@
    "nextRun": "2026-12-17T08:20:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-11T01:39:55Z",
-    "durationSec": 57,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48691975930"
+    "startedAt": "2026-12-16T03:47:33Z",
+    "durationSec": 173,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49712927533",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · /home/runner/work/Dehesa-Index/Dehesa-Index/scripts/update-canada-drought.py:58: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https:/"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 9,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 120.0
   },
   {
@@ -2590,9 +2591,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T05:29:42Z",
-    "durationSec": 47,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49471420799"
+    "startedAt": "2026-12-16T03:51:43Z",
+    "durationSec": 36,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49713486796"
    },
    "recent": {
     "runs": 10,
@@ -2917,13 +2918,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T05:21:10Z",
-    "durationSec": 46,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49470296650"
+    "startedAt": "2026-12-16T03:48:14Z",
+    "durationSec": 48,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49713015368"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -4185,13 +4186,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-08T20:49:49Z",
-    "durationSec": 62,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48158218716"
+    "startedAt": "2026-12-16T03:55:06Z",
+    "durationSec": 70,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49713936635"
    },
    "recent": {
-    "runs": 8,
-    "success": 8,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -5484,9 +5485,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-12T01:50:47Z",
-    "durationSec": 36,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48915422255"
+    "startedAt": "2026-12-16T03:54:10Z",
+    "durationSec": 50,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49713812101"
    },
    "recent": {
     "runs": 10,
@@ -5651,7 +5652,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-16T03:34:41Z"
+     "lastChange": "2026-12-16T03:50:47Z"
     },
     {
      "path": "data/source-candidates.json",
