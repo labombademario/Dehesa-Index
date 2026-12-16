@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15",
+ "generatedAt": "2026-12-16",
  "policy": "Solo fuentes con veredicto comercial apto o con condiciones (data/commercial-summary.json). Sin estimaciones ni relleno.",
  "columns": [
   "product_key",
@@ -18,7 +18,7 @@
  "summary": {
   "files": 209,
   "excluded": 0,
-  "rows": 76847
+  "rows": 76869
  },
  "files": [
   {
@@ -45,12 +45,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/paleta_cerdo.csv",
    "xlsx": "data/pack/us/paleta_cerdo.xlsx",
-   "csvBytes": 139572,
-   "xlsxBytes": 30556
+   "csvBytes": 139571,
+   "xlsxBytes": 30566
   },
   {
    "product": "arroz",
@@ -230,13 +230,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "daily",
-   "rows": 516,
-   "first": "2024-12-05",
+   "rows": 515,
+   "first": "2024-12-06",
    "last": "2026-12-15",
    "csv": "data/pack/us/cerdo_base_us.csv",
    "xlsx": "data/pack/us/cerdo_base_us.xlsx",
-   "csvBytes": 147167,
-   "xlsxBytes": 30745
+   "csvBytes": 146882,
+   "xlsxBytes": 30703
   },
   {
    "product": "cerdo_neto_us",
@@ -261,13 +261,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "daily",
-   "rows": 516,
-   "first": "2024-12-05",
+   "rows": 515,
+   "first": "2024-12-06",
    "last": "2026-12-15",
    "csv": "data/pack/us/cerdo_neto_us.csv",
    "xlsx": "data/pack/us/cerdo_neto_us.xlsx",
-   "csvBytes": 147163,
-   "xlsxBytes": 30755
+   "csvBytes": 146878,
+   "xlsxBytes": 30699
   },
   {
    "product": "colza",
@@ -355,12 +355,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/cutout_cerdo.csv",
    "xlsx": "data/pack/us/cutout_cerdo.xlsx",
    "csvBytes": 136650,
-   "xlsxBytes": 30454
+   "xlsxBytes": 30466
   },
   {
    "product": "cutout_vacuno_choice",
@@ -386,12 +386,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/cutout_vacuno_choice.csv",
    "xlsx": "data/pack/us/cutout_vacuno_choice.xlsx",
    "csvBytes": 139078,
-   "xlsxBytes": 30899
+   "xlsxBytes": 30906
   },
   {
    "product": "cutout_vacuno_select",
@@ -417,12 +417,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/cutout_vacuno_select.csv",
    "xlsx": "data/pack/us/cutout_vacuno_select.xlsx",
-   "csvBytes": 139085,
-   "xlsxBytes": 30885
+   "csvBytes": 139086,
+   "xlsxBytes": 30882
   },
   {
    "product": "coste_maiz_etanol_us",
@@ -479,12 +479,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/costilla_cerdo.csv",
    "xlsx": "data/pack/us/costilla_cerdo.xlsx",
-   "csvBytes": 135498,
-   "xlsxBytes": 30728
+   "csvBytes": 135497,
+   "xlsxBytes": 30724
   },
   {
    "product": "gas_natural",
@@ -727,12 +727,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/jamon_cerdo.csv",
    "xlsx": "data/pack/us/jamon_cerdo.xlsx",
    "csvBytes": 135591,
-   "xlsxBytes": 30502
+   "xlsxBytes": 30499
   },
   {
    "product": "leche",
@@ -882,12 +882,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/lomo_cerdo.csv",
    "xlsx": "data/pack/us/lomo_cerdo.xlsx",
    "csvBytes": 130338,
-   "xlsxBytes": 30256
+   "xlsxBytes": 30257
   },
   {
    "product": "mantequilla",
@@ -1005,13 +1005,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "daily",
-   "rows": 344,
-   "first": "2024-12-05",
+   "rows": 343,
+   "first": "2024-12-06",
    "last": "2026-12-14",
    "csv": "data/pack/us/novilla_vivo_us.csv",
    "xlsx": "data/pack/us/novilla_vivo_us.xlsx",
-   "csvBytes": 96485,
-   "xlsxBytes": 22923
+   "csvBytes": 96204,
+   "xlsxBytes": 22879
   },
   {
    "product": "novillo_canal_us",
@@ -1067,13 +1067,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "daily",
-   "rows": 397,
-   "first": "2024-12-05",
+   "rows": 396,
+   "first": "2024-12-06",
    "last": "2026-12-14",
    "csv": "data/pack/us/novillo_vivo_us.csv",
    "xlsx": "data/pack/us/novillo_vivo_us.xlsx",
-   "csvBytes": 111313,
-   "xlsxBytes": 25304
+   "csvBytes": 111035,
+   "xlsxBytes": 25277
   },
   {
    "product": "picnic_cerdo",
@@ -1099,12 +1099,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/picnic_cerdo.csv",
    "xlsx": "data/pack/us/picnic_cerdo.xlsx",
    "csvBytes": 142175,
-   "xlsxBytes": 30912
+   "xlsxBytes": 30906
   },
   {
    "product": "panceta_cerdo",
@@ -1130,12 +1130,12 @@
    "currency": "USD",
    "frequency": "daily",
    "rows": 515,
-   "first": "2024-12-05",
-   "last": "2026-12-14",
+   "first": "2024-12-06",
+   "last": "2026-12-15",
    "csv": "data/pack/us/panceta_cerdo.csv",
    "xlsx": "data/pack/us/panceta_cerdo.xlsx",
-   "csvBytes": 137995,
-   "xlsxBytes": 30598
+   "csvBytes": 137994,
+   "xlsxBytes": 30595
   },
   {
    "product": "petroleo_wti",
@@ -1439,13 +1439,13 @@
    "unit": "cwt",
    "currency": "USD",
    "frequency": "daily",
-   "rows": 429,
-   "first": "2024-12-05",
+   "rows": 428,
+   "first": "2024-12-06",
    "last": "2026-12-14",
    "csv": "data/pack/us/vacuno_vivo_us.csv",
    "xlsx": "data/pack/us/vacuno_vivo_us.xlsx",
-   "csvBytes": 119066,
-   "xlsxBytes": 26922
+   "csvBytes": 118788,
+   "xlsxBytes": 26865
   },
   {
    "product": "us_cereals_output_index",
@@ -3663,12 +3663,12 @@
    "currency": "GBP",
    "frequency": "weekly",
    "rows": 520,
-   "first": "2016-12-26",
-   "last": "2026-12-07",
+   "first": "2017-01-02",
+   "last": "2026-12-14",
    "csv": "data/pack/uk/gasolina_uk.csv",
    "xlsx": "data/pack/uk/gasolina_uk.xlsx",
-   "csvBytes": 169552,
-   "xlsxBytes": 31379
+   "csvBytes": 169551,
+   "xlsxBytes": 31370
   },
   {
    "product": "diesel_uk",
@@ -3694,12 +3694,12 @@
    "currency": "GBP",
    "frequency": "weekly",
    "rows": 520,
-   "first": "2016-12-26",
-   "last": "2026-12-07",
+   "first": "2017-01-02",
+   "last": "2026-12-14",
    "csv": "data/pack/uk/diesel_uk.csv",
    "xlsx": "data/pack/uk/diesel_uk.xlsx",
    "csvBytes": 163318,
-   "xlsxBytes": 30774
+   "xlsxBytes": 30775
   },
   {
    "product": "huevos_campero_uk",
@@ -4382,13 +4382,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 56,
+   "rows": 59,
    "first": "2022-01",
    "last": "2026-11",
    "csv": "data/pack/ca/amoniaco_ab.csv",
    "xlsx": "data/pack/ca/amoniaco_ab.xlsx",
-   "csvBytes": 13682,
-   "xlsxBytes": 9603
+   "csvBytes": 14410,
+   "xlsxBytes": 9765
   },
   {
    "product": "avena",
@@ -4781,17 +4781,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/diesel_calgary.csv",
    "xlsx": "data/pack/ca/diesel_calgary.xlsx",
-   "csvBytes": 100401,
-   "xlsxBytes": 26382
+   "csvBytes": 100628,
+   "xlsxBytes": 26426
   },
   {
    "product": "diesel_edmonton",
@@ -4812,17 +4812,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/diesel_edmonton.csv",
    "xlsx": "data/pack/ca/diesel_edmonton.xlsx",
-   "csvBytes": 101277,
-   "xlsxBytes": 26411
+   "csvBytes": 101506,
+   "xlsxBytes": 26457
   },
   {
    "product": "diesel_montreal",
@@ -4843,17 +4843,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/diesel_montreal.csv",
    "xlsx": "data/pack/ca/diesel_montreal.xlsx",
-   "csvBytes": 101278,
-   "xlsxBytes": 26456
+   "csvBytes": 101506,
+   "xlsxBytes": 26500
   },
   {
    "product": "diesel_regina",
@@ -4874,17 +4874,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/diesel_regina.csv",
    "xlsx": "data/pack/ca/diesel_regina.xlsx",
-   "csvBytes": 99512,
-   "xlsxBytes": 26264
+   "csvBytes": 99737,
+   "xlsxBytes": 26309
   },
   {
    "product": "diesel_saskatoon",
@@ -4905,17 +4905,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 430,
+   "rows": 431,
    "first": "1991-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/diesel_saskatoon.csv",
    "xlsx": "data/pack/ca/diesel_saskatoon.xlsx",
-   "csvBytes": 99397,
-   "xlsxBytes": 25796
+   "csvBytes": 99628,
+   "xlsxBytes": 25841
   },
   {
    "product": "diesel_toronto",
@@ -4936,17 +4936,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/diesel_toronto.csv",
    "xlsx": "data/pack/ca/diesel_toronto.xlsx",
-   "csvBytes": 100386,
-   "xlsxBytes": 26426
+   "csvBytes": 100612,
+   "xlsxBytes": 26468
   },
   {
    "product": "diesel_vancouver",
@@ -4967,17 +4967,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/diesel_vancouver.csv",
    "xlsx": "data/pack/ca/diesel_vancouver.xlsx",
-   "csvBytes": 102160,
-   "xlsxBytes": 26376
+   "csvBytes": 102391,
+   "xlsxBytes": 26420
   },
   {
    "product": "diesel_winnipeg",
@@ -4998,17 +4998,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 442,
+   "rows": 443,
    "first": "1990-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/diesel_winnipeg.csv",
    "xlsx": "data/pack/ca/diesel_winnipeg.xlsx",
-   "csvBytes": 101281,
-   "xlsxBytes": 26306
+   "csvBytes": 101509,
+   "xlsxBytes": 26350
   },
   {
    "product": "electricidad_ab",
@@ -5033,13 +5033,13 @@
    "unit": "kwh",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 56,
+   "rows": 59,
    "first": "2022-01",
    "last": "2026-11",
    "csv": "data/pack/ca/electricidad_ab.csv",
    "xlsx": "data/pack/ca/electricidad_ab.xlsx",
-   "csvBytes": 13471,
-   "xlsxBytes": 9521
+   "csvBytes": 14188,
+   "xlsxBytes": 9670
   },
   {
    "product": "map_ab",
@@ -5095,13 +5095,13 @@
    "unit": "gj",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 56,
+   "rows": 59,
    "first": "2022-01",
    "last": "2026-11",
    "csv": "data/pack/ca/gas_natural_ab.csv",
    "xlsx": "data/pack/ca/gas_natural_ab.xlsx",
-   "csvBytes": 13187,
-   "xlsxBytes": 9535
+   "csvBytes": 13889,
+   "xlsxBytes": 9685
   },
   {
    "product": "gasolina_agr_ab",
@@ -5153,17 +5153,17 @@
    "sourceName": "Statistics Canada",
    "license": "CUSTOM",
    "verdict": "apto",
-   "attribution": "Adapted from Statistics Canada, 2026-10. This does not constitute an endorsement by Statistics Canada of this product.",
+   "attribution": "Adapted from Statistics Canada, 2026-11. This does not constitute an endorsement by Statistics Canada of this product.",
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 250,
+   "rows": 251,
    "first": "2006-01",
-   "last": "2026-10",
+   "last": "2026-11",
    "csv": "data/pack/ca/gasolina_ca.csv",
    "xlsx": "data/pack/ca/gasolina_ca.xlsx",
-   "csvBytes": 58310,
-   "xlsxBytes": 18082
+   "csvBytes": 58542,
+   "xlsxBytes": 18125
   },
   {
    "product": "diesel_agr_ab",
@@ -5188,13 +5188,13 @@
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 56,
+   "rows": 59,
    "first": "2022-01",
    "last": "2026-11",
    "csv": "data/pack/ca/diesel_agr_ab.csv",
    "xlsx": "data/pack/ca/diesel_agr_ab.xlsx",
-   "csvBytes": 13303,
-   "xlsxBytes": 9596
+   "csvBytes": 14011,
+   "xlsxBytes": 9749
   },
   {
    "product": "guisante_verde_ab",
@@ -5281,13 +5281,13 @@
    "unit": "ton_corta",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 56,
+   "rows": 59,
    "first": "2022-01",
    "last": "2026-11",
    "csv": "data/pack/ca/heno_ab.csv",
    "xlsx": "data/pack/ca/heno_ab.xlsx",
-   "csvBytes": 12575,
-   "xlsxBytes": 9566
+   "csvBytes": 13244,
+   "xlsxBytes": 9717
   },
   {
    "product": "huevos",
@@ -6304,13 +6304,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 56,
+   "rows": 59,
    "first": "2022-01",
    "last": "2026-11",
    "csv": "data/pack/ca/urea_ab.csv",
    "xlsx": "data/pack/ca/urea_ab.xlsx",
-   "csvBytes": 12418,
-   "xlsxBytes": 9556
+   "csvBytes": 13078,
+   "xlsxBytes": 9702
   },
   {
    "product": "vaca",
