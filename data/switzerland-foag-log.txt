@@ -27,9 +27,9 @@ OK ch-foag-oilseed-price-sunflower-conv 9 pts 2017..2025 FOAG: etapa Ex-collecti
 OK ch-foag-oilseed-prod-rapeseed 11 pts 2014..2024 FOAG: etapa Ex-collection point (production stage); base de IVA: NA.
 OK ch-foag-oilseed-prod-sunflower 11 pts 2014..2024 FOAG: etapa Ex-collection point (production stage); base de IVA: NA.
 OK ch-foag-oilseed-prod-soybeans 11 pts 2014..2024 FOAG: etapa Ex-collection point (production stage); base de IVA: NA.
-OK ch-foag-milk-proc-butter 229 pts 2007-10..2026-10 FOAG: etapa Ex-processing/industry; base de IVA: excl. VAT.
-OK ch-foag-milk-proc-smp 214 pts 2009-01..2026-10 FOAG: etapa Ex-processing/industry; base de IVA: excl. VAT.
-OK ch-foag-milk-proc-wmp 214 pts 2009-01..2026-10 FOAG: etapa Ex-processing/industry; base de IVA: excl. VAT.
+OK ch-foag-milk-proc-butter 230 pts 2007-10..2026-11 FOAG: etapa Ex-processing/industry; base de IVA: excl. VAT.
+OK ch-foag-milk-proc-smp 215 pts 2009-01..2026-11 FOAG: etapa Ex-processing/industry; base de IVA: excl. VAT.
+OK ch-foag-milk-proc-wmp 215 pts 2009-01..2026-11 FOAG: etapa Ex-processing/industry; base de IVA: excl. VAT.
 OK ch-foag-milk-retail-uht-milk 322 pts 2000-01..2026-10 FOAG: etapa Ex-retail; base de IVA: incl. VAT.
 OK ch-foag-milk-retail-past-milk 322 pts 2000-01..2026-10 FOAG: etapa Ex-retail; base de IVA: incl. VAT.
 OK ch-foag-milk-retail-cream 322 pts 2000-01..2026-10 FOAG: etapa Ex-retail; base de IVA: incl. VAT.
