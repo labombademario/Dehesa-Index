@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T22:11:00Z",
+ "generatedAt": "2026-12-16T00:04:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
+  "ok": 334,
   "late": 2,
-  "error": 15,
+  "error": 16,
   "not_run": 0,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-15T15:24:43.549001+00:00",
   "repoGeneratedAt": "2026-12-15T15:24:43.549001+00:00",
-  "checkedAt": "2026-12-15T22:11:00Z"
+  "checkedAt": "2026-12-16T00:04:00Z"
  },
  "pipelines": [
   {
@@ -100,14 +100,14 @@
     "45 23 * * 1-5",
     "30 13 * * 6"
    ],
-   "nextRun": "2026-12-15T23:45:00Z",
+   "nextRun": "2026-12-16T23:45:00Z",
    "files": [
     {
      "path": "data/ams"
     },
     {
      "path": "data/search-index.json",
-     "lastChange": "2026-12-15T01:07:48Z"
+     "lastChange": "2026-12-15T23:55:16Z"
     },
     {
      "path": "data/ams-grain-daily.json",
@@ -119,18 +119,19 @@
     }
    ],
    "last": {
-    "conclusion": "cancelled",
-    "event": "schedule",
-    "startedAt": "2026-12-15T17:01:50Z",
-    "durationSec": 19,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49597004185"
+    "conclusion": "failure",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-15T23:46:44Z",
+    "durationSec": 959,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49677070365",
+    "reason": "no se pudo publicar tras 10 intentos"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 0
+    "success": 8,
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0
   },
   {
@@ -1060,7 +1061,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-15T23:40:00Z",
+   "nextRun": "2026-12-16T23:40:00Z",
    "files": [
     {
      "path": "data/ca"
@@ -1079,7 +1080,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 72.0
   },
   {
    "workflow": "update-canada.yml",
@@ -5253,15 +5254,15 @@
    "nextRun": "2026-12-16T00:47:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "cancelled",
     "event": "workflow_dispatch",
-    "startedAt": "2026-12-15T17:00:59Z",
-    "durationSec": 177,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49596799657"
+    "startedAt": "2026-12-15T23:58:39Z",
+    "durationSec": 3,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49678955500"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
+    "success": 7,
     "failed": 0
    },
    "status": "ok",
@@ -5650,7 +5651,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-15T19:01:37Z"
+     "lastChange": "2026-12-15T22:14:29Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5731,15 +5732,15 @@
     }
    ],
    "last": {
-    "conclusion": "success",
-    "event": "schedule",
-    "startedAt": "2026-12-15T11:58:28Z",
-    "durationSec": 614,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49534696450"
+    "conclusion": "cancelled",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-15T23:50:26Z",
+    "durationSec": 30,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49677668649"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 6,
     "failed": 1
    },
    "status": "ok",
@@ -7171,7 +7172,7 @@
     "15 14 * * 1-5",
     "30 23 * * 1-5"
    ],
-   "nextRun": "2026-12-15T23:30:00Z",
+   "nextRun": "2026-12-16T14:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7773,7 +7774,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-15T23:40:00Z",
+   "nextRun": "2026-12-16T23:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7788,7 +7789,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 72.0
   },
   {
    "workflow": "update-us-ppi.yml",
@@ -8165,7 +8166,7 @@
     "55 23 * * *",
     "40 6 * * 1"
    ],
-   "nextRun": "2026-12-15T23:55:00Z",
+   "nextRun": "2026-12-16T23:55:00Z",
    "files": [
     {
      "path": "data/news-archive"
