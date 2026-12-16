@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T20:18:00Z",
+ "generatedAt": "2026-12-16T20:58:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 331,
   "late": 2,
-  "error": 18,
+  "error": 19,
   "not_run": 0,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-16T19:26:12.363618+00:00",
   "repoGeneratedAt": "2026-12-16T19:26:12.363618+00:00",
-  "checkedAt": "2026-12-16T20:18:00Z"
+  "checkedAt": "2026-12-16T20:58:00Z"
  },
  "pipelines": [
   {
@@ -2545,9 +2545,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-16T05:03:57Z",
-    "durationSec": 96,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49723274803"
+    "startedAt": "2026-12-16T20:18:59Z",
+    "durationSec": 91,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49895331107"
    },
    "recent": {
     "runs": 10,
@@ -3446,18 +3446,19 @@
    "nextRun": "2026-12-18T09:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-11-22T17:21:02Z",
-    "durationSec": 279,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/45048941344"
+    "startedAt": "2026-12-16T19:36:59Z",
+    "durationSec": 4249,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49886555257",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-eu-trade.py' has timed out after 70 minutes."
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 9,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 600.0
   },
   {
@@ -5652,7 +5653,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-16T20:04:58Z"
+     "lastChange": "2026-12-16T20:20:35Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7336,7 +7337,7 @@
     "20 20 * * 3",
     "20 14 * * 4"
    ],
-   "nextRun": "2026-12-16T20:20:00Z",
+   "nextRun": "2026-12-17T14:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7613,7 +7614,7 @@
    "crons": [
     "30 20 * * 1-5"
    ],
-   "nextRun": "2026-12-16T20:30:00Z",
+   "nextRun": "2026-12-17T20:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8144,7 +8145,7 @@
    "crons": [
     "37 2,8,14,20 * * *"
    ],
-   "nextRun": "2026-12-16T20:37:00Z",
+   "nextRun": "2026-12-17T02:37:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
