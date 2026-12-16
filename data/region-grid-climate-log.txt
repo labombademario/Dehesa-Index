@@ -57,7 +57,7 @@ IT ITF2: 5 celdas, último 2026-11
 IT ITC1: 21 celdas, último 2026-11
 IT ITF4: lluvia anulada por artefactos de la fuente (una celda > 48 mm/día de media o más del triple de su máximo 1991-2020): 2021-02, 2025-10, 2026-02, 2026-03
 IT ITF4: 18 celdas, último 2026-11
-IT ITG2: lluvia anulada por artefactos de la fuente (una celda > 48 mm/día de media o más del triple de su máximo 1991-2020): 2021-06, 2023-12, 2025-07, 2025-10, 2025-11, 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-07, 2026-10
+IT ITG2: lluvia anulada por artefactos de la fuente (una celda > 48 mm/día de media o más del triple de su máximo 1991-2020): 2023-12, 2025-07, 2025-10, 2025-11, 2026-01, 2026-02, 2026-03, 2026-04, 2026-05, 2026-07, 2026-10, 2026-11
 IT ITG2: 19 celdas, último 2026-11
 IT ITG1: lluvia anulada por artefactos de la fuente (una celda > 48 mm/día de media o más del triple de su máximo 1991-2020): 2023-05, 2025-05, 2025-11, 2025-12, 2026-01, 2026-02
 IT ITG1: 27 celdas, último 2026-11
