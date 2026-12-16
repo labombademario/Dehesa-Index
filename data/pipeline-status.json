@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T01:16:00Z",
+ "generatedAt": "2026-12-16T01:50:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 334,
-  "late": 2,
+  "ok": 332,
+  "late": 4,
   "error": 16,
   "not_run": 0,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-15T15:24:43.549001+00:00",
   "repoGeneratedAt": "2026-12-15T15:24:43.549001+00:00",
-  "checkedAt": "2026-12-16T01:16:00Z"
+  "checkedAt": "2026-12-16T01:50:00Z"
  },
  "pipelines": [
   {
@@ -107,31 +107,30 @@
     },
     {
      "path": "data/search-index.json",
-     "lastChange": "2026-12-15T23:55:16Z"
+     "lastChange": "2026-12-16T01:48:48Z"
     },
     {
      "path": "data/ams-grain-daily.json",
-     "lastChange": "2026-12-13T05:28:52Z"
+     "lastChange": "2026-12-16T01:48:48Z"
     },
     {
      "path": "data/us-fertilizers.json",
-     "lastChange": "2026-12-13T05:28:52Z"
+     "lastChange": "2026-12-16T01:48:48Z"
     }
    ],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "workflow_dispatch",
-    "startedAt": "2026-12-15T23:46:44Z",
-    "durationSec": 959,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49677070365",
-    "reason": "no se pudo publicar tras 10 intentos"
+    "startedAt": "2026-12-16T01:40:03Z",
+    "durationSec": 531,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49694740037"
    },
    "recent": {
     "runs": 10,
     "success": 8,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0
   },
   {
@@ -1560,18 +1559,19 @@
     }
    ],
    "last": {
-    "conclusion": "success",
-    "event": "schedule",
-    "startedAt": "2026-12-14T19:07:18Z",
-    "durationSec": 3262,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49368578352"
+    "conclusion": "failure",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-16T00:39:34Z",
+    "durationSec": 3647,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49685466233",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · AVISO US: tes/default/files/media_file/documents/MPI_Directory_by_Establishment_Number.csv -> HTTP 403 (se conservan los datos anteriores) · 2 ejecuciones seguidas sin poder actualizar (tes/default/files/media_file/documents/MPI_Direct"
    },
    "recent": {
-    "runs": 2,
+    "runs": 3,
     "success": 2,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 408.0
   },
   {
@@ -1953,7 +1953,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 8.0
   },
   {
@@ -5651,7 +5651,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-16T00:08:54Z"
+     "lastChange": "2026-12-16T01:19:54Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6182,7 +6182,7 @@
     "success": 10,
     "failed": 0
    },
-   "status": "ok",
+   "status": "late",
    "expectedEveryHours": 8.0
   },
   {
