@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T06:19:29.219Z",
+  "generatedAt": "2026-12-16T08:10:37.250Z",
   "status": "informational",
   "rules": [
     {
@@ -209,6 +209,51 @@
     },
     {
       "type": "period_move",
+      "product": "diesel_calgary",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "watch",
+      "changePct": -7.61,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "diesel_montreal",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "watch",
+      "changePct": -7.48,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "diesel_regina",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "watch",
+      "changePct": -6.54,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "diesel_toronto",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "watch",
+      "changePct": -9.59,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
+      "product": "diesel_vancouver",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "watch",
+      "changePct": -8.25,
+      "observationDate": "2026-11-01"
+    },
+    {
+      "type": "period_move",
       "product": "pollo_mundo",
       "region": "eu",
       "sourceId": "world_bank",
@@ -350,6 +395,15 @@
       "severity": "watch",
       "changePct": -9.53,
       "observationDate": "2026-12-01"
+    },
+    {
+      "type": "period_move",
+      "product": "gasolina_ca",
+      "region": "ca",
+      "sourceId": "statcan",
+      "severity": "high",
+      "changePct": -13.7,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
