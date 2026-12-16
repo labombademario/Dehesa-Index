@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T00:59:53Z",
+ "generatedAt": "2026-12-16T20:03:55Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
@@ -469,7 +469,7 @@
    "country": "DE",
    "licenseId": "CUSTOM",
    "licenseName": "BLE Open Data (no explicit dataset licence found; published as green by owner decision, cited)",
-   "licenseUrl": "https://www.ble.de/DE/Service/Open-Data/open-data_node.html",
+   "licenseUrl": "https://www.ble.de/DE/BZL/Open-Data/open-data_node.html",
    "verdict": "no-apto",
    "status": "VERIFIED",
    "legalConfidence": "OWNER_ACCEPTED",
@@ -604,7 +604,7 @@
   {
    "id": "cciaa_foggia",
    "name": "Camera di Commercio di Foggia — Borsa Merci, listini settimanali (dati.gov.it)",
-   "url": "https://www.dati.gov.it/opendata/dataset?q=foggia+listini+dei+prezzi",
+   "url": "https://www.dati.gov.it/opendata/api/3/action/package_search?q=foggia+listini",
    "country": "IT",
    "licenseId": "CC-BY-4.0",
    "licenseName": "Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)",
@@ -1888,7 +1888,7 @@
    "country": "US",
    "licenseId": "US-PD",
    "licenseName": "US Government work (public domain)",
-   "licenseUrl": "https://www.irs.gov/privacy-disclosure/irs-website-copyright-and-use-policy",
+   "licenseUrl": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
    "verdict": "apto",
    "status": "VERIFIED",
    "legalConfidence": "MEDIUM",
@@ -2093,7 +2093,7 @@
    "country": "HU",
    "licenseId": "PUBLIC-LAW",
    "licenseName": "Texto oficial de una norma (1. § (4) de la Szjt., Ley LXXVI de 1999: los actos jurídicos y las resoluciones oficiales no están protegidos)",
-   "licenseUrl": "https://www.sztnh.gov.hu/sites/default/files/1999_lxxvi_tv._szerzoi_jogrol_modosult.pdf",
+   "licenseUrl": "https://net.jogtar.hu/jogszabaly?docid=99900076.tv",
    "verdict": "apto",
    "status": "VERIFIED",
    "legalConfidence": "MEDIUM",
@@ -2839,7 +2839,7 @@
    "country": "NL",
    "licenseId": "CUSTOM",
    "licenseName": "RVO open data: public information, re-use allowed",
-   "licenseUrl": "https://www.rvo.nl/over-ons/open-data",
+   "licenseUrl": "https://www.rvo.nl/onderwerpen/open-data",
    "verdict": "apto",
    "status": "VERIFIED",
    "legalConfidence": "MEDIUM",
