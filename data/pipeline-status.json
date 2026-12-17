@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T13:45:00Z",
+ "generatedAt": "2026-12-17T14:02:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 332,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-17T09:43:18.014257+00:00",
   "repoGeneratedAt": "2026-12-17T09:43:18.014257+00:00",
-  "checkedAt": "2026-12-17T13:45:00Z"
+  "checkedAt": "2026-12-17T14:02:00Z"
  },
  "pipelines": [
   {
@@ -1556,7 +1556,7 @@
    "files": [
     {
      "path": "data/source-status.json",
-     "lastChange": "2026-12-04T06:52:42Z"
+     "lastChange": "2026-12-17T13:46:34Z"
     }
    ],
    "last": {
@@ -2724,7 +2724,7 @@
    "crons": [
     "0 14 * * 4"
    ],
-   "nextRun": "2026-12-17T14:00:00Z",
+   "nextRun": "2026-12-24T14:00:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3862,9 +3862,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-16T17:37:12Z",
-    "durationSec": 76,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49861397582"
+    "startedAt": "2026-12-17T13:49:05Z",
+    "durationSec": 67,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50067977528"
    },
    "recent": {
     "runs": 10,
@@ -4790,13 +4790,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-16T17:36:07Z",
-    "durationSec": 45,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49861174133"
+    "startedAt": "2026-12-17T13:46:48Z",
+    "durationSec": 59,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50067540568"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -5531,9 +5531,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-16T17:37:34Z",
-    "durationSec": 181,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49861473057"
+    "startedAt": "2026-12-17T13:49:52Z",
+    "durationSec": 131,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50068129878"
    },
    "recent": {
     "runs": 10,
@@ -5652,7 +5652,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-17T13:08:22Z"
+     "lastChange": "2026-12-17T13:48:20Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6289,14 +6289,14 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-10T23:34:24Z",
-    "durationSec": 802,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48673659134"
+    "startedAt": "2026-12-17T13:48:04Z",
+    "durationSec": 505,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50067783822"
    },
    "recent": {
     "runs": 10,
-    "success": 8,
-    "failed": 2
+    "success": 9,
+    "failed": 1
    },
    "status": "ok",
    "expectedEveryHours": 168.0
@@ -7141,7 +7141,7 @@
    "files": [
     {
      "path": "data/source-status.json",
-     "lastChange": "2026-12-04T06:52:42Z"
+     "lastChange": "2026-12-17T13:46:34Z"
     }
    ],
    "last": {
@@ -7160,9 +7160,9 @@
    "expectedEveryHours": 408.0,
    "sourceUnavailable": {
     "since": "2026-10-06T05:09:50Z",
-    "lastAttempt": "2026-12-04T06:52:41Z",
-    "reason": "la web de la FSA no responde (https://www.fsa.usda.gov/programs-and-services/arcplc_program/arcplc-program-data/index: TimeoutError('The read operation timed out'); archi)",
-    "consecutive": 7
+    "lastAttempt": "2026-12-17T13:46:33Z",
+    "reason": "la pagina de la FSA no tiene enlaces reconocibles",
+    "consecutive": 8
    }
   },
   {
