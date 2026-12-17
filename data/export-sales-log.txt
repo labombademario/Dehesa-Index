@@ -1,16 +1,16 @@
-107 OK All Wheat MY2027 semana 2026-12-03 destinos 46 exportado acumulado 9135490 pendiente 5249471
-101 OK Wheat - HRW MY2027 semana 2026-12-03 destinos 23 exportado acumulado 1982731 pendiente 1196062
-102 OK Wheat - SRW MY2027 semana 2026-12-03 destinos 30 exportado acumulado 1321916 pendiente 577847
-103 OK Wheat - HRS MY2027 semana 2026-12-03 destinos 31 exportado acumulado 2675087 pendiente 1668015
-104 OK Wheat - White MY2027 semana 2026-12-03 destinos 22 exportado acumulado 2892180 pendiente 1659333
-105 OK Wheat - Durum MY2027 semana 2026-12-03 destinos 8 exportado acumulado 263576 pendiente 148214
-401 OK Corn MY2027 semana 2026-12-03 destinos 39 exportado acumulado 16363222 pendiente 17101247
-701 OK Sorghum MY2027 semana 2026-12-03 destinos 6 exportado acumulado 60838 pendiente 104125
-301 OK Barley MY2027 semana 2026-12-03 destinos 3 exportado acumulado 26624 pendiente 26261
-801 OK Soybeans MY2027 semana 2026-12-03 destinos 40 exportado acumulado 20068176 pendiente 17273135
-901 OK Soybean cake & meal MY2027 semana 2026-12-03 destinos 47 exportado acumulado 3008749 pendiente 4936932
-902 OK Soybean Oil MY2027 semana 2026-12-03 destinos 12 exportado acumulado 16747 pendiente 27369
-1404 OK All Upland Cotton MY2027 semana 2026-12-03 destinos 30 exportado acumulado 2860287 pendiente 4449440
-1505 OK All Rice MY2027 semana 2026-12-03 destinos 59 exportado acumulado 860505 pendiente 626054
-1701 OK Fresh, Chilled, or Frozen Muscle Cuts of Beef MY2026 semana 2026-12-03 destinos 80 exportado acumulado 616366 pendiente 86846
-1702 OK Fresh, Chilled, or Frozen Muscle Cuts of Pork MY2026 semana 2026-12-03 destinos 58 exportado acumulado 1640599 pendiente 199088
+107 OK All Wheat MY2027 semana 2026-12-10 destinos 48 exportado acumulado 9611586 pendiente 5267320
+101 OK Wheat - HRW MY2027 semana 2026-12-10 destinos 24 exportado acumulado 2045424 pendiente 1233093
+102 OK Wheat - SRW MY2027 semana 2026-12-10 destinos 31 exportado acumulado 1371442 pendiente 611805
+103 OK Wheat - HRS MY2027 semana 2026-12-10 destinos 31 exportado acumulado 2842326 pendiente 1665460
+104 OK Wheat - White MY2027 semana 2026-12-10 destinos 22 exportado acumulado 3068818 pendiente 1631748
+105 OK Wheat - Durum MY2027 semana 2026-12-10 destinos 8 exportado acumulado 283576 pendiente 125214
+401 OK Corn MY2027 semana 2026-12-10 destinos 40 exportado acumulado 17459349 pendiente 17025619
+701 OK Sorghum MY2027 semana 2026-12-10 destinos 6 exportado acumulado 63509 pendiente 455425
+301 OK Barley MY2027 semana 2026-12-10 destinos 3 exportado acumulado 28012 pendiente 24873
+801 OK Soybeans MY2027 semana 2026-12-10 destinos 40 exportado acumulado 21328167 pendiente 17039676
+901 OK Soybean cake & meal MY2027 semana 2026-12-10 destinos 46 exportado acumulado 3391831 pendiente 4851982
+902 OK Soybean Oil MY2027 semana 2026-12-10 destinos 13 exportado acumulado 17617 pendiente 25612
+1404 OK All Upland Cotton MY2027 semana 2026-12-10 destinos 29 exportado acumulado 3004680 pendiente 4379835
+1505 OK All Rice MY2027 semana 2026-12-10 destinos 59 exportado acumulado 911379 pendiente 600115
+1701 OK Fresh, Chilled, or Frozen Muscle Cuts of Beef MY2026 semana 2026-12-10 destinos 80 exportado acumulado 628814 pendiente 83640
+1702 OK Fresh, Chilled, or Frozen Muscle Cuts of Pork MY2026 semana 2026-12-10 destinos 58 exportado acumulado 1682452 pendiente 181092
