@@ -18,7 +18,7 @@
  "summary": {
   "files": 209,
   "excluded": 0,
-  "rows": 76869
+  "rows": 76871
  },
  "files": [
   {
@@ -511,11 +511,11 @@
    "frequency": "weekly",
    "rows": 1561,
    "first": "1997-01-10",
-   "last": "2026-12-08",
+   "last": "2026-12-15",
    "csv": "data/pack/us/gas_natural.csv",
    "xlsx": "data/pack/us/gas_natural.xlsx",
    "csvBytes": 280894,
-   "xlsxBytes": 75767
+   "xlsxBytes": 75765
   },
   {
    "product": "gasolina_base_us",
@@ -1160,13 +1160,13 @@
    "unit": "barril",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 2136,
+   "rows": 2137,
    "first": "1986-01-03",
-   "last": "2026-12-04",
+   "last": "2026-12-11",
    "csv": "data/pack/us/petroleo_wti.csv",
    "xlsx": "data/pack/us/petroleo_wti.xlsx",
-   "csvBytes": 386580,
-   "xlsxBytes": 103113
+   "csvBytes": 386761,
+   "xlsxBytes": 103156
   },
   {
    "product": "pollo",
@@ -3093,13 +3093,13 @@
    "unit": "barril",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 2065,
+   "rows": 2066,
    "first": "1987-05-15",
-   "last": "2026-12-04",
+   "last": "2026-12-11",
    "csv": "data/pack/eu/petroleo_brent.csv",
    "xlsx": "data/pack/eu/petroleo_brent.xlsx",
-   "csvBytes": 365574,
-   "xlsxBytes": 100106
+   "csvBytes": 365751,
+   "xlsxBytes": 100149
   },
   {
    "product": "pollo",
