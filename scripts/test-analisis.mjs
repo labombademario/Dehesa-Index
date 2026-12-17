@@ -19,6 +19,6 @@ eq('sin años', A.seasonal([['2020-01', 1]]).avg, null);
 for (const [nm, mod] of [['analisis', A], ['directorio', D], ['hojas', H]]) { const T = mod._T, base = Object.keys(T.es).sort(); for (const l of ['en', 'fr', 'it']) eq(nm + ' claves ' + l, Object.keys(T[l]).sort(), base); for (const l of Object.keys(T)) for (const k of base) { n++; const v = T[l][k]; if (v === '' || v == null || (Array.isArray(v) && !v.length)) { fail++; console.log('FALLA vacío', nm, l, k); } } }
 eq('12 meses', ['es', 'en', 'fr', 'it'].map(l => A._T[l].months.length), [12, 12, 12, 12]);
 // las páginas existen y cargan su script
-for (const [f, j] of [['analisis', 'analisis'], ['directorio', 'directorio'], ['hojas-de-calculo', 'hojas'], ['lacteos', 'lacteos'], ['miel', 'miel']]) { const h = fs.readFileSync(path.join(ROOT, f + '.html'), 'utf8'); n++; if (!h.includes('js/' + j + '.js?v=') || !h.includes('canonical" href="https://dehesaindex.com/' + f + '"')) { fail++; console.log('FALLA página', f); } }
+for (const [f, j] of [['analisis', 'analisis'], ['directorio', 'directorio'], ['hojas-de-calculo', 'hojas'], ['lacteos', 'lacteos'], ['miel', 'miel'], ['industria-alimentaria', 'industria-alimentaria']]) { const h = fs.readFileSync(path.join(ROOT, f + '.html'), 'utf8'); n++; if (!h.includes('js/' + j + '.js?v=') || !h.includes('canonical" href="https://dehesaindex.com/' + f + '"')) { fail++; console.log('FALLA página', f); } }
 console.log(n + ' comprobaciones, ' + fail + ' fallos'); process.exit(fail ? 1 : 0);
 

@@ -6724,6 +6724,20 @@
     "IT": "eurostat"
    }
   },
+  "data/eurostat-food-stats.json": {
+   "default": "eurostat",
+   "notes": "Eurostat (scripts/update-eurostat-food.py): precios de productor y produccion de la industria alimentaria (sts_inppd_m, sts_inpr_m), grasa y proteina de la leche (apro_mk_fatprot), ventas de plaguicidas e indicador de riesgo (aei_fm_salpest09, aei_hri), cuentas agrarias en indices (aact_eaa05) y ganaderia ecologica (apro_mt_lsavorg, apro_mk_farmorg, apro_mk_poborg, apro_ec_eggorg). Cifras tal como las publica Eurostat."
+  },
+  "data/milk-composition.json": {
+   "default": "eurostat",
+   "notes": "Ultimo contenido de grasa y proteina de la leche de vaca entregada a la industria por pais (Eurostat apro_mk_fatprot), para la calculadora de lacteos."
+  },
+  "data/food-industry/": {
+   "sources": [
+    "eurostat"
+   ],
+   "notes": "Indices mensuales de precios de productor (mercado interior) y de produccion de la industria alimentaria, de bebidas, de piensos y de fertilizantes por pais (Eurostat sts_inppd_m y sts_inpr_m), para industria-alimentaria.html. Incluye paises vecinos que publica Eurostat (Turquia, Ucrania, Noruega, Suiza, Macedonia del Norte, Moldavia)."
+  },
   "data/eurostat-structure2-stats.json": {
    "byCountry": {
     "AT": "eurostat",

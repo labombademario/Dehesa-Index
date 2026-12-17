@@ -126,6 +126,18 @@ def build(cc, reg):
         for it in EAA:
             p = region_series(t, it, s)
             if p: out[r].setdefault("eaa", {})[it] = p
+    # indices de volumen y de precio nominal frente al ano anterior (aact_eaa05_r, n-1 = 100). Un indice no se suma: solo la region con codigo propio o con un unico NUTS 2
+    try:
+        j = fetch("aact_eaa05_r", am_item=["AM180000", "AM100000", "AM130000"], p_adj=["VOL", "NP"], indic_agr="PRD_BP", unit="I_N_1", geo=G); t = collect(j, lambda c: (c["am_item"], c["p_adj"]))
+        for r, s in reg.items():
+            if cc == "bg": break
+            code = s[0] or (s[1][0] if len(s[1]) == 1 else None)
+            if not code: continue
+            for it in ("AM180000", "AM100000", "AM130000"):
+                for pa in ("VOL", "NP"):
+                    ser = t.get(((it, pa), code))
+                    if ser: out[r].setdefault("eaaIdx", {})[it + "_" + pa] = [[y, round(v, 2)] for y, v in sorted(ser.items()) if y >= Y0]
+    except Exception as e: log(cc, "aact_eaa05_r", repr(e)[:200])
     j = fetch("apro_cpshr", crops=CROPS, strucpro=STRUC, geo=G); t = collect(j, lambda c: (c["crops"], c["strucpro"]))
     for r, s in reg.items():
         for cr in CROPS:
@@ -184,8 +196,8 @@ def main():
         except Exception as e:
             print("FALLO", cc, repr(e)); rc = 1; continue
         doc = {"schemaVersion": 1, "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "country": cc.upper(),
-               "source": {"name": "Eurostat (aact_eaa01_r, apro_cpshr, apro_mt_ls_r, agr_r_milkpr, ef_m_farmleg, ef_m_farmang)", "url": "https://ec.europa.eu/eurostat/", "license": "Eurostat reuse policy (Commission Decision 2011/833/EU)"},
-               "units": {"eaa": "EUR million, current prices", "area": "thousand ha", "prod": "thousand t", "animals": "thousand head", "milk": "thousand t", "HLD": "holdings", "HA": "ha", "EUR": "EUR standard output", "LSU": "livestock units", "AWU": "annual work units", "managers": "holdings by age band of the manager (TOTAL, Y_*) and holdings managed by women (F)"},
+               "source": {"name": "Eurostat (aact_eaa01_r, aact_eaa05_r, apro_cpshr, apro_mt_ls_r, agr_r_milkpr, ef_m_farmleg, ef_m_farmang)", "url": "https://ec.europa.eu/eurostat/", "license": "Eurostat reuse policy (Commission Decision 2011/833/EU)"},
+               "units": {"eaa": "EUR million, current prices", "eaaIdx": "index, previous year = 100 (VOL volume, NP nominal price)", "area": "thousand ha", "prod": "thousand t", "animals": "thousand head", "milk": "thousand t", "HLD": "holdings", "HA": "ha", "EUR": "EUR standard output", "LSU": "livestock units", "AWU": "annual work units", "managers": "holdings by age band of the manager (TOTAL, Y_*) and holdings managed by women (F)"},
                "regions": out}
         if EAA_UPDATED.get(cc): doc["eurostatUpdated"] = {"eaa01_r": EAA_UPDATED[cc]}
         p = outdir / ("eu-regions-%s.json" % cc)

@@ -36,7 +36,7 @@
       vT: 'Valor de los componentes de la leche', vS: 'Cuánto valdrían 100 kg de leche si se vendieran como mantequilla y leche desnatada en polvo, frente al precio de la leche cruda.', ctry: 'País (leche cruda)', cost: 'Coste de transformación (EUR por 100 kg de leche)', costHint: 'Por defecto 0: el resultado es un valor bruto. Pon tu coste para ver un margen aproximado.',
       rb: 'Mantequilla UE', rs: 'Leche desnatada en polvo UE', rm: 'Leche cruda', bK: 'kg de mantequilla por 100 kg de leche', sK: 'kg de polvo por 100 kg de leche', gv: 'Valor bruto de los componentes', nv: 'Valor tras el coste', df: 'Diferencia con la leche cruda', unitE: 'EUR/100 kg de leche',
       vNote: 'Es un cálculo ilustrativo, no un precio ni una previsión: ignora el suero, la nata, los plazos de venta y los precios reales de cada contrato. Las fechas de cada dato son distintas (la leche es mensual; la mantequilla y el polvo, semanales).',
-      src: 'Fuente', loading: 'Cargando…', err: 'No se han podido cargar los datos. Inténtalo de nuevo más tarde.', date: 'fecha' },
+      fatSrc: 'Grasa y proteína de la leche', fatManual: 'Valores manuales', fatNote: 'Leche de vaca entregada a la industria en {c} ({y}): {f} % de grasa y {p} % de proteína (Eurostat, apro_mk_fatprot). Al elegir un país se cambia la grasa del supuesto; la proteína es solo de referencia (el extracto seco magro incluye además lactosa y minerales). Puedes seguir editándolos.', src: 'Fuente', loading: 'Cargando…', err: 'No se han podido cargar los datos. Inténtalo de nuevo más tarde.', date: 'fecha' },
     en: { title: 'Dairy: reference prices and milk-equivalent calculator', sub: 'Butter, skim milk powder, whey and cheddar cheese with their source, and two calculators with the assumptions in plain view.',
       pT: 'Reference prices', pNote: 'Latest data point published by each source. European figures are the EU aggregate from the European Commission; US figures are weekly USDA sales. Currencies are not converted.',
       cols: ['Product', 'Market', 'Price', 'Unit', 'Change', 'Date'], perKg: 'per kg', chT: 'EU trend (last 3 years)', chBut: 'Butter', chSmp: 'Skim milk powder', chY: 'EUR/100 kg',
@@ -50,7 +50,7 @@
       vT: 'Value of milk components', vS: 'What 100 kg of milk would be worth if sold as butter and skim milk powder, against the raw milk price.', ctry: 'Country (raw milk)', cost: 'Processing cost (EUR per 100 kg of milk)', costHint: 'Default 0: the result is a gross value. Enter your cost to see an approximate margin.',
       rb: 'EU butter', rs: 'EU skim milk powder', rm: 'Raw milk', bK: 'kg of butter per 100 kg of milk', sK: 'kg of powder per 100 kg of milk', gv: 'Gross value of components', nv: 'Value after cost', df: 'Difference with raw milk', unitE: 'EUR/100 kg of milk',
       vNote: 'This is an illustration, not a price or a forecast: it ignores whey, cream, sale timing and the real price of each contract. The data points have different dates (milk is monthly; butter and powder are weekly).',
-      src: 'Source', loading: 'Loading…', err: 'The data could not be loaded. Try again later.', date: 'date' },
+      fatSrc: 'Milk fat and protein', fatManual: 'Manual values', fatNote: 'Cows’ milk delivered to dairies in {c} ({y}): {f} % fat and {p} % protein (Eurostat, apro_mk_fatprot). Choosing a country changes the fat assumption; protein is shown for reference only (solids-not-fat also include lactose and minerals). You can still edit them.', src: 'Source', loading: 'Loading…', err: 'The data could not be loaded. Try again later.', date: 'date' },
     fr: { title: 'Produits laitiers : prix de référence et calculateur d’équivalent lait', sub: 'Beurre, poudre de lait écrémé, lactosérum et cheddar avec leur source, et deux calculateurs aux hypothèses visibles.',
       pT: 'Prix de référence', pNote: 'Dernière donnée publiée par chaque source. Les chiffres européens sont l’agrégat UE de la Commission européenne ; ceux des États-Unis, les ventes hebdomadaires de l’USDA. Les devises ne sont pas converties.',
       cols: ['Produit', 'Marché', 'Prix', 'Unité', 'Variation', 'Date'], perKg: 'par kg', chT: 'Évolution dans l’UE (3 dernières années)', chBut: 'Beurre', chSmp: 'Poudre de lait écrémé', chY: 'EUR/100 kg',
@@ -64,7 +64,7 @@
       vT: 'Valeur des composants du lait', vS: 'Ce que vaudraient 100 kg de lait vendus sous forme de beurre et de poudre de lait écrémé, face au prix du lait cru.', ctry: 'Pays (lait cru)', cost: 'Coût de transformation (EUR pour 100 kg de lait)', costHint: 'Par défaut 0 : le résultat est une valeur brute. Saisissez votre coût pour voir une marge approximative.',
       rb: 'Beurre UE', rs: 'Poudre de lait écrémé UE', rm: 'Lait cru', bK: 'kg de beurre pour 100 kg de lait', sK: 'kg de poudre pour 100 kg de lait', gv: 'Valeur brute des composants', nv: 'Valeur après coût', df: 'Écart avec le lait cru', unitE: 'EUR/100 kg de lait',
       vNote: 'C’est une illustration, pas un prix ni une prévision : elle ignore le lactosérum, la crème, le calendrier des ventes et le prix réel de chaque contrat. Les dates des données diffèrent (lait mensuel ; beurre et poudre hebdomadaires).',
-      src: 'Source', loading: 'Chargement…', err: 'Impossible de charger les données. Réessayez plus tard.', date: 'date' },
+      fatSrc: 'Matière grasse et protéines du lait', fatManual: 'Valeurs manuelles', fatNote: 'Lait de vache livré à l’industrie en {c} ({y}) : {f} % de matière grasse et {p} % de protéines (Eurostat, apro_mk_fatprot). Choisir un pays modifie l’hypothèse de matière grasse ; les protéines sont données à titre indicatif (l’extrait sec dégraissé comprend aussi le lactose et les minéraux). Vous pouvez toujours les modifier.', src: 'Source', loading: 'Chargement…', err: 'Impossible de charger les données. Réessayez plus tard.', date: 'date' },
     it: { title: 'Lattiero-caseari: prezzi di riferimento e calcolatore di latte equivalente', sub: 'Burro, latte scremato in polvere, siero e cheddar con la loro fonte, e due calcolatori con le ipotesi in vista.',
       pT: 'Prezzi di riferimento', pNote: 'Ultimo dato pubblicato da ciascuna fonte. Le cifre europee sono l’aggregato UE della Commissione europea; quelle degli USA, le vendite settimanali dell’USDA. Le valute non vengono convertite.',
       cols: ['Prodotto', 'Mercato', 'Prezzo', 'Unità', 'Variazione', 'Data'], perKg: 'al kg', chT: 'Andamento nell’UE (ultimi 3 anni)', chBut: 'Burro', chSmp: 'Latte scremato in polvere', chY: 'EUR/100 kg',
@@ -78,10 +78,10 @@
       vT: 'Valore dei componenti del latte', vS: 'Quanto varrebbero 100 kg di latte venduti come burro e latte scremato in polvere, rispetto al prezzo del latte crudo.', ctry: 'Paese (latte crudo)', cost: 'Costo di trasformazione (EUR per 100 kg di latte)', costHint: 'Predefinito 0: il risultato è un valore lordo. Inserisci il tuo costo per vedere un margine approssimativo.',
       rb: 'Burro UE', rs: 'Latte scremato in polvere UE', rm: 'Latte crudo', bK: 'kg di burro per 100 kg di latte', sK: 'kg di polvere per 100 kg di latte', gv: 'Valore lordo dei componenti', nv: 'Valore dopo il costo', df: 'Differenza con il latte crudo', unitE: 'EUR/100 kg di latte',
       vNote: 'È un’illustrazione, non un prezzo né una previsione: ignora siero, panna, tempi di vendita e prezzo reale di ogni contratto. Le date dei dati sono diverse (latte mensile; burro e polvere settimanali).',
-      src: 'Fonte', loading: 'Caricamento…', err: 'Impossibile caricare i dati. Riprova più tardi.', date: 'data' }
+      fatSrc: 'Grasso e proteine del latte', fatManual: 'Valori manuali', fatNote: 'Latte vaccino consegnato all’industria in {c} ({y}): {f} % di grasso e {p} % di proteine (Eurostat, apro_mk_fatprot). Scegliendo un paese cambia l’ipotesi di grasso; le proteine sono solo indicative (il residuo secco magro comprende anche lattosio e minerali). Puoi comunque modificarle.', src: 'Fonte', loading: 'Caricamento…', err: 'Impossibile caricare i dati. Riprova più tardi.', date: 'data' }
   };
   var IDS = ['eu/mantequilla', 'eu/leche_polvo', 'eu/leche', 'us/cheddar', 'us/mantequilla', 'us/leche_polvo', 'us/suero', 'us/leche'];
-  var ST = { prod: 'butter', qty: 1000, yld: '', fat: 3.7, snf: 8.7, rec: 99, bfat: 82, ssol: 95, cc: 'ES', cost: 0 }, LAT = null, SER = {}, MILK = null;
+  var ST = { prod: 'butter', qty: 1000, yld: '', fat: 3.7, snf: 8.7, rec: 99, bfat: 82, ssol: 95, cc: 'ES', cost: 0, fcc: '' }, LAT = null, SER = {}, MILK = null, MCOMP = null;
   function lang() { return window.DehesaShared && window.DehesaShared.getLang ? window.DehesaShared.getLang() : 'es'; }
   function tt() { return T[lang()] || T.es; }
   function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
@@ -125,7 +125,17 @@
     if (m == null) h += '<span class="di-movers-hint">' + esc(t.resNeed) + '</span>';
     else h += esc(t.resKg) + ': <strong>' + nf(m, 0) + ' kg</strong> · ' + esc(t.resL) + ': <strong>' + nf(litres(m), 0) + ' l</strong>';
     h += '</div><p class="di-movers-hint" style="margin:2px 0 8px"><strong>' + esc(t.fm) + ':</strong> ' + esc(f) + '</p>';
-    h += '<details><summary style="cursor:pointer;font-size:13px">' + esc(t.asm) + '</summary><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">' + inp('lc-fat', t.fat, ST.fat, '0.01') + inp('lc-snf', t.snf, ST.snf, '0.01') + inp('lc-rec', t.rec, ST.rec, '0.1') + inp('lc-bfat', t.bfat, ST.bfat, '0.1') + inp('lc-ssol', t.ssol, ST.ssol, '0.1') + '</div></details></div>';
+    h += '<details' + (ST.fcc ? ' open' : '') + '><summary style="cursor:pointer;font-size:13px">' + esc(t.asm) + '</summary>' + fatPick(t) + '<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">' + inp('lc-fat', t.fat, ST.fat, '0.01') + inp('lc-snf', t.snf, ST.snf, '0.01') + inp('lc-rec', t.rec, ST.rec, '0.1') + inp('lc-bfat', t.bfat, ST.bfat, '0.1') + inp('lc-ssol', t.ssol, ST.ssol, '0.1') + '</div></details></div>';
+    return h;
+  }
+  /* grasa y proteína reales de la leche por país (Eurostat apro_mk_fatprot): elegir un país cambia solo la grasa del supuesto; la proteína se muestra como referencia (no es el extracto seco magro) */
+  function fatPick(t) {
+    if (!MCOMP || !MCOMP.countries) return '';
+    var cs = Object.keys(MCOMP.countries).filter(function (c) { var m = MCOMP.countries[c]; return m.fat && m.protein; }).sort(function (a, b) { return cname(a) < cname(b) ? -1 : 1; }), o = '<option value="">' + esc(t.fatManual) + '</option>', i, m;
+    for (i = 0; i < cs.length; i++) o += '<option value="' + esc(cs[i]) + '"' + (cs[i] === ST.fcc ? ' selected' : '') + '>' + esc(cname(cs[i])) + '</option>';
+    var h = '<label style="display:flex;flex-direction:column;font-size:12.5px;gap:3px;margin-top:8px;max-width:320px">' + esc(t.fatSrc) + '<select id="lc-fcc" class="di-compare-select">' + o + '</select></label>';
+    m = ST.fcc && MCOMP.countries[ST.fcc];
+    if (m) h += '<p class="di-movers-hint" style="margin:6px 0 0">' + esc(t.fatNote.replace('{c}', cname(ST.fcc)).replace('{y}', m.fat[0]).replace('{f}', nf(m.fat[1], 2)).replace('{p}', nf(m.protein[1], 2))) + '</p>';
     return h;
   }
   function value(t) {
@@ -160,7 +170,7 @@
     function keep(id) { render(); var e = document.getElementById(id); if (e && e.tagName === 'INPUT') { e.focus(); try { var l = e.value.length; e.setSelectionRange(l, l); } catch (x) { } } }
     on('lc-prod', function (v) { ST.prod = v; }); on('lc-qty', function (v) { ST.qty = v; }); on('lc-yld', function (v) { ST.yld = v; });
     on('lc-fat', function (v) { ST.fat = num(v, 3.7); }); on('lc-snf', function (v) { ST.snf = num(v, 8.7); }); on('lc-rec', function (v) { ST.rec = num(v, 99); });
-    on('lc-bfat', function (v) { ST.bfat = num(v, 82); }); on('lc-ssol', function (v) { ST.ssol = num(v, 95); }); on('lc-cc', function (v) { ST.cc = v; }); on('lc-cost', function (v) { ST.cost = num(v, 0); });
+    on('lc-bfat', function (v) { ST.bfat = num(v, 82); }); on('lc-ssol', function (v) { ST.ssol = num(v, 95); }); on('lc-cc', function (v) { ST.cc = v; }); on('lc-fcc', function (v) { ST.fcc = v; var m = v && MCOMP && MCOMP.countries[v]; if (m) { ST.fat = m.fat[1]; } }); on('lc-cost', function (v) { ST.cost = num(v, 0); });
   }
   window.DehesaLacteos = API;
   window.DehesaShared.init('informacion');
@@ -169,6 +179,7 @@
   render();
   function j(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
   Promise.all([j('data/api/v1/latest.json'), j('data/api/v1/series/eu/mantequilla.json'), j('data/api/v1/series/eu/leche_polvo.json'), j('data/views/compare/leche.json')]).then(function (a) {
+    j('data/milk-composition.json').then(function (m) { MCOMP = m; render(); }).catch(function () {});
     LAT = a[0].series; SER['eu/mantequilla'] = a[1]; SER['eu/leche_polvo'] = a[2]; MILK = a[3]; render();
   }).catch(function () { var r = document.getElementById('lc-body'); if (r) r.innerHTML = '<p class="di-movers-hint">' + esc(tt().err) + '</p>'; });
 })();

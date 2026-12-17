@@ -589,6 +589,16 @@ sources:
     data: [eurostat-more-stats.json]
     log: eurostat-more-log.txt
     message: Series nacionales adicionales de Eurostat (previsiones, mensuales, ambiente, silvicultura, energia, lacteo, acuicultura, ecologico)
+  - id: eurostat-food
+    name: Update Eurostat food industry prices and production, milk composition, pesticides, agricultural accounts indices and organic livestock
+    cron: ['15 7 6,21 * *']
+    script: scripts/update-eurostat-food.py
+    timeout: 40
+    script_timeout: 30
+    data: [eurostat-food-stats.json, milk-composition.json, food-industry/index.json]
+    extra: ['!data/food-industry']
+    log: eurostat-food-log.txt
+    message: Eurostat industria alimentaria (precios de fabrica y produccion), grasa de la leche, plaguicidas, cuentas agrarias en indices y ganaderia ecologica
   - id: eurostat-census
     name: Update Eurostat farm census by region (managers, labour, technology, practices, irrigation, livestock, land use, orchards, 2025 input prices)
     cron: ['45 6 13 * *']

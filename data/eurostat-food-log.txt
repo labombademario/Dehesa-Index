@@ -1,0 +1,175 @@
+precios industria alimentaria 13 series
+produccion industria alimentaria 13 series
+composicion de la leche 2 series
+plaguicidas 6 series
+cuentas agrarias en indices 20 series
+ganaderia ecologica 14 series
+ES series 68
+precios industria alimentaria 13 series
+produccion industria alimentaria 13 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 18 series
+ganaderia ecologica 14 series
+FR series 68
+precios industria alimentaria 13 series
+produccion industria alimentaria 13 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 18 series
+ganaderia ecologica 10 series
+DE series 64
+precios industria alimentaria 2 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 5 series
+BE series 35
+precios industria alimentaria 2 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 18 series
+ganaderia ecologica 11 series
+AT series 43
+precios industria alimentaria 11 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 20 series
+ganaderia ecologica 0 series
+PT series 43
+precios industria alimentaria 13 series
+produccion industria alimentaria 13 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 20 series
+ganaderia ecologica 13 series
+IT series 69
+precios industria alimentaria 2 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 14 series
+DK series 44
+precios industria alimentaria 13 series
+produccion industria alimentaria 3 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 18 series
+ganaderia ecologica 7 series
+NL series 51
+precios industria alimentaria 10 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 9 series
+PL series 47
+precios industria alimentaria 11 series
+produccion industria alimentaria 13 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 20 series
+ganaderia ecologica 0 series
+EL series 54
+precios industria alimentaria 2 series
+produccion industria alimentaria 1 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 10 series
+IE series 39
+precios industria alimentaria 10 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 6 series
+FI series 44
+precios industria alimentaria 12 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 7 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 14 series
+BG series 53
+precios industria alimentaria 9 series
+produccion industria alimentaria 0 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 20 series
+ganaderia ecologica 10 series
+HR series 49
+precios industria alimentaria 11 series
+produccion industria alimentaria 11 series
+composicion de la leche 2 series
+plaguicidas 6 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 10 series
+LT series 56
+precios industria alimentaria 0 series
+produccion industria alimentaria 0 series
+composicion de la leche 2 series
+plaguicidas 6 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 13 series
+SK series 37
+precios industria alimentaria 10 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 18 series
+ganaderia ecologica 9 series
+CZ series 49
+precios industria alimentaria 0 series
+produccion industria alimentaria 0 series
+composicion de la leche 2 series
+plaguicidas 4 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 12 series
+EE series 34
+precios industria alimentaria 10 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 18 series
+ganaderia ecologica 12 series
+HU series 52
+precios industria alimentaria 0 series
+produccion industria alimentaria 8 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 14 series
+LV series 48
+precios industria alimentaria 4 series
+produccion industria alimentaria 2 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 18 series
+ganaderia ecologica 10 series
+RO series 44
+precios industria alimentaria 8 series
+produccion industria alimentaria 0 series
+composicion de la leche 2 series
+plaguicidas 6 series
+cuentas agrarias en indices 16 series
+ganaderia ecologica 10 series
+SE series 42
+precios industria alimentaria 8 series
+produccion industria alimentaria 0 series
+composicion de la leche 2 series
+plaguicidas 8 series
+cuentas agrarias en indices 20 series
+ganaderia ecologica 8 series
+SI series 46
+precios industria alimentaria 13 series
+produccion industria alimentaria 12 series
+composicion de la leche 0 series
+plaguicidas 5 series
+cuentas agrarias en indices 20 series
+ganaderia ecologica 0 series
+EU series 50
