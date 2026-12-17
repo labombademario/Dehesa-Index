@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T19:20:14Z",
+ "generatedAt": "2026-12-17T19:44:15Z",
  "summary": {
   "files": 104,
   "errors": 0,
-  "warnings": 32
+  "warnings": 33
  },
  "files": [
   {
@@ -954,7 +954,7 @@
     "points": 28434,
     "lines": 0
    },
-   "generatedAt": "2026-12-11T07:19:26Z",
+   "generatedAt": "2026-12-17T19:21:42Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1700,17 +1700,19 @@
   {
    "file": "us-weekly-stats.json",
    "schema": "country-stats",
-   "status": "ok",
+   "status": "warning",
    "errors": [],
-   "warnings": [],
+   "warnings": [
+    "US/us-wk-esr-net-sales-701: salto 34599 -> 353971 en 2026-12-10 (mediana previa 2.62e+03)"
+   ],
    "stats": {
     "series": 35,
-    "points": 4757,
+    "points": 4773,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T05:48:18Z",
+   "generatedAt": "2026-12-17T19:23:52Z",
    "info": [],
-   "nWarnings": 0,
+   "nWarnings": 1,
    "nErrors": 0
   },
   {
