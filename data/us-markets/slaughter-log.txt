@@ -1,2 +1,2 @@
 secciones: [('Report Header', 10), ('Report Livestock Commodity', 96), ('Report Livestock Class', 24), ('Report Poultry Commodity', 24)]
-escrito slaughter.json {'cattle': 397, 'calves': 397, 'hogs': 397, 'sheep': 397, 'chicken': 397} ultimo dia 2026-12-15
+escrito slaughter.json {'cattle': 398, 'calves': 398, 'hogs': 398, 'sheep': 398, 'chicken': 398} ultimo dia 2026-12-16
