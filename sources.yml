@@ -2023,6 +2023,16 @@ sources:
     continue: true
     data: [rivers-nl.json, rivers-fr.json, rivers-ca.json, rivers-be.json, rivers-pl.json, rivers-se.json, rivers-fi.json, rivers-ie.json, rivers-log.txt]
     message: Rios - nivel y caudal (Paises Bajos, Francia, Canada, Flandes, Polonia)
+  - id: miel-mapa
+    name: Update honey monthly prices Spain (MAPA annual reports and weekly bulletin)
+    cron: ['20 7 * * 5']
+    pre: ['bash scripts/trust-fnmt.sh', 'pip install openpyxl', 'command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)']
+    script: scripts/update-miel-mapa.py
+    timeout: 20
+    script_timeout: 15
+    continue: true
+    data: [miel-es.json]
+    message: Miel - precios mensuales Espana (MAPA)
   - id: eu-input-prices
     name: Update EU input trade unit values and origins (Eurostat Comext, fertilisers, energy, feed)
     cron: ['30 10 17,19,23 * *']

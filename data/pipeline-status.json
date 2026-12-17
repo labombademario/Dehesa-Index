@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T19:49:00Z",
+ "generatedAt": "2026-12-17T19:53:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 331,
   "late": 2,
   "error": 19,
   "not_run": 0,
-  "unknown": 0
+  "unknown": 1
  },
  "global": "error",
  "deploy": {
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-17T17:55:31.643964+00:00",
   "repoGeneratedAt": "2026-12-17T17:55:31.643964+00:00",
-  "checkedAt": "2026-12-17T19:49:00Z"
+  "checkedAt": "2026-12-17T19:53:00Z"
  },
  "pipelines": [
   {
@@ -4496,8 +4496,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49536418821"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -5201,6 +5201,19 @@
    "expectedEveryHours": 94.5
   },
   {
+   "workflow": "update-miel-mapa.yml",
+   "name": "Update honey monthly prices Spain (MAPA annual reports and weekly bulletin)",
+   "crons": [
+    "20 7 * * 5"
+   ],
+   "nextRun": "2026-12-18T07:20:00Z",
+   "files": [],
+   "last": null,
+   "recent": null,
+   "status": "unknown",
+   "expectedEveryHours": 168.0
+  },
+  {
    "workflow": "update-nass-data.yml",
    "name": "Dehesa Data — NASS snapshot",
    "crons": [
@@ -5652,7 +5665,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-17T19:49:28Z"
+     "lastChange": "2026-12-17T19:52:15Z"
     },
     {
      "path": "data/source-candidates.json",

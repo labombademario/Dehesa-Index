@@ -89,6 +89,9 @@ jobs:
       - name: Dairy page (milk-equivalent calculator and 4-language texts)
         run: node scripts/test-lacteos.mjs
 
+      - name: Honey page (monthly series, EU table and 4-language texts)
+        run: node scripts/test-miel.mjs
+
       - name: Search ranking (54 consultas de scripts/search-cases.json traen la entrada esperada arriba)
         run: node scripts/test-search-ranking.mjs
       - name: Search bench (~17.500 preguntas generadas con los datos del día + ~110 escritas a mano; Enter debe abrir el dato que existe)

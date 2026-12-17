@@ -6637,6 +6637,28 @@
   "data/normalized.json": {
    "fromField": "sourceId"
   },
+  "data/miel-es.json": {
+   "byCountry": {
+    "ES": "mapa_es"
+   },
+   "notes": "Precios mensuales de la miel (MAPA): informes anuales y boletin semanal de coyuntura, sin cambiar valores."
+  },
+  "data/miel-ue.json": {
+   "default": "eu_agrifood",
+   "notes": "Presentacion del mercado de la miel de la Comision Europea (DG AGRI, CC BY 4.0), transcrita sin cambiar valores."
+  },
+  "data/miel-otros.json": {
+   "byCountry": {
+    "US": "usda_nass",
+    "CA": "statcan",
+    "HU": "ksh_hu",
+    "FR": "agreste_saa",
+    "PL": "eurostat",
+    "PT": "eurostat",
+    "AT": "eurostat"
+   },
+   "notes": "Extracto de los ficheros de estadisticas por pais; solo cambios de unidad (millones de libras, kg y t a miles de t; EUR/100 kg a EUR/kg)."
+  },
   "data/spain-stats.json": {
    "byCountry": {
     "ES": "mapa_es"

@@ -1,14 +1,14 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T00:59:53Z",
+ "generatedAt": "2026-12-17T19:39:46Z",
  "summary": {
   "sources": 223,
   "sourcesApto": 202,
   "sourcesCondiciones": 14,
   "sourcesNoApto": 7,
-  "datasets": 445,
-  "datasets_apto": 303,
-  "datasets_condiciones": 130,
+  "datasets": 448,
+  "datasets_apto": 304,
+  "datasets_condiciones": 132,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
   "datasets_reviewBeforeSelling": 1,

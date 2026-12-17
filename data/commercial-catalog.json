@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T20:06:52Z",
+ "generatedAt": "2026-12-17T19:39:46Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
@@ -10,9 +10,9 @@
   "sourcesApto": 202,
   "sourcesCondiciones": 14,
   "sourcesNoApto": 7,
-  "datasets": 445,
-  "datasets_apto": 303,
-  "datasets_condiciones": 130,
+  "datasets": 448,
+  "datasets_apto": 304,
+  "datasets_condiciones": 132,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
   "datasets_reviewBeforeSelling": 1,
@@ -7582,6 +7582,78 @@
    "verdict": "apto",
    "sources": [
     "mb_agri"
+   ]
+  },
+  {
+   "path": "data/miel-es.json",
+   "scope": "fichero",
+   "verdict": "apto",
+   "sources": [
+    "mapa_es"
+   ],
+   "parts": [
+    {
+     "scope": "pais:ES",
+     "sourceId": "mapa_es",
+     "verdict": "apto"
+    }
+   ]
+  },
+  {
+   "path": "data/miel-otros.json",
+   "scope": "fichero",
+   "verdict": "condiciones",
+   "sources": [
+    "agreste_saa",
+    "eurostat",
+    "ksh_hu",
+    "statcan",
+    "usda_nass"
+   ],
+   "parts": [
+    {
+     "scope": "pais:AT",
+     "sourceId": "eurostat",
+     "verdict": "condiciones"
+    },
+    {
+     "scope": "pais:CA",
+     "sourceId": "statcan",
+     "verdict": "apto"
+    },
+    {
+     "scope": "pais:FR",
+     "sourceId": "agreste_saa",
+     "verdict": "apto"
+    },
+    {
+     "scope": "pais:HU",
+     "sourceId": "ksh_hu",
+     "verdict": "apto"
+    },
+    {
+     "scope": "pais:PL",
+     "sourceId": "eurostat",
+     "verdict": "condiciones"
+    },
+    {
+     "scope": "pais:PT",
+     "sourceId": "eurostat",
+     "verdict": "condiciones"
+    },
+    {
+     "scope": "pais:US",
+     "sourceId": "usda_nass",
+     "verdict": "apto"
+    }
+   ]
+  },
+  {
+   "path": "data/miel-ue.json",
+   "scope": "fichero",
+   "verdict": "condiciones",
+   "sources": [
+    "eu_agrifood"
    ]
   },
   {
