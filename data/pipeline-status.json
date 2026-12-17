@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T21:36:00Z",
+ "generatedAt": "2026-12-17T22:06:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 329,
+  "ok": 331,
   "late": 2,
-  "error": 21,
+  "error": 19,
   "not_run": 1,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-17T17:55:31.643964+00:00",
   "repoGeneratedAt": "2026-12-17T17:55:31.643964+00:00",
-  "checkedAt": "2026-12-17T21:36:00Z"
+  "checkedAt": "2026-12-17T22:06:00Z"
  },
  "pipelines": [
   {
@@ -173,9 +173,9 @@
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-argentina.py' has timed out after 20 minutes."
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 3,
-    "failed": 7
+    "failed": 6
    },
    "status": "error",
    "expectedEveryHours": 168.0
@@ -719,19 +719,18 @@
    "nextRun": "2026-12-18T15:50:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T19:59:49Z",
-    "durationSec": 464,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50144661983",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError(\"https://od-do.agr.gc.ca/WeeklyRedMeatSlaughter_AbattageAnimauxViandeRougeHebdomadaire.json: URLError(TimeoutError(110, 'Connection timed out'))\")"
+    "startedAt": "2026-12-17T21:55:02Z",
+    "durationSec": 37,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50144661983"
    },
    "recent": {
     "runs": 10,
-    "success": 8,
-    "failed": 2
+    "success": 9,
+    "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 120.0
   },
   {
@@ -743,19 +742,18 @@
    "nextRun": "2026-12-18T16:10:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T20:30:49Z",
-    "durationSec": 63,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50150783638",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError(\"https://open.alberta.ca/api/3/action/package_search?q=%22Alberta+farm+input+prices%22&rows=60: <HTTPError 403: 'Forbidden'>\")"
+    "startedAt": "2026-12-17T21:55:03Z",
+    "durationSec": 72,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50150783638"
    },
    "recent": {
     "runs": 10,
-    "success": 8,
-    "failed": 2
+    "success": 9,
+    "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 72.0
   },
   {
@@ -5267,7 +5265,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-17T21:47:00Z",
+   "nextRun": "2026-12-18T00:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5294,31 +5292,31 @@
    "files": [
     {
      "path": "data/news.json",
-     "lastChange": "2026-12-17T17:55:32Z"
+     "lastChange": "2026-12-17T22:03:18Z"
     },
     {
      "path": "data/news-status.json",
-     "lastChange": "2026-12-17T17:55:32Z"
+     "lastChange": "2026-12-17T22:03:18Z"
     },
     {
      "path": "data/views/news-index.json",
-     "lastChange": "2026-12-17T17:55:32Z"
+     "lastChange": "2026-12-17T22:03:18Z"
     },
     {
      "path": "data/views/news-feed.json",
-     "lastChange": "2026-12-17T17:55:32Z"
+     "lastChange": "2026-12-17T22:03:18Z"
     },
     {
      "path": "data/views/news-product.json",
-     "lastChange": "2026-12-17T17:55:32Z"
+     "lastChange": "2026-12-17T22:03:18Z"
     }
    ],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T17:53:30Z",
-    "durationSec": 127,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50119238792"
+    "startedAt": "2026-12-17T21:59:15Z",
+    "durationSec": 249,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50167689123"
    },
    "recent": {
     "runs": 10,
@@ -5667,7 +5665,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-17T20:58:20Z"
+     "lastChange": "2026-12-17T21:39:24Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6185,7 +6183,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-17T21:40:00Z",
+   "nextRun": "2026-12-18T05:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7906,7 +7904,7 @@
    "crons": [
     "45 21 * * 1-5"
    ],
-   "nextRun": "2026-12-17T21:45:00Z",
+   "nextRun": "2026-12-18T21:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
