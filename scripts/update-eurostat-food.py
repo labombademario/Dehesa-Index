@@ -27,7 +27,8 @@ SRC = {'name': 'Eurostat (food industry short-term statistics, milk composition,
 # NACE Rev. 2. Perfiles de pais: grupos de 3 cifras y algunos de 4. Pagina: todos.
 NACE_COUNTRY = ['C10', 'C101', 'C102', 'C103', 'C104', 'C105', 'C106', 'C107', 'C108', 'C109', 'C1091', 'C11', 'C2015']
 NACE_PAGE = ['C10', 'C101', 'C1011', 'C1013', 'C102', 'C103', 'C104', 'C1041', 'C105', 'C1051', 'C106', 'C1061', 'C107', 'C108', 'C1081', 'C1082', 'C1083', 'C109', 'C1091', 'C11', 'C1102', 'C1105', 'C2015']
-PAGE_GEOS = [g for g in C if g != 'EU'] + ['EU27_2020', 'TR', 'UA', 'NO', 'CH', 'RS', 'MK', 'MD', 'ME', 'AL', 'BA', 'IS', 'LU', 'CY', 'MT']
+# Solo paises con pagina de pais en el sitio (los de C) y Suiza, que la tiene; mas el agregado UE. Sin Turquia, Ucrania, Noruega, Balcanes ni Moldavia (decision 18-dic).
+PAGE_GEOS = [g for g in C if g != 'EU'] + ['EU27_2020', 'CH']
 PPI = dict(indic_bt='PRC_PRR_DOM', s_adj='NSA', unit='I21')
 PRD = dict(indic_bt='PRD', s_adj='CA', unit='I21')
 
