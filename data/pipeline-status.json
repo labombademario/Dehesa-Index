@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T20:23:00Z",
+ "generatedAt": "2026-12-17T20:38:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 330,
+  "ok": 329,
   "late": 2,
-  "error": 20,
+  "error": 21,
   "not_run": 1,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-17T17:55:31.643964+00:00",
   "repoGeneratedAt": "2026-12-17T17:55:31.643964+00:00",
-  "checkedAt": "2026-12-17T20:23:00Z"
+  "checkedAt": "2026-12-17T20:38:00Z"
  },
  "pipelines": [
   {
@@ -743,18 +743,19 @@
    "nextRun": "2026-12-18T16:10:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-16T23:00:55Z",
-    "durationSec": 66,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49926938863"
+    "startedAt": "2026-12-17T20:30:49Z",
+    "durationSec": 63,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50150783638",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError(\"https://open.alberta.ca/api/3/action/package_search?q=%22Alberta+farm+input+prices%22&rows=60: <HTTPError 403: 'Forbidden'>\")"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 8,
+    "failed": 2
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 72.0
   },
   {
@@ -5666,7 +5667,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-17T20:09:48Z"
+     "lastChange": "2026-12-17T20:26:08Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5888,9 +5889,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T14:17:31Z",
-    "durationSec": 140,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50073684534"
+    "startedAt": "2026-12-17T20:32:17Z",
+    "durationSec": 128,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50151074406"
    },
    "recent": {
     "runs": 10,
@@ -7628,7 +7629,7 @@
    "crons": [
     "30 20 * * 1-5"
    ],
-   "nextRun": "2026-12-17T20:30:00Z",
+   "nextRun": "2026-12-18T20:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8118,9 +8119,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-14T06:17:35Z",
-    "durationSec": 41,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49225839951"
+    "startedAt": "2026-12-17T20:26:37Z",
+    "durationSec": 63,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50149972850"
    },
    "recent": {
     "runs": 10,
@@ -8159,7 +8160,7 @@
    "crons": [
     "37 2,8,14,20 * * *"
    ],
-   "nextRun": "2026-12-17T20:37:00Z",
+   "nextRun": "2026-12-18T02:37:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
