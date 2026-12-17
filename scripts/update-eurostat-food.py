@@ -85,6 +85,22 @@ def page_data():
             for k in out[g][n]: out[g][n][k].sort()
     return out, labels
 
+# Pares precio en finca (indice de precio nominal de la produccion agraria, aact_eaa05) <-> precio de fabrica (sts_inppd_m).
+# Solo se emparejan productos de la misma cadena; el resto de sectores no tiene pareja fiable y no se inventa.
+FARM_ITEMS = {'AM110000': 'Animals', 'AM121000': 'Milk', 'AM010000': 'Cereals', 'AM024000': 'Sugar beet', 'AM070000': 'Wine', 'AM180000': 'Output of the agricultural industry'}
+FARM_PAIRS = {'C101': 'AM110000', 'C1011': 'AM110000', 'C105': 'AM121000', 'C106': 'AM010000', 'C109': 'AM010000', 'C1081': 'AM024000', 'C1102': 'AM070000', 'C10': 'AM180000'}
+def farm_page_data():
+    """Indices anuales de precio en finca (2020=100) por geo y producto, para la vista de margenes de la pagina."""
+    out = {}
+    try: recs, labs = M.es('aact_eaa05', nogeo=True, geo=PAGE_GEOS, am_item=list(FARM_ITEMS), p_adj='NP', indic_agr='PRD_BP', unit='I20', sinceTimePeriod='2012')
+    except Exception as e: E.log('  sin indices de precio en finca', repr(e)[-80:]); return out
+    for rec, v in recs:
+        if v is None or int(rec['time']) >= datetime.datetime.now(datetime.timezone.utc).year: continue  # Eurostat publica previsiones del ano en curso: no son datos observados
+        out.setdefault(rec['geo'], {}).setdefault(rec['am_item'], []).append([rec['time'], v])
+    for g in out:
+        for k in out[g]: out[g][k].sort()
+    return out
+
 def write_json(path, doc):
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix('.tmp'); tmp.write_text(json.dumps(doc, ensure_ascii=False, separators=(',', ':')), encoding='utf-8'); tmp.replace(path)
@@ -111,6 +127,7 @@ if __name__ == '__main__':
     if not only and len(countries) < 18: sys.exit('FALLO: pocos paises con datos (%d); se conserva lo anterior' % len(countries))
     E.CFG = {'geo': 'EU27_2020', 'pfx': 'eu'}
     page, labels = page_data()
+    farm = farm_page_data()
     withc10 = [g for g in page if page[g].get('C10', {}).get('ppi')]
     if not only and len(withc10) < 15: sys.exit('FALLO: pocos paises con precios de la industria alimentaria (%d); se conserva lo anterior' % len(withc10))
     # ficheros
@@ -119,7 +136,7 @@ if __name__ == '__main__':
         write_json(ROOT / 'data/eurostat-food-stats.json', _clean_breaks({'schemaVersion': 1, 'generatedAt': now, 'countries': countries, 'log': E.LOG[-30:]}))
         idx = {'schemaVersion': 1, 'generatedAt': now, 'source': {'name': 'Eurostat, short-term business statistics (sts_inppd_m, sts_inpr_m)', 'url': 'https://ec.europa.eu/eurostat/web/short-term-business-statistics', 'license': 'Eurostat reuse policy (Decision 2011/833/EU); cite source'},
                'units': {'ppi': 'Index, 2021=100 (producer prices, domestic market, not seasonally adjusted)', 'prd': 'Index, 2021=100 (production volume, calendar adjusted)'},
-               'nace': NACE_PAGE, 'naceLabels': {n: labels.get(n, n) for n in NACE_PAGE}, 'geos': {}, 'latest': {}}
+               'farmItems': FARM_ITEMS, 'farmPairs': FARM_PAIRS, 'farmUnit': 'Index, 2020=100 (nominal price of agricultural output, annual, observed years only)', 'nace': NACE_PAGE, 'naceLabels': {n: labels.get(n, n) for n in NACE_PAGE}, 'geos': {}, 'latest': {}}
         for g in sorted(page):
             idx['geos'][g] = labels.get('geo:' + g, g)
             row = {}
@@ -128,7 +145,7 @@ if __name__ == '__main__':
                 row[n] = {k: v for k, v in (('pp', ppi[-1][0] if ppi else None), ('pv', ppi[-1][1] if ppi else None), ('py', yoy(ppi)),
                                               ('qp', prd[-1][0] if prd else None), ('qv', prd[-1][1] if prd else None), ('qy', yoy(prd))) if v is not None}
             idx['latest'][g] = row
-            write_json(ROOT / 'data/food-industry' / (g + '.json'), {'schemaVersion': 1, 'generatedAt': now, 'geo': g, 'series': page[g]})
+            write_json(ROOT / 'data/food-industry' / (g + '.json'), {'schemaVersion': 1, 'generatedAt': now, 'geo': g, 'series': page[g], 'farm': farm.get(g, {})})
         write_json(ROOT / 'data/food-industry/index.json', idx)
         mc = {'schemaVersion': 1, 'generatedAt': now, 'source': {'name': 'Eurostat apro_mk_fatprot', 'url': 'https://ec.europa.eu/eurostat/databrowser/view/apro_mk_fatprot/default/table', 'license': 'Eurostat reuse policy (Decision 2011/833/EU); cite source'},
               'note': "Fat and protein content (% of product weight) of raw cows' milk delivered to dairies, latest year published by Eurostat.", 'countries': {}}

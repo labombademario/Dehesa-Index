@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T22:28:37Z",
+ "generatedAt": "2026-12-17T23:44:22Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -2335,7 +2335,7 @@
    "country": "AR",
    "scope": "integrated",
    "institution": "Argentina - Portal de datos abiertos (datos.gob.ar) y Secretaria de Agricultura, Ganaderia y Pesca",
-   "dataset": "Ya integrada (89 series en el catalogo unificado)",
+   "dataset": "Ya integrada (155 series en el catalogo unificado)",
    "products": [
     "barley",
     "cattle",
@@ -2345,6 +2345,7 @@
     "milk",
     "oats",
     "pigs",
+    "potato",
     "poultry",
     "rapeseed",
     "rice",
