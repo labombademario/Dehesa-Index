@@ -7439,6 +7439,13 @@
    },
    "notes": "Totales nacionales de USDA NASS (cultivos, existencias, precios pagados) reordenados desde nass-crops/nass-livestock/nass-prices sin cambiar valores; los indices de precios de produccion (PPI) son del BLS (data/us-ppi.json), sin cambiar valores."
   },
+  "data/eu-regions-eaa-compare.json": {
+   "sources": [
+    "eurostat"
+   ],
+   "default": "eurostat",
+   "notes": "Cambio anual del volumen y del precio de la produccion agraria por region NUTS 2 (aact_eaa05_r) de los ficheros eu-regions-??.json, en un solo ano de referencia; solo reordenados, sin calculo propio."
+  },
   "data/eu-regions-macro.json": {
    "sources": [
     "eurostat"

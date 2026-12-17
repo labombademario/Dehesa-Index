@@ -35,6 +35,14 @@ ok('pagina de region: titulo de hasta 65 caracteres, cifra real en la descripcio
     if (hub && !fs.existsSync('.' + hub + 'index.html')) bad.push(hub); if (u && !(c === 'AU' && r === 'ACT') && !fs.existsSync('.' + u + 'index.html')) bad.push(u); }
   ok('enlaces a paginas estaticas de region: ' + n + ' combinaciones, todas existen', bad.length === 0); if (bad.length) console.log(bad.slice(0, 5)); }
 ok('region-metrics.js: cada metrica lee un fichero que existe', fs.existsSync('js/region-metrics.js') && ['data/drought.json', 'data/cattle-on-feed.json', 'data/other-tax.json', 'data/canada-drought.json', 'data/canada-provinces.json', 'data/au-states.json'].every(f => fs.existsSync(f)));
+// comparacion de regiones entre paises (indices aact_eaa05_r, un solo ano de referencia)
+{ const CP = JSON.parse(fs.readFileSync('data/eu-regions-eaa-compare.json', 'utf8')); const ccs = new Set(CP.rows.map(r => r[0]));
+  ok('comparacion regional: 150+ regiones de 15+ paises en un solo ano', CP.rows.length >= 150 && ccs.size >= 15 && /^20\d\d$/.test(CP.year));
+  ok('comparacion regional: indices razonables (50-200)', CP.rows.every(r => [2, 3].every(i => r[i] > 50 && r[i] < 200)));
+  let bad = 0; for (const r of CP.rows) { const d = JSON.parse(fs.readFileSync('data/eu-regions-' + r[0].toLowerCase() + '.json', 'utf8')); const e = d.regions[r[1]] && d.regions[r[1]].eaaIdx; const v = e && e.AM180000_VOL.find(p => String(p[0]) === String(CP.year)); if (!v || Math.abs(v[1] - r[2]) > 0.01) bad++; }
+  ok('comparacion regional: cada fila coincide con el fichero de su pais', bad === 0);
+  ok('comparacion regional: sin Austria, Belgica, Bulgaria, Portugal ni UK (Eurostat no publica indice regional)', ['AT', 'BE', 'BG', 'PT', 'UK'].every(c => !ccs.has(c)));
+  const rs = fs.readFileSync('js/region.js', 'utf8'); ok('region.js usa la comparacion y la carga con captura de errores', /eu-regions-eaa-compare\.json/.test(rs) && /cmpEaa\(CPD/.test(rs)); }
 const src = fs.readFileSync('js/region.js', 'utf8');
 ok('region.js no usa promesas sin captura de errores en los bloques', /m\[1\]\(x\)\.catch/.test(src));
 console.log('\n' + fail + ' fallos'); process.exit(fail ? 1 : 0);

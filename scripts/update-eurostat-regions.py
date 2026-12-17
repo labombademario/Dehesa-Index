@@ -203,5 +203,9 @@ def main():
         p = outdir / ("eu-regions-%s.json" % cc)
         p.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"); log("escrito", p.name, p.stat().st_size // 1024, "KB")
     (outdir / "eu-regions-log.txt").write_text("\n".join(LOG[-200:]) + "\n", encoding="utf-8")
+    if not only and "--outdir" not in args:   # comparacion de regiones entre paises (index.json derivado de los ficheros recien escritos)
+        import importlib.util
+        sp = importlib.util.spec_from_file_location("regions_eaa_compare", Path(__file__).resolve().parent / "build-regions-eaa-compare.py"); mod = importlib.util.module_from_spec(sp); sp.loader.exec_module(mod)
+        rc = mod.main() or rc
     return rc
 if __name__ == "__main__": sys.exit(main())
