@@ -1,127 +1,127 @@
-21:59:22 nl Rijn Lobith: 918.0 cm, 2142.76 m3/s, estado normal, 80 dias
-21:59:22 nl Waal Tiel: - cm, 1487.44 m3/s, estado normal, 71 dias
-21:59:22 nl Nederrijn Driel: 821.0 cm, 203.9 m3/s, estado normal, 80 dias
-21:59:22 nl Lek Hagestein: 302.0 cm, 152.47 m3/s, estado normal, 80 dias
-21:59:22 nl IJssel Olst: 179.0 cm, 204.58 m3/s, estado low, 62 dias
-21:59:22 nl Maas Venlo: 1123.0 cm, 146.6 m3/s, estado low, 29 dias
-21:59:22 nl Maas Maastricht: 4417.0 cm, 229.18 m3/s, estado None, 29 dias
-21:59:22 nl Maas Eijsden: 4450.0 cm, 160.0 m3/s, estado low, 29 dias
-21:59:22 rivers-nl.json: 8 estaciones, ultima lectura 2026-12-16T22:40
-22:05:16 aviso: fr F700000103 sin historia diaria (https://hubeau.eaufrance.fr/api/v2/hydrometrie/obs_elab?code_entite=F700000103&grandeur_hydro_elab=Q -> presupuesto de tiempo del pais agotado)
-22:05:16 aviso: fr H320000104: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=H320000104&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr F664000104: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=F664000104&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr K418001010: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=K418001010&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr K435001010: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=K435001010&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr K490003010: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=K490003010&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr M530001010: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=M530001010&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr U430001001: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=U430001001&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr V300002002: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=V300002002&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr V401001002: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=V401001002&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr V720001002: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=V720001002&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr O614001001: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=O614001001&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr O900001002: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=O900001002&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr P238001001: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=P238001001&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 aviso: fr B502001001: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=B502001001&format=j -> presupuesto de tiempo del pais agotado
-22:05:16 fr Seine Paris: 100.8 cm, 199.0 m3/s, estado None, 430 dias
-22:05:16 FALLO fr: fr: datos insuficientes (1 estaciones)
-22:07:01 ca Fraser Hope: 334.8 cm, 1110.0 m3/s, estado normal, 75 dias
-22:07:01 ca Thompson Kamloops: 198.7 cm, - m3/s, estado None, 81 dias
-22:07:01 ca Bow Calgary: 77.6 cm, 63.1 m3/s, estado high, 81 dias
-22:07:01 ca Oldman Lethbridge: 22.8 cm, 22.9 m3/s, estado normal, 81 dias
-22:07:01 ca South Saskatchewan Medicine Hat: 237.5 cm, 73.8 m3/s, estado normal, 81 dias
-22:07:01 ca South Saskatchewan Saskatoon: 241.1 cm, 280.0 m3/s, estado high, 81 dias
-22:07:01 ca North Saskatchewan Edmonton: 393.4 cm, 141.0 m3/s, estado normal, 81 dias
-22:07:01 ca Red Emerson: 22832.4 cm, 58.9 m3/s, estado normal, 76 dias
-22:07:01 ca Assiniboine Headingley: 23242.7 cm, 164.0 m3/s, estado high, 74 dias
-22:07:02 ca Peace Peace River: 658.0 cm, 1160.0 m3/s, estado low, 78 dias
-22:07:02 ca Athabasca Athabasca: 148.3 cm, 232.0 m3/s, estado high, 49 dias
-22:07:02 ca Ottawa Britannia: 5824.0 cm, 1120.0 m3/s, estado normal, 32 dias
-22:07:02 ca Saint Lawrence LaSalle: 111.7 cm, 8340.0 m3/s, estado normal, 32 dias
-22:07:02 ca Saint John Fredericton: 239.4 cm, - m3/s, estado None, 16 dias
-22:07:02 ca Grand Galt: 106.6 cm, 49.5 m3/s, estado normal, 32 dias
-22:07:02 rivers-ca.json: 15 estaciones, ultima lectura 2026-12-16T17:35
-22:09:10 be Demer Hasselt: -13.8 cm, 1.66 m3/s, estado low, 430 dias
-22:09:10 be Demer Bilzen: 4106.5 cm, 0.35 m3/s, estado low, 430 dias
-22:09:10 be Dijle Wilsele: 1294.4 cm, 5.27 m3/s, estado normal, 430 dias
-22:09:10 be Zenne Lot: 2316.6 cm, 23.2 m3/s, estado high, 430 dias
-22:09:10 be Grote Nete Geel: 1784.8 cm, 2.79 m3/s, estado normal, 430 dias
-22:09:10 be Kleine Nete Herentals: 1037.3 cm, 3.99 m3/s, estado normal, 430 dias
-22:09:10 be Mandel Oostrozebeke: 819.1 cm, 1.71 m3/s, estado normal, 430 dias
-22:09:10 be Dommel Overpelt: 117.8 cm, 0.592 m3/s, estado low, 430 dias
-22:09:10 be Gete Halen: 2115.5 cm, 2.41 m3/s, estado low, 430 dias
-22:09:10 rivers-be.json: 9 estaciones, ultima lectura 2026-12-16T23:00
-22:10:05 aviso: se Kalix älv Räktfors: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/17/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
-22:10:57 aviso: se Torne älv Kallio 2: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2395/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
-22:11:49 aviso: se Ume älv Granåker: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2237/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
-22:12:41 aviso: se Pite älv Gransel: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1387/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
-22:13:36 aviso: se Indalsälven Fyrås: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2117/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
-22:14:28 aviso: se Ljusnan Nybro: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/740/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
-22:14:28 aviso: se Dalälven Svärdsjö: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2407/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Norrström Karlslund 2: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2139/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Göta älv Moholm: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1221/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Motala ström Tolhem: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2293/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Nyköpingsån Hallbosjön: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1273/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Viskan Åsbro 3: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2201/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Ätran Hillared: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/364/period/corrected- -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Nissan Snapparp: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2340/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Lagan Rörvik: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/200/period/corrected- -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Emån Brusafors: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1622/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Mörrumsån Mörrum: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/186/period/corrected- -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Helge å Möckeln: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1069/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Rönne å Klippan 2: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1635/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 aviso: se Kävlingeån Ellinge: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2126/period/corrected -> presupuesto de tiempo del pais agotado
-22:14:28 FALLO se: se: la API no devolvio ninguna estacion elegida
-22:17:27 fi Tornionjoki Pello: - cm, 327.88 m3/s, estado high, 430 dias
-22:17:27 fi Kemijoki Isohaara: - cm, 461.45 m3/s, estado normal, 430 dias
-22:17:27 fi Ounasjoki Köngäs: - cm, 24.01 m3/s, estado normal, 430 dias
-22:17:27 fi Iijoki Raasakka: - cm, 154.63 m3/s, estado normal, 430 dias
-22:17:27 fi Oulujoki Merikoski: - cm, 199.61 m3/s, estado low, 430 dias
-22:17:27 fi Siikajoki Länkelä: - cm, 70.75 m3/s, estado high, 430 dias
-22:17:27 fi Kalajoki Niskakoski: - cm, 86.0 m3/s, estado high, 430 dias
-22:17:27 fi Ähtävänjoki Herrfors: - cm, 14.05 m3/s, estado low, 430 dias
-22:17:27 fi Lapuanjoki Keppo: - cm, 79.72 m3/s, estado high, 430 dias
-22:17:27 fi Kyrönjoki Skatila: - cm, 66.4 m3/s, estado normal, 430 dias
-22:17:27 fi Kokemäenjoki Harjavalta: - cm, 349.26 m3/s, estado normal, 430 dias
-22:17:27 fi Aurajoki Halinen: - cm, 4.07 m3/s, estado normal, 430 dias
-22:17:27 fi Karjaanjoki Billnäs: - cm, 29.21 m3/s, estado normal, 430 dias
-22:17:27 fi Vantaa Oulunkylä: - cm, 13.39 m3/s, estado normal, 430 dias
-22:17:27 fi Porvoonjoki Vakkola: - cm, 9.4 m3/s, estado normal, 430 dias
-22:17:27 fi Vuoksi Tainionkoski: - cm, 772.39 m3/s, estado high, 430 dias
-22:17:27 fi Simojoki Simo: - cm, 115.0 m3/s, estado high, 430 dias
-22:17:27 rivers-fi.json: 17 estaciones, ultima lectura 2026-12-15T00:00
-22:17:34 aviso: ie Nore Brownsbarn: ultima lectura 2026-12-10T08:45, antigua
-22:17:44 ie Shannon Castleconnell: 51.6 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Shannon Athlone: 396.2 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Suir Clonmel: 81.9 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Barrow Royal Oak: 110.9 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Boyne Slane Castle: 95.9 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Blackwater Ballyduff: 84.1 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Moy Rahans: 113.8 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Erne Foalies Bridge: 73.9 cm, - m3/s, estado None, 78 dias
-22:17:44 ie Slaney Rafter Bridge: 133.6 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Lee Waterworks Weir: 100.5 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Feale Ferry Bridge: 210.5 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Fergus Ennis Bridge: 113.3 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Bandon Curranure: 74.4 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Liffey Leixlip: 64.8 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Finn Ballybofey: 88.2 cm, - m3/s, estado None, 81 dias
-22:17:44 ie Suck Willsbrook: 99.1 cm, - m3/s, estado None, 34 dias
-22:17:44 rivers-ie.json: 16 estaciones, ultima lectura 2026-12-16T22:15
-22:18:25 pl Wisła Zawichost: 202.0 cm, 170.0 m3/s, estado low, 51 dias
-22:18:25 pl Wisła Sandomierz: 89.0 cm, 124.0 m3/s, estado low, 51 dias
-22:18:25 pl Wisła Warszawa-Bulwary: 136.0 cm, 234.0 m3/s, estado None, 51 dias
-22:18:25 pl Wisła Włocławek: 114.0 cm, 381.0 m3/s, estado low, 36 dias
-22:18:25 pl Wisła Tczew: 263.0 cm, 397.0 m3/s, estado low, 51 dias
-22:18:25 pl Odra Racibórz-Miedonia: 160.0 cm, 35.8 m3/s, estado normal, 51 dias
-22:18:25 pl Odra Malczyce: 225.0 cm, 110.0 m3/s, estado normal, 51 dias
-22:18:25 pl Odra Głogów: 218.0 cm, 101.0 m3/s, estado normal, 51 dias
-22:18:25 pl Odra Gozdowice: 237.0 cm, 248.0 m3/s, estado low, 51 dias
-22:18:25 pl Odra Słubice: 156.0 cm, 169.0 m3/s, estado low, 51 dias
-22:18:25 pl Warta Poznań: 174.0 cm, 51.2 m3/s, estado low, 51 dias
-22:18:25 pl Warta Gorzów Wielkopolski: 211.0 cm, 111.0 m3/s, estado low, 51 dias
-22:18:25 pl Bug Wyszków: 225.0 cm, 41.9 m3/s, estado low, 51 dias
-22:18:25 pl Narew Wizna: 202.0 cm, 35.2 m3/s, estado low, 51 dias
-22:18:25 pl San Rzuchów: 214.0 cm, 32.5 m3/s, estado low, 51 dias
-22:18:25 pl Noteć Ujście: 192.0 cm, 10.5 m3/s, estado normal, 51 dias
-22:18:25 rivers-pl.json: 16 estaciones, ultima lectura 2026-12-16T21:50
-22:18:25 aviso: paises sin actualizar (se conserva lo publicado): fr, se
+11:57:35 nl Rijn Lobith: 911.0 cm, 2079.01 m3/s, estado normal, 81 dias
+11:57:35 nl Waal Tiel: - cm, 1495.42 m3/s, estado normal, 72 dias
+11:57:35 nl Nederrijn Driel: 825.0 cm, 153.69 m3/s, estado normal, 81 dias
+11:57:35 nl Lek Hagestein: 297.0 cm, 163.08 m3/s, estado normal, 81 dias
+11:57:35 nl IJssel Olst: 188.0 cm, 204.58 m3/s, estado low, 63 dias
+11:57:35 nl Maas Venlo: 1131.0 cm, 198.8 m3/s, estado low, 30 dias
+11:57:35 nl Maas Maastricht: 4417.0 cm, 229.18 m3/s, estado None, 29 dias
+11:57:35 nl Maas Eijsden: 4448.0 cm, 197.3 m3/s, estado low, 30 dias
+11:57:35 rivers-nl.json: 8 estaciones, ultima lectura 2026-12-17T12:40
+12:02:42 aviso: fr V300002002 sin historia diaria (https://hubeau.eaufrance.fr/api/v2/hydrometrie/obs_elab?code_entite=V300002002&grandeur_hydro_elab=Q -> presupuesto de tiempo del pais agotado)
+12:02:42 aviso: fr V401001002: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=V401001002&format=j -> presupuesto de tiempo del pais agotado
+12:02:42 aviso: fr V720001002: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=V720001002&format=j -> presupuesto de tiempo del pais agotado
+12:02:42 aviso: fr O614001001: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=O614001001&format=j -> presupuesto de tiempo del pais agotado
+12:02:42 aviso: fr O900001002: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=O900001002&format=j -> presupuesto de tiempo del pais agotado
+12:02:42 aviso: fr P238001001: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=P238001001&format=j -> presupuesto de tiempo del pais agotado
+12:02:42 aviso: fr B502001001: https://hubeau.eaufrance.fr/api/v2/hydrometrie/referentiel/stations?code_station=B502001001&format=j -> presupuesto de tiempo del pais agotado
+12:02:42 fr Seine Paris: 92.6 cm, 190.0 m3/s, estado low, 430 dias
+12:02:42 fr Seine Vernon: 334.3 cm, 301.0 m3/s, estado low, 430 dias
+12:02:42 fr Marne Gournay-sur-Marne: 134.8 cm, 45.2 m3/s, estado low, 430 dias
+12:02:42 fr Loire Gien: 10.1 cm, 185.0 m3/s, estado low, 430 dias
+12:02:42 fr Loire Orléans: -35.2 cm, 178.0 m3/s, estado normal, 430 dias
+12:02:42 fr Loire Tours: 118.2 cm, 206.0 m3/s, estado low, 430 dias
+12:02:42 fr Loire Montjean: -81.1 cm, 344.0 m3/s, estado low, 430 dias
+12:02:42 fr Saône Mâcon: 185.7 cm, 387.0 m3/s, estado normal, 430 dias
+12:02:42 fr Rhône Lyon: - cm, 538.0 m3/s, estado None, 29 dias
+12:02:42 rivers-fr.json: 9 estaciones, ultima lectura 2026-12-17T12:45
+12:05:28 ca Fraser Hope: 328.9 cm, 1060.0 m3/s, estado normal, 76 dias
+12:05:28 ca Thompson Kamloops: 197.6 cm, - m3/s, estado None, 82 dias
+12:05:28 ca Bow Calgary: 74.6 cm, 63.1 m3/s, estado high, 82 dias
+12:05:28 ca Oldman Lethbridge: 20.6 cm, 22.9 m3/s, estado normal, 82 dias
+12:05:28 ca South Saskatchewan Medicine Hat: 223.3 cm, 73.8 m3/s, estado normal, 82 dias
+12:05:28 ca South Saskatchewan Saskatoon: 238.2 cm, 258.0 m3/s, estado normal, 82 dias
+12:05:28 ca North Saskatchewan Edmonton: 387.7 cm, 141.0 m3/s, estado normal, 82 dias
+12:05:28 ca Red Emerson: 22827.0 cm, 56.0 m3/s, estado normal, 77 dias
+12:05:29 ca Assiniboine Headingley: 23237.5 cm, 157.0 m3/s, estado high, 74 dias
+12:05:29 ca Peace Peace River: 677.1 cm, 1410.0 m3/s, estado low, 79 dias
+12:05:29 ca Athabasca Athabasca: 157.4 cm, 232.0 m3/s, estado high, 50 dias
+12:05:29 ca Ottawa Britannia: 5827.6 cm, 1180.0 m3/s, estado normal, 33 dias
+12:05:29 ca Saint Lawrence LaSalle: 115.1 cm, 8460.0 m3/s, estado normal, 33 dias
+12:05:29 ca Saint John Fredericton: 259.6 cm, - m3/s, estado None, 17 dias
+12:05:29 ca Grand Galt: 101.6 cm, 44.1 m3/s, estado normal, 33 dias
+12:05:29 rivers-ca.json: 15 estaciones, ultima lectura 2026-12-17T07:35
+12:07:24 be Demer Hasselt: -15.3 cm, 1.55 m3/s, estado low, 430 dias
+12:07:24 be Demer Bilzen: 4105.6 cm, 0.326 m3/s, estado low, 430 dias
+12:07:24 be Dijle Wilsele: 1289.3 cm, 4.64 m3/s, estado low, 430 dias
+12:07:24 be Zenne Lot: 2318.6 cm, 23.2 m3/s, estado high, 430 dias
+12:07:24 be Grote Nete Geel: 1783.0 cm, 2.69 m3/s, estado normal, 430 dias
+12:07:24 be Kleine Nete Herentals: 1035.6 cm, 3.83 m3/s, estado normal, 430 dias
+12:07:24 be Mandel Oostrozebeke: 817.4 cm, 1.44 m3/s, estado low, 430 dias
+12:07:24 be Dommel Overpelt: 118.0 cm, 0.6 m3/s, estado low, 430 dias
+12:07:24 be Gete Halen: 2111.7 cm, 2.21 m3/s, estado low, 430 dias
+12:07:24 rivers-be.json: 9 estaciones, ultima lectura 2026-12-17T13:00
+12:08:17 aviso: se Kalix älv Räktfors: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/17/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
+12:09:09 aviso: se Torne älv Kallio 2: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2395/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
+12:10:00 aviso: se Ume älv Granåker: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2237/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
+12:10:52 aviso: se Pite älv Gransel: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1387/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
+12:11:44 aviso: se Indalsälven Fyrås: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2117/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
+12:12:35 aviso: se Ljusnan Nybro: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/740/period/corrected-archive/data.json -> <HTTPError 406: 'Not Acceptable'>
+12:12:35 aviso: se Dalälven Svärdsjö: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2407/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Norrström Karlslund 2: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2139/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Göta älv Moholm: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1221/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Motala ström Tolhem: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2293/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Nyköpingsån Hallbosjön: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1273/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Viskan Åsbro 3: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2201/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Ätran Hillared: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/364/period/corrected- -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Nissan Snapparp: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2340/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Lagan Rörvik: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/200/period/corrected- -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Emån Brusafors: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1622/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Mörrumsån Mörrum: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/186/period/corrected- -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Helge å Möckeln: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1069/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Rönne å Klippan 2: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/1635/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 aviso: se Kävlingeån Ellinge: https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/2126/period/corrected -> presupuesto de tiempo del pais agotado
+12:12:35 FALLO se: se: la API no devolvio ninguna estacion elegida
+12:20:28 fi Tornionjoki Pello: - cm, 326.82 m3/s, estado high, 430 dias
+12:20:28 fi Kemijoki Isohaara: - cm, 539.34 m3/s, estado high, 430 dias
+12:20:28 fi Ounasjoki Köngäs: - cm, 24.61 m3/s, estado normal, 430 dias
+12:20:28 fi Iijoki Raasakka: - cm, 107.7 m3/s, estado normal, 430 dias
+12:20:28 fi Oulujoki Merikoski: - cm, 201.96 m3/s, estado low, 430 dias
+12:20:28 fi Siikajoki Länkelä: - cm, 85.01 m3/s, estado high, 430 dias
+12:20:28 fi Kalajoki Niskakoski: - cm, 65.35 m3/s, estado high, 430 dias
+12:20:28 fi Ähtävänjoki Herrfors: - cm, 15.29 m3/s, estado normal, 430 dias
+12:20:28 fi Lapuanjoki Keppo: - cm, 86.66 m3/s, estado high, 430 dias
+12:20:28 fi Kyrönjoki Skatila: - cm, 62.32 m3/s, estado normal, 430 dias
+12:20:28 fi Kokemäenjoki Harjavalta: - cm, 371.69 m3/s, estado normal, 430 dias
+12:20:28 fi Aurajoki Halinen: - cm, 3.9 m3/s, estado normal, 430 dias
+12:20:28 fi Karjaanjoki Billnäs: - cm, 28.98 m3/s, estado normal, 430 dias
+12:20:28 fi Vantaa Oulunkylä: - cm, 15.52 m3/s, estado normal, 430 dias
+12:20:28 fi Porvoonjoki Vakkola: - cm, 9.6 m3/s, estado normal, 430 dias
+12:20:28 fi Vuoksi Tainionkoski: - cm, 740.27 m3/s, estado high, 430 dias
+12:20:28 fi Simojoki Simo: - cm, 126.94 m3/s, estado high, 430 dias
+12:20:28 rivers-fi.json: 17 estaciones, ultima lectura 2026-12-16T00:00
+12:20:34 aviso: ie Nore Brownsbarn: ultima lectura 2026-12-10T08:45, antigua
+12:20:42 ie Shannon Castleconnell: 50.7 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Shannon Athlone: 395.8 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Suir Clonmel: 76.8 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Barrow Royal Oak: 115.6 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Boyne Slane Castle: 96.6 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Blackwater Ballyduff: 75.4 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Moy Rahans: 112.7 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Erne Foalies Bridge: 67.2 cm, - m3/s, estado None, 79 dias
+12:20:42 ie Slaney Rafter Bridge: 148.9 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Lee Waterworks Weir: 101.3 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Feale Ferry Bridge: 243.5 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Fergus Ennis Bridge: 136.4 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Bandon Curranure: 74.8 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Liffey Leixlip: 62.6 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Finn Ballybofey: 84.7 cm, - m3/s, estado None, 82 dias
+12:20:42 ie Suck Willsbrook: 95.8 cm, - m3/s, estado None, 35 dias
+12:20:42 rivers-ie.json: 16 estaciones, ultima lectura 2026-12-17T12:15
+12:21:26 pl Wisła Zawichost: 208.0 cm, 181.0 m3/s, estado low, 52 dias
+12:21:26 pl Wisła Sandomierz: 90.0 cm, 125.0 m3/s, estado low, 52 dias
+12:21:26 pl Wisła Warszawa-Bulwary: 138.0 cm, 240.0 m3/s, estado None, 52 dias
+12:21:26 pl Wisła Włocławek: 111.0 cm, 369.0 m3/s, estado low, 37 dias
+12:21:26 pl Wisła Tczew: 270.0 cm, 412.0 m3/s, estado low, 52 dias
+12:21:26 pl Odra Racibórz-Miedonia: 176.0 cm, 45.0 m3/s, estado normal, 52 dias
+12:21:26 pl Odra Malczyce: 273.0 cm, 148.0 m3/s, estado high, 52 dias
+12:21:26 pl Odra Głogów: 213.0 cm, 96.7 m3/s, estado normal, 52 dias
+12:21:26 pl Odra Gozdowice: 240.0 cm, 254.0 m3/s, estado low, 52 dias
+12:21:26 pl Odra Słubice: 174.0 cm, 192.0 m3/s, estado normal, 52 dias
+12:21:26 pl Warta Poznań: 175.0 cm, 51.7 m3/s, estado low, 52 dias
+12:21:26 pl Warta Gorzów Wielkopolski: 214.0 cm, 114.0 m3/s, estado low, 52 dias
+12:21:26 pl Bug Wyszków: 228.0 cm, 42.5 m3/s, estado low, 52 dias
+12:21:26 pl Narew Wizna: 204.0 cm, 35.8 m3/s, estado low, 52 dias
+12:21:26 pl San Rzuchów: 215.0 cm, 33.2 m3/s, estado low, 52 dias
+12:21:26 pl Noteć Ujście: 192.0 cm, 10.5 m3/s, estado normal, 52 dias
+12:21:26 rivers-pl.json: 16 estaciones, ultima lectura 2026-12-17T11:50
+12:21:26 aviso: paises sin actualizar (se conserva lo publicado): se
