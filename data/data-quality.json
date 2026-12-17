@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T00:00:01Z",
+ "generatedAt": "2026-12-17T05:45:21Z",
  "summary": {
   "files": 104,
   "errors": 0,
@@ -329,7 +329,7 @@
     "points": 6760,
     "lines": 0
    },
-   "generatedAt": "2026-12-10T07:43:14Z",
+   "generatedAt": "2026-12-17T00:18:33Z",
    "info": [
     "ES/es-es-st-orgprod-r2000: salto 57 -> 2098 en 2018 (mediana previa 57) [KNOWN_VERIFIED_ANOMALY]",
     "ES/es-es-st-orgprod-r2000: salto 2098 -> 2030 en 2019 (mediana previa 57) [KNOWN_VERIFIED_ANOMALY]"
@@ -363,7 +363,7 @@
     "points": 17010,
     "lines": 0
    },
-   "generatedAt": "2026-12-10T07:57:43Z",
+   "generatedAt": "2026-12-17T00:37:52Z",
    "info": [
     "BG/bg-es-st-orgprod-p0000: salto 30154 -> 33296 en 2019 (mediana previa 1.08e+03) [KNOWN_VERIFIED_ANOMALY]",
     "BG/bg-es-st-orgprod-p0000: salto 33296 -> 29289 en 2020 (mediana previa 1.08e+03) [KNOWN_VERIFIED_ANOMALY]"
@@ -594,7 +594,7 @@
     "points": 4375,
     "lines": 0
    },
-   "generatedAt": "2026-12-10T07:44:53Z",
+   "generatedAt": "2026-12-17T00:23:18Z",
    "info": [],
    "nWarnings": 12,
    "nErrors": 0
@@ -2115,12 +2115,12 @@
    ],
    "stats": {
     "series": 2217,
-    "points": 417851,
+    "points": 419055,
     "lines": 0
    },
-   "generatedAt": "2026-11-22T17:25:28Z",
+   "generatedAt": "2026-12-17T01:42:48Z",
    "info": [],
-   "nWarnings": 171,
+   "nWarnings": 166,
    "nErrors": 0
   },
   {
