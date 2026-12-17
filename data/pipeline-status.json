@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T00:29:00Z",
+ "generatedAt": "2026-12-17T00:46:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 330,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-16T19:26:12.363618+00:00",
   "repoGeneratedAt": "2026-12-16T19:26:12.363618+00:00",
-  "checkedAt": "2026-12-17T00:29:00Z"
+  "checkedAt": "2026-12-17T00:46:00Z"
  },
  "pipelines": [
   {
@@ -1616,7 +1616,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-17T00:23:19Z"
+     "lastChange": "2026-12-17T00:36:54Z"
     }
    ],
    "last": {
@@ -3240,14 +3240,14 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-12T09:54:43Z",
-    "durationSec": 60,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48960245978"
+    "startedAt": "2026-12-17T00:36:07Z",
+    "durationSec": 55,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49942842029"
    },
    "recent": {
     "runs": 10,
-    "success": 6,
-    "failed": 3
+    "success": 7,
+    "failed": 2
    },
    "status": "ok",
    "expectedEveryHours": 120.0
@@ -3656,9 +3656,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-10T07:53:17Z",
-    "durationSec": 275,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48499546870"
+    "startedAt": "2026-12-17T00:35:16Z",
+    "durationSec": 161,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49942709122"
    },
    "recent": {
     "runs": 10,
@@ -5579,7 +5579,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-17T00:23:19Z"
+     "lastChange": "2026-12-17T00:36:54Z"
     }
    ],
    "last": {
@@ -5639,11 +5639,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-17T00:04:24Z"
+     "lastChange": "2026-12-17T00:36:54Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-17T00:04:24Z"
+     "lastChange": "2026-12-17T00:36:54Z"
     },
     {
      "path": "data/products"
@@ -5654,7 +5654,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-17T00:07:54Z"
+     "lastChange": "2026-12-17T00:32:18Z"
     },
     {
      "path": "data/source-candidates.json",
