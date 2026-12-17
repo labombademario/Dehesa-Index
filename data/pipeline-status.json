@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T19:13:00Z",
+ "generatedAt": "2026-12-17T19:20:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 331,
+  "ok": 332,
   "late": 2,
-  "error": 19,
+  "error": 18,
   "not_run": 0,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-17T17:55:31.643964+00:00",
   "repoGeneratedAt": "2026-12-17T17:55:31.643964+00:00",
-  "checkedAt": "2026-12-17T19:13:00Z"
+  "checkedAt": "2026-12-17T19:20:00Z"
  },
  "pipelines": [
   {
@@ -2061,9 +2061,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-12T06:08:47Z",
-    "durationSec": 38,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48939980825"
+    "startedAt": "2026-12-17T19:15:03Z",
+    "durationSec": 39,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50135772734"
    },
    "recent": {
     "runs": 10,
@@ -5652,7 +5652,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-17T19:00:45Z"
+     "lastChange": "2026-12-17T19:16:37Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5740,8 +5740,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50057467559"
    },
    "recent": {
-    "runs": 10,
-    "success": 8,
+    "runs": 9,
+    "success": 7,
     "failed": 0
    },
    "status": "ok",
@@ -5869,7 +5869,7 @@
    "crons": [
     "15 7,10,13,16,19 * * 4,5"
    ],
-   "nextRun": "2026-12-17T19:15:00Z",
+   "nextRun": "2026-12-18T07:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5884,7 +5884,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 12.0
+   "expectedEveryHours": 3.0
   },
   {
    "workflow": "update-poland-eurostat.yml",
@@ -6109,8 +6109,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48735307429"
    },
    "recent": {
-    "runs": 10,
-    "success": 7,
+    "runs": 9,
+    "success": 6,
     "failed": 3
    },
    "status": "ok",
@@ -6264,19 +6264,18 @@
    "nextRun": "2026-12-24T07:35:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T14:33:30Z",
-    "durationSec": 463,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50077011270",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR: no se pudo leer la pagina: GET https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/cultivos-herbaceos/cereales/balances-de-gestion-de-cereales -> <urlopen error timed out>"
+    "startedAt": "2026-12-17T19:17:51Z",
+    "durationSec": 67,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50077011270"
    },
    "recent": {
     "runs": 10,
-    "success": 7,
-    "failed": 3
+    "success": 8,
+    "failed": 2
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0
   },
   {
@@ -6520,8 +6519,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-17T15:15:28Z",
-    "durationSec": 52,
+    "startedAt": "2026-12-17T19:17:52Z",
+    "durationSec": 50,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50085899574",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR de validacion: 2026-08 ovino heads: las comunidades suman 515310.0 y el nacional 509527.0"
    },
@@ -7247,13 +7246,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-11T07:16:02Z",
-    "durationSec": 76,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48734913194"
+    "startedAt": "2026-12-17T19:15:19Z",
+    "durationSec": 60,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50135827862"
    },
    "recent": {
-    "runs": 7,
-    "success": 7,
+    "runs": 8,
+    "success": 8,
     "failed": 0
    },
    "status": "ok",
@@ -7434,13 +7433,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-11T07:19:00Z",
-    "durationSec": 31,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48735310872"
+    "startedAt": "2026-12-17T19:21:10Z",
+    "durationSec": 38,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50137016589"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -8204,15 +8203,15 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-17T16:00:10Z",
-    "durationSec": 227,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50095368169",
+    "startedAt": "2026-12-11T02:51:21Z",
+    "durationSec": 165,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48701373514",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · AVISO boletin no leido: 032023boletinpreciosdelvinodel16al22deenero.pdf sin cifras"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 4,
-    "failed": 6
+    "failed": 5
    },
    "status": "error",
    "expectedEveryHours": 168.0
