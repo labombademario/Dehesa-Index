@@ -49562,6 +49562,7 @@ novillo_canal_us,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,345.14,USD,cwt
 novillo_vivo_us,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,217,USD,cwt,daily,verified,2026-12-04T11:39:51Z,directional,
 novillos_ni,uk,daera_ni,2026-12-01,2026-12-12,2026-12-12,6.19,GBP,kg,weekly,verified,2026-12-12T09:37:01Z,directional,
 novillos_r3_ni,uk,daera_ni,2026-12-01,2026-12-12,2026-12-12,6.228,GBP,kg,weekly,verified,2026-12-12T09:37:01Z,directional,
+oliva,eu,eu_agrifood,2026-12-01,2026-12-17,2026-12-17,311.29,EUR,100kg,weekly,verified,2026-12-17T18:53:40.382Z,directional,
 paleta_cerdo,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,92.28,USD,cwt,daily,verified,2026-12-04T11:39:51Z,directional,
 panceta_cerdo,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,64.72,USD,cwt,daily,verified,2026-12-04T11:39:51Z,directional,
 petroleo_brent,eu,eia,2026-12-01,2026-12-04,2026-12-10,99.13,USD,barril,weekly,verified,2026-12-10T05:43:13.234Z,directional,

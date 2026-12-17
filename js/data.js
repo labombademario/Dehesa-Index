@@ -319,43 +319,43 @@
       products: [
         { nameKey: 'maiz', caUnitKey: 'tonelada', caKgPerUnit: 1000, imperialUnitKey: 'bushel', imperialKgPerUnit: 25.401, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 4.47, changePct: -7.07, history: [4.31, 4.48, 4.28, 4.26, 4.45, 4.81, 4.47], currency: 'USD', kgPerUnit: 25.401 },
-          eu: { price: 258, changePct: 1.1765, history: [259, 260, 259, 259, 259, 259, 257, 255, 250, 253, 255, 258], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 257, changePct: -0.3876, history: [260, 259, 259, 259, 259, 257, 255, 250, 253, 255, 258, 257], currency: 'EUR', kgPerUnit: 1000 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 1000 },
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS' }, eu: { type: 'referencia', market: 'Comisión Europea (maíz pienso, mercado de Zaragoza, salida de silo)' } } },
         { nameKey: 'trigo', caUnitKey: 'tonelada', caKgPerUnit: 1000, imperialUnitKey: 'bushel', imperialKgPerUnit: 27.2155, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 6.04, changePct: -4.13, history: [5.7, 5.88, 5.7, 6.06, 6.23, 6.3, 6.04], currency: 'USD', kgPerUnit: 27.2155 },
-          eu: { price: 274.6, changePct: 0.9188, history: [262.7, 264.1, 266, 271.8, 274.11, 270.8, 266.8, 263.9, 263.6, 267.5, 272.1, 274.6], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 276.5, changePct: 0.6919, history: [264.1, 266, 271.8, 274.11, 270.8, 266.8, 263.9, 263.6, 267.5, 272.1, 274.6, 276.5], currency: 'EUR', kgPerUnit: 1000 },
           uk: { price: 215.00, changePct: -0.3, history: [217.80, 217.20, 216.60, 216.10, 215.90, 215.65, 215.00], currency: 'GBP', kgPerUnit: 1000 },
           countryFactors: { es: 1, fr: 0.894, de: 0.901, it: 0.961 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 1000 },
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS' }, eu: { type: 'referencia', market: 'Comisión Europea (trigo panificable, mercado de Zaragoza, salida de silo)' }, uk: { type: 'futuro', market: 'AHDB (trigo pienso, entrega nov. 2026)' } } },
         // Trigo duro: referencia de España (Sevilla); Italia y otros países publican sus propios mercados. Las cifras de muestra las sustituye el script con datos reales
         { nameKey: 'trigo_duro', imperialUnitKey: 'bushel', imperialKgPerUnit: 27.2155, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
-          eu: { price: 282, changePct: 0, history: [268, 270, 270, 278, 283, 290, 288, 282, 282, 282, 282, 282], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 282, changePct: 0, history: [270, 270, 278, 283, 290, 288, 282, 282, 282, 282, 282, 282], currency: 'EUR', kgPerUnit: 1000 },
           quoteTypes: { eu: { type: 'referencia', market: 'Comisión Europea (trigo duro, mercado de Sevilla, salida de silo)' } } },
         { nameKey: 'arroz', imperialUnitKey: 'cwt', imperialKgPerUnit: 45.359, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 13.2, changePct: 3.94, history: [11.4, 11.3, 11.7, 11.7, 12.8, 12.7, 13.2], currency: 'USD', kgPerUnit: 45.359 },
-          eu: { price: 328.64, changePct: 0, history: [451.68, 334.37, 334.37, 334.37, 327.53, 314.29, 328.64, 328.64, 328.64, 328.64, 328.64, 328.64], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 328.64, changePct: 0, history: [334.37, 334.37, 334.37, 327.53, 314.29, 328.64, 328.64, 328.64, 328.64, 328.64, 328.64, 328.64], currency: 'EUR', kgPerUnit: 1000 },
           quoteTypes: { us: { type: 'referencia', market: 'USDA NASS' }, eu: { type: 'referencia', market: 'Comisión Europea (arroz cáscara japónica, España)' } } },
         // Cebada y avena: EE. UU. (USDA NASS, precio recibido) y Europa (Comisión Europea). Las cifras de muestra las sustituyen los scripts con datos reales
         { nameKey: 'cebada', caUnitKey: 'tonelada', caKgPerUnit: 1000, imperialUnitKey: 'bushel', imperialKgPerUnit: 21.7724, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 5.3, changePct: -5.02, history: [5.58, 5.35, 5.47, 5.51, 5.55, 5.58, 5.3], currency: 'USD', kgPerUnit: 21.7724 },
-          eu: { price: 257, changePct: 1.9841, history: [235, 235, 238, 243, 246, 245, 245, 240, 237, 248, 252, 257], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 255, changePct: -0.7782, history: [235, 238, 243, 246, 245, 245, 240, 237, 248, 252, 257, 255], currency: 'EUR', kgPerUnit: 1000 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 1000 },
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS' }, eu: { type: 'referencia', market: 'Comisión Europea (cebada pienso, mercado de Lleida, salida de silo)' } } },
         { nameKey: 'avena', caUnitKey: 'tonelada', caKgPerUnit: 1000, imperialUnitKey: 'bushel', imperialKgPerUnit: 14.515, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 3.17, changePct: 2.26, history: [3.17, 3.21, 3.25, 3.1, 3.02, 3.1, 3.17], currency: 'USD', kgPerUnit: 14.515 },
-          eu: { price: 139.72, changePct: -10.0669, history: [127.87, 127.98, 130.92, 125.52, 124.71, 131.04, 127.38, 123.88, 135.05, 134.91, 155.36, 139.72], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 140.19, changePct: 0.3364, history: [127.98, 130.92, 125.52, 124.71, 131.04, 127.38, 123.88, 135.05, 134.91, 155.36, 139.72, 140.19], currency: 'EUR', kgPerUnit: 1000 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 1000 },
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS' }, eu: { type: 'referencia', market: 'Comisión Europea (avena pienso, agregado UE)' } } },
         // Colza: EE. UU. (USDA NASS, canola) y Europa; centeno: solo Europa (NASS dejó de publicarlo en 1976) (Comisión Europea)
         { nameKey: 'colza', caUnitKey: 'tonelada', caKgPerUnit: 1000, imperialUnitKey: 'cwt', imperialKgPerUnit: 45.359, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 24, changePct: 3.45, history: [22.6, 27.5, 27.7, 26.6, 25.7, 23.2, 24], currency: 'USD', kgPerUnit: 45.359 },
-          eu: { price: 502.83, changePct: 0.1254, history: [476.36, 475.27, 479.51, 477.07, 476.14, 499.75, 493.56, 492.8, 494.44, 493.82, 502.2, 502.83], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 498.13, changePct: -0.9347, history: [475.27, 479.51, 477.07, 476.14, 499.75, 493.56, 492.8, 494.44, 493.82, 502.2, 502.83, 498.13], currency: 'EUR', kgPerUnit: 1000 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 1000 },
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS (canola)' }, eu: { type: 'referencia', market: 'Comisión Europea (colza, España, media nacional)' } } },
         { nameKey: 'centeno', imperialUnitKey: 'bushel', imperialKgPerUnit: 25.401, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
-          eu: { price: 165.12, changePct: 6.4878, history: [153.9, 152.65, 154.02, 160.03, 161.12, 161.68, 156.93, 158.26, 158.76, 154.44, 155.06, 165.12], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 163.74, changePct: -0.8358, history: [152.65, 154.02, 160.03, 161.12, 161.68, 156.93, 158.26, 158.76, 154.44, 155.06, 165.12, 163.74], currency: 'EUR', kgPerUnit: 1000 },
           quoteTypes: { eu: { type: 'referencia', market: 'Comisión Europea (centeno panificable, agregado UE)' } } },
         { nameKey: 'soja_grano', caUnitKey: 'tonelada', caKgPerUnit: 1000, imperialUnitKey: 'bushel', imperialKgPerUnit: 27.2155, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 11.8, changePct: -3.28, history: [11.2, 11.6, 11.3, 11.6, 12.1, 12.2, 11.8], currency: 'USD', kgPerUnit: 27.2155 },
@@ -412,11 +412,11 @@
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS (precio recibido, leche total)' }, eu: { type: 'referencia', market: 'Comisión Europea (leche cruda de vaca, España)' }, uk: { type: 'referencia', market: 'Defra (precio medio en granja del Reino Unido)' } } },
         // Mantequilla y leche desnatada en polvo: solo dato de Europa (agregado UE de la Comisión). Las cifras de muestra las sustituye el script con datos reales
         { nameKey: 'mantequilla', imperialUnitKey: 'lb', imperialKgPerUnit: 0.453592, metricUnitKey: '100kg', metricKgPerUnit: 100,
-          eu: { price: 383.78, changePct: -4.2441, history: [416.42, 425.4, 412.54, 414.03, 398.53, 406, 395.69, 405.49, 407.14, 407.68, 400.79, 383.78], currency: 'EUR', kgPerUnit: 100 },
+          eu: { price: 388.91, changePct: 1.3367, history: [425.4, 412.54, 414.03, 398.53, 406, 395.69, 405.49, 407.14, 407.68, 400.79, 383.78, 388.91], currency: 'EUR', kgPerUnit: 100 },
           quoteTypes: { eu: { type: 'referencia', market: 'Comisión Europea (mantequilla, agregado UE)' } } },
         { nameKey: 'leche_polvo', imperialUnitKey: 'lb', imperialKgPerUnit: 0.453592, metricUnitKey: '100kg', metricKgPerUnit: 100,
           us: { price: 2.055, changePct: -0.48, history: [2.03, 2.12, 2.17, 2.185, 2.165, 2.105, 2.155, 2.205, 2.13, 2.065, 2.065, 2.055], currency: 'USD', kgPerUnit: 0.453592 },
-          eu: { price: 365.75, changePct: 0.1643, history: [308.73, 311.02, 321.06, 326.01, 327.63, 341.23, 342.7, 352.78, 353.45, 358.95, 365.15, 365.75], currency: 'EUR', kgPerUnit: 100 },
+          eu: { price: 361.93, changePct: -1.0444, history: [311.02, 321.06, 326.01, 327.63, 341.23, 342.7, 352.78, 353.45, 358.95, 365.15, 365.75, 361.93], currency: 'EUR', kgPerUnit: 100 },
           quoteTypes: { us: { type: 'referencia', market: 'USDA AMS (leche desnatada en polvo, Este y Centro, calor bajo/medio, punto medio del rango)' }, eu: { type: 'referencia', market: 'Comisión Europea (leche desnatada en polvo, agregado UE)' } } }
       ]
     },
@@ -425,9 +425,9 @@
       products: [
         { nameKey: 'vaca', caUnitKey: 'cwt', caKgPerUnit: 45.359, imperialUnitKey: 'cwt', imperialKgPerUnit: 45.359, metricUnitKey: '100kg', metricKgPerUnit: 100,
           us: { price: 227, changePct: 0.44, history: [245, 256, 258, 249, 234, 226, 227], currency: 'USD', kgPerUnit: 45.359 },
-          eu: { price: 616.29, changePct: 0.9087, history: [614.67, 611.29, 605.72, 605.93, 610.4, 614.39, 612.92, 614.44, 614.76, 614.32, 610.74, 616.29], currency: 'EUR', kgPerUnit: 100 },
+          eu: { price: 623.99, changePct: 1.2494, history: [611.29, 605.72, 605.93, 610.4, 614.39, 612.92, 614.44, 614.76, 614.32, 610.74, 616.29, 623.99], currency: 'EUR', kgPerUnit: 100 },
           footnoteKey: 'vaca',
-          countryFactors: { es: 1, de: 1.085, fr: 1.034, it: 1.026 },
+          countryFactors: { es: 1, de: 1.07, fr: 1.022, it: 1.013 },
           uk: { price: 620.00, changePct: 0.4, history: [610, 612, 614, 616, 618, 619, 620], currency: 'GBP', kgPerUnit: 100 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 45.359 },
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS (precio recibido, novillos y novillas, peso vivo)' }, eu: { type: 'referencia', market: 'Comisión Europea (vacuno, España, machos jóvenes A-R3)' }, uk: { type: 'referencia', market: 'AHDB (GB deadweight, todas las categorías prime)' } } },
@@ -445,7 +445,7 @@
       products: [
         { nameKey: 'cerdo', caUnitKey: 'cwt', caKgPerUnit: 45.359, imperialUnitKey: 'cwt', imperialKgPerUnit: 45.359, metricUnitKey: '100kg', metricKgPerUnit: 100,
           us: { price: 57.6, changePct: -11.11, history: [67.8, 68.5, 69.4, 71, 70.5, 64.8, 57.6], currency: 'USD', kgPerUnit: 45.359 },
-          eu: { price: 140.8, changePct: -1.1583, history: [178.56, 175.56, 172.68, 170.37, 168.22, 163.93, 160.25, 155.86, 153.31, 146.3, 142.45, 140.8], currency: 'EUR', kgPerUnit: 100 },
+          eu: { price: 139.17, changePct: -1.1577, history: [175.56, 172.68, 170.37, 168.22, 163.93, 160.25, 155.86, 153.31, 146.3, 142.45, 140.8, 139.17], currency: 'EUR', kgPerUnit: 100 },
           uk: { price: 180.84, changePct: 0.2, history: [179.20, 179.50, 179.80, 180.10, 180.30, 180.40, 180.84], currency: 'GBP', kgPerUnit: 100 },
           footnoteKey: 'cerdo',
           countryFactors: { es: 1, de: 0.911, fr: 1.193, it: 1.353 },
@@ -461,10 +461,10 @@
       products: [
         { nameKey: 'cordero', caUnitKey: 'cwt', caKgPerUnit: 45.359, imperialUnitKey: 'cwt', imperialKgPerUnit: 45.359, metricUnitKey: '100kg', metricKgPerUnit: 100,
           us: { price: 189, changePct: 0, history: [169, 181, 181, 189, 194, 189, 189], currency: 'USD', kgPerUnit: 45.359 },
-          eu: { price: 1270.8, changePct: 1.1864, history: [1011.8, 1031.8, 1052.5, 1061.6, 1097.9, 1122.3, 1153, 1184.3, 1210.5, 1244.2, 1255.9, 1270.8], currency: 'EUR', kgPerUnit: 100 },
+          eu: { price: 1287, changePct: 1.2748, history: [1031.8, 1052.5, 1061.6, 1097.9, 1122.3, 1153, 1184.3, 1210.5, 1244.2, 1255.9, 1270.8, 1287], currency: 'EUR', kgPerUnit: 100 },
           uk: { price: 724.00, changePct: 1.5, history: [705, 710, 714, 717, 719, 721, 724], currency: 'GBP', kgPerUnit: 100 },
           footnoteKey: 'cordero',
-          countryFactors: { es: 1, de: 0.791, fr: 0.798, it: 0.668 },
+          countryFactors: { es: 1, de: 0.769, fr: 0.799, it: 0.66 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 45.359 },
           quoteTypes: { us: { type: 'referencia', market: 'USDA NASS (precio recibido, corderos, peso vivo)' }, ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, eu: { type: 'referencia', market: 'Comisión Europea (ovino, España, cordero pesado)' }, uk: { type: 'referencia', market: 'AHDB (GB deadweight, cordero NSL)' } } }
       ]
@@ -475,14 +475,14 @@
         // huevos: docena EE. UU. = 0,6804 kg (huevo grande, mínimo USDA de 24 oz/docena) para comparar con la UE en €/100 kg; es una aproximación por tamaño, no un peso medio real
         { nameKey: 'huevos', caUnitKey: 'docena', caKgPerUnit: 0.6804, imperialUnitKey: 'docena', imperialKgPerUnit: 0.6804, metricUnitKey: '100kg', metricKgPerUnit: 100,
           us: { price: 0.61, changePct: -6.3, history: [0.56, 0.56, 0.53, 0.78, 0.77, 0.65, 0.61], currency: 'USD', kgPerUnit: 0.6804 },
-          eu: { price: 220.61, changePct: 0, history: [242.27, 245.69, 248.31, 249.65, 252.28, 249.16, 245.3, 247.02, 230.91, 221.38, 220.61, 220.61], currency: 'EUR', kgPerUnit: 100 },
-          countryFactors: { es: 1, de: 1.007, fr: 1.141, it: 1.372 },
+          eu: { price: 206.86, changePct: -6.2327, history: [245.69, 248.31, 249.65, 252.28, 249.16, 245.3, 247.02, 230.91, 221.38, 220.61, 220.61, 206.86], currency: 'EUR', kgPerUnit: 100 },
+          countryFactors: { es: 1, de: 1.047, fr: 1.204, it: 1.468 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 0.6804 },
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS (precio recibido, huevos de mesa)' }, eu: { type: 'referencia', market: 'Comisión Europea (huevos, España, gallinas en jaula)' } } },
         { nameKey: 'pollo', caUnitKey: 'kg', caKgPerUnit: 1, imperialUnitKey: 'lb', imperialKgPerUnit: 0.453592, metricUnitKey: 'kg', metricKgPerUnit: 1,
           us: { price: 0.65, changePct: 0, history: [0.68, 0.71, 0.7, 0.66, 0.65, 0.65, 0.65], currency: 'USD', kgPerUnit: 0.453592 },
-          eu: { price: 2.3636, changePct: 0.987, history: [2.3507, 2.3364, 2.3531, 2.3386, 2.3503, 2.3503, 2.3498, 2.3407, 2.3297, 2.3297, 2.3405, 2.3636], currency: 'EUR', kgPerUnit: 1 },
-          countryFactors: { es: 1, de: 1.929, fr: 1.565, it: 1.603 },
+          eu: { price: 2.3535, changePct: -0.4273, history: [2.3364, 2.3531, 2.3386, 2.3503, 2.3503, 2.3498, 2.3407, 2.3297, 2.3297, 2.3405, 2.3636, 2.3535], currency: 'EUR', kgPerUnit: 1 },
+          countryFactors: { es: 1, de: 1.938, fr: 1.572, it: 1.61 },
           ca: { price: 0, changePct: 0, history: [0, 0], currency: 'CAD', kgPerUnit: 1 },
           quoteTypes: { ca: { type: 'referencia', market: 'Statistics Canada (precio pagado al productor, provincia de referencia)' }, us: { type: 'referencia', market: 'USDA NASS (precio recibido, broilers, peso vivo)' }, eu: { type: 'referencia', market: 'Comisión Europea (pollo, España, broiler entero 65 %)' } } }
       ]
@@ -497,7 +497,7 @@
           quoteTypes: { us: { type: 'referencia', market: 'USDA NASS (precio recibido, broilers, peso vivo)' }, eu: { type: 'indice', market: 'Comisión Europea (índices regionales)' } } },
         { nameKey: 'harina_soja', imperialUnitKey: 'ton_corta', imperialKgPerUnit: 907.185, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 360.67, changePct: -2.54, history: [379.08, 384.14, 364.06, 361.13, 383.37, 362.8, 343.6, 331.5, 339.7, 344.46, 370.06, 360.67], currency: 'USD', kgPerUnit: 907.185 },
-          eu: { price: 443.1, changePct: -0.9279, history: [409.67, 424.84, 422.46, 435.07, 439.21, 435.06, 424.73, 417.4, 426.12, 434.85, 447.25, 443.1], currency: 'EUR', kgPerUnit: 1000 },
+          eu: { price: 434.89, changePct: -1.8529, history: [424.84, 422.46, 435.07, 439.21, 435.06, 424.73, 417.4, 426.12, 434.85, 447.25, 443.1, 434.89], currency: 'EUR', kgPerUnit: 1000 },
           footnoteKey: 'harina_soja',
           uk: { price: 355.00, changePct: 5.65, history: [340, 343, 346, 349, 351, 353, 355], currency: 'GBP', kgPerUnit: 1000 },
           quoteTypes: { us: { type: 'referencia', market: 'USDA AMS (harina de soja, Iowa, FOB, 46,5-48 % de proteína)' }, eu: { type: 'referencia', market: 'Comisión Europea (harina de soja, España, media nacional)' }, uk: { type: 'indice', market: 'Farmers Weekly (mercado del Reino Unido)' } } }
@@ -538,7 +538,7 @@
       products: [
         { nameKey: 'oliva', imperialUnitKey: 'gal', imperialKgPerUnit: 3.41, metricUnitKey: '100kg', metricKgPerUnit: 100,
           us: { price: 27.50, changePct: 0.4, history: [26.20, 26.60, 26.90, 27.10, 27.25, 27.40, 27.50], currency: 'USD', kgPerUnit: 3.41 },
-          eu: { price: 316.5, changePct: 0.6807, history: [347.03, 346.89, 344.84, 343.19, 331.86, 326.35, 323.89, 316.51, 309.76, 310.04, 314.36, 316.5], currency: 'EUR', kgPerUnit: 100 },
+          eu: { price: 305.28, changePct: -1.9307, history: [344.84, 343.19, 331.86, 326.35, 323.89, 316.51, 309.76, 310.04, 314.36, 316.5, 311.29, 305.28], currency: 'EUR', kgPerUnit: 100 },
           footnoteKey: 'aceite',
           countryFactors: { es: 1, it: 1.39 } }
       ]
@@ -755,8 +755,8 @@
     'cereales-trigo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal del trigo blando panificable (milling wheat) en el mercado de Zaragoza (España), salida de silo tras almacenamiento en camión, EUR/tonelada. Es un mercado regional, no la media nacional ni un futuro de Euronext. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:27.217Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:43.546Z'
     },
     'cereales-maiz-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
@@ -791,8 +791,8 @@
     'cereales-maiz-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal del maíz pienso en el mercado de Zaragoza (España), salida de silo tras almacenamiento en camión, EUR/tonelada. Es un mercado regional, no la media nacional (la media nacional del portal está desactualizada) ni un futuro de Euronext. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:25.276Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:41.485Z'
     },
     'lacteos-leche-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
@@ -809,7 +809,7 @@
       sourceId: 'european_commission', frequency: 'monthly',
       methodology: 'Comisión Europea, Milk Market Observatory (Agri-food Data Portal): precio mensual de la leche cruda de vaca pagada al productor en España, EUR/100 kg, último mes completo. Las cifras del último mes pueden ser provisionales. Es la referencia española; no es la media de la UE. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
       comparability: 'directional', observationDate: '2026-11-30', publicationDate: '2026-12-04',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:43.491Z'
+      status: 'verified', verifiedAt: '2026-12-17T18:54:01.497Z'
     },
     'fertilizantes-urea-us': {
       sourceId: 'dtn_fertilizer', frequency: 'weekly',
@@ -1010,8 +1010,8 @@
     'porcino-cerdo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de la canal de cerdo clasificada S (≥60 % magro) en España, EUR/100 kg de canal. Es la referencia española; no es la media de la UE. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:19.079Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:34.867Z'
     },
     'ganado-vaca-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
@@ -1021,14 +1021,14 @@
     'ganado-vaca-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de la canal de macho joven (categoría A, conformación R3, la referencia UE) en España, EUR/100 kg de canal. No es vaca de desecho ni la media de la UE. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:21.979Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:37.815Z'
     },
     'ovino-cordero-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de la canal de cordero pesado en España, EUR/100 kg de canal. No es la media de la UE ni cordero ligero. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:22.276Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:38.099Z'
     },
     'avicultura-pollo-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
@@ -1038,26 +1038,26 @@
     'avicultura-pollo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio de venta semanal del pollo broiler entero (65 % de rendimiento) en España; el portal lo da en moneda nacional (EUR) por 100 kg y se divide entre 100 para expresarlo en EUR/kg. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:22.600Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:38.434Z'
     },
     'azucar-azucar-eu': {
       sourceId: 'eu_agrifood', frequency: 'monthly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio mensual medio del azúcar en la UE (contratos mensuales), EUR/tonelada. Es la media de la UE, no un precio de España. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
       comparability: 'directional', observationDate: '2026-08', publicationDate: '2026-10-27',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:23.106Z'
+      status: 'verified', verifiedAt: '2026-12-17T18:53:39.000Z'
     },
     'aceite-oliva-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal medio nacional del aceite de oliva virgen extra (hasta 0,8 %) en España, EUR/100 kg. No es la media de la UE. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-11-29', publicationDate: '2026-12-04',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:24.283Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:40.382Z'
     },
     'cereales-arroz-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal medio del arroz cáscara (paddy) tipo japónica en España, EUR/tonelada. No es la media de la UE ni arroz índica. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:24.575Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:40.723Z'
     },
     'avicultura-huevos-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
@@ -1067,20 +1067,20 @@
     'avicultura-huevos-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de los huevos de gallinas en jaula (Cage) en España, EUR/100 kg de huevos (el portal no lo da por docena). No es la media de la UE. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:22.886Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:38.746Z'
     },
     'fertilizantes-dap-eu': {
       sourceId: 'eu_agrifood', frequency: 'monthly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio mensual agregado de los fertilizantes fosfatados (P) en varios mercados de la UE, EUR/tonelada, a partir de servicios de inteligencia de mercado. NO es DAP: la Comisión no especifica el producto, así que no es comparable con DAP ni con el índice DTN. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
       comparability: 'not_comparable', observationDate: '2026-11', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:43.015Z'
+      status: 'verified', verifiedAt: '2026-12-17T18:54:00.945Z'
     },
     'fertilizantes-potasa-eu': {
       sourceId: 'eu_agrifood', frequency: 'monthly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio mensual agregado de los fertilizantes potásicos (K) en varios mercados de la UE, EUR/tonelada, a partir de servicios de inteligencia de mercado. NO es MOP: la Comisión no especifica el producto, así que no es comparable con MOP ni con el índice DTN. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
       comparability: 'not_comparable', observationDate: '2026-11', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:43.236Z'
+      status: 'verified', verifiedAt: '2026-12-17T18:54:01.211Z'
     },
     'pienso-harina_soja-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
@@ -1090,32 +1090,32 @@
     'pienso-harina_soja-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de la harina de soja de 40-50 % de proteína en España (media, salida de fábrica), EUR/tonelada. Sustituye a la referencia anterior de colza en Euronext. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:43.760Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:54:01.793Z'
     },
     'cereales-cebada-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de la cebada pienso en el mercado de Lleida (España), salida de silo tras almacenamiento en camión, EUR/tonelada. Es un mercado regional, no la media nacional ni un futuro de Euronext. El portal no publica cebada pienso en Zaragoza. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:28.589Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:45.059Z'
     },
     'cereales-avena-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal del agregado de la UE de avena pienso en la fase «entrega al primer comprador» (silo o industria), EUR/tonelada. Desde agosto de 2026 la Comisión dejó de publicar la «media nacional» de los cereales; esta serie empieza el 9-8-2026 y no se empalma con la anterior. España no publica avena en el portal. Es el agregado de la Comisión, no una media calculada por Dehesa Index. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:33.878Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:50.732Z'
     },
     'cereales-centeno-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal del agregado de la UE de centeno panificable en la fase «entrega al primer comprador» (silo o industria), EUR/tonelada. Desde agosto de 2026 la Comisión dejó de publicar la «media nacional» de los cereales; se usa esta fase, publicada desde 2023, sin empalmarla con la anterior. España no publica centeno en el portal. Es el agregado de la Comisión, no una media calculada por Dehesa Index. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:39.427Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:57.058Z'
     },
     'lacteos-mantequilla-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de la mantequilla, agregado de la UE calculado por la Comisión, EUR/100 kg. No es un futuro ni una media calculada por Dehesa Index. La serie de España tiene huecos de varias semanas. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:41.064Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:58.900Z'
     },
     'lacteos-leche_polvo-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
@@ -1125,20 +1125,20 @@
     'lacteos-leche_polvo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de la leche desnatada en polvo (SMP), agregado de la UE calculado por la Comisión, EUR/100 kg. No es un futuro ni una media calculada por Dehesa Index. La serie de España tiene huecos de varias semanas. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:42.794Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:54:00.689Z'
     },
     'cereales-colza-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal de la colza en España (media nacional, salida de silo del agricultor), EUR/tonelada. No es la media de la UE ni el futuro de Euronext. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:34.148Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:51.017Z'
     },
     'cereales-trigo_duro-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
       methodology: 'Comisión Europea, Agri-food Data Portal: precio semanal del trigo duro en el mercado de Sevilla (España), salida de silo tras almacenamiento en camión, EUR/tonelada. Es un mercado regional, no la media nacional (la media nacional del portal está desactualizada) ni un futuro. Italia, el mayor productor de la UE, publica sus propios mercados (Bolonia, Roma, Foggia…): se ven al elegir Italia y en la página de Europa. La API no publica fecha de publicación: se registra el día en que se recuperó por primera vez.',
-      comparability: 'directional', observationDate: '2026-12-06', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-11T07:02:27.908Z'
+      comparability: 'directional', observationDate: '2026-12-13', publicationDate: '2026-12-17',
+      status: 'verified', verifiedAt: '2026-12-17T18:53:44.294Z'
     }
   };
 

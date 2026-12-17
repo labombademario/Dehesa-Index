@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-17T18:38:24.254Z",
+  "generatedAt": "2026-12-17T18:54:04.597Z",
   "engine": "Dehesa Intelligence Engine 2.0",
   "methodology": {
     "noSyntheticSeries": true,
@@ -1858,14 +1858,14 @@
       "frequency": "weekly",
       "unit": "100kg",
       "currency": "EUR",
-      "latest": 316.51,
-      "observationDate": "2026-11-01",
-      "periodChangePct": -7.774119292520176,
+      "latest": 311.29,
+      "observationDate": "2026-12-01",
+      "periodChangePct": -1.6492369909323457,
       "yoyPct": null,
-      "volatility": 0.05613319760655387,
-      "points": 242,
+      "volatility": 0.056030144382277096,
+      "points": 243,
       "coverageStart": "2006-10-01",
-      "coverageEnd": "2026-11-01",
+      "coverageEnd": "2026-12-01",
       "status": "verified",
       "comparability": "directional"
     },
