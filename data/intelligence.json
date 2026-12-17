@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-16T22:41:37.019Z",
+  "generatedAt": "2026-12-17T00:36:45.159Z",
   "engine": "Dehesa Intelligence Engine 2.0",
   "methodology": {
     "noSyntheticSeries": true,
@@ -2812,7 +2812,7 @@
       "observationDate": "2026-12-01",
       "periodChangePct": -1.0176118094124664,
       "yoyPct": null,
-      "volatility": 0.06715508134948925,
+      "volatility": 0.06551842247427983,
       "points": 72,
       "coverageStart": "2021-01-01",
       "coverageEnd": "2026-12-01",
