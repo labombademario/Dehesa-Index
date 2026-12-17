@@ -1,19 +1,19 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T14:27:29Z",
+ "generatedAt": "2026-12-17T19:25:02Z",
  "facts": [
   {
    "id": "eu",
    "file": "eu/index.json",
-   "date": "2026-12-06",
-   "series": 616,
+   "date": "2026-12-13",
+   "series": 617,
    "families": 21
   },
   {
    "id": "drought",
    "file": "drought.json",
-   "date": "2026-12-08",
-   "pctD1": 34.06
+   "date": "2026-12-15",
+   "pctD1": 32.67
   },
   {
    "id": "cattle",
@@ -26,10 +26,10 @@
   {
    "id": "exports",
    "file": "export-sales.json",
-   "date": "2026-12-03",
+   "date": "2026-12-10",
    "commodity": "All Wheat",
    "unit": "Metric Tons",
-   "netSales": 399883
+   "netSales": 493945
   }
  ]
 }
