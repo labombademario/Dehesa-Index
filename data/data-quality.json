@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T17:42:07Z",
+ "generatedAt": "2026-12-18T21:55:14Z",
  "summary": {
   "files": 105,
   "errors": 0,
@@ -114,7 +114,7 @@
     "points": 1044,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T19:02:39Z",
+   "generatedAt": "2026-12-18T18:57:40Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -192,7 +192,7 @@
     "points": 21157,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T07:29:24Z",
+   "generatedAt": "2026-12-18T20:29:31Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -208,7 +208,7 @@
     "points": 9357,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T07:44:07Z",
+   "generatedAt": "2026-12-18T20:38:52Z",
    "info": [
     "AT/at-slaughter-ths_hd-b4110: salto 246 -> 248 en 2013 (mediana previa 0.01) [KNOWN_VERIFIED_ANOMALY]"
    ],
@@ -263,7 +263,7 @@
     "points": 12027,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T07:48:49Z",
+   "generatedAt": "2026-12-18T20:51:49Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -302,10 +302,10 @@
    ],
    "stats": {
     "series": 952,
-    "points": 56492,
+    "points": 56574,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T08:07:32Z",
+   "generatedAt": "2026-12-18T21:15:43Z",
    "info": [
     "IT/it-es-eaa-am021100: salto 6.44 -> 21.84 en 1986 (mediana previa 0.27) [KNOWN_VERIFIED_ANOMALY]",
     "IT/it-es-eaa-am021100: salto 21.84 -> 23.12 en 1987 (mediana previa 0.27) [KNOWN_VERIFIED_ANOMALY]"
@@ -574,7 +574,7 @@
     "points": 39987,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T08:09:45Z",
+   "generatedAt": "2026-12-18T21:18:52Z",
    "info": [
     "BE/be-eus-poultry-exp_xeu-a5130pn: salto 53300.0 -> 1245700.0 en 2007 (mediana previa 2.9e+04) [KNOWN_VERIFIED_ANOMALY]"
    ],
@@ -720,10 +720,10 @@
    ],
    "stats": {
     "series": 922,
-    "points": 33824,
+    "points": 33920,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T08:10:14Z",
+   "generatedAt": "2026-12-18T21:18:58Z",
    "info": [
     "PL/pl-es-crop-i1130-area: salto 6200.0 -> 7600.0 en 2016 (mediana previa 300) [KNOWN_VERIFIED_ANOMALY]",
     "PL/pl-es-crop-i1130-area: salto 7600.0 -> 9330.0 en 2017 (mediana previa 300) [KNOWN_VERIFIED_ANOMALY]"
@@ -1015,7 +1015,7 @@
     "points": 1923,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T21:56:10Z",
+   "generatedAt": "2026-12-18T20:29:35Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1031,7 +1031,7 @@
     "points": 5720,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T21:55:33Z",
+   "generatedAt": "2026-12-18T20:29:07Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1047,7 +1047,7 @@
     "points": 7733,
     "lines": 0
    },
-   "generatedAt": "2026-12-12T07:45:41Z",
+   "generatedAt": "2026-12-18T19:51:42Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1091,7 +1091,7 @@
     "points": 20254,
     "lines": 0
    },
-   "generatedAt": "2026-12-12T08:22:35Z",
+   "generatedAt": "2026-12-18T20:44:28Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1104,10 +1104,10 @@
    "warnings": [],
    "stats": {
     "series": 704,
-    "points": 23040,
+    "points": 23046,
     "lines": 0
    },
-   "generatedAt": "2026-12-12T08:12:00Z",
+   "generatedAt": "2026-12-18T20:29:14Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1155,7 +1155,7 @@
     "points": 9683,
     "lines": 0
    },
-   "generatedAt": "2026-12-12T07:45:13Z",
+   "generatedAt": "2026-12-18T19:50:06Z",
    "info": [],
    "nWarnings": 15,
    "nErrors": 0
@@ -1992,10 +1992,10 @@
    "warnings": [],
    "stats": {
     "series": 14,
-    "points": 3468,
+    "points": 3482,
     "lines": 0
    },
-   "generatedAt": "2026-12-12T07:02:39Z",
+   "generatedAt": "2026-12-18T18:50:10Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
