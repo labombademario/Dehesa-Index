@@ -1,2 +1,12 @@
 clave BDL_CLIENT_ID: presente
-OK Polonia regiones: 75 indicadores, 16 voivodias
+censo/precision: census-treatments-other-crops omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641530?unit-level=0&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-treatments-farms-cereal omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641532?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-treatments-farms-vegetables omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641533?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-treatments-farms-other-crops omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641535?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-machines-tractors omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641445?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-machines-combine-harvesters-cereals omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641446?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-machines-field-crop-sprayers omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641450?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-machines-farms-tractors omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641452?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-machines-farms-combine-harvesters-cereals omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641453?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+censo/precision: census-machines-farms-field-crop-sprayers omitido (https://bdl.stat.gov.pl/api/v1/data/by-variable/1641457?unit-level=2&format=json&lang=en&page-size=100 -> HTTP Error 500)
+OK Polonia regiones: 65 indicadores, 16 voivodias
