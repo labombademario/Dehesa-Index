@@ -18,7 +18,7 @@
  "summary": {
   "files": 209,
   "excluded": 0,
-  "rows": 76920
+  "rows": 76923
  },
  "files": [
   {
@@ -509,13 +509,13 @@
    "unit": "mmbtu",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 1561,
+   "rows": 1562,
    "first": "1997-01-10",
    "last": "2026-12-15",
    "csv": "data/pack/us/gas_natural.csv",
    "xlsx": "data/pack/us/gas_natural.xlsx",
-   "csvBytes": 280894,
-   "xlsxBytes": 75765
+   "csvBytes": 281074,
+   "xlsxBytes": 75811
   },
   {
    "product": "gasolina_base_us",
@@ -571,13 +571,13 @@
    "unit": "gal",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 1708,
+   "rows": 1709,
    "first": "1994-03-21",
-   "last": "2026-12-07",
+   "last": "2026-12-14",
    "csv": "data/pack/us/diesel.csv",
    "xlsx": "data/pack/us/diesel.xlsx",
-   "csvBytes": 315901,
-   "xlsxBytes": 82549
+   "csvBytes": 316086,
+   "xlsxBytes": 82599
   },
   {
    "product": "ddgs_us",
@@ -2814,13 +2814,13 @@
    "unit": "litro",
    "currency": "EUR",
    "frequency": "weekly",
-   "rows": 1096,
+   "rows": 1097,
    "first": "2005-01-03",
-   "last": "2026-12-07",
+   "last": "2026-12-14",
    "csv": "data/pack/eu/diesel.csv",
    "xlsx": "data/pack/eu/diesel.xlsx",
-   "csvBytes": 234374,
-   "xlsxBytes": 65498
+   "csvBytes": 234588,
+   "xlsxBytes": 65546
   },
   {
    "product": "harina_pescado",
