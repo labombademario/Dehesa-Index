@@ -2,7 +2,7 @@
 
 Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estado, la duracion y la proxima ejecucion de cada uno estan en `data/pipeline-status.json`.
 
-365 workflows (314 generados desde `sources.yml`, 51 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
+369 workflows (318 generados desde `sources.yml`, 51 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
 
 ## Hallazgos a revisar (no son fallos: un script o una salida compartida puede ser intencionado)
 
@@ -199,6 +199,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-eurostat-depth.yml | generado | semanal (2,5) | detect-revisions.py, gen-workflows.py, update-eurostat-depth.py | eurostat-depth-stats.json | finish, validate-files |
 | update-eurostat-eu.yml | generado | semanal (2,5) | detect-revisions.py, gen-workflows.py, update-eurostat-eu.py | eurostat-eu-stats.json, eurostat-eu2-stats.json, eurostat-eu3-stats.json … | finish, validate-files |
 | update-eurostat-fish.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-eurostat-fish.py | eurostat-fish-stats.json | finish, validate-files |
+| update-eurostat-food.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-eurostat-food.py | eurostat-food-stats.json, food-industry/index.json, milk-composition.json | finish, validate-files |
 | update-eurostat-more.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-eurostat-more.py | eurostat-more-stats.json | finish, validate-files |
 | update-eurostat-structure.yml | generado | semanal (3) | detect-revisions.py, gen-workflows.py, update-eurostat-structure.py | eurostat-structure-stats.json | finish, validate-files |
 | update-eurostat-structure2.yml | generado | semanal (3) | detect-revisions.py, gen-workflows.py, update-eurostat-structure.py | eurostat-structure2-stats.json | finish, validate-files |
@@ -245,6 +246,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-it-istat-2.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-it-istat-2.py | italy-istat/agritourism.json, italy-istat/comuni.json, italy-istat/crops-prov.json … | finish, validate-files |
 | update-it-istat-more.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-it-istat-more.py | italy-istat-more-stats.json | finish, validate-files |
 | update-it-istat.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-it-istat.py | italy-istat/fertilisers.json, italy-istat/herds.json, italy-istat/pesticides.json … | finish, validate-files |
+| update-it-province-crops.yml | generado | mensual | gen-workflows.py, update-it-province-crops.py, validate-data.py | - | finish |
 | update-it-province.yml | generado | mensual | gen-workflows.py, update-it-province.py, validate-data.py | - | finish |
 | update-it-water-severity.yml | generado | semanal (1,4) | detect-revisions.py, gen-workflows.py, update-it-severity.py | it-water-severity.json | finish, validate-files |
 
@@ -305,6 +307,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-el-ghg-agri.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-eu-ghg-agri.py | el-ghg-agri.json | finish, validate-files |
 | update-el-more.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-el-more.py | greece-more-stats.json | finish, validate-files |
 | update-embalses.yml | generado | semanal (3,4) | detect-revisions.py, gen-workflows.py, update-embalses.py | spain-reservoirs-points.json, spain-reservoirs.json | finish, validate-files |
+| update-endpoint-watch.yml | generado | semanal (3) | check-endpoints.py, detect-revisions.py, gen-workflows.py | endpoint-watch.json | finish, validate-files |
 | update-energy-markets.yml | a mano | semanal (3,5) | update-eia-energy-markets.mjs, update-worldbank-gas-eu.py | - | finish, price-engine, publish |
 | update-energy.yml | a mano | semanal (5) | sync-diesel-trust.mjs, update-ec-diesel-eu.py, update-eia-diesel-us.mjs | - | price-engine, publish |
 | update-export-sales.yml | a mano | 2 veces/semana | update-export-sales.mjs | export-sales.json | finish, validate-files |
@@ -343,6 +346,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-mb-cattle.yml | generado | 2 veces/semana | detect-revisions.py, gen-workflows.py, update-mb-cattle.py | mb-markets/cattle.json | finish, validate-files |
 | update-mb-grains.yml | generado | 3 veces/semana | detect-revisions.py, gen-workflows.py, update-mb-grains.py | mb-markets/grains.json | finish, validate-files |
 | update-mb-smallstock.yml | generado | 3 veces/semana | detect-revisions.py, gen-workflows.py, update-mb-smallstock.py | mb-markets/hogs.json, mb-markets/sheep-goat.json | finish, validate-files |
+| update-miel-mapa.yml | generado | semanal (5) | detect-revisions.py, gen-workflows.py, update-miel-mapa.py | miel-es.json | finish, validate-files |
 | update-nordic-weather.yml | generado | diaria | detect-revisions.py, gen-workflows.py, update-nordic-weather.py | dk-weather.json, se-weather.json | finish, validate-files |
 | update-partner-tariffs.yml | a mano | mensual | detect-revisions.py, update-partner-tariffs.py | tariffs-ca.json, tariffs-eu.json, tariffs-mx.json | finish, publish, validate-files |
 | update-poland-eurostat.yml | generado | semanal (2,5) | detect-revisions.py, gen-workflows.py, update-poland-eurostat.py | poland-eurostat-stats.json | finish, validate-files |

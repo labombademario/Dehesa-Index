@@ -350,7 +350,8 @@
  {
   "q": "tiempo mañana",
   "lang": "es",
-  "none": true
+  "top": 1,
+  "u": "^region\\.html"
  },
  {
   "q": "bitcoin",

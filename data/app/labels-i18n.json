@@ -12310,5 +12310,221 @@
   "es": "Gruyère suave: precio al consumo (OFAG)",
   "fr": "Gruyère doux : prix de détail (OFAG)",
   "it": "Gruyère dolce: prezzo al dettaglio (UFAG)"
+ },
+ "Common wheat and spelt (EUR million, current prices, Eurostat)": {
+  "en": "Common wheat and spelt (EUR million, current prices, Eurostat)",
+  "es": "Trigo blando y espelta (millones de EUR, precios corrientes, Eurostat)",
+  "fr": "Blé tendre et épeautre (millions d'EUR, prix courants, Eurostat)",
+  "it": "Frumento tenero e spelta (milioni di EUR, prezzi correnti, Eurostat)"
+ },
+ "Durum wheat (EUR million, current prices, Eurostat)": {
+  "en": "Durum wheat (EUR million, current prices, Eurostat)",
+  "es": "Trigo duro (millones de EUR, precios corrientes, Eurostat)",
+  "fr": "Blé dur (millions d'EUR, prix courants, Eurostat)",
+  "it": "Frumento duro (milioni di EUR, prezzi correnti, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Cereals (including seeds), Nominal price (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Cereals (including seeds), Nominal price (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Cereales (incluidas las semillas), precio nominal (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Céréales (semences comprises), prix nominal (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Cereali (comprese le sementi), prezzo nominale (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Cereals (including seeds), Volume (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Cereals (including seeds), Volume (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Cereales (incluidas las semillas), volumen (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Céréales (semences comprises), volume (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Cereali (comprese le sementi), volume (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Fruit, Nominal price (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Fruit, Nominal price (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Frutas, precio nominal (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Fruits, prix nominal (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Frutta, prezzo nominale (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Fruit, Volume (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Fruit, Volume (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Frutas, volumen (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Fruits, volume (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Frutta, volume (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Total crop, including fruit and vegetables, Nominal price (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Total crop, including fruit and vegetables, Nominal price (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Total de cultivos, incluidas frutas y hortalizas, precio nominal (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Total des cultures, fruits et légumes compris, prix nominal (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Totale delle colture, compresi frutta e ortaggi, prezzo nominale (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Total crop, including fruit and vegetables, Volume (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Total crop, including fruit and vegetables, Volume (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Total de cultivos, incluidas frutas y hortalizas, volumen (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Total des cultures, fruits et légumes compris, volume (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Totale delle colture, compresi frutta e ortaggi, volume (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Vegetables and horticultural products, Nominal price (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Vegetables and horticultural products, Nominal price (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Hortalizas y productos hortícolas, precio nominal (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Légumes et produits horticoles, prix nominal (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Ortaggi e prodotti orticoli, prezzo nominale (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Vegetables and horticultural products, Volume (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Vegetables and horticultural products, Volume (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Hortalizas y productos hortícolas, volumen (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Légumes et produits horticoles, volume (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Ortaggi e prodotti orticoli, volume (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Wine, Nominal price (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Wine, Nominal price (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Vino, precio nominal (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Vin, prix nominal (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Vino, prezzo nominale (indice, 2020=100, Eurostat)"
+ },
+ "Economic accounts for agriculture, index: Wine, Volume (Index, 2020=100, Eurostat)": {
+  "en": "Economic accounts for agriculture, index: Wine, Volume (Index, 2020=100, Eurostat)",
+  "es": "Cuentas económicas de la agricultura, índice: Vino, volumen (índice, 2020=100, Eurostat)",
+  "fr": "Comptes économiques de l'agriculture, indice : Vin, volume (indice, 2020=100, Eurostat)",
+  "it": "Conti economici dell'agricoltura, indice: Vino, volume (indice, 2020=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Manufacture of bakery and farinaceous products (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Manufacture of bakery and farinaceous products (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Fabricación de productos de panadería y pastas alimenticias (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Fabrication de produits de boulangerie-pâtisserie et de pâtes alimentaires (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Produzione di prodotti da forno e farinacei (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Manufacture of beverages (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Manufacture of beverages (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Fabricación de bebidas (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Fabrication de boissons (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Produzione di bevande (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Manufacture of dairy products (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Manufacture of dairy products (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Fabricación de productos lácteos (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Fabrication de produits laitiers (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Produzione di prodotti lattiero-caseari (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Manufacture of food products (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Manufacture of food products (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Industria de la alimentación (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Industries alimentaires (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Industrie alimentari (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Manufacture of grain mill products, starches and starch products (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Manufacture of grain mill products, starches and starch products (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Fabricación de productos de molinería, almidones y productos amiláceos (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Fabrication de produits du travail des grains, d'amidon et de produits amylacés (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Produzione di prodotti della macinazione, amidi e prodotti amidacei (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Manufacture of other food products (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Manufacture of other food products (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Fabricación de otros productos alimenticios (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Fabrication d'autres produits alimentaires (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Produzione di altri prodotti alimentari (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Manufacture of prepared animal feeds (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Manufacture of prepared animal feeds (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Fabricación de productos para la alimentación animal (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Fabrication d'aliments pour animaux (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Produzione di prodotti per l'alimentazione degli animali (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Manufacture of vegetable and animal oils and fats (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Manufacture of vegetable and animal oils and fats (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Fabricación de aceites y grasas vegetales y animales (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Fabrication d'huiles et graisses végétales et animales (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Produzione di oli e grassi vegetali e animali (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Processing and preserving of fish, crustaceans and molluscs (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Processing and preserving of fish, crustaceans and molluscs (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Procesado y conservación de pescados, crustáceos y moluscos (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Transformation et conservation de poissons, crustacés et mollusques (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Lavorazione e conservazione di pesce, crostacei e molluschi (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Processing and preserving of fruit and vegetables (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Processing and preserving of fruit and vegetables (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Procesado y conservación de frutas y hortalizas (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Transformation et conservation de fruits et légumes (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Lavorazione e conservazione di frutta e ortaggi (indice, 2021=100, Eurostat)"
+ },
+ "Food industry producer prices, domestic market: Processing and preserving of meat and production of meat products (Index, 2021=100, Eurostat)": {
+  "en": "Food industry producer prices, domestic market: Processing and preserving of meat and production of meat products (Index, 2021=100, Eurostat)",
+  "es": "Precios de fábrica de la industria alimentaria, mercado interior: Procesado y conservación de carne y elaboración de productos cárnicos (índice, 2021=100, Eurostat)",
+  "fr": "Prix à la production de l'industrie alimentaire, marché intérieur : Transformation et conservation de la viande et préparation de produits à base de viande (indice, 2021=100, Eurostat)",
+  "it": "Prezzi alla produzione dell'industria alimentare, mercato interno: Lavorazione e conservazione di carne e produzione di prodotti a base di carne (indice, 2021=100, Eurostat)"
+ },
+ "Food industry production volume: Manufacture of food products (Index, 2021=100, Eurostat)": {
+  "en": "Food industry production volume: Manufacture of food products (Index, 2021=100, Eurostat)",
+  "es": "Volumen de producción de la industria alimentaria: Industria de la alimentación (índice, 2021=100, Eurostat)",
+  "fr": "Volume de production de l'industrie alimentaire : Industries alimentaires (indice, 2021=100, Eurostat)",
+  "it": "Volume di produzione dell'industria alimentare: Industrie alimentari (indice, 2021=100, Eurostat)"
+ },
+ "Organic eggs for consumption (Million, Eurostat)": {
+  "en": "Organic eggs for consumption (Million, Eurostat)",
+  "es": "Huevos ecológicos para consumo (millones, Eurostat)",
+  "fr": "Œufs biologiques de consommation (millions, Eurostat)",
+  "it": "Uova biologiche da consumo (milioni, Eurostat)"
+ },
+ "Organic eggs for consumption (Percentage of organic product, Eurostat)": {
+  "en": "Organic eggs for consumption (Percentage of organic product, Eurostat)",
+  "es": "Huevos ecológicos para consumo (porcentaje de producto ecológico, Eurostat)",
+  "fr": "Œufs biologiques de consommation (pourcentage de produit biologique, Eurostat)",
+  "it": "Uova biologiche da consumo (percentuale di prodotto biologico, Eurostat)"
+ },
+ "Organic milk delivered to dairies and organic dairy products: Acidified milk (yoghurts and other) (Percentage of organic product, Eurostat)": {
+  "en": "Organic milk delivered to dairies and organic dairy products: Acidified milk (yoghurts and other) (Percentage of organic product, Eurostat)",
+  "es": "Leche ecológica entregada a centrales lecheras y productos lácteos ecológicos: Leche acidificada (yogures y otros) (porcentaje de producto ecológico, Eurostat)",
+  "fr": "Lait biologique livré aux laiteries et produits laitiers biologiques : Lait acidifié (yaourts et autres) (pourcentage de produit biologique, Eurostat)",
+  "it": "Latte biologico consegnato alle latterie e prodotti lattiero-caseari biologici: Latte acidificato (yogurt e altri) (percentuale di prodotto biologico, Eurostat)"
+ },
+ "Organic milk delivered to dairies and organic dairy products: Acidified milk (yoghurts and other) (Tonne, Eurostat)": {
+  "en": "Organic milk delivered to dairies and organic dairy products: Acidified milk (yoghurts and other) (Tonne, Eurostat)",
+  "es": "Leche ecológica entregada a centrales lecheras y productos lácteos ecológicos: Leche acidificada (yogures y otros) (toneladas, Eurostat)",
+  "fr": "Lait biologique livré aux laiteries et produits laitiers biologiques : Lait acidifié (yaourts et autres) (tonnes, Eurostat)",
+  "it": "Latte biologico consegnato alle latterie e prodotti lattiero-caseari biologici: Latte acidificato (yogurt e altri) (tonnellate, Eurostat)"
+ },
+ "Organic milk delivered to dairies and organic dairy products: Butter (Percentage of organic product, Eurostat)": {
+  "en": "Organic milk delivered to dairies and organic dairy products: Butter (Percentage of organic product, Eurostat)",
+  "es": "Leche ecológica entregada a centrales lecheras y productos lácteos ecológicos: Mantequilla (porcentaje de producto ecológico, Eurostat)",
+  "fr": "Lait biologique livré aux laiteries et produits laitiers biologiques : Beurre (pourcentage de produit biologique, Eurostat)",
+  "it": "Latte biologico consegnato alle latterie e prodotti lattiero-caseari biologici: Burro (percentuale di prodotto biologico, Eurostat)"
+ },
+ "Organic milk delivered to dairies and organic dairy products: Butter (Tonne, Eurostat)": {
+  "en": "Organic milk delivered to dairies and organic dairy products: Butter (Tonne, Eurostat)",
+  "es": "Leche ecológica entregada a centrales lecheras y productos lácteos ecológicos: Mantequilla (toneladas, Eurostat)",
+  "fr": "Lait biologique livré aux laiteries et produits laitiers biologiques : Beurre (tonnes, Eurostat)",
+  "it": "Latte biologico consegnato alle latterie e prodotti lattiero-caseari biologici: Burro (tonnellate, Eurostat)"
+ },
+ "Organic milk delivered to dairies and organic dairy products: Cheese (Tonne, Eurostat)": {
+  "en": "Organic milk delivered to dairies and organic dairy products: Cheese (Tonne, Eurostat)",
+  "es": "Leche ecológica entregada a centrales lecheras y productos lácteos ecológicos: Queso (toneladas, Eurostat)",
+  "fr": "Lait biologique livré aux laiteries et produits laitiers biologiques : Fromage (tonnes, Eurostat)",
+  "it": "Latte biologico consegnato alle latterie e prodotti lattiero-caseari biologici: Formaggio (tonnellate, Eurostat)"
+ },
+ "Organic milk delivered to dairies and organic dairy products: Drinking milk (Percentage of organic product, Eurostat)": {
+  "en": "Organic milk delivered to dairies and organic dairy products: Drinking milk (Percentage of organic product, Eurostat)",
+  "es": "Leche ecológica entregada a centrales lecheras y productos lácteos ecológicos: Leche de consumo (porcentaje de producto ecológico, Eurostat)",
+  "fr": "Lait biologique livré aux laiteries et produits laitiers biologiques : Lait de consommation (pourcentage de produit biologique, Eurostat)",
+  "it": "Latte biologico consegnato alle latterie e prodotti lattiero-caseari biologici: Latte alimentare (percentuale di prodotto biologico, Eurostat)"
+ },
+ "Organic milk delivered to dairies and organic dairy products: Drinking milk (Tonne, Eurostat)": {
+  "en": "Organic milk delivered to dairies and organic dairy products: Drinking milk (Tonne, Eurostat)",
+  "es": "Leche ecológica entregada a centrales lecheras y productos lácteos ecológicos: Leche de consumo (toneladas, Eurostat)",
+  "fr": "Lait biologique livré aux laiteries et produits laitiers biologiques : Lait de consommation (tonnes, Eurostat)",
+  "it": "Latte biologico consegnato alle latterie e prodotti lattiero-caseari biologici: Latte alimentare (tonnellate, Eurostat)"
+ },
+ "Organic milk on farms: Ewes' milk from farm (Tonne, Eurostat)": {
+  "en": "Organic milk on farms: Ewes' milk from farm (Tonne, Eurostat)",
+  "es": "Leche ecológica en las explotaciones: Leche de oveja (toneladas, Eurostat)",
+  "fr": "Lait biologique dans les exploitations : Lait de brebis (tonnes, Eurostat)",
+  "it": "Latte biologico nelle aziende agricole: Latte di pecora (tonnellate, Eurostat)"
+ },
+ "Organic milk on farms: Goats' milk from farm (Tonne, Eurostat)": {
+  "en": "Organic milk on farms: Goats' milk from farm (Tonne, Eurostat)",
+  "es": "Leche ecológica en las explotaciones: Leche de cabra (toneladas, Eurostat)",
+  "fr": "Lait biologique dans les exploitations : Lait de chèvre (tonnes, Eurostat)",
+  "it": "Latte biologico nelle aziende agricole: Latte di capra (tonnellate, Eurostat)"
+ },
+ "Organic milk on farms: Raw cows' milk from farm (Tonne, Eurostat)": {
+  "en": "Organic milk on farms: Raw cows' milk from farm (Tonne, Eurostat)",
+  "es": "Leche ecológica en las explotaciones: Leche cruda de vaca (toneladas, Eurostat)",
+  "fr": "Lait biologique dans les exploitations : Lait cru de vache (tonnes, Eurostat)",
+  "it": "Latte biologico nelle aziende agricole: Latte crudo di vacca (tonnellate, Eurostat)"
  }
 }
