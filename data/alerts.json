@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T02:40:57.235Z",
+  "generatedAt": "2026-12-18T15:54:11.088Z",
   "status": "informational",
   "rules": [
     {
@@ -425,30 +425,12 @@
     },
     {
       "type": "period_move",
-      "product": "defra_barley_output_index",
-      "region": "uk",
-      "sourceId": "defra",
-      "severity": "high",
-      "changePct": 11.52,
-      "observationDate": "2026-09-01"
-    },
-    {
-      "type": "period_move",
-      "product": "defra_energy_input_index",
+      "product": "defra_milk_output_index",
       "region": "uk",
       "sourceId": "defra",
       "severity": "watch",
-      "changePct": 5.11,
-      "observationDate": "2026-09-01"
-    },
-    {
-      "type": "period_move",
-      "product": "defra_wheat_output_index",
-      "region": "uk",
-      "sourceId": "defra",
-      "severity": "watch",
-      "changePct": 5.73,
-      "observationDate": "2026-09-01"
+      "changePct": 5.23,
+      "observationDate": "2026-10-01"
     },
     {
       "type": "period_move",
