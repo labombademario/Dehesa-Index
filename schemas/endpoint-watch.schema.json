@@ -1,0 +1,81 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Dehesa Index - vigilancia de las direcciones exactas de datos (ficheros y APIs) que descargan los scripts",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "checkedAt",
+  "checked",
+  "total",
+  "summary",
+  "items",
+  "note",
+  "urls"
+ ],
+ "properties": {
+  "schemaVersion": {
+   "type": "integer"
+  },
+  "checkedAt": {
+   "type": "string",
+   "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+  },
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "kind",
+     "id",
+     "text"
+    ],
+    "properties": {
+     "text": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "note": {
+   "type": "string"
+  },
+  "checked": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "urls": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "url",
+     "status",
+     "missingRuns",
+     "checkedAt",
+     "scripts"
+    ],
+    "properties": {
+     "url": {
+      "type": "string"
+     },
+     "status": {
+      "type": "integer"
+     },
+     "missingRuns": {
+      "type": "integer"
+     },
+     "checkedAt": {
+      "type": "string"
+     },
+     "scripts": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}

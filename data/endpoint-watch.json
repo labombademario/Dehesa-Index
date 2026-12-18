@@ -1,0 +1,25 @@
+{
+ "schemaVersion": 1,
+ "checkedAt": "2026-12-18",
+ "checked": 27,
+ "total": 27,
+ "summary": {
+  "ok": 23,
+  "missing": 1,
+  "blocked": 3,
+  "error": 0
+ },
+ "items": [],
+ "urls": [
+  {
+   "url": "https://circabc.europa.eu/sd/a/2f20cdb4-6113-48d8-9990-b1ac7edd2e2a/Cereals_bs_EUROPA_EU.xlsx",
+   "status": 404,
+   "missingRuns": 1,
+   "checkedAt": "2026-12-18",
+   "scripts": [
+    "update-eu-balances.py"
+   ]
+  }
+ ],
+ "note": "Direcciones literales de scripts/update-*.py|mjs en fuentes oficiales (ABS, Eurostat, Comision Europea, ISTAT, USDA). Solo 404/410 cuentan como movida; 401/403/429, errores 5xx y tiempos agotados se ignoran. Aviso tras 2 comprobaciones semanales seguidas."
+}

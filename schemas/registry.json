@@ -2116,6 +2116,10 @@
    "source-watch",
    []
   ],
+  "endpoint-watch.json": [
+   "endpoint-watch",
+   []
+  ],
   "weather-forecast.json": [
    "weather-forecast",
    [
@@ -2654,7 +2658,8 @@
   "es-climate-provinces.json",
   "eu-region-climate.json",
   "actions-watch.json",
-  "source-watch.json"
+  "source-watch.json",
+  "endpoint-watch.json"
  ],
  "uk-tiff-regions.json": [
   "uk-tiff-regions",

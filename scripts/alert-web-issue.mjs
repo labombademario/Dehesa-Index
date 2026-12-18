@@ -49,4 +49,6 @@ try {
   if (A) await sync('mantenimiento', A.items.map(i => i.text), `Mantenimiento de la automatizacion: ${A.items.length} punto(s)`, `Nada esta roto: son versiones nuevas o fines de soporte de lo que usan los workflows (comprobado el ${A.checkedAt}). Conviene actualizarlo antes de que GitHub retire lo viejo:`);
   const S = watch('data/source-watch.json');
   if (S) await sync('fuentes-revisar', S.items.map(i => i.text), `Fuentes a revisar: ${S.items.length} enlace(s) o licencia(s)`, `La vigilancia semanal de las fuentes (comprobado el ${S.checkedAt}) ha encontrado enlaces rotos o paginas de licencia que han cambiado. No se ha tocado nada: hay que revisarlo a mano.`);
+  const E = watch('data/endpoint-watch.json');
+  if (E) await sync('fuentes-datos', E.items.map(i => i.text), `Direcciones de datos movidas: ${E.items.length} fichero(s) o API(s)`, `La vigilancia semanal de las direcciones exactas de datos (comprobado el ${E.checkedAt}) ha encontrado fuentes oficiales que ya no devuelven el fichero. Conviene arreglar el script antes de que falle la ejecucion programada:`);
 } catch (e) { console.log('::warning::No se pudo actualizar el aviso en GitHub: ' + e.message); }
