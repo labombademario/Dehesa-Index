@@ -18,7 +18,7 @@
  "summary": {
   "files": 209,
   "excluded": 0,
-  "rows": 76909
+  "rows": 76920
  },
  "files": [
   {
@@ -4091,13 +4091,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_energy_input_index.csv",
    "xlsx": "data/pack/uk/defra_energy_input_index.xlsx",
-   "csvBytes": 41189,
-   "xlsxBytes": 14562
+   "csvBytes": 41458,
+   "xlsxBytes": 14609
   },
   {
    "product": "defra_fertiliser_input_index",
@@ -4117,13 +4117,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_fertiliser_input_index.csv",
    "xlsx": "data/pack/uk/defra_fertiliser_input_index.xlsx",
-   "csvBytes": 42584,
-   "xlsxBytes": 14684
+   "csvBytes": 42862,
+   "xlsxBytes": 14734
   },
   {
    "product": "defra_feed_input_index",
@@ -4143,13 +4143,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_feed_input_index.csv",
    "xlsx": "data/pack/uk/defra_feed_input_index.xlsx",
-   "csvBytes": 40702,
-   "xlsxBytes": 14466
+   "csvBytes": 40968,
+   "xlsxBytes": 14512
   },
   {
    "product": "defra_barley_output_index",
@@ -4169,13 +4169,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_barley_output_index.csv",
    "xlsx": "data/pack/uk/defra_barley_output_index.xlsx",
-   "csvBytes": 41485,
-   "xlsxBytes": 14597
+   "csvBytes": 41755,
+   "xlsxBytes": 14645
   },
   {
    "product": "defra_oilseed_rape_output_index",
@@ -4195,13 +4195,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_oilseed_rape_output_index.csv",
    "xlsx": "data/pack/uk/defra_oilseed_rape_output_index.xlsx",
-   "csvBytes": 42229,
-   "xlsxBytes": 14674
+   "csvBytes": 42505,
+   "xlsxBytes": 14722
   },
   {
    "product": "defra_eggs_output_index",
@@ -4221,13 +4221,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_eggs_output_index.csv",
    "xlsx": "data/pack/uk/defra_eggs_output_index.xlsx",
-   "csvBytes": 41171,
-   "xlsxBytes": 13985
+   "csvBytes": 41440,
+   "xlsxBytes": 14027
   },
   {
    "product": "defra_milk_output_index",
@@ -4247,13 +4247,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_milk_output_index.csv",
    "xlsx": "data/pack/uk/defra_milk_output_index.xlsx",
-   "csvBytes": 41032,
-   "xlsxBytes": 14565
+   "csvBytes": 41299,
+   "xlsxBytes": 14607
   },
   {
    "product": "defra_sheep_output_index",
@@ -4273,13 +4273,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_sheep_output_index.csv",
    "xlsx": "data/pack/uk/defra_sheep_output_index.xlsx",
-   "csvBytes": 41156,
-   "xlsxBytes": 14560
+   "csvBytes": 41425,
+   "xlsxBytes": 14606
   },
   {
    "product": "defra_pigs_output_index",
@@ -4299,13 +4299,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_pigs_output_index.csv",
    "xlsx": "data/pack/uk/defra_pigs_output_index.xlsx",
-   "csvBytes": 41305,
-   "xlsxBytes": 14560
+   "csvBytes": 41575,
+   "xlsxBytes": 14606
   },
   {
    "product": "defra_wheat_output_index",
@@ -4325,13 +4325,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_wheat_output_index.csv",
    "xlsx": "data/pack/uk/defra_wheat_output_index.xlsx",
-   "csvBytes": 41160,
-   "xlsxBytes": 14590
+   "csvBytes": 41429,
+   "xlsxBytes": 14636
   },
   {
    "product": "defra_cattle_output_index",
@@ -4351,13 +4351,13 @@
    "unit": "index_2020_100",
    "currency": "INDEX",
    "frequency": "monthly",
-   "rows": 153,
+   "rows": 154,
    "first": "2014-01",
-   "last": "2026-09",
+   "last": "2026-10",
    "csv": "data/pack/uk/defra_cattle_output_index.csv",
    "xlsx": "data/pack/uk/defra_cattle_output_index.xlsx",
-   "csvBytes": 41473,
-   "xlsxBytes": 14534
+   "csvBytes": 41744,
+   "xlsxBytes": 14579
   },
   {
    "product": "amoniaco_ab",
