@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T22:09:00Z",
+ "generatedAt": "2026-12-18T22:26:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 331,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
   "repoGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
-  "checkedAt": "2026-12-18T22:09:00Z"
+  "checkedAt": "2026-12-18T22:26:00Z"
  },
  "pipelines": [
   {
@@ -3389,13 +3389,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T00:36:07Z",
-    "durationSec": 55,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49942842029"
+    "startedAt": "2026-12-18T22:25:31Z",
+    "durationSec": 60,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50401321033"
    },
    "recent": {
     "runs": 10,
-    "success": 7,
+    "success": 8,
     "failed": 2
    },
    "status": "ok",
@@ -5416,7 +5416,7 @@
     "30 14 * * 1",
     "40 14 * * 3"
    ],
-   "nextRun": "2026-12-18T22:20:00Z",
+   "nextRun": "2026-12-21T14:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5442,7 +5442,7 @@
     "10 22 * * 5",
     "20 14 * * 3"
    ],
-   "nextRun": "2026-12-18T22:10:00Z",
+   "nextRun": "2026-12-22T20:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5936,11 +5936,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-18T22:00:28Z"
+     "lastChange": "2026-12-18T22:26:23Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-18T22:00:28Z"
+     "lastChange": "2026-12-18T22:26:23Z"
     },
     {
      "path": "data/products"
@@ -5951,7 +5951,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-18T21:58:57Z"
+     "lastChange": "2026-12-18T22:12:37Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8042,7 +8042,7 @@
    "crons": [
     "10 22 * * 1-5"
    ],
-   "nextRun": "2026-12-18T22:10:00Z",
+   "nextRun": "2026-12-21T22:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8057,7 +8057,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0,
+   "expectedEveryHours": 24.0,
    "consecutiveFailures": 0
   },
   {
