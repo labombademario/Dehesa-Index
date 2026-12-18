@@ -161,6 +161,13 @@ def main():
                 item["last"] = {"conclusion": r.get("conclusion"), "event": r.get("event"), "startedAt": iso(st), "durationSec": int((en - st).total_seconds()) if st and en else None, "url": r.get("html_url")}
                 ok = sum(1 for x in rr if x.get("conclusion") == "success")
                 item["recent"] = {"runs": len(rr), "success": ok, "failed": sum(1 for x in rr if x.get("conclusion") == "failure")}
+                # Fallos seguidos (de la mas reciente hacia atras; las canceladas se saltan, un exito corta la racha): base del aviso de «flujo que falla dos veces».
+                cf = 0
+                for x in rr:
+                    if x.get("conclusion") == "failure": cf += 1
+                    elif x.get("conclusion") == "cancelled": continue
+                    else: break
+                item["consecutiveFailures"] = cf
                 # Una ejecucion cancelada (la cola de concurrencia descarta la pendiente cuando entra otra) NO es un exito: el retraso se mide desde
                 # la ultima ejecucion que si termino bien; si no hay ninguna reciente, queda en retraso y se ve.
                 good = [x for x in rr if x.get("conclusion") == "success"]; gst = pdate(good[0].get("run_started_at")) if good else None

@@ -152,6 +152,8 @@ jobs:
         run: python3 scripts/test-it-province.py
       - name: Italia cultivos anuales por provincia (forma y rangos, sin red)
         run: python3 scripts/test-it-province-crops.py
+      - name: Test SDMX version auto-recovery (offline)
+        run: python3 scripts/test-sdmx-heal.py
       - name: Francia censo agrario por comuna (contrato, sin red)
         run: python3 scripts/test-fr-communes.py
       - name: España censo agrario por municipio (contrato, sin red)

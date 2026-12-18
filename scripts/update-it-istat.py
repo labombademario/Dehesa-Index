@@ -10,6 +10,7 @@ Fuente: ISTAT, servicio SDMX https://esploradati.istat.it/SDMXWS/rest (licencia 
 Nada se estima: celda ausente = null. Las etiquetas (ingles, con italiano de respaldo) salen de la estructura SDMX de cada flujo.
 Uso: python3 scripts/update-it-istat.py [--only slaughter,prices,...]  (--local carpeta: lee CSV guardados <nombre>.csv, sin etiquetas)"""
 import argparse, csv, datetime, io, json, re, statistics, sys, time, urllib.request
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent)); import sdmx_heal
 import xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
@@ -22,7 +23,7 @@ def http(u, accept, t=280, tries=3):
     last = None
     for k in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=dict(UA, Accept=accept)), timeout=t) as r: return r.read()
+            with sdmx_heal.open_healing(lambda x: urllib.request.Request(x, headers=dict(UA, Accept=accept)), u, timeout=t) as r: return r.read()
         except Exception as e:
             last = e
             if getattr(e, 'code', None) in (400, 404): break      # peticion sin resultado: reintentar no sirve

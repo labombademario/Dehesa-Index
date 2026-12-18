@@ -11,6 +11,7 @@ no supera el total nacional (IT) mas un 1 % + 5 y queda dentro de un 2 % + 5 por
 Un valor ausente queda como hueco (nunca se rellena). Las cuatro provincias sardas suprimidas (Olbia-Tempio, Ogliastra, Medio Campidano, Carbonia-Iglesias) no tienen dato en 2020: la isla esta en Sassari, Nuoro, Cagliari, Oristano y Sud Sardegna.
 Uso: update-it-province.py [--out DIRECTORIO] [--save-raw | --raw]"""
 import csv, datetime, gzip, io, json, re, sys, time, urllib.error, urllib.request
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent)); import sdmx_heal
 import xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,7 +48,7 @@ def get(u, accept, tries=5, timeout=290):
     for i in range(tries):
         try:
             time.sleep(12)
-            with urllib.request.urlopen(urllib.request.Request(u, headers=dict(UA, Accept=accept)), timeout=timeout) as r:
+            with sdmx_heal.open_healing(lambda x: urllib.request.Request(x, headers=dict(UA, Accept=accept)), u, timeout=timeout) as r:
                 b = r.read()
             if not b: raise ValueError("respuesta vacia")
             return b

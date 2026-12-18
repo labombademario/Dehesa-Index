@@ -51,4 +51,12 @@ try {
   if (S) await sync('fuentes-revisar', S.items.map(i => i.text), `Fuentes a revisar: ${S.items.length} enlace(s) o licencia(s)`, `La vigilancia semanal de las fuentes (comprobado el ${S.checkedAt}) ha encontrado enlaces rotos o paginas de licencia que han cambiado. No se ha tocado nada: hay que revisarlo a mano.`);
   const E = watch('data/endpoint-watch.json');
   if (E) await sync('fuentes-datos', E.items.map(i => i.text), `Direcciones de datos movidas: ${E.items.length} fichero(s) o API(s)`, `La vigilancia semanal de las direcciones exactas de datos (comprobado el ${E.checkedAt}) ha encontrado fuentes oficiales que ya no devuelven el fichero. Conviene arreglar el script antes de que falle la ejecucion programada:`);
+  // Flujos de datos que fallan 2 ejecuciones seguidas (no una suelta: un tropiezo puntual de la fuente se arregla solo). Se excluyen los pausados,
+  // los cortes del proveedor (ya explicados en el estado) y la copia duplicada que lanza un bot tras una ejecucion buena.
+  const P = watch('data/pipeline-status.json');
+  if (P) {
+    const bad = P.pipelines.filter(p => (p.consecutiveFailures || 0) >= 2 && p.status === 'error' && !p.paused && !p.sourceUnavailable && !(p.last && p.last.note === 'duplicate-after-success'));
+    await sync('flujos-fallan', bad.map(p => `${p.workflow}: ${p.consecutiveFailures} fallos seguidos${p.last && p.last.reason ? ' (' + p.last.reason.slice(0, 160) + ')' : ''}${p.last && p.last.url ? ' ' + p.last.url : ''}`),
+      `Flujos de datos que fallan: ${bad.length}`, `Estos flujos programados han fallado dos o mas veces seguidas (estado de ${P.generatedAt}). Un fallo suelto no avisa; dos seguidos suelen ser una fuente que cambio de direccion, de version o de formato:`);
+  }
 } catch (e) { console.log('::warning::No se pudo actualizar el aviso en GitHub: ' + e.message); }

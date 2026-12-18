@@ -5,6 +5,7 @@ Se copia tal cual lo publica el ABS; lo no disponible o no publicado (estados n,
 Control: en los ultimos 20 trimestres la suma de los ocho estados y territorios no se aparta mas de un 1 % (o 3 unidades) del total de Australia; si falla, no se escribe nada.
 Uso: update-au-livestock.py [--out DIR]"""
 import argparse, csv, datetime, io, json, sys, time, urllib.request
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent)); import sdmx_heal
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://data.api.abs.gov.au/rest/data/ABS,%s,1.0.0/all?dimensionAtObservation=AllDimensions"
@@ -18,7 +19,7 @@ def log(*a):
 def get(flow):
     last = None
     for i in range(4):
-        try: return urllib.request.urlopen(urllib.request.Request(API % flow, headers={"Accept": "application/vnd.sdmx.data+csv", "User-Agent": "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"}), timeout=180).read().decode("utf-8-sig")
+        try: return sdmx_heal.open_healing(lambda x: urllib.request.Request(x, headers={"Accept": "application/vnd.sdmx.data+csv", "User-Agent": "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"}), API % flow, log=log, timeout=180).read().decode("utf-8-sig")
         except Exception as e: last = e; time.sleep(8 * (i + 1))
     raise RuntimeError(repr(last)[:160])
 def rd(flow, dim, names):

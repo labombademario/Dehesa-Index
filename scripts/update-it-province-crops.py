@@ -8,6 +8,7 @@ Controles (si fallan no se escribe nada): 100+ provincias con produccion, sin ne
 Solo anos ya cerrados (hasta el ano anterior al actual): el ano en curso son intenciones y estimaciones, no datos. Un valor ausente queda como hueco (null): nunca se rellena.
 Uso: update-it-province-crops.py [--out DIRECTORIO] [--raw ARCHIVO.csv]"""
 import csv, datetime, io, json, sys, time, urllib.request, urllib.error
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent)); import sdmx_heal
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 B = "https://esploradati.istat.it/SDMXWS/rest/data/IT1,101_1015_DF_DCSP_COLTIVAZIONI_2/"
@@ -23,7 +24,7 @@ def fetch(y1):
     last = None
     for i in range(5):
         try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=170) as r: return r.read().decode("utf-8")
+            with sdmx_heal.open_healing(lambda x: urllib.request.Request(x, headers=UA), u, log=log, timeout=170) as r: return r.read().decode("utf-8")
         except Exception as e: last = e; log("reintento", i + 1, repr(e)[:100]); time.sleep(30 * (i + 1))
     raise RuntimeError("ISTAT no responde: %r" % (last,))
 def provinces(root):

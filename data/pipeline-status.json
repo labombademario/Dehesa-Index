@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T09:33:00Z",
+ "generatedAt": "2026-12-18T09:37:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 332,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-18T05:14:24.835300+00:00",
   "repoGeneratedAt": "2026-12-18T05:14:24.835300+00:00",
-  "checkedAt": "2026-12-18T09:33:00Z"
+  "checkedAt": "2026-12-18T09:37:00Z"
  },
  "pipelines": [
   {
@@ -41,7 +41,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-alberta-weekly.yml",
@@ -68,7 +69,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 144.0
+   "expectedEveryHours": 144.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ams-auctions.yml",
@@ -91,7 +93,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ams.yml",
@@ -131,7 +134,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-argentina-provinces.yml",
@@ -154,7 +158,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-argentina.yml",
@@ -177,7 +182,8 @@
     "failed": 6
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-at-ama.yml",
@@ -200,7 +206,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-at-diesel.yml",
@@ -223,7 +230,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-at-drought.yml",
@@ -246,7 +254,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-at-ghg-agri.yml",
@@ -269,7 +278,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-au-labour.yml",
@@ -293,7 +303,8 @@
     "failed": 1
    },
    "status": "error",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-au-livestock.yml",
@@ -316,7 +327,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 2208.0
+   "expectedEveryHours": 2208.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-au-prices.yml",
@@ -339,7 +351,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-au-regional.yml",
@@ -362,7 +375,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-au-sa2-agriculture.yml",
@@ -385,7 +399,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-au-states-macro.yml",
@@ -408,7 +423,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-au-states.yml",
@@ -431,7 +447,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-au-trade.yml",
@@ -454,7 +471,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-austria-balances.yml",
@@ -477,7 +495,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-austria.yml",
@@ -500,7 +519,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-baltics-national.yml",
@@ -523,7 +543,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 432.0
+   "expectedEveryHours": 432.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-be-diesel.yml",
@@ -546,7 +567,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-be-drought.yml",
@@ -569,7 +591,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-be-ghg-agri.yml",
@@ -592,7 +615,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-be-nitrates.yml",
@@ -615,7 +639,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-be-statbel-more.yml",
@@ -638,7 +663,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-be-wallonia-crops.yml",
@@ -661,7 +687,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-be-weather.yml",
@@ -684,7 +711,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-belgium.yml",
@@ -707,7 +735,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-aafc-slaughter.yml",
@@ -730,7 +759,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 120.0
+   "expectedEveryHours": 120.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-alberta-inputs.yml",
@@ -753,7 +783,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-boc-bcpi.yml",
@@ -776,7 +807,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-dfo-landings.yml",
@@ -799,7 +831,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-ghg-agri.yml",
@@ -822,7 +855,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-panel-prices.yml",
@@ -845,7 +879,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-statcan-more.yml",
@@ -868,7 +903,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-subprov-census.yml",
@@ -891,7 +927,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 4416.0
+   "expectedEveryHours": 4416.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-subprov-ndvi.yml",
@@ -914,7 +951,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ca-subprov-yields.yml",
@@ -937,7 +975,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-canada-drought.yml",
@@ -960,7 +999,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 120.0
+   "expectedEveryHours": 120.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-canada-grain.yml",
@@ -983,7 +1023,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 120.0
+   "expectedEveryHours": 120.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-canada-provinces-macro.yml",
@@ -1006,7 +1047,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-canada-provinces.yml",
@@ -1029,7 +1071,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-canada-stats.yml",
@@ -1052,7 +1095,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-canada-wholesale.yml",
@@ -1079,7 +1123,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-canada.yml",
@@ -1102,7 +1147,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-bg.yml",
@@ -1125,7 +1171,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-de.yml",
@@ -1148,7 +1195,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-dk.yml",
@@ -1171,7 +1219,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-ee.yml",
@@ -1194,7 +1243,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-el.yml",
@@ -1217,7 +1267,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-es.yml",
@@ -1240,7 +1291,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-fi.yml",
@@ -1263,7 +1315,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-fr.yml",
@@ -1286,7 +1339,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-it.yml",
@@ -1309,7 +1363,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-lv.yml",
@@ -1332,7 +1387,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-nl.yml",
@@ -1355,7 +1411,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-pl.yml",
@@ -1378,7 +1435,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-pt.yml",
@@ -1401,7 +1459,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-si.yml",
@@ -1424,7 +1483,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cap-sk.yml",
@@ -1447,7 +1507,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cattle-on-feed.yml",
@@ -1470,7 +1531,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-chile-fv.yml",
@@ -1497,7 +1559,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-chile.yml",
@@ -1520,7 +1583,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-climate.yml",
@@ -1543,7 +1607,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-companies.yml",
@@ -1572,7 +1637,8 @@
     "failed": 1
    },
    "status": "error",
-   "expectedEveryHours": 408.0
+   "expectedEveryHours": 408.0,
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-country-macro.yml",
@@ -1595,7 +1661,8 @@
     "failed": 3
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-country-stats.yml",
@@ -1631,7 +1698,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-cpi.yml",
@@ -1654,7 +1722,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-crop-insurance-ca.yml",
@@ -1677,7 +1746,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-crop-insurance.yml",
@@ -1700,7 +1770,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-crop-progress.yml",
@@ -1724,7 +1795,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 152.0
+   "expectedEveryHours": 152.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-czechia-csu.yml",
@@ -1747,7 +1819,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 432.0
+   "expectedEveryHours": 432.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-climate-laender.yml",
@@ -1770,7 +1843,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 480.0
+   "expectedEveryHours": 480.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-diesel.yml",
@@ -1793,7 +1867,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-ghg-agri.yml",
@@ -1816,7 +1891,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-kreise-more.yml",
@@ -1839,7 +1915,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-kreise.yml",
@@ -1862,7 +1939,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-land-prices.yml",
@@ -1885,7 +1963,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-lz-laender.yml",
@@ -1908,7 +1987,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-more.yml",
@@ -1931,7 +2011,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-rivers.yml",
@@ -1954,7 +2035,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 8.0
+   "expectedEveryHours": 8.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-de-soil-moisture.yml",
@@ -1977,7 +2059,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 504.0
+   "expectedEveryHours": 504.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-defra-milk.yml",
@@ -2000,7 +2083,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-denmark-depth.yml",
@@ -2023,7 +2107,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-denmark.yml",
@@ -2046,7 +2131,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-drought.yml",
@@ -2070,7 +2156,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 146.0
+   "expectedEveryHours": 146.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eambrosia.yml",
@@ -2094,7 +2181,8 @@
     "failed": 1
    },
    "status": "error",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-el-drought.yml",
@@ -2117,7 +2205,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-el-elgo.yml",
@@ -2140,7 +2229,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-el-elstat.yml",
@@ -2163,7 +2253,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 600.0
+   "expectedEveryHours": 600.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-el-ghg-agri.yml",
@@ -2186,7 +2277,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-el-more.yml",
@@ -2209,7 +2301,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-embalses.yml",
@@ -2232,7 +2325,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 144.0
+   "expectedEveryHours": 144.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-endpoint-watch.yml",
@@ -2268,7 +2362,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 120.0
+   "expectedEveryHours": 120.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-energy.yml",
@@ -2291,7 +2386,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ers-baseline.yml",
@@ -2314,7 +2410,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 5880.0
+   "expectedEveryHours": 5880.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ers.yml",
@@ -2337,7 +2434,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-andalucia-prices.yml",
@@ -2360,7 +2458,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-avances.yml",
@@ -2383,7 +2482,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-catalonia-ippa.yml",
@@ -2406,7 +2506,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 384.0
+   "expectedEveryHours": 384.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-climate-provinces.yml",
@@ -2429,7 +2530,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-cork.yml",
@@ -2452,7 +2554,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-drought-ute.yml",
@@ -2475,7 +2578,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 240.0
+   "expectedEveryHours": 240.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-esyrce-extra.yml",
@@ -2498,7 +2602,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-esyrce.yml",
@@ -2521,7 +2626,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-ganaderia.yml",
@@ -2544,7 +2650,8 @@
     "failed": 3
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-gasoleo-b.yml",
@@ -2567,7 +2674,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-ghg-agri.yml",
@@ -2590,7 +2698,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-health.yml",
@@ -2613,7 +2722,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-income.yml",
@@ -2636,7 +2746,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-inputs.yml",
@@ -2659,7 +2770,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-jcyl-prices.yml",
@@ -2682,7 +2794,8 @@
     "failed": 4
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-municipios.yml",
@@ -2705,7 +2818,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 4416.0
+   "expectedEveryHours": 4416.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-prices.yml",
@@ -2728,7 +2842,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 120.0
+   "expectedEveryHours": 120.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-agrifood.yml",
@@ -2751,7 +2866,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-balances.yml",
@@ -2775,7 +2891,8 @@
     "failed": 2
    },
    "status": "error",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-eu-cap.yml",
@@ -2798,7 +2915,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-catalog.yml",
@@ -2825,7 +2943,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-climate.yml",
@@ -2848,7 +2967,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 384.0
+   "expectedEveryHours": 384.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-crops-map.yml",
@@ -2871,7 +2991,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-diesel-more.yml",
@@ -2894,7 +3015,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-drought-ind.yml",
@@ -2917,7 +3039,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-drought-nuts3.yml",
@@ -2940,7 +3063,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-drought.yml",
@@ -2963,7 +3087,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-fadn.yml",
@@ -2986,7 +3111,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-farm-economics.yml",
@@ -3009,7 +3135,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-fish-first-sales.yml",
@@ -3032,7 +3159,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-fish-hicp.yml",
@@ -3055,7 +3183,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-fish-retail-prices.yml",
@@ -3078,7 +3207,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-food-monitor.yml",
@@ -3101,7 +3231,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-fv-farm.yml",
@@ -3124,7 +3255,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-gapfill.yml",
@@ -3147,7 +3279,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-input-prices.yml",
@@ -3170,7 +3303,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 600.0
+   "expectedEveryHours": 600.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-land.yml",
@@ -3193,7 +3327,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-more-ghg-agri.yml",
@@ -3216,7 +3351,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-nitrates.yml",
@@ -3239,7 +3375,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-oilseeds-panel-prices.yml",
@@ -3262,7 +3399,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 120.0
+   "expectedEveryHours": 120.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-organic.yml",
@@ -3285,7 +3423,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-production.yml",
@@ -3308,7 +3447,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-region-climate.yml",
@@ -3331,7 +3471,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-regions-macro.yml",
@@ -3354,7 +3495,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-regions.yml",
@@ -3377,7 +3519,8 @@
     "failed": 3
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-stocks.yml",
@@ -3400,7 +3543,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-sulphur.yml",
@@ -3423,7 +3567,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 600.0
+   "expectedEveryHours": 600.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-trade-extra.yml",
@@ -3446,7 +3591,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-trade.yml",
@@ -3469,7 +3615,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 600.0
+   "expectedEveryHours": 600.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-vat.yml",
@@ -3492,7 +3639,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eu-wood-prices.yml",
@@ -3515,7 +3663,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eurostat-census.yml",
@@ -3538,7 +3687,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eurostat-depth.yml",
@@ -3561,7 +3711,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eurostat-eu.yml",
@@ -3584,7 +3735,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eurostat-fish.yml",
@@ -3607,7 +3759,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 384.0
+   "expectedEveryHours": 384.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eurostat-food.yml",
@@ -3643,7 +3796,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eurostat-structure.yml",
@@ -3666,7 +3820,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eurostat-structure2.yml",
@@ -3689,7 +3844,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-eurostat.yml",
@@ -3712,7 +3868,8 @@
     "failed": 3
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-export-sales.yml",
@@ -3736,7 +3893,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 146.0
+   "expectedEveryHours": 146.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fi-kunnat.yml",
@@ -3759,7 +3917,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 2208.0
+   "expectedEveryHours": 2208.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fi-sector.yml",
@@ -3782,7 +3941,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 2208.0
+   "expectedEveryHours": 2208.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-finland-fmi.yml",
@@ -3805,7 +3965,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-finland-luke.yml",
@@ -3828,7 +3989,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-finland-statfin.yml",
@@ -3851,7 +4013,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 384.0
+   "expectedEveryHours": 384.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-forest-damage.yml",
@@ -3874,7 +4037,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-forest-fires.yml",
@@ -3897,7 +4061,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-forest-timber-prices.yml",
@@ -3920,7 +4085,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-agreste-more.yml",
@@ -3943,7 +4109,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-bulconj.yml",
@@ -3966,7 +4133,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-cereobs.yml",
@@ -3990,7 +4158,8 @@
     "failed": 5
    },
    "status": "error",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 5
   },
   {
    "workflow": "update-fr-climate-departements.yml",
@@ -4013,7 +4182,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 528.0
+   "expectedEveryHours": 528.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-comex.yml",
@@ -4036,7 +4206,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-communes.yml",
@@ -4059,7 +4230,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 4416.0
+   "expectedEveryHours": 4416.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-ghg-agri.yml",
@@ -4082,7 +4254,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-gnr.yml",
@@ -4105,7 +4278,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-infosrapides.yml",
@@ -4128,7 +4302,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-insee.yml",
@@ -4151,7 +4326,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-nitrates.yml",
@@ -4174,7 +4350,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-onde.yml",
@@ -4197,7 +4374,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-rica.yml",
@@ -4220,7 +4398,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-saa.yml",
@@ -4243,7 +4422,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-vigieau.yml",
@@ -4266,7 +4446,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-france-hicp.yml",
@@ -4289,7 +4470,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 408.0
+   "expectedEveryHours": 408.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-france-organic.yml",
@@ -4312,7 +4494,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-france-rnm-potato.yml",
@@ -4335,7 +4518,8 @@
     "failed": 5
    },
    "status": "ok",
-   "expectedEveryHours": 144.0
+   "expectedEveryHours": 144.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-france.yml",
@@ -4359,7 +4543,8 @@
     "failed": 10
    },
    "status": "error",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 10
   },
   {
    "workflow": "update-fx-history.yml",
@@ -4382,7 +4567,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fx.yml",
@@ -4405,7 +4591,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-gal-lonjas.yml",
@@ -4428,7 +4615,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-gats.yml",
@@ -4456,7 +4644,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-germany-extra.yml",
@@ -4479,7 +4668,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-germany-livestock.yml",
@@ -4503,7 +4693,8 @@
     "failed": 3
    },
    "status": "error",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-germany.yml",
@@ -4526,7 +4717,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-hr-apprrr.yml",
@@ -4549,7 +4741,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-hr-diesel.yml",
@@ -4572,7 +4765,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-hr-drought.yml",
@@ -4595,7 +4789,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-hr-dzs.yml",
@@ -4618,7 +4813,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 408.0
+   "expectedEveryHours": 408.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-hr-ghg-agri.yml",
@@ -4641,7 +4837,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-hu-ksh.yml",
@@ -4664,7 +4861,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ie-cso.yml",
@@ -4687,7 +4885,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ie-diesel.yml",
@@ -4710,7 +4909,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ie-drought.yml",
@@ -4733,7 +4933,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ie-ghg-agri.yml",
@@ -4756,7 +4957,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ie-nitrates.yml",
@@ -4779,7 +4981,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-inao-geo.yml",
@@ -4802,7 +5005,8 @@
     "failed": 5
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-interest-rates.yml",
@@ -4825,7 +5029,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-drought.yml",
@@ -4848,7 +5053,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-foggia.yml",
@@ -4871,7 +5077,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-fuel.yml",
@@ -4894,7 +5101,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-ghg-agri.yml",
@@ -4917,7 +5125,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-istat-2.yml",
@@ -4940,7 +5149,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-istat-more.yml",
@@ -4963,7 +5173,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 384.0
+   "expectedEveryHours": 384.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-istat.yml",
@@ -4986,7 +5197,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-province-crops.yml",
@@ -5022,7 +5234,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 4416.0
+   "expectedEveryHours": 4416.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-it-water-severity.yml",
@@ -5045,7 +5258,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-italy-eurostat.yml",
@@ -5068,7 +5282,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-land-fr-it.yml",
@@ -5091,7 +5306,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-land-pl.yml",
@@ -5114,7 +5330,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-legal-review.yml",
@@ -5137,7 +5354,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-mars-us.yml",
@@ -5161,7 +5379,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 106.0
+   "expectedEveryHours": 106.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-mb-cattle.yml",
@@ -5186,7 +5405,8 @@
     "failed": 3
    },
    "status": "error",
-   "expectedEveryHours": 104.3
+   "expectedEveryHours": 104.3,
+   "consecutiveFailures": 3
   },
   {
    "workflow": "update-mb-grains.yml",
@@ -5211,7 +5431,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 64.2
+   "expectedEveryHours": 64.2,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-mb-smallstock.yml",
@@ -5236,7 +5457,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 94.5
+   "expectedEveryHours": 94.5,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-miel-mapa.yml",
@@ -5259,7 +5481,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nass-data.yml",
@@ -5282,7 +5505,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nass.yml",
@@ -5305,7 +5529,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-news-translations.yml",
@@ -5328,7 +5553,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 3.0
+   "expectedEveryHours": 3.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-news.yml",
@@ -5372,7 +5598,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 3.0
+   "expectedEveryHours": 3.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-cbs-more.yml",
@@ -5395,7 +5622,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-cbs.yml",
@@ -5418,7 +5646,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-diesel.yml",
@@ -5441,7 +5670,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-drought.yml",
@@ -5464,7 +5694,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-gemeenten.yml",
@@ -5487,7 +5718,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 2208.0
+   "expectedEveryHours": 2208.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-ghg-agri.yml",
@@ -5510,7 +5742,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-nitrates.yml",
@@ -5533,7 +5766,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-rvo.yml",
@@ -5556,7 +5790,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nl-structure.yml",
@@ -5579,7 +5814,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 2208.0
+   "expectedEveryHours": 2208.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-nordic-weather.yml",
@@ -5602,7 +5838,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-partner-tariffs.yml",
@@ -5654,7 +5891,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pipeline-status.yml",
@@ -5713,7 +5951,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T09:36:52Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -5795,18 +6033,19 @@
    ],
    "last": {
     "conclusion": "failure",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-12-18T08:43:28Z",
-    "durationSec": 499,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50259367470"
+    "event": "schedule",
+    "startedAt": "2026-12-18T09:27:56Z",
+    "durationSec": 608,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50266422538"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 7,
-    "failed": 1
+    "failed": 2
    },
    "status": "error",
-   "expectedEveryHours": 3.0
+   "expectedEveryHours": 3.0,
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-pl-diesel.yml",
@@ -5829,7 +6068,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pl-ghg-agri.yml",
@@ -5852,7 +6092,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pl-gminy.yml",
@@ -5875,7 +6116,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 4416.0
+   "expectedEveryHours": 4416.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pl-hydro-drought.yml",
@@ -5898,7 +6140,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pl-powiaty.yml",
@@ -5922,7 +6165,8 @@
     "failed": 4
    },
    "status": "error",
-   "expectedEveryHours": 672.0
+   "expectedEveryHours": 672.0,
+   "consecutiveFailures": 3
   },
   {
    "workflow": "update-pl-zsrir.yml",
@@ -5945,7 +6189,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 3.0
+   "expectedEveryHours": 3.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-poland-eurostat.yml",
@@ -5968,7 +6213,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-poland.yml",
@@ -5991,7 +6237,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-portugal-eurostat.yml",
@@ -6014,7 +6261,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-portugal.yml",
@@ -6037,7 +6285,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pt-diesel.yml",
@@ -6060,7 +6309,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pt-drought.yml",
@@ -6083,7 +6333,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pt-ghg-agri.yml",
@@ -6106,7 +6357,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pt-ine-more.yml",
@@ -6129,7 +6381,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pt-nitrates.yml",
@@ -6152,7 +6405,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-recan.yml",
@@ -6176,7 +6430,8 @@
     "failed": 4
    },
    "status": "error",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-region-grid-climate.yml",
@@ -6199,7 +6454,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 504.0
+   "expectedEveryHours": 504.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-regions-pl.yml",
@@ -6223,7 +6479,8 @@
     "failed": 4
    },
    "status": "error",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 4
   },
   {
    "workflow": "update-rivers.yml",
@@ -6246,7 +6503,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 8.0
+   "expectedEveryHours": 8.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-seo-pages.yml",
@@ -6269,7 +6527,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-sk-statdata.yml",
@@ -6292,7 +6551,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 648.0
+   "expectedEveryHours": 648.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-source-watch.yml",
@@ -6315,7 +6575,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-balances.yml",
@@ -6338,7 +6599,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-crops.yml",
@@ -6361,7 +6623,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-hicp.yml",
@@ -6384,7 +6647,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 408.0
+   "expectedEveryHours": 408.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-ine.yml",
@@ -6407,7 +6671,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 336.0
+   "expectedEveryHours": 336.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-land.yml",
@@ -6430,7 +6695,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-livestock.yml",
@@ -6453,7 +6719,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-milk.yml",
@@ -6476,7 +6743,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-oilseeds.yml",
@@ -6499,7 +6767,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-olive.yml",
@@ -6522,7 +6791,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-siega.yml",
@@ -6545,7 +6815,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-slaughter-census.yml",
@@ -6568,7 +6839,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-slaughter.yml",
@@ -6592,7 +6864,8 @@
     "failed": 8
    },
    "status": "error",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 8
   },
   {
    "workflow": "update-spain-wine-balance-historic.yml",
@@ -6615,7 +6888,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-wine-monthly.yml",
@@ -6638,7 +6912,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-wine.yml",
@@ -6661,7 +6936,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain.yml",
@@ -6684,7 +6960,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-sweden-scb.yml",
@@ -6707,7 +6984,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 384.0
+   "expectedEveryHours": 384.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-sweden-sjv.yml",
@@ -6730,7 +7008,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-switzerland-bfs.yml",
@@ -6753,7 +7032,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-switzerland-foag.yml",
@@ -6776,7 +7056,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-switzerland-meteo.yml",
@@ -6799,7 +7080,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-trade-partners.yml",
@@ -6822,7 +7104,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-climate.yml",
@@ -6845,7 +7128,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 528.0
+   "expectedEveryHours": 528.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-defra.yml",
@@ -6868,7 +7152,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-farm-accounts.yml",
@@ -6891,7 +7176,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-farmers-age.yml",
@@ -6914,7 +7200,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-fuel.yml",
@@ -6937,7 +7224,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-fv-wholesale.yml",
@@ -6960,7 +7248,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-mmo-fish.yml",
@@ -6983,7 +7272,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-ni-market.yml",
@@ -7006,7 +7296,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-panel-prices.yml",
@@ -7029,7 +7320,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-regions-macro.yml",
@@ -7052,7 +7344,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-scotland.yml",
@@ -7075,7 +7368,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-structure.yml",
@@ -7098,7 +7392,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-tiff-regions.yml",
@@ -7121,7 +7416,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-timber.yml",
@@ -7144,7 +7440,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 3672.0
+   "expectedEveryHours": 3672.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-trade.yml",
@@ -7167,7 +7464,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uruguay.yml",
@@ -7191,7 +7489,8 @@
     "failed": 6
    },
    "status": "error",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 6
   },
   {
    "workflow": "update-us-arcplc.yml",
@@ -7220,6 +7519,7 @@
    },
    "status": "late",
    "expectedEveryHours": 408.0,
+   "consecutiveFailures": 0,
    "sourceUnavailable": {
     "since": "2026-10-06T05:09:50Z",
     "lastAttempt": "2026-12-17T13:46:33Z",
@@ -7249,7 +7549,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 62.8
+   "expectedEveryHours": 62.8,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-cash-receipts.yml",
@@ -7272,7 +7573,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-climate.yml",
@@ -7295,7 +7597,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-county-drought.yml",
@@ -7318,7 +7621,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-county-insurance.yml",
@@ -7342,7 +7646,8 @@
     "failed": 3
    },
    "status": "error",
-   "expectedEveryHours": 384.0
+   "expectedEveryHours": 384.0,
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-us-county-yields.yml",
@@ -7365,7 +7670,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-crop-progress-states.yml",
@@ -7389,7 +7695,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 152.0
+   "expectedEveryHours": 152.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-dairy.yml",
@@ -7413,7 +7720,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 150.0
+   "expectedEveryHours": 150.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-ers-bioenergy.yml",
@@ -7436,7 +7744,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-ers-fertilizer.yml",
@@ -7459,7 +7768,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-ers-food.yml",
@@ -7482,7 +7792,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-ers-livestock.yml",
@@ -7505,7 +7816,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-ers-productivity.yml",
@@ -7528,7 +7840,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-ers.yml",
@@ -7551,7 +7864,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-fed.yml",
@@ -7575,7 +7889,8 @@
     "failed": 1
    },
    "status": "error",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-us-fertilizer-imports.yml",
@@ -7598,7 +7913,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 600.0
+   "expectedEveryHours": 600.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-fmmo.yml",
@@ -7621,7 +7937,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-fsa-rates.yml",
@@ -7644,6 +7961,7 @@
    },
    "status": "late",
    "expectedEveryHours": null,
+   "consecutiveFailures": 3,
    "paused": "PAUSADO (18-oct-2026): el cortafuegos de la FSA (y Archive.org) bloquea a los servidores de GitHub. Datos: data/us-fsa-rates-manual.json + lanzar a mano."
   },
   {
@@ -7667,7 +7985,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 2208.0
+   "expectedEveryHours": 2208.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-lamb.yml",
@@ -7690,7 +8009,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-local-markets.yml",
@@ -7713,7 +8033,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-markets.yml",
@@ -7736,7 +8057,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-nass-cdl.yml",
@@ -7759,7 +8081,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-nass-extra.yml",
@@ -7782,7 +8105,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-nass-processing.yml",
@@ -7805,7 +8129,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 288.0
+   "expectedEveryHours": 288.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-noaa-fish.yml",
@@ -7829,7 +8154,8 @@
     "failed": 1
    },
    "status": "error",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-us-panel-prices.yml",
@@ -7852,7 +8178,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-ppi.yml",
@@ -7875,7 +8202,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-reservoirs.yml",
@@ -7898,7 +8226,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-rivers.yml",
@@ -7921,7 +8250,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-sap.yml",
@@ -7944,7 +8274,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-slaughter.yml",
@@ -7967,7 +8298,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0
+   "expectedEveryHours": 72.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-snotel.yml",
@@ -7990,7 +8322,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-states-macro.yml",
@@ -8013,7 +8346,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-states.yml",
@@ -8036,7 +8370,8 @@
     "failed": 3
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-stats.yml",
@@ -8059,7 +8394,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-sulphur.yml",
@@ -8082,7 +8418,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 600.0
+   "expectedEveryHours": 600.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-tariffs.yml",
@@ -8106,7 +8443,8 @@
     "failed": 2
    },
    "status": "error",
-   "expectedEveryHours": 96.0
+   "expectedEveryHours": 96.0,
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-us-wasde.yml",
@@ -8129,7 +8467,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-usda-calendar.yml",
@@ -8152,7 +8491,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-usda-psd.yml",
@@ -8175,7 +8515,8 @@
     "failed": 2
    },
    "status": "ok",
-   "expectedEveryHours": 648.0
+   "expectedEveryHours": 648.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-wb-panel-prices.yml",
@@ -8198,7 +8539,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-weather-forecast.yml",
@@ -8221,7 +8563,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 6.0
+   "expectedEveryHours": 6.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-weekly-blog.yml",
@@ -8252,7 +8595,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-wine-prices.yml",
@@ -8276,7 +8620,8 @@
     "failed": 6
    },
    "status": "error",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 6
   },
   {
    "workflow": "update-wood-energy.yml",
@@ -8299,7 +8644,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-wood-prices-de.yml",
@@ -8322,7 +8668,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-wood-prices-na.yml",
@@ -8345,7 +8692,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-wood-removals.yml",
@@ -8368,7 +8716,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 168.0
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-worldbank-agri.yml",
@@ -8391,7 +8740,8 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-worldbank-fertilizers.yml",
@@ -8414,7 +8764,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-worldbank-timber.yml",
@@ -8437,7 +8788,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 744.0
+   "expectedEveryHours": 744.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-worldbank-urea.yml",
@@ -8460,7 +8812,8 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0
+   "expectedEveryHours": 24.0,
+   "consecutiveFailures": 0
   }
  ]
 }

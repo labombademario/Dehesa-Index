@@ -13,6 +13,7 @@ Regiones: las 20 regiones (Trentino-Alto Adige como una, ITDA) y el total de Ita
 Licencias: ISTAT CC BY 4.0 (istat); Eurostat, política de reutilización (Decisión 2011/833/UE). Valores tal cual.
 Uso: update-it-istat-more.py [--out DIR] [--cache DIR]"""
 import csv, datetime, io, json, os, sys, time, urllib.request
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent)); import sdmx_heal
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; DehesaIndex/1.0; +https://dehesaindex.com)"}
@@ -30,7 +31,7 @@ def http(u, accept, name, t=290, tries=4):
     last = None
     for k in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=dict(UA, Accept=accept)), timeout=t) as r: b = r.read()
+            with sdmx_heal.open_healing(lambda x: urllib.request.Request(x, headers=dict(UA, Accept=accept)), u, timeout=t) as r: b = r.read()
             if not b: raise ValueError("respuesta vacía")
             if CACHE: (CACHE / name).write_bytes(b)
             return b
