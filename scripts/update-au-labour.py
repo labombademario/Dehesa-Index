@@ -5,10 +5,12 @@ Se copia tal cual lo publica el ABS (miles de empleos/personas/horas, millones d
 Nota: el Indice de Precios de Salarios (WPI) del ABS no incluye agricultura (arranca en la industria B), asi que no hay indice de salarios agrarios; el coste laboral por hora de la cuenta laboral incluye la renta de los autonomos y no es un salario.
 Control: compensacion de asalariados + renta laboral de autonomos = renta laboral total (1 %) en cada trimestre; si falla, no se escribe nada.
 Uso: update-au-labour.py [--out FICHERO]"""
-import argparse, csv, datetime, io, json, sys, time, urllib.request
+import urllib.error, argparse, csv, datetime, io, json, sys, time, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-URL = "https://data.api.abs.gov.au/rest/data/ABS,LABOUR_ACCT_Q,1.0.0/%s.AUS.01XX.10.Q?dimensionAtObservation=AllDimensions"
+FLOW = "LABOUR_ACCT_Q"
+VERSION = ["1.0.0"]   # version conocida; si el ABS la cambia (ya paso de 1.1 a 1.0.0) se busca la vigente y se sigue
+URL = "https://data.api.abs.gov.au/rest/data/ABS,%s,%s/%s.AUS.01XX.10.Q?dimensionAtObservation=AllDimensions"
 M = [("M12", "Filled jobs in agriculture, Australia", "thousand jobs", "Empleos ocupados en agricultura (ANZSIC 01), en miles. Cuenta laboral del ABS, serie original."),
      ("M19", "Employed persons in agriculture, Australia", "thousand persons", "Personas ocupadas en agricultura (ANZSIC 01), en miles. Cuenta laboral del ABS, serie original."),
      ("M28", "Hours actually worked in agriculture, Australia", "thousand hours", "Horas realmente trabajadas en agricultura (ANZSIC 01) en el trimestre, en miles."),
@@ -22,10 +24,25 @@ BAD = ("n", "u", "m", "q", "s", "t", "v", "w")
 LOG = []
 def log(*a):
     s = " ".join(str(x) for x in a); LOG.append(s); print(s, flush=True)
+def current_version():
+    """Version vigente del dataflow segun el propio ABS (si no se puede saber, None)."""
+    try:
+        r = urllib.request.urlopen(urllib.request.Request("https://data.api.abs.gov.au/rest/dataflow/ABS/%s?detail=allstubs" % FLOW, headers={"Accept": "application/vnd.sdmx.structure+json", "User-Agent": "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"}), timeout=60).read()
+        fl = json.loads(r)["data"]["dataflows"]
+        return fl[0]["version"] if fl else None
+    except Exception as e:
+        log("no se pudo consultar la version vigente:", repr(e)[:100]); return None
 def get(codes):
     last = None
     for i in range(4):
-        try: return urllib.request.urlopen(urllib.request.Request(URL % "+".join(codes), headers={"Accept": "application/vnd.sdmx.data+csv", "User-Agent": "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"}), timeout=240).read().decode("utf-8-sig")
+        try: return urllib.request.urlopen(urllib.request.Request(URL % (FLOW, VERSION[0], "+".join(codes)), headers={"Accept": "application/vnd.sdmx.data+csv", "User-Agent": "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"}), timeout=240).read().decode("utf-8-sig")
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code == 404:   # version retirada o cambiada: se busca la vigente y se reintenta una vez
+                v = current_version()
+                if v and v != VERSION[0]:
+                    log("AVISO: el ABS ya no sirve la version", VERSION[0], "de", FLOW, "- se usa la", v, "(actualizar VERSION en el script)"); VERSION[0] = v; continue
+            time.sleep(8 * (i + 1))
         except Exception as e: last = e; time.sleep(8 * (i + 1))
     raise RuntimeError(repr(last)[:160])
 def main():
