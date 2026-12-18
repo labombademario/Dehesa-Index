@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T13:53:00Z",
+ "generatedAt": "2026-12-18T14:00:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 332,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-18T12:37:21.173358+00:00",
   "repoGeneratedAt": "2026-12-18T12:37:21.173358+00:00",
-  "checkedAt": "2026-12-18T13:53:00Z"
+  "checkedAt": "2026-12-18T14:00:00Z"
  },
  "pipelines": [
   {
@@ -5906,20 +5906,20 @@
      "path": "data/us-weekly-stats.json",
      "valid": "warning",
      "series": 35,
-     "points": 4773,
+     "points": 4774,
      "lines": 0,
-     "lastChange": "2026-12-17T19:25:36Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/series-registry.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/watch"
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/product-compare.json",
@@ -5936,11 +5936,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-18T02:41:06Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/products"
@@ -5951,11 +5951,11 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-18T13:40:03Z"
+     "lastChange": "2026-12-18T13:56:12Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -5979,30 +5979,30 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-17T19:49:28Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -6010,7 +6010,7 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-18T09:26:44Z"
+     "lastChange": "2026-12-18T13:56:15Z"
     },
     {
      "path": "data/home-explore.json",
@@ -6040,8 +6040,8 @@
     "reason": "no se pudo publicar el estado · no se pudo publicar tras 10 intentos"
    },
    "recent": {
-    "runs": 10,
-    "success": 7,
+    "runs": 9,
+    "success": 6,
     "failed": 2
    },
    "status": "error",
