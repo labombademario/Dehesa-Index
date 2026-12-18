@@ -14,7 +14,7 @@
   };
   var ICON = { product: '💶', category: '🏷️', supply: '⚖️', map: '🗺️', crop: '🌱', market: '📈', country: '🌍', climate: '🌦️', page: '📄', section: '📑', concept: '💡', news: '📰', series: '📊', company: '🏭' };
   var BOOST = { series: 0.14, product: 0.18, supply: 0.1, crop: 0.1, market: 0.06, category: 0.12, climate: 0.04, page: 0.05, concept: 0.05, news: -0.05, section: 0, map: -0.04 };
-  var STOP = { de: 1, del: 1, la: 1, el: 1, los: 1, las: 1, en: 1, of: 1, the: 1, in: 1, and: 1, y: 1, e: 1, et: 1, le: 1, les: 1, du: 1, des: 1, di: 1, il: 1, lo: 1, da: 1, un: 1, una: 1, a: 1, to: 1, for: 1, por: 1, para: 1, con: 1, pour: 1, per: 1, is: 1, are: 1, was: 1, what: 1, does: 1, do: 1, how: 1, where: 1, who: 1, which: 1, que: 1, qu: 1, cual: 1, como: 1, donde: 1, quien: 1, est: 1, sont: 1, quel: 1, quelle: 1, comment: 1, che: 1, quale: 1, come: 1, dove: 1, sono: 1 };
+  var STOP = { de: 1, del: 1, la: 1, el: 1, los: 1, las: 1, en: 1, of: 1, the: 1, in: 1, and: 1, y: 1, e: 1, et: 1, le: 1, les: 1, du: 1, des: 1, di: 1, il: 1, lo: 1, da: 1, un: 1, una: 1, a: 1, to: 1, for: 1, por: 1, para: 1, con: 1, pour: 1, per: 1, is: 1, are: 1, was: 1, what: 1, does: 1, do: 1, how: 1, where: 1, who: 1, which: 1, que: 1, qu: 1, cual: 1, como: 1, donde: 1, quien: 1, est: 1, sont: 1, quel: 1, quelle: 1, comment: 1, che: 1, quale: 1, come: 1, dove: 1, sono: 1, cuanto: 1, cuesta: 1, cuestan: 1, esta: 1, estan: 1, vale: 1, valen: 1, quanto: 1, combien: 1, coute: 1, coutent: 1, much: 1 };
   // Palabras de pregunta o de tipo de dato («precio», «cuánto vale», «how much», «prix»…): ayudan a ordenar pero no descartan una entrada
   // (el producto se llama «Trigo», no «Precio del trigo»). «costs» no está aquí: es un tema (costes de producción), no una pregunta.
   var GEN = {}; 'precio precios price prices prix prezzo prezzi cotizacion cotizaciones quote quotes cotation cotations cours quotazione quotazioni cuanto vale valen cuesta cuestan hoy actual actuales ahora much combien coute coutent aujourd hui quanto costa costano oggi attuale today current now latest ultimo ultimos ultima'.split(' ').forEach(function (w) { GEN[w] = 1; });
@@ -50,9 +50,9 @@
     if (q.length >= 6 && q.length === w.length && q.slice(0, -1) === w.slice(0, -1) && 'aeiosx'.indexOf(q.charAt(q.length - 1)) > -1 && 'aeiosx'.indexOf(w.charAt(w.length - 1)) > -1) return 0.8;   // «fertilizzanti» / «fertilizzante»
     if (q.length >= 5 && w.indexOf(q) > 0) return 0.45;
     if (q.length >= 4 && q.charAt(0) === w.charAt(0)) { // las erratas casi nunca están en la primera letra
-      var d = q.length <= 4 ? 0 : q.length <= 6 ? 1 : 2;
+      var d = q.length <= 4 ? 0 : q.length <= 6 ? 1 : q.length <= 8 ? 2 : 3;   // palabras largas: hasta 3 erratas («melargana» → «melograno»)
       if (q.length === 4 && q !== w && w.length === 4 && lev(q, w, 1) <= 1 && q.split('').sort().join('') === w.split('').sort().join('')) return 0.6; // solo transposiciones en palabras cortas
-      if (d && lev(q, w, d) <= d) return 0.6;
+      if (d) { var dl = lev(q, w, d); if (dl <= d) return dl <= 1 ? 0.6 : dl === 2 ? 0.55 : 0.5; }   // cuanto menos distancia, mejor («lamopne» es «lampone», no «limone»)
       if (q.length >= 5 && w.length > q.length && lev(q, w.slice(0, q.length), 1) <= 1) return 0.5;
     }
     return 0;

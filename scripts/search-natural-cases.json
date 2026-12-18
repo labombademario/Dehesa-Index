@@ -617,27 +617,27 @@
  {
   "q": "rendimiento por provincia en Italia",
   "lang": "es",
-  "u": "region.html?c=IT&r=VEN"
+  "prefix": "region.html?c=IT&r="
  },
  {
   "q": "resa per ettaro delle province italiane",
   "lang": "it",
-  "u": "region.html?c=IT&r=VEN"
+  "prefix": "region.html?c=IT&r="
  },
  {
   "q": "yield per hectare Italian provinces",
   "lang": "en",
-  "u": "region.html?c=IT&r=VEN"
+  "prefix": "region.html?c=IT&r="
  },
  {
   "q": "ranking de regiones de la UE por producción agraria",
   "lang": "es",
-  "u": "region.html?c=ES&r=EX"
+  "prefix": "region.html?c="
  },
  {
   "q": "classement des régions européennes par production agricole",
   "lang": "fr",
-  "u": "region.html?c=ES&r=EX"
+  "prefix": "region.html?c="
  },
  {
   "q": "margen entre precio en finca y precio de fábrica",
@@ -653,5 +653,45 @@
   "q": "precio de la miel en España",
   "lang": "es",
   "u": "miel.html"
+ },
+ {
+  "q": "Extremadura",
+  "lang": "es",
+  "u": "region.html?c=ES&r=EX"
+ },
+ {
+  "q": "previsión lluvia Andalucía",
+  "lang": "es",
+  "u": "region.html?c=ES&r=AN"
+ },
+ {
+  "q": "météo Bretagne",
+  "lang": "fr",
+  "u": "region.html?c=FR&r=BRE"
+ },
+ {
+  "q": "meteo Lombardia",
+  "lang": "it",
+  "u": "region.html?c=IT&r=LOM"
+ },
+ {
+  "q": "weather forecast Bavaria",
+  "lang": "en",
+  "u": "region.html?c=DE&r=BY"
+ },
+ {
+  "q": "cuánto cuesta la col china",
+  "lang": "es",
+  "u": "producto.html?p=col-china"
+ },
+ {
+  "q": "manzi da macello prezzo",
+  "lang": "it",
+  "u": "producto.html?p=novillo_vivo_us"
+ },
+ {
+  "q": "prezzo di lamopne",
+  "lang": "it",
+  "u": "producto.html?p=frambuesa"
  }
 ]

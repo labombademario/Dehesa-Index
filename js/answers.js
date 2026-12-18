@@ -596,7 +596,7 @@
       var cat = rr[0], reg = (rr[1] && rr[1].sources) || {};
       var G = CPRICE_GRP[fam] || PGRP;
       var S = ((cat && cat.series) || []).filter(function (x) { return G[x.group] != null && x.latest != null && re.test(x.label || '') && !(not && not.test(x.label || '')) && CMONEY.test(x.unit || '') && !/2020=100|index|= ?100/i.test((x.unit || '') + ' ' + (x.label || '')) && x.fs !== 'HISTORICAL' && x.fs !== 'DISCONTINUED'; });
-      var org = function (x) { return (/organic|biolog|ecol/i.test(x.label) ? 1 : 0) + (low && low.test(x.label) ? 2 : 0); };
+      var org = function (x) { return (/organic|biolog|ecol/i.test(x.label) ? 1 : 0) + (low && low.test(x.label) ? 2 : 0) + (/retail|minorista|al por menor|\bdetail\b|dettaglio|consumer prices?|prix [àa] la consommation|precio al consumo/i.test(x.label) ? 0.5 : 0); };   /* el precio de venta al público va detrás del de mercado, FOB o productor cuando hay ambos */
       S.sort(function (a, b) { return (org(a) - org(b)) || (G[a.group] - G[b.group]) || (String(b.latestPeriod) > String(a.latestPeriod) ? 1 : String(b.latestPeriod) < String(a.latestPeriod) ? -1 : 0); });
       var Sh = root.DehesaShared, fd = function (p) { return Sh && Sh.fmtDate ? Sh.fmtDate(p, lang) : p; };
       var cards = S.slice(0, 3).map(function (x) {
@@ -815,7 +815,8 @@
   var CO_PRICE = /\b(precio|precios|price|prices|prix|prezzo|prezzi|cotizacion|cotiza|cuesta|cost|costo|coste|euros?|dolares?)\b/;
   function companyIntent(qn) {
     if (CO_PRICE.test(qn)) return null;
-    var kinds = CO_KINDS.filter(function (k) { return k[1].test(qn); }).map(function (k) { return k[0]; }), cc = null, i, j;
+    var qk = qn.replace(/ (da|di|per|de|del|pour|for) (macello|macelli|matadero|mataderos|abattoir|abattoirs|slaughterhouse) /g, ' ');   // «manzi da macello», «novillos de matadero»: ganado para sacrificio, no la lista de mataderos
+    var kinds = CO_KINDS.filter(function (k) { return k[1].test(qk); }).map(function (k) { return k[0]; }), cc = null, i, j;
     if (!kinds.length) return null;
     for (i = 0; i < CO_CC.length && !cc; i++) for (j = 0; j < CO_CC[i][2].length; j++) if (qn.indexOf(' ' + CO_CC[i][2][j] + ' ') >= 0) { cc = CO_CC[i][0]; break; }
     return cc ? { kind: 'companies', cc: cc, kinds: kinds } : null;

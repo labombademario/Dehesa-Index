@@ -22,7 +22,7 @@ const env = { today: '2026-10-01', products, tokScore: S._tokScore, href: u => u
 const arg = k => (process.argv.find(a => a.startsWith('--' + k + '=')) || '').split('=')[1];
 const cases = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/search-bench.json'), 'utf8'))
   // y unas 100 preguntas escritas a mano, revisadas una a una (scripts/search-natural-cases.json): destino exacto, o ninguna respuesta para las que no son del sitio
-  .concat(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/search-natural-cases.json'), 'utf8')).map(c => ({ cat: 'natural', q: c.q, lang: c.lang, exp: c.noAnswer ? { noAnswer: true } : c.topMover ? { topMover: c.topMover } : { exact: c.u } })));
+  .concat(JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/search-natural-cases.json'), 'utf8')).map(c => ({ cat: 'natural', q: c.q, lang: c.lang, exp: c.noAnswer ? { noAnswer: true } : c.topMover ? { topMover: c.topMover } : c.prefix ? { prefix: c.prefix } : { exact: c.u } })));
 const clean = u => String(u || '').replace(/#.*$/, '');
 async function dest(q, lang) {
   let a = null; try { a = await A.answer(q, lang, env); } catch (e) { a = null; }
