@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-17T18:54:05.527Z",
+  "generatedAt": "2026-12-18T02:40:57.235Z",
   "status": "informational",
   "rules": [
     {
@@ -294,17 +294,17 @@
       "region": "us",
       "sourceId": "bls",
       "severity": "watch",
-      "changePct": -9.34,
-      "observationDate": "2026-10-01"
+      "changePct": -5.95,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
       "product": "us_milk_output_index",
       "region": "us",
       "sourceId": "bls",
-      "severity": "high",
-      "changePct": 10.8,
-      "observationDate": "2026-10-01"
+      "severity": "watch",
+      "changePct": 7.36,
+      "observationDate": "2026-11-01"
     },
     {
       "type": "period_move",
