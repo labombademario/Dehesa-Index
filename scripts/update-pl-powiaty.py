@@ -29,7 +29,7 @@ LOG = []
 def log(*a):
     s = " ".join(str(x) for x in a); LOG.append(s); print(s, flush=True)
 NREQ = [0, time.time()]
-def get(u, tries=4, timeout=90):
+def get(u, tries=8, timeout=90):
     last = None
     for i in range(tries):
         if not KEY and NREQ[0] >= 70 and time.time() - NREQ[1] < 900:
@@ -40,8 +40,8 @@ def get(u, tries=4, timeout=90):
         except urllib.error.HTTPError as e:
             last = e
             if e.code == 429: log("429: espero 15 min"); time.sleep(910); NREQ[0] = 0; NREQ[1] = time.time()
-            else: time.sleep(8 * (i + 1))
-        except Exception as e: last = e; time.sleep(8 * (i + 1))
+            else: log("HTTP", e.code, "reintento", i + 1, "de", tries); time.sleep(min(15 * (i + 1), 90))
+        except Exception as e: last = e; log("error de red, reintento", i + 1, "de", tries); time.sleep(min(15 * (i + 1), 90))
     raise RuntimeError("%s -> %s" % (u[:140], last))
 def pages(var, level):
     out, p = [], 0

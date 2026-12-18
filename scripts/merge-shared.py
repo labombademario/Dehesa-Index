@@ -40,6 +40,12 @@ def _stage(path, n):
 def resolve():
     un = subprocess.run(["git", "diff", "--name-only", "--diff-filter=U"], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split()
     if not un: return 0
+    # los registros de ejecucion (data/*-log.txt) se reescriben enteros en cada pasada: se queda el nuestro, que es el mas reciente
+    logs = [p for p in un if p.startswith("data/") and p.endswith("-log.txt")]
+    for p in logs:
+        subprocess.run(["git", "checkout", "--theirs", "--", p], cwd=ROOT, check=True)   # durante un rebase, "theirs" = nuestro commit
+        subprocess.run(["git", "add", "--", p], cwd=ROOT, check=True); print("registro propio conservado", p)
+    un = [p for p in un if p not in logs]
     other = [p for p in un if p not in HANDLERS]
     if other: print("conflicto en ficheros no mezclables:", other); return 1
     for p in un:

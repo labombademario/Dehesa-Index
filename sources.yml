@@ -87,7 +87,7 @@ sources:
     message: Precio de la tierra de Francia por departamento (Agreste) e Italia por región (CREA)
   - id: pl-powiaty
     name: Update Poland farm census 2020 by district - powiaty (GUS, BDL)
-    cron: ['40 9 14 * *']
+    cron: ['40 9 14,17 * *']
     script: scripts/update-pl-powiaty.py
     env: {BDL_CLIENT_ID: '${{ secrets.BDL_CLIENT_ID }}'}
     timeout: 50
