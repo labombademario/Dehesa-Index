@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T17:46:02.734Z",
+  "generatedAt": "2026-12-18T17:50:11.625Z",
   "scope": {
     "latestObservations": 209,
     "historyObservations": 49595,
@@ -8,8 +8,8 @@
     "pending": 0,
     "stale": 3,
     "freshness": {
-      "LIVE": 170,
-      "FRESH": 35,
+      "LIVE": 172,
+      "FRESH": 33,
       "DELAYED": 2,
       "HISTORICAL": 1,
       "STALE": 1
@@ -1614,13 +1614,13 @@
       "sourceId": "eu_oil_bulletin",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-12-07",
-      "publicationDate": "2026-12-12",
-      "verifiedAt": "2026-12-12T06:02:45.111058Z",
+      "observationDate": "2026-12-14",
+      "publicationDate": "2026-12-18",
+      "verifiedAt": "2026-12-18T17:50:09.396078Z",
       "frequency": "weekly",
       "historyPoints": 264,
-      "ageDays": 11,
-      "freshness": "FRESH",
+      "ageDays": 4,
+      "freshness": "LIVE",
       "stale": false
     },
     {
@@ -1630,13 +1630,13 @@
       "sourceId": "eia",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-12-07",
-      "publicationDate": "2026-12-07",
-      "verifiedAt": "2026-12-12T06:02:43.324Z",
+      "observationDate": "2026-12-14",
+      "publicationDate": "2026-12-14",
+      "verifiedAt": "2026-12-18T17:50:07.791Z",
       "frequency": "weekly",
       "historyPoints": 394,
-      "ageDays": 11,
-      "freshness": "FRESH",
+      "ageDays": 4,
+      "freshness": "LIVE",
       "stale": false
     },
     {
