@@ -1,10 +1,7 @@
-16:37:59 BLS lumber (WPU081): 442 meses, ultimo 2026-10
-16:37:59 BLS softwood (WPU0811): 442 meses, ultimo 2026-10
-16:37:59 BLS hardwood (WPU0812): 442 meses, ultimo 2026-10
-16:37:59 BLS plywood (WPU083): 442 meses, ultimo 2026-10
-16:37:59 BLS logs (WPU085): 442 meses, ultimo 2026-10
-16:38:00   error https://www150.statcan.gc.ca/n1/tbl/csv/18100266-eng.zip <HTTPError 403: 'Forbidden'>
-16:38:05   error https://www150.statcan.gc.ca/n1/tbl/csv/18100266-eng.zip <HTTPError 403: 'Forbidden'>
-16:38:15   error https://www150.statcan.gc.ca/n1/tbl/csv/18100266-eng.zip <HTTPError 403: 'Forbidden'>
-16:38:30   error https://www150.statcan.gc.ca/n1/tbl/csv/18100266-eng.zip <HTTPError 403: 'Forbidden'>
-16:38:50 FALLO Canada: RuntimeError('https://www150.statcan.gc.ca/n1/tbl/csv/18100266-eng.zip -> HTTP Error 403: Forbidden')
+23:52:47 BLS lumber (WPU081): 443 meses, ultimo 2026-11
+23:52:47 BLS softwood (WPU0811): 443 meses, ultimo 2026-11
+23:52:47 BLS hardwood (WPU0812): 443 meses, ultimo 2026-11
+23:52:47 BLS plywood (WPU083): 443 meses, ultimo 2026-11
+23:52:47 BLS logs (WPU085): 443 meses, ultimo 2026-11
+23:52:49 StatCan columnas: ['REF_DATE', 'GEO', 'DGUID', 'North American Product Classification System (NAPCS)', 'UOM', 'UOM_ID', 'SCALAR_FACTOR', 'SCALAR_ID'] -> producto = North American Product Classification System (NAPCS)
+23:52:49 StatCan productos de madera encontrados: ['Hardwood lumber (except tongue and groove and other edge worked lumber) [24111]', 'Lumber and other sawmill products [241]', 'Lumber and other wood products [P41]', 'Softwood lumber (except tongue and groove and other edge worked lumber) [24112]', 'Softwood lumber of spruce, pine and fir (except tongue and groove and other edge worked lumber) [241121]', 'Wood chips [25111]']
