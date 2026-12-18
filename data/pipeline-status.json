@@ -1,23 +1,23 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T19:48:00Z",
+ "generatedAt": "2026-12-18T20:39:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
+  "ok": 329,
   "late": 2,
-  "error": 18,
+  "error": 22,
   "not_run": 3,
   "unknown": 0
  },
  "global": "error",
  "deploy": {
-  "status": "error",
+  "status": "ok",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 7.1,
-  "prodGeneratedAt": "2026-12-18T12:37:21.173358+00:00",
+  "lagHours": 0.0,
+  "prodGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
   "repoGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
-  "checkedAt": "2026-12-18T19:48:00Z"
+  "checkedAt": "2026-12-18T20:39:00Z"
  },
  "pipelines": [
   {
@@ -509,9 +509,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-16T07:43:29Z",
-    "durationSec": 43,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49746340119"
+    "startedAt": "2026-12-18T20:38:16Z",
+    "durationSec": 41,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50383631282"
    },
    "recent": {
     "runs": 10,
@@ -725,9 +725,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-16T07:28:00Z",
-    "durationSec": 91,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49743981384"
+    "startedAt": "2026-12-18T20:28:31Z",
+    "durationSec": 66,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377438659"
    },
    "recent": {
     "runs": 10,
@@ -749,9 +749,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T21:55:02Z",
-    "durationSec": 37,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50144661983"
+    "startedAt": "2026-12-18T20:28:31Z",
+    "durationSec": 41,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50378327467"
    },
    "recent": {
     "runs": 10,
@@ -773,9 +773,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T21:55:03Z",
-    "durationSec": 72,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50150783638"
+    "startedAt": "2026-12-18T20:28:26Z",
+    "durationSec": 75,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50381936549"
    },
    "recent": {
     "runs": 10,
@@ -797,13 +797,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-12T07:45:12Z",
-    "durationSec": 36,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48948603717"
+    "startedAt": "2026-12-18T19:51:15Z",
+    "durationSec": 33,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50375719071"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -1682,7 +1682,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-18T15:54:20Z"
+     "lastChange": "2026-12-18T20:29:15Z"
     }
    ],
    "last": {
@@ -4147,8 +4147,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-18T19:06:40Z",
-    "durationSec": 34,
+    "startedAt": "2026-12-18T20:28:32Z",
+    "durationSec": 38,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50367729538",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · recurso HISTORIQUE_ÉTAT DES CULTURES_CÉRÉ'OBS_MAÏS 2026-11-19T13:11:52.047890+00:00 · recurso HISTORIQUE_ÉTAT DES CULTURES_CÉRÉ'OBS_MAÏS 2026-11-19T13:11:52.047890+00:00 | FALLO: BadZipFile File is not a zip file"
    },
@@ -4532,8 +4532,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-18T19:40:24Z",
-    "durationSec": 36,
+    "startedAt": "2026-12-18T20:28:32Z",
+    "durationSec": 38,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50373813728",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · cereales ficheros []"
    },
@@ -5541,20 +5541,21 @@
    "nextRun": "2026-12-18T21:47:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-18T13:23:37Z",
-    "durationSec": 123,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50304312130"
+    "startedAt": "2026-12-18T20:04:40Z",
+    "durationSec": 36,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377976747",
+    "reason": "The process '/usr/bin/git' failed with exit code 128 · unable to access 'https://github.com/labombademario/Dehesa-Index/': Failed to connect to github.com port 443 after 44 ms: Couldn't connect to server · unable to access 'https://github.com/labombademario/Dehesa-Index/': Failed to connect to githu"
    },
    "recent": {
     "runs": 10,
     "success": 9,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 3.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-news.yml",
@@ -5875,7 +5876,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-18T15:54:20Z"
+     "lastChange": "2026-12-18T20:29:15Z"
     }
    ],
    "last": {
@@ -5951,7 +5952,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-18T19:34:46Z"
+     "lastChange": "2026-12-18T19:51:49Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6179,9 +6180,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T13:47:47Z",
-    "durationSec": 163,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50308373177"
+    "startedAt": "2026-12-18T20:29:07Z",
+    "durationSec": 147,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50382051086"
    },
    "recent": {
     "runs": 10,
@@ -7756,20 +7757,21 @@
    "nextRun": "2026-12-25T15:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-12T07:48:51Z",
-    "durationSec": 33,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48948926230"
+    "startedAt": "2026-12-18T19:59:08Z",
+    "durationSec": 49,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377038277",
+    "reason": "Can't find 'action.yml', 'action.yaml' or 'Dockerfile' under '/home/runner/work/Dehesa-Index/Dehesa-Index/.github/actions/finish'. Did you forget to run actions/checkout before running your local action? · The process '/usr/bin/git' failed with exit code 128 · protocol error: bad pack header · RPC f"
    },
    "recent": {
     "runs": 10,
-    "success": 10,
-    "failed": 0
+    "success": 9,
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-us-ers-food.yml",
@@ -7782,9 +7784,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-12T08:11:18Z",
-    "durationSec": 48,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48950883757"
+    "startedAt": "2026-12-18T20:28:53Z",
+    "durationSec": 28,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50382009141"
    },
    "recent": {
     "runs": 10,
@@ -7994,7 +7996,7 @@
    "crons": [
     "30 20 * * 1-5"
    ],
-   "nextRun": "2026-12-18T20:30:00Z",
+   "nextRun": "2026-12-21T20:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8009,7 +8011,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0,
+   "expectedEveryHours": 24.0,
    "consecutiveFailures": 0
   },
   {
@@ -8262,20 +8264,21 @@
    "nextRun": "2026-12-25T15:35:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-12T07:48:30Z",
-    "durationSec": 38,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/48948896500"
+    "startedAt": "2026-12-18T19:58:57Z",
+    "durationSec": 37,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377008952",
+    "reason": "Can't find 'action.yml', 'action.yaml' or 'Dockerfile' under '/home/runner/work/Dehesa-Index/Dehesa-Index/.github/actions/finish'. Did you forget to run actions/checkout before running your local action? · The process '/usr/bin/git' failed with exit code 128 · unable to access 'https://github.com/la"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 9,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-us-slaughter.yml",
@@ -8548,7 +8551,7 @@
    "crons": [
     "37 2,8,14,20 * * *"
    ],
-   "nextRun": "2026-12-18T20:37:00Z",
+   "nextRun": "2026-12-19T02:37:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8680,20 +8683,21 @@
    "nextRun": "2027-01-18T15:35:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-11-18T16:37:17Z",
-    "durationSec": 101,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/44349335013"
+    "startedAt": "2026-12-18T19:59:20Z",
+    "durationSec": 47,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377068534",
+    "reason": "Can't find 'action.yml', 'action.yaml' or 'Dockerfile' under '/home/runner/work/Dehesa-Index/Dehesa-Index/.github/actions/finish'. Did you forget to run actions/checkout before running your local action? · Can't find 'action.yml', 'action.yaml' or 'Dockerfile' under '/home/runner/work/Dehesa-Index/D"
    },
    "recent": {
-    "runs": 2,
+    "runs": 3,
     "success": 2,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 744.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-wood-removals.yml",
