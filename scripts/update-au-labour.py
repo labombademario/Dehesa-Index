@@ -8,7 +8,7 @@ Uso: update-au-labour.py [--out FICHERO]"""
 import argparse, csv, datetime, io, json, sys, time, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-URL = "https://data.api.abs.gov.au/rest/data/ABS,LABOUR_ACCT_Q,1.1/%s.AUS.01XX.10.Q?dimensionAtObservation=AllDimensions"
+URL = "https://data.api.abs.gov.au/rest/data/ABS,LABOUR_ACCT_Q,1.0.0/%s.AUS.01XX.10.Q?dimensionAtObservation=AllDimensions"
 M = [("M12", "Filled jobs in agriculture, Australia", "thousand jobs", "Empleos ocupados en agricultura (ANZSIC 01), en miles. Cuenta laboral del ABS, serie original."),
      ("M19", "Employed persons in agriculture, Australia", "thousand persons", "Personas ocupadas en agricultura (ANZSIC 01), en miles. Cuenta laboral del ABS, serie original."),
      ("M28", "Hours actually worked in agriculture, Australia", "thousand hours", "Horas realmente trabajadas en agricultura (ANZSIC 01) en el trimestre, en miles."),

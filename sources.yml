@@ -214,8 +214,8 @@ sources:
     cron: ['40 8 5 * *']
     script: scripts/update-poland-regions.py
     env: {BDL_CLIENT_ID: '${{ secrets.BDL_CLIENT_ID }}'}
-    timeout: 20
-    script_timeout: 12
+    timeout: 38
+    script_timeout: 30
     continue: true
     check: python3 scripts/validate-data.py --no-report --files $(git ls-files -m -o --exclude-standard data/poland-regions)
     data: [poland-regions/regions.json, poland-regions-log.txt]
@@ -659,8 +659,8 @@ sources:
     name: Update U.S. commercial fish landings (NOAA Fisheries FOSS)
     cron: ['35 6 11 * *']
     script: scripts/update-us-noaa-fish.py
-    timeout: 30
-    script_timeout: 20
+    timeout: 50
+    script_timeout: 40
     data: [us-noaa-fish-stats.json]
     log: us-noaa-fish-log.txt
     message: EE. UU. - desembarques comerciales de pesca (NOAA Fisheries)
@@ -744,8 +744,8 @@ sources:
     cron: ['40 18 * * 4']
     pre: ['pip install openpyxl']
     script: scripts/update-uruguay.py
-    timeout: 55
-    script_timeout: 45
+    timeout: 85
+    script_timeout: 75
     data: [uruguay-stats.json, uruguay-departments.json, uy-ghg-agri.json]
     log: uruguay-log.txt
     message: Datos Uruguay (INIA, MGAP, URSEA)
