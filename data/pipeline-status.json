@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T21:32:00Z",
+ "generatedAt": "2026-12-18T21:49:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 328,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
   "repoGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
-  "checkedAt": "2026-12-18T21:32:00Z"
+  "checkedAt": "2026-12-18T21:49:00Z"
  },
  "pipelines": [
   {
@@ -5538,7 +5538,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-18T21:47:00Z",
+   "nextRun": "2026-12-19T00:47:00Z",
    "files": [],
    "last": {
     "conclusion": "failure",
@@ -5952,7 +5952,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-18T21:17:59Z"
+     "lastChange": "2026-12-18T21:35:48Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6489,7 +6489,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-18T21:40:00Z",
+   "nextRun": "2026-12-19T05:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8287,7 +8287,7 @@
    "crons": [
     "45 21 * * 1-5"
    ],
-   "nextRun": "2026-12-18T21:45:00Z",
+   "nextRun": "2026-12-21T21:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8302,7 +8302,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0,
+   "expectedEveryHours": 24.0,
    "consecutiveFailures": 0
   },
   {
@@ -8359,7 +8359,7 @@
    "crons": [
     "40 21 * * 5"
    ],
-   "nextRun": "2026-12-18T21:40:00Z",
+   "nextRun": "2026-12-25T21:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
