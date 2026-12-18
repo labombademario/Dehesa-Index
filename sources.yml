@@ -120,6 +120,17 @@ sources:
     data: [it-province-log.txt]
     extra: ['!data/it-province']
     message: Censo agrario 2020 de Italia por provincia - explotaciones, superficie, cultivos, ganado, mano de obra, zona altimétrica, edad del jefe, tenencia y regadío (ISTAT)
+  - id: it-province-crops
+    name: Update Italy annual crop area and production by province (ISTAT)
+    cron: ['20 12 20 1,5,9 *']
+    script: scripts/update-it-province-crops.py
+    timeout: 120
+    script_timeout: 110
+    continue: true
+    check: python3 scripts/validate-data.py --no-report --files $(git ls-files -m -o --exclude-standard data/it-province-crops)
+    data: [it-province-crops-log.txt]
+    extra: ['!data/it-province-crops']
+    message: Cultivos de Italia por provincia año a año desde 2006 - superficie y producción de 19 cultivos (ISTAT)
   - id: fr-communes
     name: Update France farm census 2020 by commune (Agreste)
     cron: ['50 11 16 1,7 *']

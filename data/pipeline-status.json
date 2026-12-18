@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T23:57:00Z",
+ "generatedAt": "2026-12-18T00:13:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 332,
   "late": 2,
   "error": 18,
   "not_run": 2,
-  "unknown": 0
+  "unknown": 1
  },
  "global": "error",
  "deploy": {
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-17T22:03:17.925659+00:00",
   "repoGeneratedAt": "2026-12-17T22:03:17.925659+00:00",
-  "checkedAt": "2026-12-17T23:57:00Z"
+  "checkedAt": "2026-12-18T00:13:00Z"
  },
  "pipelines": [
   {
@@ -4976,6 +4976,19 @@
    "expectedEveryHours": 744.0
   },
   {
+   "workflow": "update-it-province-crops.yml",
+   "name": "Update Italy annual crop area and production by province (ISTAT)",
+   "crons": [
+    "20 12 20 1,5,9 *"
+   ],
+   "nextRun": "2027-01-20T12:20:00Z",
+   "files": [],
+   "last": null,
+   "recent": null,
+   "status": "unknown",
+   "expectedEveryHours": 2952.0
+  },
+  {
    "workflow": "update-it-province.yml",
    "name": "Update Italy farm census 2020 by province (ISTAT)",
    "crons": [
@@ -5626,7 +5639,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-18T00:10:00Z",
+   "nextRun": "2026-12-18T03:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5677,7 +5690,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-17T23:45:39Z"
+     "lastChange": "2026-12-18T00:00:32Z"
     },
     {
      "path": "data/source-candidates.json",

@@ -9533,6 +9533,12 @@
    ],
    "notes": "Censo General de la Agricultura 2020 de Italia (7° Censimento generale dell'agricoltura) por provincia, del servicio SDMX de ISTAT (IstatData; tablas DF_DCAT_CENSAGRIC2020_SAU_AZONE_ALL (zona altimétrica), AGE (edad del jefe), LEGOWN_ALL (tenencia y forma jurídica), IRRSIS, IRRSOU y SURF_IRR_CONS (regadío), más SURF_ALL, CROPS_ALL, CATTLE_ALL y LABCAT_ALL; scripts/update-it-province.py). Valores tal cual los publica ISTAT; un valor ausente queda como hueco. Se usan los codigos de provincia de ISTAT, incluidas Monza e della Brianza, Fermo, Barletta-Andria-Trani y Sud Sardegna; las cuatro provincias sardas suprimidas no tienen dato."
   },
+  "data/it-province-crops/": {
+   "sources": [
+    "istat"
+   ],
+   "notes": "Estadística anual de cultivos de ISTAT por provincia (dataflow 101_1015_DF_DCSP_COLTIVAZIONI_2, servicio SDMX IstatData; scripts/update-it-province-crops.py): superficie total, superficie en producción y producción recolectada de 19 cultivos, 2006 hasta el último año cerrado. La producción se pasa de quintales a toneladas; el rendimiento lo calcula la página dividiendo producción entre superficie. Valores tal cual los publica ISTAT; un valor ausente queda como hueco."
+  },
   "data/pl-gminy/": {
    "sources": [
     "gus_poland"

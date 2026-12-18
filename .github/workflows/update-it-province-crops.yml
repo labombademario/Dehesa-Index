@@ -1,0 +1,34 @@
+# GENERADO por scripts/gen-workflows.py a partir de sources.yml. No editar a mano.
+name: Update Italy annual crop area and production by province (ISTAT)
+on:
+  schedule:
+    - cron: '20 12 20 1,5,9 *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: dehesa-it-province-crops
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+      - id: fetch
+        run: bash scripts/annotate-failure.sh python3 scripts/update-it-province-crops.py
+        timeout-minutes: 110
+        continue-on-error: true
+      - id: qa
+        name: Control de calidad antes de publicar (si falla, no se publica)
+        if: always()
+        run: python3 scripts/validate-data.py --no-report --files $(git ls-files -m -o --exclude-standard data/it-province-crops)
+        continue-on-error: true
+      - name: Publicar
+        if: always() && steps.qa.outcome != 'failure'
+        run: bash scripts/publish-data.sh "Cultivos de Italia por provincia año a año desde 2006 - superficie y producción de 19 cultivos (ISTAT)" data/it-province-crops-log.txt data/it-province-crops
+      - name: Cierre (rojo si hubo datos invalidos o un paso fallo)
+        if: always()
+        uses: ./.github/actions/finish
+        with:
+          outcomes: ${{ steps.fetch.outcome }} ${{ steps.qa.outcome }}

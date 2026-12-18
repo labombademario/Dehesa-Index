@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T23:48:51Z",
+ "generatedAt": "2026-12-18T00:05:41Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
@@ -10,8 +10,8 @@
   "sourcesApto": 202,
   "sourcesCondiciones": 14,
   "sourcesNoApto": 7,
-  "datasets": 452,
-  "datasets_apto": 304,
+  "datasets": 453,
+  "datasets_apto": 305,
   "datasets_condiciones": 136,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
@@ -7482,6 +7482,14 @@
    "verdict": "condiciones",
    "sources": [
     "eurostat"
+   ]
+  },
+  {
+   "path": "data/it-province-crops/",
+   "scope": "carpeta",
+   "verdict": "apto",
+   "sources": [
+    "istat"
    ]
   },
   {
