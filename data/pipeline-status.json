@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T21:55:00Z",
+ "generatedAt": "2026-12-18T22:09:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 328,
+  "ok": 331,
   "late": 2,
-  "error": 23,
+  "error": 20,
   "not_run": 3,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
   "repoGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
-  "checkedAt": "2026-12-18T21:55:00Z"
+  "checkedAt": "2026-12-18T22:09:00Z"
  },
  "pipelines": [
   {
@@ -1682,7 +1682,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-18T21:18:59Z"
+     "lastChange": "2026-12-18T21:55:53Z"
     }
    ],
    "last": {
@@ -5541,21 +5541,20 @@
    "nextRun": "2026-12-19T00:47:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T20:04:40Z",
-    "durationSec": 36,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377976747",
-    "reason": "The process '/usr/bin/git' failed with exit code 128 · unable to access 'https://github.com/labombademario/Dehesa-Index/': Failed to connect to github.com port 443 after 44 ms: Couldn't connect to server · unable to access 'https://github.com/labombademario/Dehesa-Index/': Failed to connect to githu"
+    "startedAt": "2026-12-18T22:01:49Z",
+    "durationSec": 177,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377976747"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 10,
+    "failed": 0
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 3.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-news.yml",
@@ -5876,7 +5875,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-18T21:18:59Z"
+     "lastChange": "2026-12-18T21:55:53Z"
     }
    ],
    "last": {
@@ -5913,14 +5912,14 @@
     },
     {
      "path": "data/series-registry.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/watch"
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/product-compare.json",
@@ -5937,26 +5936,26 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-18T21:20:10Z"
+     "lastChange": "2026-12-18T22:00:28Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-18T21:20:10Z"
+     "lastChange": "2026-12-18T22:00:28Z"
     },
     {
      "path": "data/products"
     },
     {
      "path": "data/relationships.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-18T21:52:55Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -5980,30 +5979,30 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -6011,7 +6010,7 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-18T17:47:08Z"
+     "lastChange": "2026-12-18T21:58:57Z"
     },
     {
      "path": "data/home-explore.json",
@@ -6035,13 +6034,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T17:40:20Z",
-    "durationSec": 417,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50351933446"
+    "startedAt": "2026-12-18T21:53:32Z",
+    "durationSec": 333,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50396172665"
    },
    "recent": {
-    "runs": 9,
-    "success": 6,
+    "runs": 10,
+    "success": 7,
     "failed": 2
    },
    "status": "ok",
@@ -6274,21 +6273,20 @@
    "nextRun": "2026-12-22T16:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T20:46:38Z",
-    "durationSec": 1543,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50385049826",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-portugal.py ' has timed out after 25 minutes."
+    "startedAt": "2026-12-18T22:01:49Z",
+    "durationSec": 218,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50385049826"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 10,
+    "failed": 0
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 96.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pt-diesel.yml",
@@ -6951,8 +6949,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-18T19:10:35Z",
-    "durationSec": 39,
+    "startedAt": "2026-12-18T22:01:50Z",
+    "durationSec": 42,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50368423626",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · demasiado pocas series: 0"
    },
@@ -7312,9 +7310,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-16T08:35:13Z",
-    "durationSec": 65,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49754758399"
+    "startedAt": "2026-12-18T21:59:39Z",
+    "durationSec": 57,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50397138147"
    },
    "recent": {
     "runs": 10,
@@ -7758,21 +7756,20 @@
    "nextRun": "2026-12-25T15:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T19:59:08Z",
-    "durationSec": 49,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377038277",
-    "reason": "Can't find 'action.yml', 'action.yaml' or 'Dockerfile' under '/home/runner/work/Dehesa-Index/Dehesa-Index/.github/actions/finish'. Did you forget to run actions/checkout before running your local action? · The process '/usr/bin/git' failed with exit code 128 · protocol error: bad pack header · RPC f"
+    "startedAt": "2026-12-18T22:01:50Z",
+    "durationSec": 39,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377038277"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 10,
+    "failed": 0
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-ers-food.yml",
