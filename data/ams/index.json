@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0",
- "generatedAt": "2026-12-17T03:44:17.873Z",
+ "generatedAt": "2026-12-18T02:54:04.367Z",
  "source": "USDA AMS Market News (MARS API)",
  "reports": [
   {
@@ -8,7 +8,7 @@
    "title": "Dry Whey - Europe",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -17,7 +17,7 @@
    "title": "Skim Milk Powder - Europe",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -26,7 +26,7 @@
    "title": "Whole Milk Powder - Europe",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -35,7 +35,7 @@
    "title": "Skim Milk Powder - Oceania",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -44,7 +44,7 @@
    "title": "Whole Milk Powder - Oceania",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -53,7 +53,7 @@
    "title": "Skim Milk Powder - South America",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -62,7 +62,7 @@
    "title": "Whole Milk Powder - South America",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -71,7 +71,7 @@
    "title": "Dry Buttermilk - West U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 3
   },
@@ -80,7 +80,7 @@
    "title": "Dry Buttermilk - East and Central U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 3
   },
@@ -89,7 +89,7 @@
    "title": "Dry Whey - Central U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 3,
    "kb": 7
   },
@@ -98,7 +98,7 @@
    "title": "Dry Whey - West U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 3
   },
@@ -107,7 +107,7 @@
    "title": "Dry Whey - East U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 3
   },
@@ -116,7 +116,7 @@
    "title": "Nonfat Dry Milk - West U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 2,
    "kb": 7
   },
@@ -125,7 +125,7 @@
    "title": "Nonfat Dry Milk - East and Central U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 2,
    "kb": 7
   },
@@ -134,7 +134,7 @@
    "title": "Dry Whole Milk - U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 3
   },
@@ -143,7 +143,7 @@
    "title": "Casein - U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 2,
    "kb": 6
   },
@@ -152,7 +152,7 @@
    "title": "Lactose - Central and West U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 3
   },
@@ -161,7 +161,7 @@
    "title": "Whey Protein Concentrate - Central and West U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 2,
    "kb": 3
   },
@@ -170,7 +170,7 @@
    "title": "Cheese - Oceania",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -206,7 +206,7 @@
    "title": "Butter/Butteroil - Europe",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 2,
    "kb": 3
   },
@@ -215,7 +215,7 @@
    "title": "Butter - Oceania",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 1,
    "kb": 2
   },
@@ -224,7 +224,7 @@
    "title": "Fluid Milk and Cream - Central U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 8,
    "kb": 16
   },
@@ -233,7 +233,7 @@
    "title": "Fluid Milk And Cream - East U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 13,
    "kb": 21
   },
@@ -242,7 +242,7 @@
    "title": "Fluid Milk and Cream - West U.S.",
    "fam": "dairy",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-18",
    "series": 4,
    "kb": 14
   },
@@ -523,7 +523,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 665,
-   "kb": 317
+   "kb": 315
   },
   {
    "id": 1781,
@@ -559,16 +559,16 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 877,
-   "kb": 506
+   "kb": 502
   },
   {
    "id": 1785,
    "title": "Missouri (East Central) Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
-   "series": 162,
-   "kb": 74
+   "lastDate": "2026-12-19",
+   "series": 166,
+   "kb": 75
   },
   {
    "id": 1788,
@@ -757,7 +757,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 754,
-   "kb": 466
+   "kb": 462
   },
   {
    "id": 1823,
@@ -838,7 +838,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 439,
-   "kb": 337
+   "kb": 334
   },
   {
    "id": 1832,
@@ -863,7 +863,7 @@
    "title": "Missouri (North Central) Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
+   "lastDate": "2026-12-19",
    "series": 210,
    "kb": 89
   },
@@ -874,7 +874,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 256,
-   "kb": 148
+   "kb": 146
   },
   {
    "id": 1841,
@@ -883,14 +883,14 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 265,
-   "kb": 178
+   "kb": 177
   },
   {
    "id": 1842,
    "title": "Missouri (Southeast) Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
+   "lastDate": "2026-12-19",
    "series": 91,
    "kb": 67
   },
@@ -910,7 +910,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 453,
-   "kb": 251
+   "kb": 250
   },
   {
    "id": 1847,
@@ -1108,7 +1108,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 313,
-   "kb": 171
+   "kb": 169
   },
   {
    "id": 1897,
@@ -1180,7 +1180,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 253,
-   "kb": 138
+   "kb": 135
   },
   {
    "id": 1908,
@@ -1234,7 +1234,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 135,
-   "kb": 159
+   "kb": 158
   },
   {
    "id": 1927,
@@ -1711,7 +1711,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 129,
-   "kb": 132
+   "kb": 131
   },
   {
    "id": 2014,
@@ -1873,7 +1873,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 337,
-   "kb": 141
+   "kb": 140
   },
   {
    "id": 2041,
@@ -1882,7 +1882,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 320,
-   "kb": 181
+   "kb": 180
   },
   {
    "id": 2046,
@@ -1972,7 +1972,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 345,
-   "kb": 238
+   "kb": 234
   },
   {
    "id": 2057,
@@ -2150,9 +2150,9 @@
    "title": "Tennessee Daily Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-15",
-   "series": 534,
-   "kb": 333
+   "lastDate": "2026-12-16",
+   "series": 528,
+   "kb": 332
   },
   {
    "id": 2084,
@@ -2206,7 +2206,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 412,
-   "kb": 211
+   "kb": 209
   },
   {
    "id": 2092,
@@ -2638,7 +2638,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 171,
-   "kb": 141
+   "kb": 140
   },
   {
    "id": 2169,
@@ -2746,7 +2746,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 78,
-   "kb": 26
+   "kb": 25
   },
   {
    "id": 2188,
@@ -2800,7 +2800,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 752,
-   "kb": 480
+   "kb": 476
   },
   {
    "id": 2194,
@@ -3095,34 +3095,34 @@
    "title": "Atlanta Terminal Market Fruit Prices (AJ_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 349,
-   "kb": 252
+   "lastDate": "2026-12-17",
+   "series": 367,
+   "kb": 264
   },
   {
    "id": 2278,
    "title": "Atlanta Terminal Market Vegetables Prices (AJ_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 505,
-   "kb": 379
+   "lastDate": "2026-12-17",
+   "series": 506,
+   "kb": 389
   },
   {
    "id": 2279,
    "title": "Atlanta Terminal Market Onions and Potatoes Prices (AJ_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 147,
-   "kb": 120
+   "lastDate": "2026-12-17",
+   "series": 148,
+   "kb": 124
   },
   {
    "id": 2280,
    "title": "Atlanta Terminal Market Nuts Prices (AJ_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 19,
    "kb": 15
   },
@@ -3131,34 +3131,34 @@
    "title": "Baltimore Terminal Market Fruit Prices (BP_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 167,
-   "kb": 124
+   "lastDate": "2026-12-17",
+   "series": 168,
+   "kb": 128
   },
   {
    "id": 2282,
    "title": "Baltimore Terminal Market Vegetables Prices (BP_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 283,
-   "kb": 201
+   "lastDate": "2026-12-17",
+   "series": 291,
+   "kb": 209
   },
   {
    "id": 2283,
    "title": "Baltimore Terminal Market Onions and Potatoes Prices (BP_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 50,
-   "kb": 40
+   "lastDate": "2026-12-17",
+   "series": 56,
+   "kb": 43
   },
   {
    "id": 2284,
    "title": "Baltimore Terminal Market Nuts Prices (BP_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 4,
    "kb": 4
   },
@@ -3167,34 +3167,34 @@
    "title": "Boston Terminal Market Fruit Prices (BH_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 247,
-   "kb": 157
+   "kb": 162
   },
   {
    "id": 2286,
    "title": "Boston Terminal Market Vegetables Prices (BH_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 356,
-   "kb": 271
+   "lastDate": "2026-12-17",
+   "series": 353,
+   "kb": 278
   },
   {
    "id": 2287,
    "title": "Boston Terminal Market Onions and Potatoes Prices (BH_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 70,
-   "kb": 51
+   "lastDate": "2026-12-17",
+   "series": 71,
+   "kb": 53
   },
   {
    "id": 2288,
    "title": "Boston Terminal Market Nuts Prices (BH_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 12,
    "kb": 10
   },
@@ -3203,34 +3203,34 @@
    "title": "Chicago Terminal Market Fruit Prices (HX_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 382,
-   "kb": 230
+   "lastDate": "2026-12-17",
+   "series": 377,
+   "kb": 229
   },
   {
    "id": 2291,
    "title": "Chicago Terminal Market Vegetables Prices (HX_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 524,
-   "kb": 377
+   "lastDate": "2026-12-17",
+   "series": 523,
+   "kb": 388
   },
   {
    "id": 2292,
    "title": "Chicago Terminal Market Onions and Potatoes Prices (HX_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 89,
-   "kb": 60
+   "lastDate": "2026-12-17",
+   "series": 98,
+   "kb": 65
   },
   {
    "id": 2293,
    "title": "Chicago Terminal Market Nuts Prices (HX_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 13,
    "kb": 11
   },
@@ -3239,70 +3239,70 @@
    "title": "Columbia Terminal Market Fruit Prices (CA_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 183,
-   "kb": 102
+   "lastDate": "2026-12-17",
+   "series": 200,
+   "kb": 110
   },
   {
    "id": 2295,
    "title": "Columbia Terminal Market Vegetables Prices (CA_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 221,
-   "kb": 133
+   "lastDate": "2026-12-17",
+   "series": 233,
+   "kb": 141
   },
   {
    "id": 2296,
    "title": "Columbia Terminal Market Onions and Potatoes Prices (CA_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 50,
-   "kb": 34
+   "lastDate": "2026-12-17",
+   "series": 51,
+   "kb": 35
   },
   {
    "id": 2297,
    "title": "Columbia Terminal Market Nuts Prices (CA_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 10,
-   "kb": 7
+   "kb": 8
   },
   {
    "id": 2302,
    "title": "Detroit Terminal Market Fruit Prices (DU_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 274,
-   "kb": 193
+   "lastDate": "2026-12-17",
+   "series": 269,
+   "kb": 197
   },
   {
    "id": 2303,
    "title": "Detroit Terminal Market Vegetables Prices (DU_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 463,
-   "kb": 333
+   "lastDate": "2026-12-17",
+   "series": 441,
+   "kb": 327
   },
   {
    "id": 2304,
    "title": "Detroit Terminal Market Onions and Potatoes Prices (DU_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 73,
-   "kb": 63
+   "kb": 65
   },
   {
    "id": 2305,
    "title": "Detroit Terminal Market Nuts Prices (DU_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 11,
    "kb": 8
   },
@@ -3311,34 +3311,34 @@
    "title": "Los Angeles Terminal Market Fruit Prices (HC_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 272,
-   "kb": 184
+   "lastDate": "2026-12-17",
+   "series": 273,
+   "kb": 190
   },
   {
    "id": 2307,
    "title": "Los Angeles Terminal Market Vegetables Prices (HC_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 257,
-   "kb": 189
+   "lastDate": "2026-12-17",
+   "series": 266,
+   "kb": 197
   },
   {
    "id": 2308,
    "title": "Los Angeles Terminal Market Onions and Potatoes Prices (HC_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 54,
-   "kb": 44
+   "lastDate": "2026-12-17",
+   "series": 57,
+   "kb": 46
   },
   {
    "id": 2309,
    "title": "Los Angeles Terminal Market Nuts Prices (HC_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 6,
    "kb": 4
   },
@@ -3347,25 +3347,25 @@
    "title": "Miami Terminal Market Fruit Prices (MH_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 115,
-   "kb": 77
+   "lastDate": "2026-12-17",
+   "series": 118,
+   "kb": 80
   },
   {
    "id": 2311,
    "title": "Miami Terminal Market Vegetables Prices (MH_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 227,
-   "kb": 160
+   "lastDate": "2026-12-17",
+   "series": 230,
+   "kb": 165
   },
   {
    "id": 2312,
    "title": "Miami Terminal Market Onions and Potatoes Prices (MH_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 26,
    "kb": 21
   },
@@ -3374,7 +3374,7 @@
    "title": "Miami Terminal Market Nuts Prices (MH_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 1,
    "kb": 1
   },
@@ -3383,70 +3383,70 @@
    "title": "New York Terminal Market Fruit Prices (NX_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 660,
-   "kb": 370
+   "lastDate": "2026-12-17",
+   "series": 675,
+   "kb": 387
   },
   {
    "id": 2315,
    "title": "New York Terminal Market Vegetables Prices (NX_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 409,
-   "kb": 256
+   "lastDate": "2026-12-17",
+   "series": 417,
+   "kb": 266
   },
   {
    "id": 2316,
    "title": "New York Terminal Market Onions and Potatoes Prices (NX_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 87,
-   "kb": 58
+   "lastDate": "2026-12-17",
+   "series": 90,
+   "kb": 60
   },
   {
    "id": 2317,
    "title": "New York Terminal Market Nuts Prices (NX_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 23,
-   "kb": 18
+   "kb": 19
   },
   {
    "id": 2318,
    "title": "Philadelphia Terminal Market Fruit Prices (NA_FV010)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 394,
-   "kb": 223
+   "lastDate": "2026-12-17",
+   "series": 388,
+   "kb": 229
   },
   {
    "id": 2319,
    "title": "Philadelphia Terminal Market Vegetables Prices (NA_FV020)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 391,
-   "kb": 235
+   "lastDate": "2026-12-17",
+   "series": 393,
+   "kb": 244
   },
   {
    "id": 2320,
    "title": "Philadelphia Terminal Market Onions and Potatoes Prices (NA_FV030)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 93,
-   "kb": 62
+   "kb": 65
   },
   {
    "id": 2321,
    "title": "Philadelphia Terminal Market Nuts Prices (NA_FV040)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 8,
    "kb": 6
   },
@@ -3464,7 +3464,7 @@
    "title": "Benton Harbor Shipping Point Fruit Prices (BR_FV110)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 10,
    "kb": 9
   },
@@ -3482,7 +3482,7 @@
    "title": "Benton Harbor Shipping Point Onions and Potatoes Prices (BR_FV130)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 4,
    "kb": 3
   },
@@ -3500,8 +3500,8 @@
    "title": "Fresno Shipping Point Fruit Prices (FR_FV110)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 20,
+   "lastDate": "2026-12-17",
+   "series": 19,
    "kb": 11
   },
   {
@@ -3518,7 +3518,7 @@
    "title": "Idaho Falls Shipping Point Fruit Prices (IF_FV110)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 14,
    "kb": 11
   },
@@ -3527,43 +3527,43 @@
    "title": "Idaho Falls Shipping Point Onions and Potatoes Prices (IF_FV130)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 103,
-   "kb": 72
+   "lastDate": "2026-12-17",
+   "series": 104,
+   "kb": 75
   },
   {
    "id": 2394,
    "title": "Inwood Shipping Point Fruit Prices (MB_FV110)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 19,
-   "kb": 14
+   "kb": 15
   },
   {
    "id": 2395,
    "title": "Miami Shipping Point Fruit Prices (MH_FV111)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 63,
-   "kb": 36
+   "kb": 38
   },
   {
    "id": 2396,
    "title": "Miami Shipping Point Vegetables Prices (MH_FV121)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 39,
-   "kb": 22
+   "lastDate": "2026-12-17",
+   "series": 40,
+   "kb": 23
   },
   {
    "id": 2399,
    "title": "Orlando Shipping Point Fruit Prices (OR_FV110)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 1,
    "kb": 0
   },
@@ -3572,17 +3572,17 @@
    "title": "Orlando Shipping Point Vegetables Prices (OR_FV120)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 34,
-   "kb": 20
+   "kb": 21
   },
   {
    "id": 2401,
    "title": "Orlando Shipping Point Fruit Imports Prices (OR_FV111)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 13,
+   "lastDate": "2026-12-17",
+   "series": 14,
    "kb": 5
   },
   {
@@ -3590,18 +3590,18 @@
    "title": "Phoenix Shipping Point Fruit Prices (IX_FV110)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 112,
-   "kb": 85
+   "lastDate": "2026-12-17",
+   "series": 116,
+   "kb": 90
   },
   {
    "id": 2403,
    "title": "Phoenix Shipping Point Vegetables Prices (IX_FV120)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 246,
-   "kb": 138
+   "lastDate": "2026-12-17",
+   "series": 266,
+   "kb": 147
   },
   {
    "id": 2405,
@@ -3617,7 +3617,7 @@
    "title": "Thomasville Shipping Point Vegetables Prices (TV_FV120)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 1,
    "kb": 1
   },
@@ -3635,9 +3635,9 @@
    "title": "YAKIMA Shipping Point Fruit Prices (YA_FV110)",
    "fam": "fv",
    "freq": "d",
-   "lastDate": "2026-12-16",
-   "series": 116,
-   "kb": 98
+   "lastDate": "2026-12-17",
+   "series": 117,
+   "kb": 102
   },
   {
    "id": 2528,
@@ -3689,9 +3689,9 @@
    "title": "Texas Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 11,
-   "kb": 33
+   "kb": 34
   },
   {
    "id": 2713,
@@ -3716,7 +3716,7 @@
    "title": "Daily New York Shell Egg",
    "fam": "poultry",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 3,
    "kb": 7
   },
@@ -3761,18 +3761,18 @@
    "title": "Montana Daily Elevator Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 52,
-   "kb": 152
+   "kb": 154
   },
   {
    "id": 2787,
    "title": "South Carolina Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 65,
-   "kb": 76
+   "kb": 77
   },
   {
    "id": 2807,
@@ -3806,18 +3806,18 @@
    "title": "By-Product Drop Value (Steers) (Cattle) (NW_LS441 / 447)",
    "fam": "meat",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 32,
-   "kb": 88
+   "kb": 89
   },
   {
    "id": 2830,
    "title": "Major Packer Hide Report (NW_LS448)",
    "fam": "meat",
    "freq": "d",
-   "lastDate": "2026-12-11",
-   "series": 14,
-   "kb": 3
+   "lastDate": "2026-12-17",
+   "series": 15,
+   "kb": 4
   },
   {
    "id": 2833,
@@ -3887,7 +3887,7 @@
    "title": "Daily National Shell Egg Index Report (5-day rolling average)",
    "fam": "poultry",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 34,
    "kb": 41
   },
@@ -3896,7 +3896,7 @@
    "title": "Weekly California Shell Egg Report",
    "fam": "poultry",
    "freq": "w",
-   "lastDate": "2026-12-12",
+   "lastDate": "2026-12-19",
    "series": 9,
    "kb": 25
   },
@@ -3914,18 +3914,18 @@
    "title": "Iowa Daily Cash Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 15,
-   "kb": 47
+   "kb": 48
   },
   {
    "id": 2851,
    "title": "Ohio Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 63,
-   "kb": 87
+   "kb": 88
   },
   {
    "id": 2863,
@@ -3968,9 +3968,9 @@
    "title": "Kansas Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 49,
-   "kb": 148
+   "kb": 149
   },
   {
    "id": 2887,
@@ -3986,9 +3986,9 @@
    "title": "Kentucky Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 87,
-   "kb": 148
+   "kb": 150
   },
   {
    "id": 2894,
@@ -4040,9 +4040,9 @@
    "title": "Colorado Direct Hay Report",
    "fam": "hay",
    "freq": "w",
-   "lastDate": "2026-12-04",
-   "series": 345,
-   "kb": 75
+   "lastDate": "2026-12-18",
+   "series": 351,
+   "kb": 76
   },
   {
    "id": 2906,
@@ -4067,9 +4067,9 @@
    "title": "Colorado Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 50,
-   "kb": 84
+   "kb": 85
   },
   {
    "id": 2914,
@@ -4085,7 +4085,7 @@
    "title": "Dry Edible Beans Daily Grower Bids (ND/MN and NE-CO/WY/W-NE)",
    "fam": "pulse",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 5,
    "kb": 10
   },
@@ -4112,7 +4112,7 @@
    "title": "Mississippi Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-16",
    "series": 40,
    "kb": 47
   },
@@ -4121,7 +4121,7 @@
    "title": "Missouri Direct Hay Report",
    "fam": "hay",
    "freq": "w",
-   "lastDate": "2026-12-04",
+   "lastDate": "2026-12-18",
    "series": 12,
    "kb": 19
   },
@@ -4130,18 +4130,18 @@
    "title": "Missouri Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 33,
-   "kb": 96
+   "kb": 97
   },
   {
    "id": 2935,
    "title": "Nebraska Direct Hay Report",
    "fam": "hay",
    "freq": "w",
-   "lastDate": "2026-12-04",
-   "series": 181,
-   "kb": 48
+   "lastDate": "2026-12-18",
+   "series": 184,
+   "kb": 49
   },
   {
    "id": 2939,
@@ -4166,16 +4166,16 @@
    "title": "Arkansas Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-17",
    "series": 95,
-   "kb": 118
+   "kb": 120
   },
   {
    "id": 3043,
    "title": "Iowa-Southern Minnesota Barge Terminal Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 18,
    "kb": 42
   },
@@ -4184,16 +4184,16 @@
    "title": "Minneapolis Daily Grain Report",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 55,
-   "kb": 54
+   "kb": 55
   },
   {
    "id": 3049,
    "title": "Southern Minnesota Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 6,
    "kb": 13
   },
@@ -4256,9 +4256,9 @@
    "title": "Tennessee Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 116,
-   "kb": 128
+   "kb": 130
   },
   {
    "id": 3090,
@@ -4319,9 +4319,9 @@
    "title": "Oklahoma Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 61,
-   "kb": 159
+   "kb": 160
   },
   {
    "id": 3102,
@@ -4337,7 +4337,7 @@
    "title": "California Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-10",
+   "lastDate": "2026-12-17",
    "series": 4,
    "kb": 3
   },
@@ -4346,27 +4346,27 @@
    "title": "Louisiana and Texas Export Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 53,
-   "kb": 63
+   "kb": 64
   },
   {
    "id": 3148,
    "title": "Portland Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 41,
-   "kb": 77
+   "kb": 78
   },
   {
    "id": 3156,
    "title": "North Carolina Cash Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 166,
-   "kb": 221
+   "kb": 223
   },
   {
    "id": 3159,
@@ -4391,9 +4391,9 @@
    "title": "Virginia Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 50,
-   "kb": 80
+   "kb": 81
   },
   {
    "id": 3183,
@@ -4418,7 +4418,7 @@
    "title": "South Dakota Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 22,
    "kb": 63
   },
@@ -4427,9 +4427,9 @@
    "title": "Illinois Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 93,
-   "kb": 167
+   "kb": 168
   },
   {
    "id": 3195,
@@ -4445,18 +4445,18 @@
    "title": "Kansas City Board of Trade Daily Wheat Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 17,
-   "kb": 50
+   "kb": 51
   },
   {
    "id": 3225,
    "title": "Nebraska Daily Elevator Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 25,
-   "kb": 71
+   "kb": 72
   },
   {
    "id": 3228,
@@ -4499,7 +4499,7 @@
    "title": "Wyoming Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 5,
    "kb": 12
   },
@@ -4625,9 +4625,9 @@
    "title": "Indiana Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 101,
-   "kb": 173
+   "kb": 174
   },
   {
    "id": 3484,
@@ -4688,7 +4688,7 @@
    "title": "National Daily Ethanol Report",
    "fam": "bio",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 12,
    "kb": 36
   },
@@ -5075,7 +5075,7 @@
    "title": "North Dakota Daily Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 17,
    "kb": 46
   },
@@ -5102,7 +5102,7 @@
    "title": "Daily National Breaking Stock",
    "fam": "poultry",
    "freq": "d",
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "series": 1,
    "kb": 2
   },
