@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T14:11:00Z",
+ "generatedAt": "2026-12-19T14:27:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-19T09:07:16.021695+00:00",
   "repoGeneratedAt": "2026-12-19T09:07:16.021695+00:00",
-  "checkedAt": "2026-12-19T14:11:00Z"
+  "checkedAt": "2026-12-19T14:27:00Z"
  },
  "pipelines": [
   {
@@ -2712,9 +2712,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T15:12:04Z",
-    "durationSec": 32,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50323705915"
+    "startedAt": "2026-12-19T14:27:38Z",
+    "durationSec": 36,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50498893585"
    },
    "recent": {
     "runs": 10,
@@ -3053,9 +3053,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T15:07:11Z",
-    "durationSec": 54,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50322771228"
+    "startedAt": "2026-12-19T14:21:47Z",
+    "durationSec": 41,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50498320085"
    },
    "recent": {
     "runs": 10,
@@ -3168,7 +3168,7 @@
    "crons": [
     "20 14 19 * *"
    ],
-   "nextRun": "2026-12-19T14:20:00Z",
+   "nextRun": "2027-01-19T14:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5950,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-19T13:57:49Z"
+     "lastChange": "2026-12-19T14:14:33Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6153,19 +6153,19 @@
    "last": {
     "conclusion": "failure",
     "event": "workflow_dispatch",
-    "startedAt": "2026-12-18T13:46:52Z",
-    "durationSec": 2571,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50308220802",
+    "startedAt": "2026-12-19T13:39:58Z",
+    "durationSec": 2561,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50494223366",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-pl-powiaty.py' has timed out after 42 minutes."
    },
    "recent": {
-    "runs": 7,
+    "runs": 8,
     "success": 1,
-    "failed": 5
+    "failed": 6
    },
    "status": "error",
    "expectedEveryHours": 672.0,
-   "consecutiveFailures": 4
+   "consecutiveFailures": 5
   },
   {
    "workflow": "update-pl-zsrir.yml",
@@ -6322,9 +6322,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T15:06:58Z",
-    "durationSec": 44,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50322727224"
+    "startedAt": "2026-12-19T14:20:47Z",
+    "durationSec": 38,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50498213762"
    },
    "recent": {
     "runs": 10,
@@ -7633,19 +7633,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-04T19:25:26Z",
-    "durationSec": 52,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47384288136",
+    "startedAt": "2026-12-19T14:25:16Z",
+    "durationSec": 36,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50498664529",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · sob 2021 condados 2822 capital 136685205293 prima 13719114375 indemnizacion 9610434268"
    },
    "recent": {
-    "runs": 5,
+    "runs": 6,
     "success": 2,
-    "failed": 3
+    "failed": 4
    },
    "status": "error",
    "expectedEveryHours": 384.0,
-   "consecutiveFailures": 2
+   "consecutiveFailures": 3
   },
   {
    "workflow": "update-us-county-yields.yml",
@@ -8233,7 +8233,7 @@
    "crons": [
     "25 14 * * *"
    ],
-   "nextRun": "2026-12-19T14:25:00Z",
+   "nextRun": "2026-12-20T14:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
