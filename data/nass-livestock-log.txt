@@ -2,8 +2,8 @@ cerdos inventario nacional filas 976 usadas 191
 cerdos camada y lechones filas 98 usadas 69
 cerdos camada litter filas 98 usadas 69
 cerdos inventario estados filas 29283 usadas 3702
-vacuno nacional INVENTORY filas 2626 usadas 168
-vacuno nacional PLACEMENTS filas 490 usadas 0
+vacuno nacional INVENTORY filas 2627 usadas 168
+vacuno nacional PLACEMENTS filas 497 usadas 0
 vacuno nacional MARKETINGS filas 0 usadas 0
 vacuno estados CATTLE, INCL CALVES - INVENTORY filas 350 usadas 350
 vacuno estados CATTLE, COWS, BEEF - INVENTORY filas 314 usadas 314
@@ -29,7 +29,7 @@ vacas lecheras nacional filas 0 usadas 0
 ovino SHEEP, INCL LAMBS - INVENTORY filas 96 usadas 7
 ovino SHEEP, EWES, BREEDING, GE 1 YEAR - INVENTORY filas 6 usadas 6
 ovino SHEEP - LAMB CROP, MEASURED IN HEAD filas 5 usadas 0
-cordero y cordero adulto producción filas 468 usadas 70
+cordero y cordero adulto producción filas 469 usadas 70
 huevos producción filas 1087 usadas 70
 BUTTER producción filas 80 usadas 70
 CHEESE producción filas 1906 usadas 70
