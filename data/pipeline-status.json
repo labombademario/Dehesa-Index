@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T03:10:00Z",
+ "generatedAt": "2026-12-19T04:15:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 334,
+  "ok": 335,
   "late": 2,
-  "error": 17,
+  "error": 16,
   "not_run": 3,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-19T00:27:45.146699+00:00",
   "repoGeneratedAt": "2026-12-19T00:27:45.146699+00:00",
-  "checkedAt": "2026-12-19T03:10:00Z"
+  "checkedAt": "2026-12-19T04:15:00Z"
  },
  "pipelines": [
   {
@@ -5537,7 +5537,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-19T03:47:00Z",
+   "nextRun": "2026-12-19T06:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5561,7 +5561,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-19T03:17:00Z",
+   "nextRun": "2026-12-19T06:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5950,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-19T02:57:10Z"
+     "lastChange": "2026-12-19T03:13:58Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7475,21 +7475,20 @@
    "nextRun": "2026-12-24T18:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-17T23:34:15Z",
-    "durationSec": 2746,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50172774357",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-uruguay.py' has timed out after 45 minutes."
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T02:58:55Z",
+    "durationSec": 3991,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50434811837"
    },
    "recent": {
-    "runs": 9,
-    "success": 3,
+    "runs": 10,
+    "success": 4,
     "failed": 6
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 6
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-arcplc.yml",
@@ -8382,10 +8381,10 @@
    "files": [],
    "last": {
     "conclusion": "success",
-    "event": "schedule",
-    "startedAt": "2026-12-18T08:40:05Z",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T04:17:40Z",
     "durationSec": 31,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50258851432"
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50442425112"
    },
    "recent": {
     "runs": 10,
