@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T22:43:00Z",
+ "generatedAt": "2026-12-19T00:04:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 331,
+  "ok": 333,
   "late": 2,
-  "error": 20,
+  "error": 18,
   "not_run": 3,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
   "repoGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
-  "checkedAt": "2026-12-18T22:43:00Z"
+  "checkedAt": "2026-12-19T00:04:00Z"
  },
  "pipelines": [
   {
@@ -103,7 +103,7 @@
     "45 23 * * 1-5",
     "30 13 * * 6"
    ],
-   "nextRun": "2026-12-18T23:45:00Z",
+   "nextRun": "2026-12-19T13:30:00Z",
    "files": [
     {
      "path": "data/ams"
@@ -1104,7 +1104,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-18T23:40:00Z",
+   "nextRun": "2026-12-21T23:40:00Z",
    "files": [
     {
      "path": "data/ca"
@@ -1123,7 +1123,7 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 72.0,
+   "expectedEveryHours": 24.0,
    "consecutiveFailures": 0
   },
   {
@@ -5951,7 +5951,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-18T22:29:39Z"
+     "lastChange": "2026-12-18T22:46:24Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7534,7 +7534,7 @@
     "15 14 * * 1-5",
     "30 23 * * 1-5"
    ],
-   "nextRun": "2026-12-18T23:30:00Z",
+   "nextRun": "2026-12-21T14:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7549,7 +7549,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 62.8,
+   "expectedEveryHours": 14.8,
    "consecutiveFailures": 0
   },
   {
@@ -7999,9 +7999,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T23:47:00Z",
-    "durationSec": 22,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50186300494"
+    "startedAt": "2026-12-18T23:49:53Z",
+    "durationSec": 347,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50413362894"
    },
    "recent": {
     "runs": 10,
@@ -8163,7 +8163,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-18T23:40:00Z",
+   "nextRun": "2026-12-21T23:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8178,7 +8178,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0,
+   "expectedEveryHours": 24.0,
    "consecutiveFailures": 0
   },
   {
@@ -8262,21 +8262,20 @@
    "nextRun": "2026-12-25T15:35:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T19:58:57Z",
+    "startedAt": "2026-12-18T23:52:08Z",
     "durationSec": 37,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377008952",
-    "reason": "Can't find 'action.yml', 'action.yaml' or 'Dockerfile' under '/home/runner/work/Dehesa-Index/Dehesa-Index/.github/actions/finish'. Did you forget to run actions/checkout before running your local action? · The process '/usr/bin/git' failed with exit code 128 · unable to access 'https://github.com/la"
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377008952"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 10,
+    "failed": 0
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-slaughter.yml",
@@ -8554,14 +8553,14 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T19:12:57Z",
-    "durationSec": 778,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50368871889"
+    "startedAt": "2026-12-18T23:51:09Z",
+    "durationSec": 598,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50413534904"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 10,
+    "failed": 0
    },
    "status": "ok",
    "expectedEveryHours": 6.0,
@@ -8574,7 +8573,7 @@
     "55 23 * * *",
     "40 6 * * 1"
    ],
-   "nextRun": "2026-12-18T23:55:00Z",
+   "nextRun": "2026-12-19T23:55:00Z",
    "files": [
     {
      "path": "data/news-archive"
@@ -8681,21 +8680,20 @@
    "nextRun": "2027-01-18T15:35:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T19:59:20Z",
-    "durationSec": 47,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377068534",
-    "reason": "Can't find 'action.yml', 'action.yaml' or 'Dockerfile' under '/home/runner/work/Dehesa-Index/Dehesa-Index/.github/actions/finish'. Did you forget to run actions/checkout before running your local action? · Can't find 'action.yml', 'action.yaml' or 'Dockerfile' under '/home/runner/work/Dehesa-Index/D"
+    "startedAt": "2026-12-18T23:52:08Z",
+    "durationSec": 51,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50377068534"
    },
    "recent": {
     "runs": 3,
-    "success": 2,
-    "failed": 1
+    "success": 3,
+    "failed": 0
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 744.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-wood-removals.yml",
