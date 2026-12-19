@@ -44732,7 +44732,7 @@ guisante_seco,ca,statcan,2024-11-01,2026-10-09,2026-10-25,412.01,CAD,tonelada,mo
 guisante_seco,us,usda_nass,2024-11-01,2026-10-30,2026-12-08,13.6,USD,cwt,monthly,verified,2026-12-08T01:23:36.596Z,directional,
 harina_pescado,eu,world_bank,2024-11-01,2026-12-02,2026-12-04,1601,USD,tonelada,monthly,verified,2026-12-04T18:20:03Z,not_comparable,
 harina_soja,eu,eu_agrifood,2024-11-01,2026-10-10,2026-10-10,361.45,EUR,tonelada,weekly,verified,2026-10-10T03:41:35.216Z,directional,
-harina_soja,us,usda_ams_mars,2024-11-01,2026-12-04,2026-12-05,308.7,USD,ton_corta,weekly,verified,2026-12-05T03:42:53.124Z,directional,
+harina_soja,us,usda_ams_mars,2024-11-01,2026-12-18,2026-12-19,307.7,USD,ton_corta,weekly,verified,2026-12-19T01:28:20.301Z,directional,
 heno_ab,ca,alberta_ag,2024-11-01,2026-12-05,2026-12-05,218.67,CAD,ton_corta,monthly,verified,2026-12-05T00:15:09Z,directional,
 huevos_docena_ca,ca,statcan,2024-11-01,2026-12-05,2026-12-05,4.85,CAD,docena,monthly,verified,2026-12-05T00:15:09Z,directional,
 huevos,ca,statcan,2024-11-01,2026-10-09,2026-10-25,2.04,CAD,docena,monthly,verified,2026-10-25T02:46:24Z,directional,
