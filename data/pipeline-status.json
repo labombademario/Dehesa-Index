@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T00:04:00Z",
+ "generatedAt": "2026-12-19T00:21:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 333,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
   "repoGeneratedAt": "2026-12-18T19:45:31.347679+00:00",
-  "checkedAt": "2026-12-19T00:04:00Z"
+  "checkedAt": "2026-12-19T00:21:00Z"
  },
  "pipelines": [
   {
@@ -5562,7 +5562,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-19T00:17:00Z",
+   "nextRun": "2026-12-19T03:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5900,7 +5900,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-19T00:10:00Z",
+   "nextRun": "2026-12-19T03:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5951,7 +5951,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-18T22:46:24Z"
+     "lastChange": "2026-12-19T00:07:25Z"
     },
     {
      "path": "data/source-candidates.json",
