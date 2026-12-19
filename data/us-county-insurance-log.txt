@@ -2,4 +2,6 @@ sob 2021 condados 2822 capital 136685205293 prima 13719114375 indemnizacion 9610
 sob 2022 condados 2826 capital 173585645621 prima 18392853033 indemnizacion 19428774741
 sob 2023 condados 2840 capital 181619955557 prima 18105506889 indemnizacion 17796203208
 sob 2024 condados 2840 capital 158674093276 prima 15882777126 indemnizacion 15178935192
-FALLO: los totales de 2024 no reproducen los de la RMA [158674093276, 15882777126, 9881600430, 15178935192]
+sob 2025 condados 2852 capital 159338475148 prima 16830189077 indemnizacion 11671764987
+sob 2026 condados 2842 capital 168153788566 prima 18911891791 indemnizacion 8969731155
+OK: 50 estados, 2889 condados, años 2021-2026
