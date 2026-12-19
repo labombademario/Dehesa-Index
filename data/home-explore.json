@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T19:25:02Z",
+ "generatedAt": "2026-12-19T01:58:10Z",
  "facts": [
   {
    "id": "eu",
@@ -18,10 +18,10 @@
   {
    "id": "cattle",
    "file": "cattle-on-feed.json",
-   "date": "2026-11-01",
-   "release": "2026-11-20",
-   "onFeedKhead": 11590,
-   "pctYearAgo": 99
+   "date": "2026-12-01",
+   "release": "2026-12-18",
+   "onFeedKhead": 11528,
+   "pctYearAgo": 98
   },
   {
    "id": "exports",
