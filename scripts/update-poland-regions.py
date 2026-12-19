@@ -68,13 +68,20 @@ def one_series(unit, years, mult):
     for v in unit["values"]:
         if v.get("attrId") == 1 and v.get("val") is not None: by[int(v["year"])] = round(v["val"] * mult, 4)
     return [by.get(y) for y in years]
-def build(fixtures=None):
+def published(path):
+    """Fotos del censo y de la encuesta ya publicadas: {id: indicador}. Si GUS no sirve una, se conserva la publicada en vez de retirarla de la web."""
+    try: d = json.loads(Path(path).read_text("utf-8"))
+    except Exception: return {}
+    return {x["id"]: x for x in d.get("indicators", []) if x.get("id") in SNAP}
+def build(fixtures=None, prev=None):
     out = []
     for iid, var, grp, label, unit, mult, additive in INDICATORS:
         try: out.append(one_indicator(iid, var, grp, label, unit, mult, additive, fixtures))
         except Exception as e:
             if iid not in SNAP: raise
-            log("censo/precision: %s omitido (%s)" % (iid, str(e)[:120]))
+            old = (prev or {}).get(iid)
+            if old and old.get("variable") == var and old.get("unit") == unit: out.append(old); log("censo/precision: %s no descargado, se conserva el publicado (%s)" % (iid, str(e)[-160:]))
+            else: log("censo/precision: %s omitido (%s)" % (iid, str(e)[-160:]))
     return [x for x in out if x]
 def one_indicator(iid, var, grp, label, unit, mult, additive, fixtures):
     if True:
@@ -118,7 +125,7 @@ def main():
     fx = args[args.index("--fixtures") + 1] if "--fixtures" in args else None
     log("clave BDL_CLIENT_ID: %s" % ("presente" if KEY else "ausente (limites anonimos)"))
     try:
-        ind = build(fx); validate(ind)
+        ind = build(fx, published(outdir / "poland-regions" / "regions.json")); validate(ind)
         if not licence_ok("gus_poland") and "--out" not in args: log("Polonia (regiones) leida y validada pero NO publicada: gus_poland no esta VERIFIED"); return 0
         doc = {"schemaVersion": 1, "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "indicators": ind,
                "source": {"name": "GUS (Statistics Poland), Local Data Bank (BDL): crop production, livestock population, animal production by voivodeship", "url": "https://bdl.stat.gov.pl/bdl/dane/podgrup/temat",
