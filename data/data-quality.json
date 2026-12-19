@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T21:55:14Z",
+ "generatedAt": "2026-12-19T01:54:08Z",
  "summary": {
   "files": 105,
   "errors": 0,
@@ -247,7 +247,7 @@
     "points": 24695,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T07:59:08Z",
+   "generatedAt": "2026-12-18T22:05:17Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -765,10 +765,10 @@
    ],
    "stats": {
     "series": 2899,
-    "points": 187507,
+    "points": 187747,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T08:32:24Z",
+   "generatedAt": "2026-12-18T21:55:40Z",
    "info": [
     "BG/bg-es-crop-i1100-area: salto 22500.0 -> 772010.0 en 2007 (mediana previa 2.11e+04) [KNOWN_VERIFIED_ANOMALY]",
     "BG/bg-es-crop-i1100-area: salto 772010.0 -> 797400.0 en 2008 (mediana previa 2.19e+04) [KNOWN_VERIFIED_ANOMALY]",
@@ -813,11 +813,11 @@
     "DK/dk-es-eaa-am022000: salto 61.25 -> 136.18 en 1985 (mediana previa 1.54)"
    ],
    "stats": {
-    "series": 2227,
-    "points": 189292,
+    "series": 2226,
+    "points": 189458,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T08:32:24Z",
+   "generatedAt": "2026-12-18T21:55:40Z",
    "info": [
     "DE/de-es-meatm-b1210-ths_hd: salto 14660.0 -> 43310.0 en 1979-10 (mediana previa 1.58e+03) [KNOWN_VERIFIED_ANOMALY]",
     "DE/de-es-meatm-b1210-ths_hd: salto 15830.0 -> 44720.0 en 1980-10 (mediana previa 1.34e+03) [KNOWN_VERIFIED_ANOMALY]",
@@ -864,10 +864,10 @@
    ],
    "stats": {
     "series": 1639,
-    "points": 89333,
+    "points": 89479,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T08:32:24Z",
+   "generatedAt": "2026-12-18T21:55:40Z",
    "info": [
     "CZ/cz-es-meatm-b7490-ths_hd: salto 2030.0 -> 5920.0 en 2022-11 (mediana previa 160) [KNOWN_VERIFIED_ANOMALY]",
     "CZ/cz-es-meatm-b7490-ths_hd: salto 3040.0 -> 5230.0 en 2023-11 (mediana previa 170) [KNOWN_VERIFIED_ANOMALY]"
@@ -901,11 +901,11 @@
     "MT/mt-es-meatm-b7300-ths_t: salto 2800.0 -> 2800.0 en 2002-08 (mediana previa 70)"
    ],
    "stats": {
-    "series": 1984,
-    "points": 123595,
+    "series": 1989,
+    "points": 123775,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T08:32:24Z",
+   "generatedAt": "2026-12-18T21:55:40Z",
    "info": [
     "RO/ro-es-meatm-b4110-ths_hd: salto 90.0 -> 83410.0 en 2010-03 (mediana previa 770) [KNOWN_VERIFIED_ANOMALY]",
     "RO/ro-es-meatm-b4110-ths_hd: salto 0 -> 38530.0 en 2012-03 (mediana previa 630) [KNOWN_VERIFIED_ANOMALY]",
@@ -1123,7 +1123,7 @@
     "points": 5755,
     "lines": 0
    },
-   "generatedAt": "2026-12-12T07:49:18Z",
+   "generatedAt": "2026-12-18T22:02:21Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1809,7 +1809,7 @@
     "points": 6860,
     "lines": 0
    },
-   "generatedAt": "2026-12-12T11:16:22Z",
+   "generatedAt": "2026-12-19T00:43:31Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
