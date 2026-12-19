@@ -270,4 +270,37 @@ F = mod.DEPT.get('forest')
 ok('bosque: si falla 2021 se publica solo 2018 y queda anotado', F and F['year'] == 2018 and 'previous' not in F and any('fallo' in l for l in mod.LOG))
 
 
+# --- Descarga cortada a medias: fetch() reanuda con Range y devuelve el fichero entero; si el fichero cambia entre medias, no mezcla versiones ---
+import http.server, importlib.util, threading
+_sp = importlib.util.spec_from_file_location('uy_fetch', ROOT / 'scripts/update-uruguay.py'); uy = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(uy)
+uy.time = type('T', (), {'sleep': staticmethod(lambda s: None)})
+V1 = bytes(i % 251 for i in range(100000)); V2 = bytes(i % 241 for i in range(90000)); REQ = []
+class Corta(http.server.BaseHTTPRequestHandler):
+    def log_message(self, *a): pass
+    def do_GET(self):
+        n = len(REQ); rg = self.headers.get('Range'); REQ.append(rg)
+        body, tag = (V2, '"v2"') if self.path == '/cambia' and n else (V1, '"v1"')
+        off = int(rg[6:-1]) if rg and self.path != '/sin-range' and self.headers.get('If-Range') == tag else 0
+        self.send_response(206 if off else 200)
+        if off: self.send_header('Content-Range', 'bytes %d-%d/%d' % (off, len(body) - 1, len(body)))
+        if self.path != '/sin-etag': self.send_header('ETag', tag)
+        self.send_header('Content-Length', str(len(body) - off)); self.end_headers()
+        corta = self.path == '/siempre' or n < (5 if self.path == '/corta' else 1)
+        self.wfile.write(body[off:off + (0 if self.path == '/siempre' else 15000)] if corta else body[off:])
+srv = http.server.ThreadingHTTPServer(('127.0.0.1', 0), Corta); threading.Thread(target=srv.serve_forever, daemon=True).start()
+def baja(ruta):
+    REQ.clear()
+    op = uy.urllib.request.build_opener(uy.urllib.request.ProxyHandler({}))   # sin proxy: el servidor es local
+    uy.urllib.request.urlopen, antes = op.open, uy.urllib.request.urlopen
+    try: return uy.fetch('http://127.0.0.1:%d%s' % (srv.server_port, ruta), 10)
+    except RuntimeError as e: return str(e)
+    finally: uy.urllib.request.urlopen = antes
+ok('descarga: cinco cortes y el fichero sale entero', baja('/corta') == V1 and REQ[1] == 'bytes=15000-' and len(REQ) == 6)
+ok('descarga: si el fichero cambia, sale solo la version nueva', baja('/cambia') == V2)
+ok('descarga: servidor sin Range, se empieza de cero', baja('/sin-range') == V1)
+ok('descarga: sin ETag no se reanuda', baja('/sin-etag') == V1 and REQ == [None, None])
+ok('descarga: si no avanza, falla a los 4 intentos', 'IncompleteRead' in str(baja('/siempre')) and len(REQ) == 4)
+srv.shutdown()
+
+
 print('test-uruguay:', 'OK' if not fails else '%d fallos' % len(fails)); sys.exit(1 if fails else 0)

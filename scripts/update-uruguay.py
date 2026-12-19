@@ -29,7 +29,7 @@ Conjuntos usados:
 Sin estimaciones: lo que falta no se rellena; una serie con menos de 3 puntos o sin dato en los ultimos 3 anios se descarta y se anota en el log.
 
 Modo local de prueba: python3 scripts/update-uruguay.py --local DIR [--out DIR_SALIDA]  (DIR con los originales del paquete de investigacion: raw/*.csv, raw/*.xlsx, raw/ckan-*.json)."""
-import csv, datetime, io, json, re, sys, time, urllib.parse, urllib.request, calendar
+import csv, datetime, http.client, io, json, re, sys, time, urllib.parse, urllib.request, calendar
 from collections import defaultdict
 from pathlib import Path
 
@@ -55,11 +55,25 @@ def log(*a):
 
 
 def fetch(u, t=120):
-    last = None
-    for i in range(4):
+    """Descarga entera. El portal corta a menudo los ficheros de ~50 MB a medias: si hay ETag fuerte se reanuda con Range donde se corto
+    (If-Range: si el fichero cambio entre medias, el servidor lo manda entero y se empieza de cero)."""
+    last = None; buf = b''; tag = None; fails = 0
+    for _ in range(12):
+        h = dict(UA)
+        if buf: h['Range'] = 'bytes=%d-' % len(buf); h['If-Range'] = tag
         try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=t) as r: return r.read()
-        except Exception as e: last = e; time.sleep(6 * (i + 1))
+            with urllib.request.urlopen(urllib.request.Request(u, headers=h), timeout=t) as r:
+                if buf and not (r.status == 206 and (r.headers.get('Content-Range') or '').startswith('bytes %d-' % len(buf))): buf = b''
+                tag = r.headers.get('ETag')
+                return buf + r.read()
+        except http.client.IncompleteRead as e:
+            last = e
+            if tag and not tag.startswith('W/'): buf += e.partial
+            else: buf = b''
+            if not (buf and e.partial): fails += 1
+        except Exception as e: last = e; fails += 1
+        if fails >= 4: break
+        time.sleep(6 * max(fails, 1))
     raise RuntimeError('%s -> %s' % (u[:140], last))
 
 
