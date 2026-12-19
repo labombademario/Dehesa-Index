@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T02:53:00Z",
+ "generatedAt": "2026-12-19T03:10:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-19T00:27:45.146699+00:00",
   "repoGeneratedAt": "2026-12-19T00:27:45.146699+00:00",
-  "checkedAt": "2026-12-19T02:53:00Z"
+  "checkedAt": "2026-12-19T03:10:00Z"
  },
  "pipelines": [
   {
@@ -110,27 +110,27 @@
     },
     {
      "path": "data/search-index.json",
-     "lastChange": "2026-12-18T02:54:07Z"
+     "lastChange": "2026-12-19T02:55:11Z"
     },
     {
      "path": "data/ams-grain-daily.json",
-     "lastChange": "2026-12-18T02:54:07Z"
+     "lastChange": "2026-12-19T02:55:11Z"
     },
     {
      "path": "data/us-fertilizers.json",
-     "lastChange": "2026-12-18T02:54:07Z"
+     "lastChange": "2026-12-19T02:55:11Z"
     }
    ],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T02:43:16Z",
-    "durationSec": 657,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50211584631"
+    "startedAt": "2026-12-19T02:38:37Z",
+    "durationSec": 1002,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50432839185"
    },
    "recent": {
-    "runs": 9,
-    "success": 6,
+    "runs": 10,
+    "success": 7,
     "failed": 1
    },
    "status": "ok",
@@ -1111,15 +1111,15 @@
     }
    ],
    "last": {
-    "conclusion": "cancelled",
-    "event": "schedule",
-    "startedAt": "2026-12-19T02:39:03Z",
-    "durationSec": 285,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50432879998"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-19T03:01:43Z",
+    "durationSec": 38,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50435105824"
    },
    "recent": {
     "runs": 10,
-    "success": 5,
+    "success": 6,
     "failed": 1
    },
    "status": "ok",
@@ -5899,7 +5899,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-19T03:10:00Z",
+   "nextRun": "2026-12-19T06:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5950,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-19T02:40:24Z"
+     "lastChange": "2026-12-19T02:57:10Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7483,8 +7483,8 @@
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-uruguay.py' has timed out after 45 minutes."
    },
    "recent": {
-    "runs": 10,
-    "success": 4,
+    "runs": 9,
+    "success": 3,
     "failed": 6
    },
    "status": "error",
