@@ -1465,6 +1465,21 @@
     "cerdo_ab": 1.583,
     "novillo_ab": 289.92
    }
+  },
+  "2026-12-18": {
+   "crop": {
+    "avena_pienso_ab": 259.2,
+    "canola_elevador": 742.76,
+    "cebada_pienso_ab": 247.1,
+    "guisante_verde_ab": 364.13,
+    "lenteja_laird_ab": 663.81,
+    "trigo_cwrs_ab": 301.99,
+    "trigo_pienso_ab": 246.29
+   },
+   "livestock": {
+    "cerdo_ab": 1.639,
+    "novillo_ab": 289.42
+   }
   }
  },
  "parserVersion": 3
