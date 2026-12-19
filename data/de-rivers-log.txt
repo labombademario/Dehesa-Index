@@ -1,16 +1,16 @@
-10:53:31 Rhein MAXAU: 436.0 cm (normal), 846.0 m3/s, 83 dias de historia propia
-10:53:34 Rhein KAUB: 167.0 cm (normal), 1270.0 m3/s, 83 dias de historia propia
-10:53:37 Rhein KÖLN: 263.0 cm (normal), 1650.0 m3/s, 83 dias de historia propia
-10:53:40 Rhein DUISBURG-RUHRORT: 373.0 cm (normal), 1860.0 m3/s, 83 dias de historia propia
-10:53:43 Rhein EMMERICH: 221.0 cm (normal), 1890.0 m3/s, 82 dias de historia propia
-10:53:47 Main FRANKFURT OSTHAFEN: 167.0 cm (normal), 170.0 m3/s, 83 dias de historia propia
-10:53:50 Elbe DRESDEN: 163.0 cm (normal), 252.0 m3/s, 83 dias de historia propia
-10:53:52 Elbe MAGDEBURG-STROMBRÜCKE: 196.0 cm (normal), 530.0 m3/s, 83 dias de historia propia
-10:53:54 Donau PASSAU DONAU: 437.0 cm (normal), 83 dias de historia propia
-10:53:56 Mosel Cochem: 237.0 cm (normal), 141.0 m3/s, 83 dias de historia propia
-10:53:58 Mosel Trier UP: 262.0 cm (normal), 83 dias de historia propia
-10:53:59 Neckar Heidelberg UP: 210.0 cm (normal), 83 dias de historia propia
-10:54:02 Neckar Lauffen: 231.0 cm (normal), 41.2 m3/s, 83 dias de historia propia
-10:54:04 Weser VLOTHO: 229.0 cm (normal), 83 dias de historia propia
-10:54:05 Weser INTSCHEDE: 218.0 cm (normal), 83 dias de historia propia
-10:54:05 de-rivers.json: 15 estaciones, ultima lectura 2026-12-19T11:45:00+01:00
+17:43:26 Rhein MAXAU: 428.0 cm (normal), 809.0 m3/s, 83 dias de historia propia
+17:43:29 Rhein KAUB: 164.0 cm (normal), 1260.0 m3/s, 83 dias de historia propia
+17:43:32 Rhein KÖLN: 261.0 cm (normal), 1620.0 m3/s, 83 dias de historia propia
+17:43:35 Rhein DUISBURG-RUHRORT: 368.0 cm (normal), 1810.0 m3/s, 83 dias de historia propia
+17:43:37 Rhein EMMERICH: 217.0 cm (normal), 1870.0 m3/s, 82 dias de historia propia
+17:43:40 Main FRANKFURT OSTHAFEN: 169.0 cm (normal), 170.0 m3/s, 83 dias de historia propia
+17:43:43 Elbe DRESDEN: 164.0 cm (normal), 252.0 m3/s, 83 dias de historia propia
+17:43:46 Elbe MAGDEBURG-STROMBRÜCKE: 192.0 cm (normal), 518.0 m3/s, 83 dias de historia propia
+17:43:48 Donau PASSAU DONAU: 436.0 cm (normal), 83 dias de historia propia
+17:43:50 Mosel Cochem: 240.0 cm (normal), 141.0 m3/s, 83 dias de historia propia
+17:43:51 Mosel Trier UP: 263.0 cm (normal), 83 dias de historia propia
+17:43:53 Neckar Heidelberg UP: 210.0 cm (normal), 83 dias de historia propia
+17:43:56 Neckar Lauffen: 227.0 cm (normal), 39.0 m3/s, 83 dias de historia propia
+17:43:57 Weser VLOTHO: 226.0 cm (normal), 83 dias de historia propia
+17:43:58 Weser INTSCHEDE: 218.0 cm (normal), 83 dias de historia propia
+17:43:58 de-rivers.json: 15 estaciones, ultima lectura 2026-12-19T18:30:00+01:00
