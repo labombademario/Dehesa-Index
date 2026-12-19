@@ -217,7 +217,7 @@
 3236 OK 92 series, 749 filas, ultimo 2026-12-11, 21 KB, dims=commodity,class,quality,crop_Age,desc,use,region,freight,package,sale_Type sin_precio={"Report Receipts":94}
 3237 OK 63 series, 405 filas, ultimo 2026-12-18, 10 KB, dims=commodity,class,age,frame,lot_desc,muscle_grade,offspring_weight_estimate,pregnancy,weight_max,weight_min,freight descartados_por_ambiguedad=1 sin_precio={"Report Receipts":233}
 3239 OK 5 series, 334 filas, ultimo 2026-12-18, 12 KB, dims=commodity,class,grade,protein,delivery_end,delivery_start
-3324 ERROR The operation was aborted due to timeout
+3324 SIN SERIES (filas 200000, secciones sin precio {"Report Details":100000,"Report by Region":100000})
 3364 OK 56 series, 1287 filas, ultimo 2026-12-16, 34 KB, dims=commodity,class,quality,crop,desc,non-Conventional,pkg sin_precio={"Volumes":175}
 3455 OK 24 series, 153 filas, ultimo 2026-12-04, 3 KB, dims=class,frame,lot_desc,muscle_grade,weight_max,weight_min,freight sin_precio={"Report Receipts":104}
 3463 OK 101 series, 4756 filas, ultimo 2026-12-18, 174 KB, dims=commodity,class,grade,protein,delivery_end,delivery_point,delivery_start,trade_loc,trans_mode
@@ -225,7 +225,7 @@
 3510 OK 28 series, 2147 filas, ultimo 2026-12-18, 59 KB, dims=commodity,variety,protein,trade Loc,freight,sale_type,trans_mode
 3511 OK 74 series, 6777 filas, ultimo 2026-12-18, 199 KB, dims=commodity,variety,protein,category,market_location_name,trade Loc,trade_loc,Section,freight,quote_type,sale_type,trans_mode
 3512 OK 17 series, 1790 filas, ultimo 2026-12-18, 48 KB, dims=commodity,variety,protein,category,trade Loc,freight,sale_type,trans_mode
-3616 ERROR HTTP 500
+3616 OK 57 series, 5375 filas, ultimo 2026-12-18, 144 KB, dims=commodity,variety,application,cat,shipping_point,region,state/Province,sale Type,trans_mode
 3617 OK 12 series, 1070 filas, ultimo 2026-12-18, 36 KB, dims=region,state/Province sin_precio={"Report Detail":2}
 3618 OK 50 series, 5946 filas, ultimo 2026-12-11, 142 KB, dims=commodity,class,variety,grade,application,cat,delivery_point,grp,shipping_point,trade_loc,Section,freight sin_precio={"Report Detail":287,"Report EPV":1001}
 3621 OK 16 series, 819 filas, ultimo 2026-12-11, 23 KB, dims=commod,class,material_type,shipping_point
