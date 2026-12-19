@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T18:31:00Z",
+ "generatedAt": "2026-12-19T18:49:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 336,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-19T15:01:15.183898+00:00",
   "repoGeneratedAt": "2026-12-19T15:01:15.183898+00:00",
-  "checkedAt": "2026-12-19T18:31:00Z"
+  "checkedAt": "2026-12-19T18:49:00Z"
  },
  "pipelines": [
   {
@@ -3173,13 +3173,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-19T15:17:29Z",
-    "durationSec": 45,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/44553114636"
+    "startedAt": "2026-12-19T18:33:41Z",
+    "durationSec": 28,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50524247158"
    },
    "recent": {
-    "runs": 2,
-    "success": 2,
+    "runs": 3,
+    "success": 3,
     "failed": 0
    },
    "status": "ok",
@@ -5537,7 +5537,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-19T18:47:00Z",
+   "nextRun": "2026-12-19T21:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5950,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-19T18:12:04Z"
+     "lastChange": "2026-12-19T18:34:38Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8237,9 +8237,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T19:01:13Z",
-    "durationSec": 120,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50366735910"
+    "startedAt": "2026-12-19T18:34:30Z",
+    "durationSec": 482,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50524332857"
    },
    "recent": {
     "runs": 10,
@@ -8555,8 +8555,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50499534892"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
