@@ -47,4 +47,4 @@ HTTP 500 reintento 8 de 8
 HTTP 500 reintento 8 de 8
 HTTP 500 reintento 8 de 8
 HTTP 500 reintento 8 de 8
-ERROR (1633347, 5) https://bdl.stat.gov.pl/api/v1/data/by-variable/1633347?unit-level=5&year=2020&format=json&lang=en&page-size=100&page=2 -> HTTP Error 500: Internal Server Error
+ERROR (1633346, 5) https://bdl.stat.gov.pl/api/v1/data/by-variable/1633346?unit-level=5&year=2020&format=json&lang=en&page-size=100&page=3 -> HTTP Error 500: Internal Server Error
