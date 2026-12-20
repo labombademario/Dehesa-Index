@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T12:13:00Z",
+ "generatedAt": "2026-12-20T12:30:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 336,
@@ -11,13 +11,13 @@
  },
  "global": "error",
  "deploy": {
-  "status": "error",
+  "status": "ok",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 7.2,
-  "prodGeneratedAt": "2026-12-20T04:59:25.995203+00:00",
+  "lagHours": 0.0,
+  "prodGeneratedAt": "2026-12-20T12:10:58.494463+00:00",
   "repoGeneratedAt": "2026-12-20T12:10:58.494463+00:00",
-  "checkedAt": "2026-12-20T12:13:00Z"
+  "checkedAt": "2026-12-20T12:30:00Z"
  },
  "pipelines": [
   {
@@ -2400,13 +2400,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-11-20T07:29:40Z",
-    "durationSec": 41,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/44695359263"
+    "startedAt": "2026-12-20T12:18:36Z",
+    "durationSec": 73,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50624146349"
    },
    "recent": {
-    "runs": 6,
-    "success": 6,
+    "runs": 7,
+    "success": 7,
     "failed": 0
    },
    "status": "ok",
@@ -4634,9 +4634,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-19T12:08:36Z",
-    "durationSec": 30,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50485487462"
+    "startedAt": "2026-12-20T12:17:22Z",
+    "durationSec": 28,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50624019480"
    },
    "recent": {
     "runs": 10,
@@ -5561,7 +5561,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-20T12:17:00Z",
+   "nextRun": "2026-12-20T15:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5950,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-20T12:08:58Z"
+     "lastChange": "2026-12-20T12:17:07Z"
     },
     {
      "path": "data/source-candidates.json",
