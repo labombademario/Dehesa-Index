@@ -249,7 +249,7 @@
     if ({ NL: 1, FR: 1, CA: 1, BE: 1, PL: 1, SE: 1, FI: 1, IE: 1 }[cc] !== 1 || !el) return;
     var box = document.createElement('div'); box.style.marginTop = '14px'; el.appendChild(box);
     var go = function () { if (global.DIRivers) global.DIRivers.mount(box, lg.slice(0, 2), cc.toLowerCase()); };
-    if (global.DIRivers) go(); else { var sc = document.createElement('script'); sc.src = 'js/rivers.js?v=20261026'; sc.onload = go; document.head.appendChild(sc); }
+    if (global.DIRivers) go(); else { var sc = document.createElement('script'); sc.src = 'js/rivers.js?v=20261220'; sc.onload = go; document.head.appendChild(sc); }
   }
   global.DIDroughtCountry = { mount: mount };
 })(window);

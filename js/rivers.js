@@ -76,6 +76,8 @@
   function day(s, lg) { var q = String(s).slice(0, 10).split('-'); try { return new Intl.DateTimeFormat(LOC[lg], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(+q[0], +q[1] - 1, +q[2]))); } catch (e) { return s; } }
   function when(s, lg) { return day(s, lg) + ', ' + String(s).slice(11, 16); }
   function ts(s) { var q = String(s).split('-'); return Date.UTC(+q[0], +q[1] - 1, +q[2]); }
+  // lectura de un dia anterior al de la ultima lectura del pais: se pone su fecha junto a la estacion
+  function ownDay(x, D, lg) { var d = [x.w && x.w.time, x.q && x.q.time].filter(Boolean).sort().pop(); return d && d.slice(0, 10) < String(D.latestTime).slice(0, 10) ? day(d, lg) : ''; }
   function stName(s, cc, lg) { return ((C[cc].rv[lg] || {})[s.river] || s.river) + ' · ' + s.name; }
   function st(x) { return x.state || 'none'; }
   function bidx(x) { return (x.ref && x.ref.basis === 'W') || !x.q ? 1 : 2; }   // columna de puntos del valor base
@@ -125,8 +127,8 @@
     if (!SEL[cc] || !S.some(function (x) { return x.id === SEL[cc]; })) SEL[cc] = S[0].id;
     var sel = S.filter(function (x) { return x.id === SEL[cc]; })[0], hasRef = S.some(function (x) { return x.ref && x.ref.p50; });
     var rows = S.map(function (x) {
-      var v = vsNormal(x), c7 = chg7(x), s = st(x), i = bidx(x), fd = i === 2 ? dg(x.q.value) : 0;
-      return '<tr style="' + (x.id === SEL[cc] ? 'background:rgba(29,81,120,.06)' : '') + '"><th scope="row"><button type="button" class="rv-b" data-id="' + esc(x.id) + '" style="all:unset;cursor:pointer;font-weight:600">' + esc(stName(x, cc, lg)) + '</button></th>' +
+      var v = vsNormal(x), c7 = chg7(x), s = st(x), od = ownDay(x, D, lg), i = bidx(x), fd = i === 2 ? dg(x.q.value) : 0;
+      return '<tr style="' + (x.id === SEL[cc] ? 'background:rgba(29,81,120,.06)' : '') + '"><th scope="row"><button type="button" class="rv-b" data-id="' + esc(x.id) + '" style="all:unset;cursor:pointer;font-weight:600">' + esc(stName(x, cc, lg)) + '</button>' + (od ? '<span class="cof-note rv-od" style="display:block;margin:0">' + esc(od) + '</span>' : '') + '</th>' +
         '<td class="cof-n" data-v="' + (x.w ? x.w.value : '') + '">' + (x.w ? nf(x.w.value, 0, lg) : '—') + '</td><td class="cof-n rv-q" data-v="' + (x.q ? x.q.value : '') + '">' + (x.q ? '<strong>' + nf(x.q.value, dg(x.q.value), lg) + '</strong>' : '—') + '</td>' +
         '<td class="cof-n"' + (v != null ? ' data-v="' + v + '"' : '') + '>' + (v != null ? sg(v, 0, lg) + ' %' : '—') + '</td><td class="cof-n" data-v="' + ['low', 'normal', 'high', 'none'].indexOf(s) + '"><span style="font-weight:600;color:' + (s === 'low' ? '#b3501a' : s === 'high' ? '#1b4f7d' : 'inherit') + '">' + esc(t.lv[s]) + '</span></td>' +
         '<td class="cof-n"' + (c7 != null ? ' data-v="' + c7 + '"' : '') + '>' + (c7 != null ? sg(c7, fd, lg) + (i === 2 ? ' m³/s' : ' cm') : '—') + '</td></tr>';

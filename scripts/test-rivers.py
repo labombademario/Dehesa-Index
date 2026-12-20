@@ -59,4 +59,20 @@ check([p[0] for p in sp['points']] == ['2026-10-26', '2026-10-27'] and sp['point
 check(sp['state'] == 'low' and sp['ref']['basis'] == 'Q' and sp['ref']['years'] == [2005, 2025], 'estado con la referencia del archivo: %s' % sp['ref'])
 sp2 = M.build_station(dict(pm, w=[("2026-10-27T23:50", 63.0)]), now, {"points": sp['points']})
 check(sp2['points'][-1][1] == 63.0 and sp2['points'][-1][2] == 90.8 and len(sp2['points']) == 2, 'la lectura posterior del mismo dia pisa a la anterior y el caudal sigue: %s' % sp2['points'])
-print('Rios (NL, FR, CA, BE, PL): %d fallos' % len(fails)); sys.exit(1 if fails else 0)
+# Suecia (SMHI): CSV con la fecha de la fuente, vacios fuera, unidad comprobada y serie rehecha entera
+se_csv = 'Stationsnamn;StationsId\nR\u00c4KTFORS;17\n\nParameternamn;Enhet\nVattenf\u00f6ring (Dygn);m\u00b3/s\n\nDatum (svensk sommartid);Vattenf\u00f6ring (Dygn);Kvalitet;;\n2026-12-18;123;O;;;Tidsperiod\n2026-12-19;;O;\n2026-12-20;12.5;G;\n'
+check(M.se_rows(se_csv) == {'2026-12-18': 123.0, '2026-12-20': 12.5}, 'CSV del SMHI: %s' % M.se_rows(se_csv))
+for mal in (se_csv.replace('m\u00b3/s', 'l/s'), se_csv.replace('Datum', 'Dag'), '<html>406</html>'):
+    try: M.se_rows(mal); check(False, 'CSV del SMHI con otra forma: debe rechazarse')
+    except RuntimeError: pass
+nowd = datetime.datetime(2026, 12, 20, 2, 0, tzinfo=datetime.timezone.utc)
+sf = M.build_station({"id": "17", "river": "Kalix", "name": "R", "w": [], "q": [("2026-12-19T00:00", 9.0)], "qh": {"2026-12-18": 8.0, "2026-12-19": 9.0}, "full": True}, nowd, {"points": [["2026-12-17", None, 8.0], ["2026-12-18", None, 9.0]]})
+check(sf['points'] == [["2026-12-18", None, 8.0], ["2026-12-19", None, 9.0]], 'serie entera de la fuente: manda sobre lo guardado: %s' % sf['points'])
+# estaciones que no se pudieron leer: se conservan con su fecha, primero lo mas atrasado, y el orden publicado no cambia
+def est(i, t): return {"id": i, "river": "R", "name": i, "w": {"value": 1.0, "time": t, "unit": "cm"}, "q": None, "points": []}
+LST = [("R", "a", "A"), ("R", "b", "B"), ("R", "c", "C"), ("R", "d", "D")]
+prev = {"b": est("b", "2026-12-19T10:00"), "c": est("c", "2026-12-01T10:00"), "d": est("d", "2026-12-18T10:00"), "a": est("a", "2026-12-20T01:00")}
+check([t[1] for t in M.oldest_first(LST, {k: prev[k] for k in "abd"})] == ["c", "d", "b", "a"], 'primero lo que falta y lo mas atrasado')
+kp = M.carry([prev["a"]], prev, nowd); check(sorted(x["id"] for x in kp) == ["b", "d"] and kp[0] is prev[kp[0]["id"]], 'se conservan las recientes, no la de hace 19 dias: %s' % [x["id"] for x in kp])
+check([x["id"] for x in M.in_order([prev["d"], prev["a"], prev["b"]], LST)] == ["a", "b", "d"], 'orden de la lista')
+print('Rios (NL, FR, CA, BE, PL, SE): %d fallos' % len(fails)); sys.exit(1 if fails else 0)

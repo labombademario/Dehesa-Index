@@ -11,7 +11,7 @@ Media diaria: dia local con lecturas en >= 20 horas distintas; el dia en curso s
 Referencia propia (calculo de Dehesa Index, no oficial): para la fecha de la ultima lectura, valores diarios de +-7 dias en los anos anteriores (>= 8 anos); cuartiles y percentil de la lectura actual.
 Estado: bajo (percentil < 25), normal, alto (percentil > 75), solo con referencia.
 Uso: python3 scripts/update-rivers.py [nl fr ca be pl]  (sin argumentos: todos)."""
-import datetime, json, statistics, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime, json, re, statistics, sys, time, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 try:
     from zoneinfo import ZoneInfo
@@ -24,6 +24,8 @@ UA = {"User-Agent": "Dehesa-Index-data-bot/1.0 (https://dehesaindex.com)", "Acce
 KEEP_DAYS = 430
 MIN_HOURS = 20
 MIN_YEARS = 8
+CARRY_DAYS = 6       # una estacion que hoy no se pudo leer conserva lo publicado (con la fecha de su lectura) hasta 6 dias
+BAD_DAYS = 3         # si un pais lleva mas de 3 dias sin poder actualizarse, el flujo acaba en rojo
 LOG = []
 
 
@@ -33,8 +35,9 @@ def log(*a):
     except Exception: pass
 
 
-DEADLINE = [None]   # tope de 5 min por pais (segundos desde el inicio de su adaptador): una API caida no debe agotar los 40 min de todo el flujo
-def http(url, data=None, tries=4, timeout=120):
+DEADLINE = [None]   # tope de 5 min por pais (14 en los de PAIS_LENTO), segundos desde el inicio de su adaptador: una API caida no debe agotar los 40 min de todo el flujo
+PAIS_LENTO = {"fi": 14, "fr": 14}   # fr: 15 estaciones a 25-75 s cada una (Hub'Eau); con 5 min casi todas las pasadas dejaban fuera entre 3 y 11
+def http(url, data=None, tries=4, timeout=120, raw=False):
     last = None
     for i in range(tries):
         if DEADLINE[0] and time.time() > DEADLINE[0]: raise RuntimeError("%s -> presupuesto de tiempo del pais agotado" % url[:100])
@@ -42,10 +45,11 @@ def http(url, data=None, tries=4, timeout=120):
             h = dict(UA)
             body = None
             if data is not None: body = json.dumps(data).encode("utf-8"); h["Content-Type"] = "application/json"
-            with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=timeout) as r: return json.loads(r.read().decode("utf-8") or "{}")
+            with urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=timeout) as r: txt = r.read().decode("utf-8-sig" if raw else "utf-8")
+            return txt if raw else json.loads(txt or "{}")
         except urllib.error.HTTPError as e:
             last = e
-            if e.code in (400, 404): break
+            if e.code in (400, 404, 406): break
             time.sleep(5 * (i + 1))
         except Exception as e: last = e; time.sleep(5 * (i + 1))
     raise RuntimeError("%s -> %s" % (url[:140], repr(last)[:160]))
@@ -87,7 +91,7 @@ def build_station(meta, now, old):
     w, q = meta.get("w") or [], meta.get("q") or []
     if not w and not q: return None
     last_w, last_q = (w[-1] if w else None), (q[-1] if q else None)
-    days = {p[0]: [p[1], p[2]] for p in (old or {}).get("points", [])}
+    days = {} if meta.get("full") else {p[0]: [p[1], p[2]] for p in (old or {}).get("points", [])}   # full: la fuente da la serie entera en cada lectura y manda sobre lo guardado
     wh, qh = meta.get("wh") or {}, meta.get("qh") or {}
     for d in (set(wh) | set(qh)) if meta.get("prefill", True) else ():
         e = days.get(d, [None, None])
@@ -115,6 +119,28 @@ def build_station(meta, now, old):
             "w": {"value": round(last_w[1], 1), "time": last_w[0], "state": state, "unit": "cm"} if last_w else None,
             "q": {"value": round(last_q[1], 3), "time": last_q[0], "unit": "m3/s"} if last_q else None,
             "ref": ref or {}, **({"base": meta["base"]} if meta.get("base") else {}), "first": ks[0] if ks else None, "last": ks[-1] if ks else None, "points": [[d, days[d][0], days[d][1]] for d in ks]}
+
+
+def read_time(s):
+    """Hora de la ultima lectura publicada de una estacion ('' si no hay)"""
+    return max([x["time"] for x in (s.get("w"), s.get("q")) if x] or [""])
+
+
+def oldest_first(stations, old):
+    """Orden de descarga: primero las que no estan publicadas o llevan mas tiempo sin leerse, para que el tope de tiempo no deje siempre fuera a las mismas"""
+    return sorted(stations, key=lambda t: read_time((old or {}).get(t[1]) or {}))
+
+
+def carry(out, old, now):
+    """Estaciones publicadas que hoy no se pudieron leer: se conservan tal cual, con la fecha de su lectura, si no tiene mas de CARRY_DAYS dias"""
+    have = {s["id"] for s in out}; lim = (now - datetime.timedelta(days=CARRY_DAYS)).date().isoformat()
+    return [s for i, s in old.items() if i not in have and read_time(s)[:10] >= lim]
+
+
+def in_order(out, stations):
+    """Orden fijo de la lista de estaciones, sea cual sea el de descarga"""
+    pos = {str(t[1]): i for i, t in enumerate(stations)}
+    return sorted(out, key=lambda s: pos.get(str(s["id"]), len(pos)))
 
 
 # ---------- Paises Bajos ----------
@@ -194,7 +220,7 @@ def hubeau_pages(url):
 def adapt_fr(now, old=None):
     tz = ZoneInfo("Europe/Paris"); res = []
     start = (now - datetime.timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z")
-    for river, code, name in FR_STATIONS:
+    for river, code, name in oldest_first(FR_STATIONS, old):
         try:
             st = http("%s/referentiel/stations?code_station=%s&format=json&fields=code_station,longitude_station,latitude_station" % (FR_API, code))["data"][0]
             series = {}
@@ -405,7 +431,7 @@ def adapt_pl(now, old=None):
 
 
 # ---------- Suecia ----------
-SE_API = "https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/%s/period/corrected-archive/data.json"
+SE_API = "https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1/station/%s/period/corrected-archive/data.csv"   # desde nov 2026 el SMHI solo sirve este periodo en CSV (data.json da 406)
 SE_STATIONS = [("Kalix älv", "17", "Räktfors"), ("Torne älv", "2395", "Kallio 2"), ("Ume älv", "2237", "Granåker"), ("Pite älv", "1387", "Gransel"), ("Indalsälven", "2117", "Fyrås"),
                ("Ljusnan", "740", "Nybro"), ("Dalälven", "2407", "Svärdsjö"), ("Norrström", "2139", "Karlslund 2"), ("Göta älv", "1221", "Moholm"), ("Motala ström", "2293", "Tolhem"),
                ("Nyköpingsån", "1273", "Hallbosjön"), ("Viskan", "2201", "Åsbro 3"), ("Ätran", "364", "Hillared"), ("Nissan", "2340", "Snapparp"), ("Lagan", "200", "Rörvik"),
@@ -414,25 +440,33 @@ SE_STALE_DAYS = 6   # una estacion cuya ultima lectura es mas antigua se deja fu
 SE_MIN_YEARS = 8
 
 
+def se_rows(txt):
+    """CSV del SMHI -> {fecha: m3/s}. Se comprueba que declare el parametro y la unidad; las filas van tras la linea «Datum ...;Vattenföring (Dygn);Kvalitet»."""
+    lines = txt.splitlines(); out = {}
+    if not any(l.startswith("Vattenföring (Dygn);m³/s") for l in lines[:20]): raise RuntimeError("el CSV no declara Vattenföring (Dygn) en m³/s")
+    h = next((i for i, l in enumerate(lines[:20]) if l.startswith("Datum") and l.split(";")[1:3] == ["Vattenföring (Dygn)", "Kvalitet"]), None)
+    if h is None: raise RuntimeError("cabecera de datos no reconocida en el CSV")
+    for l in lines[h + 1:]:
+        c = l.split(";")
+        if len(c) < 2 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[0]) or not c[1].strip(): continue
+        out[c[0]] = float(c[1])
+    return out
+
+
 def adapt_se(now, old=None):
-    """Caudal medio diario de 20 estaciones del SMHI. Las fechas de la API son la medianoche local en milisegundos UTC; se pasan a fecha local de Estocolmo."""
-    tz = ZoneInfo("Europe/Stockholm") if ZoneInfo else datetime.timezone(datetime.timedelta(hours=1))
+    """Caudal medio diario de 20 estaciones del SMHI (CSV del archivo corregido). La fecha es la que pone el SMHI (dia en horario de verano sueco todo el ano).
+    El lector anterior pasaba la hora de la API a hora local y en invierno dejaba cada valor un dia antes; por eso la serie se rehace entera con la de la fuente."""
     cat = http("https://opendata-download-hydroobs.smhi.se/api/version/1.0/parameter/1.json", timeout=120); pos = {str(x["id"]): x for x in cat.get("station", [])}
     metas = []
     for river, code, name in SE_STATIONS:
-        try: d = http(SE_API % code, timeout=180)
+        try: qh = se_rows(http(SE_API % code, timeout=180, raw=True))
         except Exception as e: log("aviso: se %s %s: %s" % (river, name, e)); continue
-        qh = {}
-        for r in d.get("value", []):
-            if r.get("value") is None: continue
-            day = datetime.datetime.fromtimestamp(r["date"] / 1000, datetime.timezone.utc).astimezone(tz).date().isoformat()
-            qh[day] = float(r["value"])
         if not qh: log("aviso: se %s %s sin datos" % (river, name)); continue
         last = max(qh)
         if (now.date() - datetime.date.fromisoformat(last)).days > SE_STALE_DAYS: log("aviso: se %s %s: ultima lectura %s, antigua" % (river, name, last)); continue
         x = pos.get(code, {})
         metas.append({"id": code, "river": river, "name": name, "lon": round(x["longitude"], 4) if x.get("longitude") is not None else None, "lat": round(x["latitude"], 4) if x.get("latitude") is not None else None,
-                      "w": [], "q": [(last + "T00:00", qh[last])], "qh": qh, "wh": {}, "base": {"catchmentKm2": round(x["catchmentSize"], 1)} if x.get("catchmentSize") not in (None, -9999.0) else None})
+                      "w": [], "q": [(last + "T00:00", qh[last])], "qh": qh, "wh": {}, "full": True, "base": {"catchmentKm2": round(x["catchmentSize"], 1)} if x.get("catchmentSize") not in (None, -9999.0) else None})
         if not metas[-1]["base"]: metas[-1].pop("base")
     if not metas: raise RuntimeError("se: la API no devolvio ninguna estacion elegida")
     return metas
@@ -544,7 +578,7 @@ def run(cc, now):
     if out_f.exists():
         try: old = {s["id"]: s for s in json.loads(out_f.read_text(encoding="utf-8")).get("stations", [])}
         except Exception: old = {}
-    DEADLINE[0] = time.time() + (14 if cc == "fi" else 5) * 60
+    DEADLINE[0] = time.time() + PAIS_LENTO.get(cc, 5) * 60
     metas = fn(now, old); out = []
     for m in metas:
         s = build_station(m, now, old.get(m["id"]))
@@ -552,11 +586,21 @@ def run(cc, now):
         out.append(s)
         log("%s %s %s: %s cm, %s m3/s, estado %s, %d dias" % (cc, s["river"], s["name"], s["w"]["value"] if s["w"] else "-", s["q"]["value"] if s["q"] else "-", s["state"], len(s["points"])))
     if len(out) < 4: raise RuntimeError("%s: datos insuficientes (%d estaciones)" % (cc, len(out)))
+    kept = carry(out, old, now)
+    for s in kept: log("aviso: %s %s %s no se pudo leer; se conserva la lectura del %s" % (cc, s["river"], s["name"], read_time(s)))
+    out = in_order(out + kept, globals()[cc.upper() + "_STATIONS"])
     latest = max((s["w"] or s["q"])["time"] for s in out)
     res = {"schemaVersion": 1, "generatedAt": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "country": cc.upper(), "latestTime": latest, "source": src,
            "units": {"w": "cm", "q": "m3/s"}, "pointFields": ["date", "levelCm", "dischargeM3s"], "stations": out}
     out_f.write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     log("rivers-%s.json: %d estaciones, ultima lectura %s" % (cc, len(out), latest))
+
+
+def published_age(cc, now):
+    """Dias desde la ultima actualizacion publicada del pais"""
+    try: g = json.loads((DATA / ("rivers-%s.json" % cc)).read_text(encoding="utf-8"))["generatedAt"]
+    except Exception: return 1e9
+    return (now - datetime.datetime.fromisoformat(g.replace("Z", "+00:00"))).total_seconds() / 86400.0
 
 
 def main():
@@ -566,7 +610,10 @@ def main():
         try: run(cc, now)
         except Exception as e: log("FALLO %s: %s" % (cc, e)); bad.append(cc)
     if len(bad) == len(sel): raise SystemExit("FALLO: ningun pais se pudo actualizar (%s)" % ", ".join(bad))
-    if bad: log("aviso: paises sin actualizar (se conserva lo publicado): " + ", ".join(bad))
+    if bad:
+        log("aviso: paises sin actualizar (se conserva lo publicado): " + ", ".join(bad))
+        viejos = [cc for cc in bad if published_age(cc, now) > BAD_DAYS]
+        if viejos: raise SystemExit("FALLO: mas de %d dias sin poder actualizar (lo demas se publica): %s" % (BAD_DAYS, ", ".join(viejos)))
 
 
 if __name__ == "__main__":
