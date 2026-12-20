@@ -33,7 +33,7 @@ descartada por antigua us-ers-wheat-px-no-1-hard-amber-durum-minneapolis-mn-aver
 descartada por antigua us-ers-wheat-px-no-1-dark-northern-spring-13-protein-chicago-il-average-cash
 descartada por antigua us-ers-wheat-px-no-1-dark-northern-spring-14-protein-chicago-il-average-cash
 descartada por antigua us-ers-wheat-px-no-1-dark-northern-spring-14-protein-rotterdam-average-cash
-ERROR TTB RuntimeError('sin enlace al CSV anual')
+TTB vino 336 filas
 id duplicado descartado us-ers-wheat-px-no-1-hard-red-winter-ordinary-protein-kansas-city-mo-average-cash
 us-ers-stats.json series 298
-sin series para us-ttb-stats.json (se conserva el fichero anterior)
+us-ttb-stats.json series 7
