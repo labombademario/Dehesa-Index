@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T14:51:00Z",
+ "generatedAt": "2026-12-20T15:07:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 336,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-20T12:10:58.494463+00:00",
   "repoGeneratedAt": "2026-12-20T12:10:58.494463+00:00",
-  "checkedAt": "2026-12-20T14:51:00Z"
+  "checkedAt": "2026-12-20T15:07:00Z"
  },
  "pipelines": [
   {
@@ -5950,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-20T14:38:33Z"
+     "lastChange": "2026-12-20T14:53:38Z"
     },
     {
      "path": "data/source-candidates.json",
