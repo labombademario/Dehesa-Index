@@ -328,6 +328,8 @@ jobs:
 
       - name: River levels and discharge for the Netherlands, France, Canada and Flanders (daily mean only from days with enough hours, current day left out, long-series fill only where asked, reference quartiles and percentile from earlier years, status; synthetic, no network)
         run: python3 scripts/test-rivers.py
+      - name: Readers that failed silently (Portugal drought without the islands, MITECO tables with SEPT and cut names, TTB links without quotes; no network)
+        run: python3 scripts/test-lectores-parados.py
       - name: Water API (rivers and drought by country; licence gate, units, percentiles, no stale endpoints) and per-source data sheet for the business page
         run: python3 scripts/test-api-water.py
 

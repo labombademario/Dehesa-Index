@@ -127,7 +127,7 @@ def wine(out):
     """TTB: la serie mensual llega con 6-7 meses de retraso por naturaleza (aparecería como atrasada): se publica la anual, que se cierra en el ano natural anterior."""
     page = "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/wine-statistics"
     try:
-        h = get(page); m = re.search(r'href="(/system/files/[^"]*Wine_yearly_data_csv\.csv)"', h)
+        h = get(page); m = re.search(r'href="?(/system/files/[^"\s>]*Wine_yearly_data_csv\.csv)', h)   # desde nov 2026 la pagina trae los href sin comillas
         if not m: raise RuntimeError("sin enlace al CSV anual")
         rows = rows_of(get("https://www.ttb.gov" + m.group(1))); by = {}
         SEL = {("1-Production", "1-Production", "0-Category Total"): ("production", "production, total", "prod"), ("1-Production", "1-Production", "1-Low Alcohol %"): ("production", "production, low-alcohol wine (TTB category)", "prod-low"),

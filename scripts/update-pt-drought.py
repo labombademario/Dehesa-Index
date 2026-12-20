@@ -12,6 +12,7 @@ from pathlib import Path
 import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "pt-drought.json"
+FUERA = ("PT200", "PT300")   # Azores y Madeira: fuera de la malla del EDO
 spec = importlib.util.spec_from_file_location("eu", ROOT / "scripts" / "update-eu-drought.py"); EU = importlib.util.module_from_spec(spec); spec.loader.exec_module(EU)
 def main():
     args = sys.argv[1:]
@@ -29,6 +30,7 @@ def main():
         if len(set(periods)) != len(periods) or not periods: raise ValueError("decadas repetidas o vacias")
         w1 = np.cos(np.deg2rad(lat))[:, None] * np.ones((1, len(lon))); counties = {}
         for f in json.loads((ROOT / "scripts" / "ref" / "nuts3-pt.json").read_text(encoding="utf-8"))["features"]:
+            if f["properties"]["id"] in FUERA: continue   # el fichero de formas tambien trae las islas desde el 28-oct (lo usan los mapas de denominaciones)
             g = shapely.from_geojson(json.dumps(f["geometry"])); x0, y0, x1, y1 = g.bounds
             xi = np.where((lon >= x0) & (lon <= x1))[0]; yi = np.where((lat >= y0) & (lat <= y1))[0]
             X, Y = np.meshgrid(lon[xi[0]:xi[-1] + 1], lat[yi[0]:yi[-1] + 1]); m = shapely.contains_xy(g, X, Y); box = (yi[0], yi[-1] + 1, xi[0], xi[-1] + 1)

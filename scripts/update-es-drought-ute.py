@@ -41,11 +41,11 @@ def parse(txt):
             if re.search(r"Indicadores y escenarios de escasez", ln): sec = "ute"; continue
             if re.search(r"Indicadores globales", ln): sec = "global"; continue
             if re.search(r"\bCOD\b.*\b(UTS|UTE)\b", ln) or "INDICADOR D.H." in ln:
-                months = re.findall(r"\b(OCT|NOV|DIC|ENE|FEB|MAR|ABR|MAY|JUN|JUL|AGO|SEP)\b", ln)   # los del plan vigente son los ultimos
+                months = re.findall(r"\b(OCT|NOV|DIC|ENE|FEB|MAR|ABR|MAY|JUN|JUL|AGO|SEP)(?=T?\b)", ln)   # los del plan vigente son los ultimos; el informe escribe SEP o SEPT segun la tabla
                 continue
             if sec in ("uts", "ute"):
                 mm = re.search(r"(ES\d{3}_\d+[A-Z]?)\s+(.*?)\s*((?:" + FL + r"\s*)+)$", ln)
-                if not mm or not months: continue
+                if not mm or not months or mm.group(1).endswith("_00"): continue   # _00 = global de la demarcacion (Segura), no una unidad
                 vals = [float(x) for x in re.findall(FL, mm.group(3))]
                 if len(vals) > len(months): continue
                 v = vals[-1]
@@ -67,6 +67,14 @@ def parse(txt):
                     d["global"]["drought" if mm.group(1).startswith("SEQU") else "scarcity"] = vals[-1]
         if d["uts"] or d["ute"]: out[name] = d
     return ref, out
+def keep_names(dems, old):
+    """El nombre de una unidad ya publicada se conserva por su codigo: con 12 meses de columnas el PDF parte los nombres largos en varias lineas y llegan cortados"""
+    names = {(s, r["code"]): r["name"] for d in (old.get("demarcations") or {}).values() for s in ("uts", "ute") for r in d.get(s, [])}
+    for d in dems.values():
+        for s in ("uts", "ute"):
+            for r in d[s]: r["name"] = names.get((s, r["code"])) or re.sub(r"\s+\d\.\d+$", "", r["name"])
+
+
 def main():
     args = sys.argv[1:]
     try:
@@ -86,6 +94,7 @@ def main():
     if len(dems) < 8 or nu < 60 or ns < 40: print("FALLO tablas incompletas: %d demarcaciones, %d UTE, %d UTS" % (len(dems), nu, ns)); return 0 if OUT.exists() else 1
     try: old = json.loads(OUT.read_text())
     except Exception: old = {}
+    keep_names(dems, old)
     hist = {h["date"]: h for h in old.get("history", [])}
     cnt = {k: sum(1 for d in dems.values() for r in d["ute"] if r["state"] == k) for k in ("normal", "prealert", "alert", "emergency")}
     hist[ref.isoformat()] = {"date": ref.isoformat(), "ute": cnt, "utsDrought": sum(1 for d in dems.values() for r in d["uts"] if r["state"] == "drought"), "uts": ns,
