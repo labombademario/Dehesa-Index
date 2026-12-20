@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T14:20:00Z",
+ "generatedAt": "2026-12-20T14:36:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 336,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-20T12:10:58.494463+00:00",
   "repoGeneratedAt": "2026-12-20T12:10:58.494463+00:00",
-  "checkedAt": "2026-12-20T14:20:00Z"
+  "checkedAt": "2026-12-20T14:36:00Z"
  },
  "pipelines": [
   {
@@ -4003,13 +4003,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-05T17:06:45Z",
-    "durationSec": 67,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47545901140"
+    "startedAt": "2026-12-20T14:24:11Z",
+    "durationSec": 229,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50637070055"
    },
    "recent": {
-    "runs": 4,
-    "success": 4,
+    "runs": 5,
+    "success": 5,
     "failed": 0
    },
    "status": "ok",
@@ -4923,9 +4923,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-19T14:02:10Z",
-    "durationSec": 39,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50496338670"
+    "startedAt": "2026-12-20T14:23:45Z",
+    "durationSec": 40,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50637022576"
    },
    "recent": {
     "runs": 10,
@@ -5683,9 +5683,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-19T14:02:21Z",
+    "startedAt": "2026-12-20T14:23:57Z",
     "durationSec": 41,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50496356404"
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50637044740"
    },
    "recent": {
     "runs": 10,
@@ -5950,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-20T14:07:15Z"
+     "lastChange": "2026-12-20T14:23:11Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8232,7 +8232,7 @@
    "crons": [
     "25 14 * * *"
    ],
-   "nextRun": "2026-12-20T14:25:00Z",
+   "nextRun": "2026-12-21T14:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
