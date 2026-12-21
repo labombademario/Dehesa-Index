@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T14:10:33Z",
+ "generatedAt": "2026-12-21T15:01:11Z",
  "summary": {
   "files": 105,
   "errors": 0,
@@ -390,10 +390,10 @@
    ],
    "stats": {
     "series": 1229,
-    "points": 80233,
+    "points": 80246,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T23:32:11Z",
+   "generatedAt": "2026-12-21T14:09:16Z",
    "info": [],
    "nWarnings": 10,
    "nErrors": 0
