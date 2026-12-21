@@ -190,7 +190,8 @@ IT_SRC = [
     ('PUG', 'csv;', 'https://dati.puglia.it/ckan/dataset/44eef2dc-55f5-4b4d-92f0-bec6c59c4570/resource/90db6c2f-427e-4007-ae36-a6e916860c49/download/dataset-_2025_prodotti-vitivinicoli.csv', 'DENOMINAZIONE', 'Regione Puglia (CC BY 4.0)'),
     ('TAA', 'csv,', 'https://dati.trentino.it/dataset/22eea137-9fc3-4222-a716-bac22cc2039a/resource/fe507a10-4c49-4b18-8bf6-6705198cfd42/download/prodottiprotetti.csv', 'Nome', 'Provincia autonoma di Trento (CC0)'),
     ('TAA', 'wfs', 'https://geoservices6.civis.bz.it/geoserver/p_bz-Agriculture/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=p_bz-Agriculture:DOCAndIGTZones&outputFormat=application/json', 'NAME_IT,NAME_DE', 'Provincia autonoma di Bolzano (CC0)'),
-    ('LOM', 'csv,', 'https://www.dati.lombardia.it/api/views/gp6s-ezv4/rows.csv?accessType=DOWNLOAD', 'DENOMINAZIONE', 'Regione Lombardia (CC0)'),
+    # Lombardia: Socrata retiro la descarga rows.csv (410, feature_deprecated); la API de recursos devuelve el mismo dataset (CC0).
+    ('LOM', 'soda', 'https://www.dati.lombardia.it/resource/gp6s-ezv4.json?$limit=50000', 'denominazione', 'Regione Lombardia (CC0)'),
     ('TOS', 'dbfzip', 'https://www502.regione.toscana.it/geoscopio/download/tematici/zone_prod_vini/zone_prod_vini.zip', 'NOM_ZON,NOM_SZO', 'Regione Toscana (CC BY 4.0)'),
 ]
 IT_PRE = re.compile(r'^(docg|doc|igt|igp|dop|stg)\s+')
@@ -223,6 +224,10 @@ def it_regions():
                 for r in csv.DictReader(io.StringIO(text(b)), delimiter=kind[3]):
                     v = (r.get(cols) or '').strip()
                     if v: names.append(v)
+            elif kind == 'soda':
+                for r in json.loads(b):
+                    v = str(r.get(cols) or '').strip()
+                    if v: names.append(v)
             elif kind == 'wfs':
                 for f in json.loads(b).get('features', []):
                     for c in cols.split(','): names.append(str(f['properties'].get(c) or ''))
@@ -248,6 +253,20 @@ def previous_regions():
             for e in d.get(k) or []:
                 if e.get('r'): out[(f.stem, e['id'])] = e['r']
     return out
+def group_of(x):
+    """Grupo reconocido (consejo regulador o consorcio) que publica eAmbrosia: solo nombre, direccion y web de la organizacion (sin correos ni telefonos)."""
+    rp = x.get('recognisedProducer')
+    if isinstance(rp, list): rp = rp[0] if rp else None
+    if not isinstance(rp, dict): return None
+    name = re.sub(r'\s+', ' ', str(rp.get('name') or '')).strip()
+    if not name: return None
+    g = {'n': name}
+    addr = re.sub(r'\s*\n\s*', ', ', str(rp.get('address') or '')).strip(' ,')
+    if addr: g['a'] = re.sub(r'\s+', ' ', addr)
+    u = rp.get('url'); u = u[0] if isinstance(u, list) and u else u
+    u = re.sub(r'^https?://', '', str(u or '').strip()).rstrip('/')
+    if re.match(r'^[A-Za-z0-9][A-Za-z0-9.-]*\.[A-Za-z]{2,}(/[^\s"<>]*)?$', u): g['u'] = u
+    return g
 def main():
     rows = load(sys.argv[1:])
     if not isinstance(rows, list) or len(rows) < 2000: log('respuesta inesperada', type(rows).__name__, len(rows) if hasattr(rows, '__len__') else ''); return 1
@@ -271,6 +290,8 @@ def main():
         dc = doc_id(x)
         if dc: e['dc'] = dc
         if am: e['am'] = am
+        grp = group_of(x)
+        if grp: e['g'] = grp
         if lm: e['m'] = lm
         for c in (x.get('countries') or []):
             c = CC.get(str(c).upper(), str(c).upper())
