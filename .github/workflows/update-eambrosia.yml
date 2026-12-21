@@ -23,10 +23,10 @@ jobs:
         if: always()
         uses: ./.github/actions/validate-files
         with:
-          files: data/gi/index.json
+          files: data/gi/index.json data/gi/pending.json
       - name: Detectar revisiones oficiales
         if: always()
-        run: python3 scripts/detect-revisions.py data/gi/index.json
+        run: python3 scripts/detect-revisions.py data/gi/index.json data/gi/pending.json
       - id: qa
         name: Control de calidad antes de publicar (si falla, no se publica)
         if: always()
@@ -34,7 +34,7 @@ jobs:
         continue-on-error: true
       - name: Publicar
         if: always() && steps.qa.outcome != 'failure'
-        run: bash scripts/publish-data.sh "Denominaciones de origen de vinos, quesos, alimentos y bebidas espirituosas (eAmbrosia, Comisión Europea)" data/gi/index.json data/gi-log.txt data/gi data/revisions.json
+        run: bash scripts/publish-data.sh "Denominaciones de origen de vinos, quesos, alimentos y bebidas espirituosas (eAmbrosia, Comisión Europea)" data/gi/index.json data/gi/pending.json data/gi-log.txt data/gi data/revisions.json
       - name: Cierre (rojo si hubo datos invalidos o un paso fallo)
         if: always()
         uses: ./.github/actions/finish

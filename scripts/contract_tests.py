@@ -5431,7 +5431,7 @@ def wood_prices_na(doc, errs, warns, stats):
     stats["series"] = n_all
 # Zona y categoria de las denominaciones francesas (INAO): scripts/update-inao-geo.py
 def _gi_fr_ids():
-    d = load("gi/FR.json"); return {e["f"] for k in ("wine", "cheese") for e in d[k]}
+    d = load("gi/FR.json"); return {e["f"] for k in ("wine", "cheese", "food", "spirit") for e in d[k]}
 def gi_fr_geo(doc, errs, warns, stats):
     ids = _gi_fr_ids(); W, H = [float(x) for x in doc["viewBox"].split()[2:]]
     # una zona cuya denominacion ya no figura como registrada en eAmbrosia (baja o fusion en la Comision) es un aviso, no un error:

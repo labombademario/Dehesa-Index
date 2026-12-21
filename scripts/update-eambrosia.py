@@ -337,6 +337,24 @@ def main():
                 if rs: e['r'] = sorted(rs); hit += 1
                 elif IT_FAILED and ('IT', e['id']) in prev_r: e['r'] = prev_r[('IT', e['id'])]; hit += 1
         log('Italia: region asignada a', hit, 'de', len(out['IT']['wine']) + len(out['IT']['cheese']), 'denominaciones' + (' (con fuentes caidas: %s)' % ', '.join(IT_FAILED) if IT_FAILED else ''))
+    # solicitudes en tramite (APPLIED/PUBLISHED) de los paises del sitio: se muestran como novedades, nunca como denominaciones protegidas
+    pend = []
+    for x in rows:
+        r = x.get('registration') or {}; st = str(r.get('status') or '').upper()
+        if st not in ('APPLIED', 'PUBLISHED') or x.get('removedFlag'): continue
+        pt = str(x.get('productType') or '').lower()
+        kind = 'wine' if pt == 'wine' else 'spirit' if pt == 'spirit drink' else ('cheese' if any(c.startswith('0406') for c in cn(x)) else 'food') if pt == 'food' else None
+        names = [n for n in (x.get('protectedNames') or []) if n]
+        if not kind or not names: continue
+        for c in (x.get('countries') or []):
+            c = CC.get(str(c).upper(), str(c).upper())
+            if c not in keep: continue
+            it = {'c': c, 'k': kind, 'n': names, 't': x.get('giType'), 'st': st, 'f': r.get('fileNumber'), 'id': x.get('giIdentifier')}
+            a = dmy(r.get('applicationDate')); pdt = dmy(r.get('publicationDate'))
+            if a: it['a'] = a
+            if pdt: it['p'] = pdt
+            pend.append(it)
+    pend.sort(key=lambda e: (e.get('p') or e.get('a') or '', e['id'] or ''), reverse=True)
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     src = {'name': 'Comisión Europea, eAmbrosia (registro de indicaciones geográficas de la UE)', 'url': WEB, 'api': API, 'license': 'CC BY 4.0 (aviso legal de los sitios de la Comisión Europea); © Unión Europea'}
     d = ROOT / 'data' / 'gi'; d.mkdir(parents=True, exist_ok=True)
@@ -352,6 +370,7 @@ def main():
         (d / ('%s.json' % c)).write_text(json.dumps(doc, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         idx[c] = {k: len(v[k]) for k in KINDS}
         idx[c].update({'pdo': sum(1 for k in KINDS for e in v[k] if e['t'] == 'PDO'), 'pgi': sum(1 for k in KINDS for e in v[k] if e['t'] == 'PGI')})
+    (d / 'pending.json').write_text(json.dumps({'schemaVersion': 1, 'generatedAt': now, 'source': src, 'items': pend}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (d / 'index.json').write_text(json.dumps({'schemaVersion': 2, 'generatedAt': now, 'source': src, 'countries': idx}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     log('paises', len(idx), ' '.join('%s %d' % (k, sum(v[k] for v in idx.values())) for k in KINDS))
     (ROOT / 'data' / 'gi-log.txt').write_text('\n'.join(LOG) + '\n', encoding='utf-8')

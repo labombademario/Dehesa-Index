@@ -697,7 +697,7 @@ sources:
     script_timeout: 10
     continue: true
     check: python3 scripts/validate-data.py --no-report --files $(git ls-files -m -o --exclude-standard data/gi)
-    data: [gi/index.json, gi-log.txt]
+    data: [gi/index.json, gi/pending.json, gi-log.txt]
     extra: ['!data/gi']
     message: Denominaciones de origen de vinos, quesos, alimentos y bebidas espirituosas (eAmbrosia, Comisión Europea)
   - id: inao-geo

@@ -315,6 +315,27 @@ const CO = {
   fr: { h: r => 'Abattoirs, laiteries et usines d’aliments pour animaux : ' + r, m: 'Abattoirs', l: 'Laiteries', p: 'Usines d’aliments', intro: (r, n, d) => r + ' compte ' + n + ' dans les registres officiels (téléchargés le ' + d + ').', more: n => '… et ' + n + ' autres dans la fiche interactive', note: 'Seules les sociétés sont listées ; les établissements d’entrepreneurs individuels sont comptés dans la fiche mais pas affichés. Recherche et carte dans la fiche de la région.', link: 'Voir les entreprises, la recherche et la carte', and: ' et ', cnt: { m: n => n + (n === 1 ? ' abattoir' : ' abattoirs'), l: n => n + (n === 1 ? ' laiterie' : ' laiteries'), p: n => n + (n === 1 ? ' usine d’aliments' : ' usines d’aliments') } },
   it: { h: r => 'Macelli, caseifici e mangimifici: ' + r, m: 'Macelli', l: 'Caseifici', p: 'Mangimifici', intro: (r, n, d) => r + ' conta ' + n + ' nei registri ufficiali (scaricati il ' + d + ').', more: n => '… e altri ' + n + ' nella scheda interattiva', note: 'Sono elencate solo le società; gli stabilimenti di ditte individuali sono conteggiati nella scheda ma non mostrati. Ricerca e mappa nella scheda della regione.', link: 'Vedi aziende, ricerca e mappa', and: ' e ', cnt: { m: n => n + (n === 1 ? ' macello' : ' macelli'), l: n => n + (n === 1 ? ' caseificio' : ' caseifici'), p: n => n + (n === 1 ? ' mangimificio' : ' mangimifici') } }
 };
+/* Denominaciones de origen de la region (eAmbrosia + region de INAO/Italia): solo las que ya tienen region asignada en data/gi/XX.json; nada se infiere */
+const GIR = { es: 'denominaciones', en: 'en/designations', fr: 'fr/appellations', it: 'it/denominazioni' };
+const GIT = {
+  es: { h: rn => 'Denominaciones de origen en ' + rn, intro: (n, rn) => n + ' denominaciones de origen e indicaciones geográficas registradas en la UE tienen su zona en ' + rn + ', según el registro eAmbrosia y la fuente oficial de cada país.', k: { wine: 'Vinos', cheese: 'Quesos', food: 'Alimentos', spirit: 'Bebidas espirituosas' }, all: 'Todas las denominaciones de', more: 'más' },
+  en: { h: rn => 'Designations of origin in ' + rn, intro: (n, rn) => n + ' designations of origin and geographical indications registered in the EU are located in ' + rn + ', according to the eAmbrosia register and each country’s official source.', k: { wine: 'Wines', cheese: 'Cheeses', food: 'Foods', spirit: 'Spirit drinks' }, all: 'All designations of', more: 'more' },
+  fr: { h: rn => 'Appellations d’origine en ' + rn, intro: (n, rn) => n + ' appellations d’origine et indications géographiques enregistrées dans l’UE sont situées en ' + rn + ', d’après le registre eAmbrosia et la source officielle de chaque pays.', k: { wine: 'Vins', cheese: 'Fromages', food: 'Produits alimentaires', spirit: 'Spiritueux' }, all: 'Toutes les appellations de', more: 'de plus' },
+  it: { h: rn => 'Denominazioni di origine in ' + rn, intro: (n, rn) => n + ' denominazioni di origine e indicazioni geografiche registrate nell’UE si trovano in ' + rn + ', secondo il registro eAmbrosia e la fonte ufficiale di ciascun paese.', k: { wine: 'Vini', cheese: 'Formaggi', food: 'Prodotti alimentari', spirit: 'Bevande spiritose' }, all: 'Tutte le denominazioni di', more: 'in più' }
+};
+const GIC = {};
+function giBlock(c, r, lg, rn, up) {
+  if (!(c in GIC)) GIC[c] = J('data/gi/' + c + '.json');
+  const d = GIC[c]; if (!d) return '';
+  const t = GIT[lg], cs = CSLUG[c][LI[lg]], by = {};
+  for (const k of ['wine', 'cheese', 'food', 'spirit']) { const l = (d[k] || []).filter(g => Array.isArray(g.r) && g.r.includes(r)); if (l.length) by[k] = l; }
+  const n = Object.values(by).reduce((a, l) => a + l.length, 0); if (!n) return '';
+  const ficha = (g) => { const dir = GIR[lg] + '/' + cs + '/' + g.s + '/'; return (lg === 'es' || lg === 'en') && fs.existsSync(dir + 'index.html') ? up + dir : up + GIR[lg] + '/' + cs + '/'; };
+  let h = '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.h(rn)) + '</h2>\n    <p>' + esc(t.intro(n, rn)) + '</p>\n';
+  for (const k of Object.keys(by)) { const cap = 60, l = by[k].slice().sort((a, b) => String(a.n[0]).localeCompare(String(b.n[0]), LOC[lg]));
+    h += '    <p><b>' + esc(t.k[k]) + ' (' + l.length + '):</b> ' + l.slice(0, cap).map(g => '<a href="' + ficha(g) + '">' + esc(g.n[0]) + '</a>').join(' · ') + (l.length > cap ? ' · ' + (l.length - cap) + ' ' + esc(t.more) : '') + '</p>\n'; }
+  return h + '    <p class="di-movers-hint"><a href="' + up + GIR[lg] + '/' + cs + '/">' + esc(t.all + ' ' + CN[c][LI[lg]]) + '</a></p>\n';
+}
 function companiesBlock(c, r, lg, rn, up) {
   const d = J('data/companies/' + c + '-' + r + '.json'); if (!d || !d.rows || !d.rows.length) return '';
   const t = CO[lg], by = { m: [], l: [], p: [] }; for (const x of d.rows) by[x[3]].push(x);
@@ -357,6 +378,7 @@ for (const c of CORDER) {
       { const NR = narr(c, r, lg, F, RK[r], rn); if (NR.length >= 2) h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(NT[lg].head) + '</h2>\n    <p>' + NR.map(esc).join(' ') + '</p>\n    <p class="di-movers-hint" style="margin:-4px 0 8px">' + esc(NT[lg].src) + '</p>\n'; }
       for (const b of F.B.map((x, i) => [x, i]).sort((a, c) => (BRANK[a[0].k] ?? 65) - (BRANK[c[0].k] ?? 65) || a[1] - c[1]).map(x => x[0])) h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.tbl[b.k]) + '</h2>\n    ' + table(b.cols, b.rows) + (b.note ? '\n    <p class="di-movers-hint" style="margin:-4px 0 8px">' + esc(b.note) + '</p>' : '') + '\n';
       h += companiesBlock(c, r, lg, rn, up);
+      h += giBlock(c, r, lg, rn, up);
       h += '    <p style="margin:16px 0"><a class="di-btn-gold-solid" href="' + up + 'region.html?c=' + c + '&amp;r=' + r + '">' + esc(t.cta) + '</a></p>\n';
       h += '    <p class="di-movers-hint">' + esc(t.src) + ': ' + SRC[c].map(s => '<a href="' + esc(s[1]) + '" rel="noopener">' + esc(s[0]) + '</a>').join(' · ') + ' · <a href="' + up + profile + '">' + esc(t.profile + ' · ' + cname) + '</a> · ' + esc(t.gen) + ' ' + lastDay + '.</p>\n';
       h += '    <p class="di-movers-hint">' + esc(t.note) + ' <a href="' + up + t.metodo + '">' + esc(t.methodology) + '</a></p>\n';

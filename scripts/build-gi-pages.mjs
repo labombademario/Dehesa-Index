@@ -222,6 +222,39 @@ const crumbs = items => ({ '@type': 'BreadcrumbList', itemListElement: items.map
 const nm = g => (g.n || []).join(' / ');
 const cnt = (list, ty) => list.filter(g => g.t === ty).length;
 const sortL = (a, lg) => a.slice().sort((x, y) => nm(x).localeCompare(nm(y), LOC[lg]));
+
+// ---- Precio de referencia en la ficha (solo cuando el dato es del mismo pais y producto; nunca se presenta como precio de la denominacion) ----
+const readJ = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return null; } };
+const WINE = readJ('data/wine-prices.json'), PEU = readJ('data/prices/latest/eu.json');
+const obsOf = id => ((PEU && PEU.observations) || []).find(o => o.product === id && typeof o.value === 'number');
+const n2 = (n, lg) => n.toLocaleString(LOC[lg], { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const monthL = (ym, lg) => { const m = /^(\d{4})-(\d{2})/.exec(ym || ''); return m ? new Date(Date.UTC(+m[1], +m[2] - 1, 1)).toLocaleDateString(LOC[lg], { month: 'long', year: 'numeric', timeZone: 'UTC' }) : ym; };
+const PR = {
+  es: { h: 'Precio de referencia', cap: 'Precios de mercado del producto, no de esta denominación', white: 'Vino blanco a granel', red: 'Vino tinto a granel', wk: 'media nacional, semana ', mo: 'media nacional, ', rawMilk: 'Leche cruda de vaca pagada al productor (materia prima)', oil: 'Aceite de oliva virgen extra, media nacional', wineEs: 'El boletín del MAPA no detalla la denominación: es el precio medio nacional del vino a granel, no el de esta denominación.', wineFr: 'FranceAgriMer publica el precio medio por tipo de vino (con AOP o con IGP), no por denominación, y con varios meses de retraso.', oilN: 'Precio semanal medio nacional en España; no distingue denominación.', milkN: 'Es el precio de la materia prima, no el del queso. Precio mensual medio en España.', src: 'Fuente', more: 'Ver el histórico y la comparación', ud: '€/hl', u100: '€/100 kg', aop: 'con AOP', igp: 'con IGP' },
+  en: { h: 'Reference price', cap: 'Market prices for the product, not for this designation', white: 'White wine, bulk', red: 'Red wine, bulk', wk: 'national average, week ', mo: 'national average, ', rawMilk: 'Raw cow’s milk paid to producers (raw material)', oil: 'Extra virgin olive oil, national average', wineEs: 'The MAPA bulletin does not break prices down by designation: this is the national average bulk wine price, not the price of this designation.', wineFr: 'FranceAgriMer publishes the average price by wine type (with PDO or with PGI), not by designation, and several months late.', oilN: 'Weekly national average price in Spain; it does not distinguish designations.', milkN: 'This is the price of the raw material, not of the cheese. Monthly average price in Spain.', src: 'Source', more: 'See history and comparison', ud: '€/hl', u100: '€/100 kg', aop: 'with PDO', igp: 'with PGI' }
+};
+PR.fr = PR.en; PR.it = PR.en;
+const PRICEP = { oil: { es: 'precios/oliva/', en: 'en/prices/olive-oil/', fr: 'fr/prix/huile-olive/', it: 'it/prezzi/olio-oliva/' }, milk: { es: 'precios/leche/', en: 'en/prices/milk/', fr: 'fr/prix/lait/', it: 'it/prezzi/latte/' } };
+function priceBlock(g, c, lg, rootUp) {
+  const L = PR[lg]; const rows = []; let note = '', srcName = '', link = '';
+  const row = (label, scope, val) => rows.push('<tr><th scope="row" style="text-align:left;padding:8px 6px;font-weight:600;width:42%">' + esc(label) + '<br><span style="font-weight:400;font-size:12px;color:var(--muted,#5b6b60)">' + esc(scope) + '</span></th><td style="padding:8px 6px">' + esc(val) + '</td></tr>');
+  if (g.kind === 'wine' && c.cc === 'ES' && WINE && WINE.es && WINE.es.weeks && WINE.es.weeks.length) {
+    const w = WINE.es.weeks[WINE.es.weeks.length - 1];
+    if (typeof w.white === 'number') row(L.white, L.wk + w.week, n2(w.white, lg) + ' ' + L.ud);
+    if (typeof w.red === 'number') row(L.red, L.wk + w.week, n2(w.red, lg) + ' ' + L.ud);
+    note = L.wineEs; srcName = WINE.es.source && WINE.es.source.name; link = rootUp + 'precios.html?tab=vino';
+  } else if (g.kind === 'wine' && c.cc === 'FR' && WINE && WINE.fr && WINE.fr.series) {
+    const sfx = g.t === 'PDO' ? 'aop' : 'igp', S = WINE.fr.series;
+    for (const col of ['white', 'red']) { const a = S[col + '.' + sfx]; const last = a && a[a.length - 1]; if (last) row(L[col], L.mo + monthL(last[0], lg) + ' · ' + L[sfx], n2(last[1], lg) + ' ' + L.ud); }
+    note = L.wineFr; srcName = WINE.fr.source && WINE.fr.source.name; link = rootUp + 'precios.html?tab=vino';
+  } else if (g.kind === 'food' && g.p === 'oil' && c.cc === 'ES') {
+    const o = obsOf('oliva'); if (o) { row(L.oil, dfmt(o.observationDate, lg), n2(o.value, lg) + ' ' + L.u100); note = L.oilN; srcName = 'Comisión Europea, Agri-food Data Portal'; link = rootUp + PRICEP.oil[lg]; }
+  } else if (g.kind === 'cheese' && c.cc === 'ES') {
+    const o = obsOf('leche'); if (o) { row(L.rawMilk, monthL(o.observationDate, lg), n2(o.value, lg) + ' ' + L.u100); note = L.milkN; srcName = 'Comisión Europea, Milk Market Observatory'; link = rootUp + PRICEP.milk[lg]; }
+  }
+  if (!rows.length) return '';
+  return '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(L.h) + '</h2>\n    <div class="di-card" style="padding:6px 16px;overflow-x:auto;margin-bottom:8px"><table style="border-collapse:collapse;width:100%;min-width:320px;font-size:14px"><caption style="text-align:left;font-size:12px;padding:8px 6px;color:var(--muted,#5b6b60)">' + esc(L.cap) + '</caption><tbody>' + rows.join('') + '</tbody></table></div>\n    <p class="di-movers-hint">' + esc(note) + (srcName ? ' ' + esc(L.src) + ': ' + esc(srcName) + '.' : '') + ' <a href="' + esc(link) + '">' + esc(L.more) + '</a></p>\n';
+}
 const safeUrl = u => u && /^https:\/\//.test(u) ? u : null;
 const docUrl = g => g.dc ? 'https://webgate.ec.europa.eu/eambrosia-api/api/v1/attachments/' + g.dc : null;
 
@@ -279,6 +312,7 @@ function detailPage(lg, c, g) {
   let h = head(lg, title, desc, url, altsD(c, g), ld, up);
   h += '    <div class="di-page-head"><h1>' + esc(name) + ' <span class="di-gi-tag di-gi-' + esc(g.t) + '" style="font-size:13px;vertical-align:middle">' + esc(ab) + '</span></h1><p>' + esc(lead) + '</p></div>\n';
   h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(dt.sheet) + '</h2>\n    <div class="di-card" style="padding:6px 16px;overflow-x:auto;margin-bottom:12px"><table style="border-collapse:collapse;width:100%;min-width:320px;font-size:14px"><caption style="text-align:left;font-size:12px;padding:8px 6px;color:var(--muted,#5b6b60)">' + esc(dt.sheetCap) + '</caption><tbody>' + rows.join('') + '</tbody></table></div>\n';
+  h += priceBlock(g, c, lg, up);
   h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(dt.mean) + '</h2>\n    <p>' + esc(meaning) + '</p>\n    <p class="di-movers-hint">' + esc(dt.about) + '</p>\n';
   if (sibs.length) h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(dt.same(cname, catLabel)) + '</h2>\n    <p>' + sibs.map(x => '<a href="../' + x.s + '/">' + esc(nm(x)) + '</a>').join(' · ') + '</p>\n';
   h += '    <p style="margin:16px 0"><a class="di-btn-gold-solid" href="../">' + esc(dt.moreC(c.all.length) + ' ' + cname) + ' →</a> <a href="../../" style="margin-left:12px">' + esc(dt.hub) + '</a></p>\n';
@@ -289,6 +323,44 @@ function detailPage(lg, c, g) {
 
 /* ---------- salida ---------- */
 const out = [], urls = [];
+// ---- Novedades del registro: ultimas registradas, ultimas modificadas y solicitudes en tramite (solo lo que publica eAmbrosia) ----
+const NEWS = { es: 'novedades', en: 'news', fr: 'nouveautes', it: 'novita' };
+const NW = {
+  es: { title: 'Novedades del registro de denominaciones de origen', h1: 'Novedades del registro de denominaciones de origen', lead: (r, m, p) => 'Las últimas denominaciones de origen e indicaciones geográficas registradas en la Unión Europea, las modificaciones aprobadas más recientes y las ' + p + ' solicitudes que siguen en trámite. Se actualiza cada semana con el registro oficial eAmbrosia; Dehesa Index no añade nada.',
+    reg: 'Últimas denominaciones registradas', mod: 'Últimas modificaciones aprobadas', pen: 'Solicitudes en trámite', penNote: 'Todavía no están protegidas: son solicitudes presentadas o publicadas para oposiciones. Solo se muestran países con página en Dehesa Index.', th: ['Denominación', 'País', 'Tipo', 'Registrada'], thM: ['Denominación', 'País', 'Última modificación', 'Aprobadas'], thP: ['Denominación', 'País', 'Tipo', 'Estado', 'Fecha'], APPLIED: 'Solicitada', PUBLISHED: 'Publicada para oposiciones', home: 'Dehesa Index', hubS: 'Buscar en todas las denominaciones', src: 'Fuente', fuente: 'Comisión Europea, eAmbrosia (registro de indicaciones geográficas de la UE)', lic: 'Licencia', licT: 'CC BY 4.0, © Unión Europea', upd: 'Datos del registro a ', more: 'más en el listado completo', shown: n => 'Se muestran las ' + n + ' más recientes.' },
+  en: { title: 'Designations of origin register: latest changes', h1: 'Designations of origin register: latest changes', lead: (r, m, p) => 'The latest designations of origin and geographical indications registered in the European Union, the most recent approved amendments and the ' + p + ' applications still pending. Updated every week from the official eAmbrosia register; Dehesa Index adds nothing.',
+    reg: 'Latest registered designations', mod: 'Latest approved amendments', pen: 'Applications in progress', penNote: 'These are not protected yet: they are applications filed or published for opposition. Only countries with a page on Dehesa Index are shown.', th: ['Designation', 'Country', 'Type', 'Registered'], thM: ['Designation', 'Country', 'Latest amendment', 'Approved'], thP: ['Designation', 'Country', 'Type', 'Status', 'Date'], APPLIED: 'Applied', PUBLISHED: 'Published for opposition', home: 'Dehesa Index', hubS: 'Search all designations', src: 'Source', fuente: 'European Commission, eAmbrosia (EU geographical indications register)', lic: 'Licence', licT: 'CC BY 4.0, © European Union', upd: 'Register data as of ', more: 'more in the full list', shown: n => 'The ' + n + ' most recent are shown.' },
+  fr: { title: 'Registre des appellations d’origine : dernières nouveautés', h1: 'Registre des appellations d’origine : dernières nouveautés', lead: (r, m, p) => 'Les dernières appellations d’origine et indications géographiques enregistrées dans l’Union européenne, les modifications approuvées les plus récentes et les ' + p + ' demandes encore en cours. Mis à jour chaque semaine à partir du registre officiel eAmbrosia ; Dehesa Index n’ajoute rien.',
+    reg: 'Dernières appellations enregistrées', mod: 'Dernières modifications approuvées', pen: 'Demandes en cours', penNote: 'Elles ne sont pas encore protégées : ce sont des demandes déposées ou publiées pour opposition. Seuls les pays ayant une page sur Dehesa Index sont affichés.', th: ['Appellation', 'Pays', 'Type', 'Enregistrée'], thM: ['Appellation', 'Pays', 'Dernière modification', 'Approuvées'], thP: ['Appellation', 'Pays', 'Type', 'Statut', 'Date'], APPLIED: 'Demandée', PUBLISHED: 'Publiée pour opposition', home: 'Dehesa Index', hubS: 'Rechercher dans toutes les appellations', src: 'Source', fuente: 'Commission européenne, eAmbrosia (registre des indications géographiques de l’UE)', lic: 'Licence', licT: 'CC BY 4.0, © Union européenne', upd: 'Données du registre au ', more: 'plus dans la liste complète', shown: n => 'Les ' + n + ' plus récentes sont affichées.' },
+  it: { title: 'Registro delle denominazioni di origine: ultime novità', h1: 'Registro delle denominazioni di origine: ultime novità', lead: (r, m, p) => 'Le ultime denominazioni di origine e indicazioni geografiche registrate nell’Unione europea, le modifiche approvate più recenti e le ' + p + ' domande ancora in corso. Aggiornato ogni settimana dal registro ufficiale eAmbrosia; Dehesa Index non aggiunge nulla.',
+    reg: 'Ultime denominazioni registrate', mod: 'Ultime modifiche approvate', pen: 'Domande in corso', penNote: 'Non sono ancora protette: sono domande presentate o pubblicate per opposizione. Sono mostrati solo i paesi con una pagina su Dehesa Index.', th: ['Denominazione', 'Paese', 'Tipo', 'Registrata'], thM: ['Denominazione', 'Paese', 'Ultima modifica', 'Approvate'], thP: ['Denominazione', 'Paese', 'Tipo', 'Stato', 'Data'], APPLIED: 'Presentata', PUBLISHED: 'Pubblicata per opposizione', home: 'Dehesa Index', hubS: 'Cerca in tutte le denominazioni', src: 'Fonte', fuente: 'Commissione europea, eAmbrosia (registro delle indicazioni geografiche dell’UE)', lic: 'Licenza', licT: 'CC BY 4.0, © Unione europea', upd: 'Dati del registro al ', more: 'altro nell’elenco completo', shown: n => 'Sono mostrate le ' + n + ' più recenti.' }
+};
+const PEND = (readJ('data/gi/pending.json') || {}).items || [];
+const N_SHOW = 30, N_PEND = 60;
+function newsPage(lg) {
+  const t = NW[lg], T0 = T[lg], hasDetail = DETAIL.includes(lg), up = upOf(lg, 1), url = urlC(lg) + NEWS[lg] + '/';
+  const all = countries.flatMap(c => c.all.map(g => ({ c, g })));
+  const cl = c => '<a href="../' + c.slug[lg] + '/">' + esc(CN[c.cc][lg]) + '</a>';
+  const nameCell = ({ c, g }) => hasDetail ? '<a href="../' + c.slug[lg] + '/' + g.s + '/">' + esc(nm(g)) + '</a>' : '<a href="../' + c.slug[lg] + '/#' + g.s + '">' + esc(nm(g)) + '</a>';
+  const tbl = (head, rows) => '<div class="di-card" style="padding:6px 16px;overflow-x:auto;margin-bottom:12px"><table style="border-collapse:collapse;width:100%;min-width:320px;font-size:14px"><thead><tr>' + head.map(h => '<th scope="col" style="text-align:left;padding:8px 6px">' + esc(h) + '</th>').join('') + '</tr></thead><tbody>' + rows.map(r => '<tr>' + r.map(x => '<td style="padding:8px 6px">' + x + '</td>').join('') + '</tr>').join('') + '</tbody></table></div>';
+  const byDate = key => all.filter(x => x.g[key]).sort((a, b) => b.g[key].localeCompare(a.g[key]) || nm(a.g).localeCompare(nm(b.g))).slice(0, N_SHOW);
+  const regRows = byDate('d').map(x => [nameCell(x), cl(x.c), esc(TYPE[x.g.t][lg]), esc(dfmt(x.g.d, lg))]);
+  const modRows = byDate('m').map(x => [nameCell(x), cl(x.c), esc(dfmt(x.g.m, lg)), esc(String(x.g.am || ''))]);
+  const penAll = PEND.filter(x => countries.some(c => c.cc === x.c));
+  const penRows = penAll.slice(0, N_PEND).map(x => { const c = countries.find(c => c.cc === x.c); return [esc(x.n.join(' / ')), cl(c), esc(TYPE[x.t][lg]), esc(t[x.st]), esc(dfmt(x.p || x.a || '', lg))]; });
+  const desc = t.lead(0, 0, nf(penAll.length, lg));
+  const ld = { '@context': 'https://schema.org', '@graph': [{ '@type': 'CollectionPage', name: t.h1, description: desc, url, inLanguage: lg, dateModified: genAll, isBasedOn: 'https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', license: 'https://creativecommons.org/licenses/by/4.0/' }, crumbs([[t.home, SITE + '/'], [T0.hubSee, urlC(lg)], [t.h1, url]])] };
+  let h = head(lg, seoTitle(t.title), desc, url, alts(l2 => urlC(l2) + NEWS[l2] + '/'), ld, up);
+  h += '    <div class="di-page-head"><h1>' + esc(t.h1) + '</h1><p>' + esc(desc) + '</p></div>\n';
+  h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.reg) + '</h2>\n    <p class="di-movers-hint">' + esc(t.shown(N_SHOW)) + '</p>\n    ' + tbl(t.th, regRows) + '\n';
+  h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.mod) + '</h2>\n    <p class="di-movers-hint">' + esc(t.shown(N_SHOW)) + '</p>\n    ' + tbl(t.thM, modRows) + '\n';
+  if (penRows.length) h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.pen) + ' (' + nf(penAll.length, lg) + ')</h2>\n    <p class="di-movers-hint">' + esc(t.penNote) + (penAll.length > N_PEND ? ' ' + esc(t.shown(N_PEND)) : '') + '</p>\n    ' + tbl(t.thP, penRows) + '\n';
+  h += '    <p style="margin:16px 0"><a class="di-btn-gold-solid" href="../">' + esc(t.hubS) + ' →</a></p>\n';
+  h += '    <p class="di-movers-hint">' + esc(t.src) + ': <a href="https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/" rel="noopener">' + esc(t.fuente) + '</a> · ' + esc(t.lic) + ': ' + esc(t.licT) + ' · ' + esc(t.upd + genAll) + '.</p>\n';
+  h += foot(lg, up);
+  out.push([url.replace(SITE + '/', ''), h]); urls.push(url);
+}
+
 const searchItems = [];
 const csList = countries.map(c => c.cc);
 for (const c of countries) for (const g of c.all) searchItems.push([g.n[0], (g.tr && g.tr[0]) || '', csList.indexOf(c.cc), g.p, Math.max(0, TY.indexOf(g.t)), g.y || 0, g.s]);
@@ -343,12 +415,15 @@ for (const lg of LG) {
     '<select id="gi-p" class="di-compare-select" aria-label="' + esc(s.allp) + '" style="max-width:240px"><option value="">' + esc(s.allp) + '</option><option value="wine">' + esc(P.kinds.wine) + '</option><option value="cheese">' + esc(P.kinds.cheese) + '</option><option value="spirit">' + esc(P.kinds.spirit) + '</option><option value="food">' + esc(s.food) + '</option>' + CATK.map(k => '<option value="' + k + '">· ' + esc(P.cat[k]) + '</option>').join('') + '</select></div>\n' +
     '      <div id="gi-t" class="di-gi-filters" style="margin:8px 0 0"></div>\n      <p class="di-movers-hint" id="gi-n" role="status" aria-live="polite" style="margin:10px 0 6px">' + esc(s.hint) + '</p>\n      <ul class="di-gi-list" id="gi-res" style="columns:1"></ul>\n      <button type="button" class="di-gi-more" id="gi-more" hidden>' + esc(s.more) + '</button>\n' +
     '      <noscript><p class="di-movers-hint">' + esc(s.noscript) + '</p></noscript>\n    </section>\n';
+  h += '    <p style="margin:0 0 14px"><a href="' + NEWS[lg] + '/">' + esc(NW[lg].h1) + ' →</a></p>\n';
   h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.pickC) + '</h2>\n    <ul>\n' + countries.map(c => '      <li><a href="' + c.slug[lg] + '/">' + esc(CN[c.cc][lg]) + '</a> — ' + esc(t.count(c)) + '</li>').join('\n') + '\n    </ul>\n';
   h += '    <p class="di-movers-hint">' + esc(t.src) + ': <a href="https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/" rel="noopener">' + esc(t.fuente) + '</a> · ' + esc(t.lic) + ': ' + esc(t.licT) + ' · <a href="' + up + t.metodo + '">' + esc(t.methodology) + '</a></p>\n';
   h += '    <script type="application/json" id="gi-cfg">' + JSON.stringify(cfg).replace(/</g, '\\u003c') + '</script>\n';
   h += foot(lg, up, '<script src="' + up + 'js/gi-search.js?v=' + SEARCH_V + '" defer></script>\n');
   out.push([url.replace(SITE + '/', ''), h]); urls.push(url);
 }
+
+for (const lg of LG) newsPage(lg);
 for (const lg of LG) fs.rmSync(ROOT[lg], { recursive: true, force: true });
 for (const [p, h] of out) { fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(p + 'index.html', h); }
 fs.writeFileSync('data/gi/pages.json', JSON.stringify({ schemaVersion: 1, detail: DETAIL, c: Object.fromEntries(countries.map(c => [c.cc, Object.fromEntries(LG.map(l => [l, ROOT[l] + '/' + c.slug[l] + '/']))])) }));

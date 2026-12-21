@@ -37,7 +37,7 @@ def main(args):
     from pyproj import Transformer
     P = json.loads((ROOT / 'scripts' / 'ref' / 'fr-map-proj.json').read_text(encoding='utf-8'))
     gi = json.loads((ROOT / 'data' / 'gi' / 'FR.json').read_text(encoding='utf-8'))
-    ents = [e for k in ('wine', 'cheese') for e in gi[k]]
+    ents = [e for k in ('wine', 'cheese', 'food', 'spirit') for e in gi[k]]
     now = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     # --- referencial de productos
     ref_url, ref_page = (None, None)
@@ -144,6 +144,6 @@ def main(args):
     (ROOT / 'data' / 'gi' / 'FR-geo.json').write_text(json.dumps(out_g, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (ROOT / 'data' / 'gi' / 'FR-inao.json').write_text(json.dumps(out_i, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print('FR-geo.json', (ROOT / 'data' / 'gi' / 'FR-geo.json').stat().st_size, 'bytes; FR-inao.json', (ROOT / 'data' / 'gi' / 'FR-inao.json').stat().st_size)
-    if len(areas) < 0.85 * len(ents): print('ERROR: muy pocas zonas', len(areas)); return 1
+    if len([a for a in areas if a in {e['f'] for k in ('wine','cheese') for e in gi[k]}]) < 0.85 * sum(1 for k in ('wine','cheese') for e in gi[k]): print('ERROR: muy pocas zonas', len(areas)); return 1
     return 0
 if __name__ == '__main__': sys.exit(main(sys.argv[1:]))
