@@ -1,12 +1,13 @@
 paises del registro sin ficha en el sitio (no se publican): AD, CM, CO, DO, GT, GY, ID, IN, IS, KH, LK, MN, MX, NE, NO, PE, TH, VN, ZA
 entradas por tipo {'wine': 1651, 'cheese': 277, 'food': 1527, 'spirit': 273}
-Francia sin regiones nuevas (INAO no disponible), se conservan las anteriores: URLError(ConnectionResetError(104, 'Connection reset by peer'))
-Italia: fuente no disponible Regione Umbria (CC BY 4.0) URLError(ConnectionResetError(104, 'Connection reset by peer'))
-Italia: fuente no disponible Regione Umbria (CC BY 4.0) URLError(ConnectionResetError(104, 'Connection reset by peer'))
+INAO areas 1443 AOC/AOP, 371 IGP/IG
+Francia: region asignada a 733 denominaciones; sin region 42 (Cabernet d'Anjou, Pouilly-sur-Loire, Rosé d'Anjou, Côtes de Blaye, Le Pays Cathare, Sainte-Foy-Bordeaux, Banyuls grand cru, Cabernet de Saumur, Oie du Sud-Ouest, Miel de tilleul de Picardie, Foie gras d'oie du Sud-Ouest, Miel des Landes, Olives noires de Nyons, Confit d'oie du Sud-Ouest, Sapin de Noël du Morvan, Boeuf de Vendée, Agneau de lait des Pyrénées, Vanille de l'île de La Réunion, Cerise des coteaux du Ventoux, Melon de Guadeloupe, Olives noires de la Vallée des Baux-de-Provence, Olives cassées de la Vallée des Baux-de-Provence, Bergamote(s) de Nancy, Crème d'Isigny, Beurre d'Isigny, Saucisson de Lacaune, Miel de Cévennes, Eau-de-vie de vin de la Marne, Marc champenois, Marc d'Alsace Gewurztraminer, Ratafia champenois, Rhum de la Martinique, Rhum des Antilles françaises, Rhum de la Guyane, Rhum de la Réunion, Genièvre de grains, Eau-de-vie de poiré de Normandie, Rhum de sucrerie de la Baie du Galion, Marc de Provence, Rhum de la Guadeloupe)
+Italia UMB 21 nombres de Regione Umbria (CC BY 4.0)
+Italia UMB 10 nombres de Regione Umbria (CC BY 4.0)
 Italia PUG 38 nombres de Regione Puglia (CC BY 4.0)
 Italia TAA 8 nombres de Provincia autonoma di Trento (CC0)
 Italia TAA 50 nombres de Provincia autonoma di Bolzano (CC0)
 Italia: fuente no disponible Regione Lombardia (CC0) <HTTPError 410: 'Gone'>
 Italia TOS 78 nombres de Regione Toscana (CC BY 4.0)
-Italia: region asignada a 167 de 579 denominaciones (con fuentes caidas: Regione Umbria (CC BY 4.0), Regione Umbria (CC BY 4.0), Regione Lombardia (CC0))
+Italia: region asignada a 167 de 579 denominaciones (con fuentes caidas: Regione Lombardia (CC0))
 paises 33 wine 1651 cheese 277 food 1527 spirit 273
