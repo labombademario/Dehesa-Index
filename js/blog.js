@@ -17,7 +17,10 @@
     segoviaovino: 'https://www.agronewscastillayleon.com/lonja-segovia-26-noviembre-2026-cereales-ovino-porcino',
     leonovino: 'https://www.agronewscastillayleon.com/lonja-leon-maiz-252-euros-cereales-26-noviembre-2026',
     ecsheep: 'https://agriculture.ec.europa.eu/document/download/37916a18-8d73-4aee-bd6d-3675b0f3ca0d_en',
-    fwlamb: 'https://www.fwi.co.uk/business/markets-and-trends/meat-prices/tighter-lamb-numbers-help-lift-prices-of-finished-sheep'
+    fwlamb: 'https://www.fwi.co.uk/business/markets-and-trends/meat-prices/tighter-lamb-numbers-help-lift-prices-of-finished-sheep',
+    ccjdiesel: 'https://ccjdigital.com/business/outlook-and-benchmarking/article/16581618/us-diesel-prices-in-2026-record-highs-weekly-trends-yearend-drop',
+    agrilandfuel: 'https://www.agriland.ie/farming-news/prices-fall-at-pump-as-government-warned-that-fuel-is-essential-expense-for-farmers/',
+    ifjdiesel: 'https://www.farmersjournal.ie/more/northern-ireland/crude-oil-price-decreases-945336'
   };
 
   // Categorías: mismas etiquetas que el resto del sitio para el mismo grupo
@@ -35,11 +38,18 @@
     Object.keys(CAT).forEach(function (lg) { langCat[lg] = CAT[lg]; });
 
     STRINGS.es = {
-      title: 'Blog: qué mueve los mercados agrícolas | Dehesa Index', badge: 'NOTAS REALES', updated: 'Actualizado 30 nov 2026',
+      title: 'Blog: qué mueve los mercados agrícolas | Dehesa Index', badge: 'NOTAS REALES', updated: 'Actualizado 21 dic 2026',
       h1: 'Blog',
       sub: 'Contexto corto sobre qué mueve estos mercados esta semana, con cifras y fuentes reales — no un resumen de titulares, sino la lectura de Dehesa Index sobre lo que hay detrás.',
       disclaimer: 'Cada nota cita datos y fechas reales, verificables en las fuentes enlazadas al pie. Cuando un dato concreto no está disponible (por ejemplo, un precio objetivo aún no publicado), se dice explícitamente en vez de estimarlo.',
       posts: [
+        {
+          category: CAT.es.energia, date: '2026-12-21', dateLabel: '21 dic 2026',
+          title: 'El gasóleo encadena semanas a la baja, pero el abono no se mueve',
+          para1: 'El petróleo ha devuelto buena parte de la subida del otoño. El Brent que publica la EIA y sigue Dehesa Index pasó de 127,43 $/barril el 9 de octubre a 93,49 $ el 11 de diciembre, un 26,6% menos. El gasóleo va detrás: en la UE, la media del Boletín Petrolero bajó de 2,15 €/litro la semana del 2 de noviembre a 1,90 € la del 14 de diciembre, seis bajadas semanales seguidas y un 11,7% menos. En Estados Unidos el ajuste es mayor: según CCJ, con datos de la EIA, el gasóleo de carretera cayó a 5,015 $/galón el 14 de diciembre, la séptima semana a la baja desde finales de octubre y 1,51 $ menos que el récord de 6,529 $ del 21 de septiembre, aunque sigue 1,41 $ por encima de hace un año. En Irlanda, la encuesta de la AA que recoge Agriland sitúa el gasóleo en surtidor en 1,91 €/litro en diciembre, 22 céntimos menos que el mes anterior.',
+          para2: 'En el campo el alivio no llega igual a todas partes. En Irlanda del Norte, el Irish Farmers Journal contaba el 16 de diciembre que el gasóleo de automoción había bajado casi 15 peniques por litro en un mes, mientras el gasóleo agrícola (red diesel) seguía sin cambios, en torno a 103 peniques sin IVA. El abono tampoco acompaña de momento: con los últimos datos mensuales, de noviembre, la urea de referencia del Banco Mundial cotizó a 414,4 $/t (un 1,3% menos que en octubre), el fosfato diamónico (DAP) en la UE a 741 €/t según la Comisión Europea (+0,4%) y el gas natural europeo, la principal materia prima del abono nitrogenado, a 28,37 $/MMBtu (-0,5%); los datos de diciembre aún no están publicados. Sobre la causa, Agriland cita a ING, que espera que la oferta mundial de crudo supere a la demanda en más de 3 millones de barriles diarios a medida que se recuperan las exportaciones del golfo Pérsico, y señala las tensiones en Oriente Medio y las decisiones de la OPEP+ como los principales riesgos. Esto describe lo ocurrido, no es una previsión.',
+          sources: [{ label: 'CCJ (18 dic 2026)', url: SRC.ccjdiesel }, { label: 'Agriland (14 dic 2026)', url: SRC.agrilandfuel }, { label: 'Irish Farmers Journal (16 dic 2026)', url: SRC.ifjdiesel }]
+        },
         {
           category: CAT.es.ovino, date: '2026-11-30', dateLabel: '30 nov 2026',
           title: 'El cordero llega a diciembre con diez semanas seguidas de subidas',
@@ -78,11 +88,18 @@
       ]
     };
     STRINGS.en = {
-      title: 'Blog: what moves farm markets | Dehesa Index', badge: 'REAL NOTES', updated: 'Updated Nov 30, 2026',
+      title: 'Blog: what moves farm markets | Dehesa Index', badge: 'REAL NOTES', updated: 'Updated Dec 21, 2026',
       h1: 'Blog',
       sub: "Short context on what's moving these markets this week, with real figures and sources — not a headline roundup, but Dehesa Index's own read on what's behind them.",
       disclaimer: 'Each note cites real, dated facts, verifiable at the sources linked below. When a specific figure isn’t available (a target price not yet published, say), that’s stated outright rather than estimated.',
       posts: [
+        {
+          category: CAT.en.energia, date: '2026-12-21', dateLabel: 'Dec 21, 2026',
+          title: 'Diesel keeps falling week after week, but fertilizer is not budging',
+          para1: 'Oil has given back much of its autumn rally. Brent as published by the EIA and tracked by Dehesa Index went from $127.43/barrel on October 9 to $93.49 on December 11, down 26.6%. Diesel is following: in the EU, the Oil Bulletin average fell from €2.15/litre in the week of November 2 to €1.90 in the week of December 14, six weekly declines in a row and 11.7% lower. In the United States the adjustment is bigger: according to CCJ, using EIA data, on-highway diesel fell to $5.015/gallon on December 14, the seventh weekly drop since late October and $1.51 below the record $6.529 of September 21, though still $1.41 above a year earlier. In Ireland, the AA survey reported by Agriland puts pump diesel at €1.91/litre in December, 22 cents less than the month before.',
+          para2: 'On the farm, the relief is not reaching everyone equally. In Northern Ireland, the Irish Farmers Journal reported on December 16 that road diesel had fallen almost 15p/litre in a month, while agricultural red diesel was unchanged at around 103p ex VAT. Fertilizer is not following either, for now: in the latest monthly data, for November, the World Bank benchmark urea price was $414.4/t (1.3% lower than in October), diammonium phosphate (DAP) in the EU was €741/t according to the European Commission (+0.4%) and European natural gas, the main feedstock for nitrogen fertilizer, was $28.37/MMBtu (−0.5%); December figures have not been published yet. On the cause, Agriland quotes ING, which expects global crude supply to exceed demand by more than 3 million barrels a day as Persian Gulf exports recover, and names Middle East tensions and OPEC+ decisions as the main risks. This describes what has happened; it is not a forecast.',
+          sources: [{ label: 'CCJ (Dec 18, 2026)', url: SRC.ccjdiesel }, { label: 'Agriland (Dec 14, 2026)', url: SRC.agrilandfuel }, { label: 'Irish Farmers Journal (Dec 16, 2026)', url: SRC.ifjdiesel }]
+        },
         {
           category: CAT.en.ovino, date: '2026-11-30', dateLabel: 'Nov 30, 2026',
           title: 'Lamb heads into December after ten straight weeks of gains',
@@ -121,11 +138,18 @@
       ]
     };
     STRINGS.fr = {
-      title: 'Blog : ce qui fait bouger les marchés agricoles | Dehesa Index', badge: 'NOTES RÉELLES', updated: 'Mis à jour le 30 nov. 2026',
+      title: 'Blog : ce qui fait bouger les marchés agricoles | Dehesa Index', badge: 'NOTES RÉELLES', updated: 'Mis à jour le 21 déc. 2026',
       h1: 'Blog',
       sub: "Un contexte court sur ce qui fait bouger ces marchés cette semaine, avec des chiffres et des sources réels — pas un résumé de titres, mais la lecture de Dehesa Index sur ce qu'il y a derrière.",
       disclaimer: "Chaque note cite des faits réels et datés, vérifiables sur les sources indiquées ci-dessous. Quand un chiffre précis n'est pas disponible (un prix cible pas encore publié, par exemple), cela est dit explicitement plutôt qu'estimé.",
       posts: [
+        {
+          category: CAT.fr.energia, date: '2026-12-21', dateLabel: '21 déc. 2026',
+          title: 'Le gazole baisse semaine après semaine, mais les engrais ne bougent pas',
+          para1: 'Le pétrole a rendu une bonne partie de sa hausse de l’automne. Le Brent publié par l’EIA et suivi par Dehesa Index est passé de 127,43 $/baril le 9 octobre à 93,49 $ le 11 décembre, soit 26,6 % de moins. Le gazole suit : dans l’UE, la moyenne du Bulletin pétrolier est passée de 2,15 €/litre la semaine du 2 novembre à 1,90 € celle du 14 décembre, six baisses hebdomadaires d’affilée et 11,7 % de moins. Aux États-Unis, l’ajustement est plus fort : selon CCJ, sur la base des données de l’EIA, le gazole routier est tombé à 5,015 $/gallon le 14 décembre, septième semaine de baisse depuis fin octobre et 1,51 $ sous le record de 6,529 $ du 21 septembre, tout en restant 1,41 $ au-dessus d’il y a un an. En Irlande, l’enquête de l’AA reprise par Agriland situe le gazole à la pompe à 1,91 €/litre en décembre, 22 centimes de moins que le mois précédent.',
+          para2: 'À la ferme, le répit n’arrive pas partout de la même façon. En Irlande du Nord, l’Irish Farmers Journal indiquait le 16 décembre que le gazole routier avait baissé de près de 15 pence par litre en un mois, alors que le gazole agricole (red diesel) restait inchangé, autour de 103 pence hors TVA. Les engrais ne suivent pas non plus pour l’instant : selon les dernières données mensuelles, celles de novembre, l’urée de référence de la Banque mondiale cotait 414,4 $/t (1,3 % de moins qu’en octobre), le phosphate diammonique (DAP) dans l’UE 741 €/t selon la Commission européenne (+0,4 %) et le gaz naturel européen, principale matière première des engrais azotés, 28,37 $/MMBtu (−0,5 %) ; les données de décembre ne sont pas encore publiées. Sur la cause, Agriland cite ING, qui s’attend à ce que l’offre mondiale de brut dépasse la demande de plus de 3 millions de barils par jour à mesure que reprennent les exportations du golfe Persique, et désigne les tensions au Moyen-Orient et les décisions de l’OPEP+ comme principaux risques. Ceci décrit ce qui s’est passé ; ce n’est pas une prévision.',
+          sources: [{ label: 'CCJ (18 déc. 2026)', url: SRC.ccjdiesel }, { label: 'Agriland (14 déc. 2026)', url: SRC.agrilandfuel }, { label: 'Irish Farmers Journal (16 déc. 2026)', url: SRC.ifjdiesel }]
+        },
         {
           category: CAT.fr.ovino, date: '2026-11-30', dateLabel: '30 nov. 2026',
           title: 'L’agneau aborde décembre après dix semaines de hausse d’affilée',
@@ -164,11 +188,18 @@
       ]
     };
     STRINGS.it = {
-      title: 'Blog: cosa muove i mercati agricoli | Dehesa Index', badge: 'NOTE REALI', updated: 'Aggiornato 30 nov 2026',
+      title: 'Blog: cosa muove i mercati agricoli | Dehesa Index', badge: 'NOTE REALI', updated: 'Aggiornato 21 dic 2026',
       h1: 'Blog',
       sub: 'Un contesto breve su cosa muove questi mercati questa settimana, con cifre e fonti reali — non un riassunto di titoli, ma la lettura di Dehesa Index su cosa c’è dietro.',
       disclaimer: 'Ogni nota cita fatti reali e datati, verificabili nelle fonti collegate in fondo. Quando un dato preciso non è disponibile (un prezzo obiettivo non ancora pubblicato, ad esempio), questo viene dichiarato esplicitamente invece di essere stimato.',
       posts: [
+        {
+          category: CAT.it.energia, date: '2026-12-21', dateLabel: '21 dic 2026',
+          title: 'Il gasolio scende da settimane, ma i fertilizzanti restano fermi',
+          para1: 'Il petrolio ha restituito buona parte del rialzo d’autunno. Il Brent pubblicato dall’EIA e seguito da Dehesa Index è passato da 127,43 $/barile il 9 ottobre a 93,49 $ l’11 dicembre, il 26,6% in meno. Il gasolio segue: nell’UE la media del Bollettino petrolifero è scesa da 2,15 €/litro nella settimana del 2 novembre a 1,90 € in quella del 14 dicembre, sei cali settimanali consecutivi e l’11,7% in meno. Negli Stati Uniti l’aggiustamento è più forte: secondo CCJ, su dati EIA, il gasolio per autotrazione è sceso a 5,015 $/gallone il 14 dicembre, settima settimana di calo da fine ottobre e 1,51 $ sotto il record di 6,529 $ del 21 settembre, pur restando 1,41 $ sopra un anno prima. In Irlanda, l’indagine dell’AA riportata da Agriland colloca il gasolio alla pompa a 1,91 €/litro a dicembre, 22 centesimi in meno rispetto al mese precedente.',
+          para2: 'In campagna il sollievo non arriva ovunque allo stesso modo. In Irlanda del Nord, l’Irish Farmers Journal scriveva il 16 dicembre che il gasolio per autotrazione era sceso di quasi 15 pence al litro in un mese, mentre il gasolio agricolo (red diesel) restava invariato, intorno a 103 pence IVA esclusa. Nemmeno i fertilizzanti seguono, per ora: con gli ultimi dati mensili, di novembre, l’urea di riferimento della Banca Mondiale quotava 414,4 $/t (l’1,3% in meno rispetto a ottobre), il fosfato biammonico (DAP) nell’UE 741 €/t secondo la Commissione europea (+0,4%) e il gas naturale europeo, principale materia prima dei fertilizzanti azotati, 28,37 $/MMBtu (−0,5%); i dati di dicembre non sono ancora pubblicati. Sulla causa, Agriland cita ING, che si aspetta un’offerta mondiale di greggio superiore alla domanda di oltre 3 milioni di barili al giorno con la ripresa delle esportazioni dal Golfo Persico, e indica le tensioni in Medio Oriente e le decisioni dell’OPEC+ come rischi principali. Questo descrive quanto accaduto; non è una previsione.',
+          sources: [{ label: 'CCJ (18 dic 2026)', url: SRC.ccjdiesel }, { label: 'Agriland (14 dic 2026)', url: SRC.agrilandfuel }, { label: 'Irish Farmers Journal (16 dic 2026)', url: SRC.ifjdiesel }]
+        },
         {
           category: CAT.it.ovino, date: '2026-11-30', dateLabel: '30 nov 2026',
           title: 'L’agnello arriva a dicembre dopo dieci settimane di rialzi di fila',
