@@ -32,13 +32,14 @@ for f in sorted(ALL):
     if Path(f).parent != ROOT:
         s = Path(f).read_text(encoding='utf-8', errors='ignore')
         for mm in re.finditer(r'<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>', s, re.S):
-            if 'ld+json' in mm.group(1) or 'speculationrules' in mm.group(1) or not mm.group(2).strip(): continue
+            # bloques de datos (application/json, ld+json): el navegador no los ejecuta y la CSP no se les aplica
+            if 'ld+json' in mm.group(1) or 'application/json' in mm.group(1) or 'speculationrules' in mm.group(1) or not mm.group(2).strip(): continue
             bad.append('%s: script en linea (la CSP lo bloquea; usa js/boot.js con data-*)' % Path(f).relative_to(ROOT))
             break
 for f in sorted(glob.glob(str(ROOT / '*.html'))):
     s = Path(f).read_text(encoding='utf-8')
     for mm in re.finditer(r'<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>', s, re.S):
-        if 'ld+json' in mm.group(1) or 'type="speculationrules"' in mm.group(1): continue
+        if 'ld+json' in mm.group(1) or 'application/json' in mm.group(1) or 'type="speculationrules"' in mm.group(1): continue
         d = 'sha256-' + base64.b64encode(hashlib.sha256(mm.group(2).encode('utf-8')).digest()).decode()
         used[d] = Path(f).name
         if d not in allowed: bad.append('%s: script en linea con hash %s que la CSP no permite (anadelo a script-src en _headers o saca el script a un .js)' % (Path(f).name, d))
