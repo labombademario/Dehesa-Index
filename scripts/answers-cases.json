@@ -1198,5 +1198,257 @@
    "kind": "companies",
    "noCards": false
   }
+ },
+ {
+  "q": "arancel soja china",
+  "lang": "es",
+  "expect": {
+   "kind": "topic",
+   "topic": "tariff",
+   "link": "aranceles.html",
+   "noCards": true
+  }
+ },
+ {
+  "q": "tariffs on soybeans",
+  "lang": "en",
+  "expect": {
+   "kind": "topic",
+   "topic": "tariff",
+   "link": "aranceles.html",
+   "noCards": true
+  }
+ },
+ {
+  "q": "droits de douane sur le blé",
+  "lang": "fr",
+  "expect": {
+   "kind": "topic",
+   "topic": "tariff",
+   "link": "aranceles.html",
+   "noCards": true
+  }
+ },
+ {
+  "q": "dazi sul grano",
+  "lang": "it",
+  "expect": {
+   "kind": "topic",
+   "topic": "tariff",
+   "link": "aranceles.html",
+   "noCards": true
+  }
+ },
+ {
+  "q": "tipo de cambio euro dólar",
+  "lang": "es",
+  "expect": {
+   "kind": "topic",
+   "topic": "fx",
+   "link": "paises.html?c=EU&g=rates",
+   "noCards": true
+  }
+ },
+ {
+  "q": "exchange rate euro dollar",
+  "lang": "en",
+  "expect": {
+   "kind": "topic",
+   "topic": "fx",
+   "link": "paises.html?c=EU&g=rates",
+   "noCards": true
+  }
+ },
+ {
+  "q": "taux de change euro dollar",
+  "lang": "fr",
+  "expect": {
+   "kind": "topic",
+   "topic": "fx",
+   "link": "paises.html?c=EU&g=rates",
+   "noCards": true
+  }
+ },
+ {
+  "q": "tasso di cambio euro dollaro",
+  "lang": "it",
+  "expect": {
+   "kind": "topic",
+   "topic": "fx",
+   "link": "paises.html?c=EU&g=rates",
+   "noCards": true
+  }
+ },
+ {
+  "q": "novedades denominaciones de origen",
+  "lang": "es",
+  "expect": {
+   "kind": "topic",
+   "topic": "ginews",
+   "link": "denominaciones/novedades/",
+   "noCards": true
+  }
+ },
+ {
+  "q": "designations news",
+  "lang": "en",
+  "expect": {
+   "kind": "topic",
+   "topic": "ginews",
+   "link": "en/designations/news/",
+   "noCards": true
+  }
+ },
+ {
+  "q": "nouveautés appellations",
+  "lang": "fr",
+  "expect": {
+   "kind": "topic",
+   "topic": "ginews",
+   "link": "fr/appellations/nouveautes/",
+   "noCards": true
+  }
+ },
+ {
+  "q": "novità denominazioni",
+  "lang": "it",
+  "expect": {
+   "kind": "topic",
+   "topic": "ginews",
+   "link": "it/denominazioni/novita/",
+   "noCards": true
+  }
+ },
+ {
+  "q": "denominaciones de origen",
+  "lang": "es",
+  "expect": {
+   "kind": "topic",
+   "topic": "gihub",
+   "link": "denominaciones/",
+   "noCards": true
+  }
+ },
+ {
+  "q": "pdo pgi",
+  "lang": "en",
+  "expect": {
+   "kind": "topic",
+   "topic": "gihub",
+   "link": "en/designations/",
+   "noCards": true
+  }
+ },
+ {
+  "q": "denominación de origen rioja",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "precio de la soja en dólares",
+  "lang": "es",
+  "expect": {
+   "kind": "price",
+   "product": "soja_grano"
+  }
+ },
+ {
+  "q": "trigo en Canadá en marzo de 2025",
+  "lang": "es",
+  "expect": {
+   "kind": "price",
+   "product": "trigo",
+   "regions": [
+    "ca"
+   ],
+   "whenCheck": {
+    "year": 2025,
+    "month": 3
+   }
+  }
+ },
+ {
+  "q": "wheat in Canada October 2025",
+  "lang": "en",
+  "expect": {
+   "kind": "price",
+   "product": "trigo",
+   "regions": [
+    "ca"
+   ],
+   "whenCheck": {
+    "year": 2025,
+    "month": 10
+   }
+  }
+ },
+ {
+  "q": "blé au Canada en 2019",
+  "lang": "fr",
+  "expect": {
+   "kind": "price",
+   "product": "trigo",
+   "regions": [
+    "ca"
+   ],
+   "whenCheck": {
+    "year": 2019
+   }
+  }
+ },
+ {
+  "q": "maíz en la UE en junio 2024",
+  "lang": "es",
+  "expect": {
+   "kind": "price",
+   "product": "maiz",
+   "regions": [
+    "eu"
+   ],
+   "whenCheck": {
+    "year": 2024,
+    "month": 6
+   }
+  }
+ },
+ {
+  "q": "wheat canada march 2030",
+  "lang": "en",
+  "expect": {
+   "kind": "price",
+   "product": "trigo",
+   "noCards": true
+  }
+ },
+ {
+  "q": "¿y el año pasado?",
+  "lang": "es",
+  "prev": "trigo en Canadá",
+  "expect": {
+   "kind": "price",
+   "product": "trigo",
+   "regions": [
+    "ca"
+   ],
+   "yearAgo": true
+  }
+ },
+ {
+  "q": "and last year?",
+  "lang": "en",
+  "prev": "wheat in Canada",
+  "expect": {
+   "kind": "price",
+   "product": "trigo",
+   "regions": [
+    "ca"
+   ],
+   "yearAgo": true
+  }
+ },
+ {
+  "q": "¿y el año pasado?",
+  "lang": "es",
+  "expect": null
  }
 ]

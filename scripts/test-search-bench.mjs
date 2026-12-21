@@ -14,6 +14,7 @@ globalThis.DIUsdaCal = require(path.join(ROOT, 'js/usda-calendar.js'));
 const DICite = require(path.join(ROOT, 'js/cite.js')); globalThis.DICite = DICite; DICite.use(JSON.parse(fs.readFileSync(D('license-registry.json'), 'utf8')));
 const A = require(path.join(ROOT, 'js/answers.js'));
 const S = globalThis.DehesaSearch;
+S._loadGi(JSON.parse(fs.readFileSync(D('gi/search.json'), 'utf8')), JSON.parse(fs.readFileSync(D('gi/pages.json'), 'utf8')));   // denominaciones: se cargan como en la web, al buscar
 const idx = JSON.parse(fs.readFileSync(D('search-index.json'), 'utf8')).entries; S._load(idx);
 const products = A.productsFrom(idx);
 const cache = {};

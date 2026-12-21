@@ -4,15 +4,15 @@
   'use strict';
   var TXT = {
     es: { ph: 'Busca un producto, país, dato o página…', hint: 'Prueba con', empty: 'Sin resultados para', tryTxt: 'Prueba con otro término, en cualquier idioma (p. ej. «trigo», «wheat», «exportaciones soja»).', partial: 'Coincidencias parciales', close: 'Cerrar', popular: 'Sugerencias', nav: '↑↓ moverse · Enter abrir · Esc cerrar', loadFail: 'No se pudo cargar el buscador.',
-      types: { series: 'Serie', product: 'Precio', category: 'Categoría', supply: 'Oferta y demanda', map: 'Mapa', crop: 'Cultivos', market: 'Mercado USDA', country: 'País', climate: 'Clima', page: 'Página', section: 'Sección', concept: 'Explicación', news: 'Noticia', company: 'Empresa' } },
+      types: { series: 'Serie', product: 'Precio', category: 'Categoría', supply: 'Oferta y demanda', map: 'Mapa', crop: 'Cultivos', market: 'Mercado USDA', country: 'País', climate: 'Clima', page: 'Página', section: 'Sección', concept: 'Explicación', news: 'Noticia', company: 'Empresa', gi: 'Denominación' } },
     en: { ph: 'Search a product, country, dataset or page…', hint: 'Try', empty: 'No results for', tryTxt: 'Try another term, in any language (e.g. “wheat”, “trigo”, “soy exports”).', partial: 'Partial matches', close: 'Close', popular: 'Suggestions', nav: '↑↓ move · Enter open · Esc close', loadFail: 'The search could not be loaded.',
-      types: { series: 'Series', product: 'Price', category: 'Category', supply: 'Supply & demand', map: 'Map', crop: 'Crops', market: 'USDA market', country: 'Country', climate: 'Climate', page: 'Page', section: 'Section', concept: 'Explainer', news: 'News', company: 'Company' } },
+      types: { series: 'Series', product: 'Price', category: 'Category', supply: 'Supply & demand', map: 'Map', crop: 'Crops', market: 'USDA market', country: 'Country', climate: 'Climate', page: 'Page', section: 'Section', concept: 'Explainer', news: 'News', company: 'Company', gi: 'Designation' } },
     fr: { ph: 'Cherchez un produit, un pays, une donnée ou une page…', hint: 'Essayez', empty: 'Aucun résultat pour', tryTxt: 'Essayez un autre terme, dans n’importe quelle langue (p. ex. « blé », « wheat », « exportations soja »).', partial: 'Correspondances partielles', close: 'Fermer', popular: 'Suggestions', nav: '↑↓ naviguer · Entrée ouvrir · Échap fermer', loadFail: 'La recherche n’a pas pu être chargée.',
-      types: { series: 'Série', product: 'Prix', category: 'Catégorie', supply: 'Offre et demande', map: 'Carte', crop: 'Cultures', market: 'Marché USDA', country: 'Pays', climate: 'Climat', page: 'Page', section: 'Section', concept: 'Explication', news: 'Actualité', company: 'Entreprise' } },
+      types: { series: 'Série', product: 'Prix', category: 'Catégorie', supply: 'Offre et demande', map: 'Carte', crop: 'Cultures', market: 'Marché USDA', country: 'Pays', climate: 'Climat', page: 'Page', section: 'Section', concept: 'Explication', news: 'Actualité', company: 'Entreprise', gi: 'Appellation' } },
     it: { ph: 'Cerca un prodotto, un paese, un dato o una pagina…', hint: 'Prova', empty: 'Nessun risultato per', tryTxt: 'Prova un altro termine, in qualsiasi lingua (es. «grano», «wheat», «esportazioni soia»).', partial: 'Corrispondenze parziali', close: 'Chiudi', popular: 'Suggerimenti', nav: '↑↓ muovi · Invio apri · Esc chiudi', loadFail: 'Impossibile caricare la ricerca.',
-      types: { series: 'Serie', product: 'Prezzo', category: 'Categoria', supply: 'Offerta e domanda', map: 'Mappa', crop: 'Colture', market: 'Mercato USDA', country: 'Paese', climate: 'Clima', page: 'Pagina', section: 'Sezione', concept: 'Spiegazione', news: 'Notizia', company: 'Azienda' } }
+      types: { series: 'Serie', product: 'Prezzo', category: 'Categoria', supply: 'Offerta e domanda', map: 'Mappa', crop: 'Colture', market: 'Mercato USDA', country: 'Paese', climate: 'Clima', page: 'Pagina', section: 'Sezione', concept: 'Spiegazione', news: 'Notizia', company: 'Azienda', gi: 'Denominazione' } }
   };
-  var ICON = { product: '💶', category: '🏷️', supply: '⚖️', map: '🗺️', crop: '🌱', market: '📈', country: '🌍', climate: '🌦️', page: '📄', section: '📑', concept: '💡', news: '📰', series: '📊', company: '🏭' };
+  var ICON = { product: '💶', category: '🏷️', supply: '⚖️', map: '🗺️', crop: '🌱', market: '📈', country: '🌍', climate: '🌦️', page: '📄', section: '📑', concept: '💡', news: '📰', series: '📊', company: '🏭', gi: '🏅' };
   var BOOST = { series: 0.14, product: 0.18, supply: 0.1, crop: 0.1, market: 0.06, category: 0.12, climate: 0.04, page: 0.05, concept: 0.05, news: -0.05, section: 0, map: -0.04 };
   var STOP = { de: 1, del: 1, la: 1, el: 1, los: 1, las: 1, en: 1, of: 1, the: 1, in: 1, and: 1, y: 1, e: 1, et: 1, le: 1, les: 1, du: 1, des: 1, di: 1, il: 1, lo: 1, da: 1, un: 1, una: 1, a: 1, to: 1, for: 1, por: 1, para: 1, con: 1, pour: 1, per: 1, is: 1, are: 1, was: 1, what: 1, does: 1, do: 1, how: 1, where: 1, who: 1, which: 1, que: 1, qu: 1, cual: 1, como: 1, donde: 1, quien: 1, est: 1, sont: 1, quel: 1, quelle: 1, comment: 1, che: 1, quale: 1, come: 1, dove: 1, sono: 1, cuanto: 1, cuesta: 1, cuestan: 1, esta: 1, estan: 1, vale: 1, valen: 1, quanto: 1, combien: 1, coute: 1, coutent: 1, much: 1 };
   // Palabras de pregunta o de tipo de dato («precio», «cuánto vale», «how much», «prix»…): ayudan a ordenar pero no descartan una entrada
@@ -191,6 +191,57 @@
       return { t: 'company', u: 'region.html?c=' + e[2] + '&r=' + e[3] + '&co=' + encodeURIComponent(e[0]), n: nm, s: sub };
     });
   }
+  // Denominaciones de origen (data/gi/search.json + pages.json): se descargan solo al buscar, igual que las empresas
+  var GI = { p: null, arr: null, pages: null };
+  var GI_OPT = {}; 'dop igp aop aoc doc docg igt ig pdo pgi denominacion denominaciones origen origin appellation appellations designation designations denominazione denominazioni protegida protegidas protected vino vinos wine wines vin vins queso quesos cheese cheeses fromage fromages formaggio formaggi aceite aceites oil huile olio jamon jamones carne carnes meat viande'.split(' ').forEach(function (w) { GI_OPT[w] = 1; });
+  var GI_SIGNAL = /\b(dop|igp|aop|aoc|docg?|igt|pdo|pgi|denominacion|denominaciones|denominazione|denominazioni|appellation|appellations|designation|designations)\b/;
+  var GI_TY = { es: ['DOP', 'IGP', 'IG'], en: ['PDO', 'PGI', 'GI'], fr: ['AOP', 'IGP', 'IG'], it: ['DOP', 'IGP', 'IG'] };
+  function loadGi() {
+    if (GI.p) return GI.p;
+    GI.p = Promise.all([fetch(href('data/gi/search.json')).then(function (r) { if (!r.ok) throw Error('x'); return r.json(); }), fetch(href('data/gi/pages.json')).then(function (r) { if (!r.ok) throw Error('x'); return r.json(); })]).then(function (a) {
+      giSet(a[0], a[1]);
+    }).catch(function () { GI.p = null; GI.arr = []; });
+    return GI.p;
+  }
+  function giSet(d, pg) {
+    GI.pages = pg && pg.c || {};
+    GI.arr = (d.items || []).map(function (e) { return { e: e, cc: d.cs[e[2]], nt: toks(e[0]).filter(function (x) { return !STOP[x]; }), at: e[1] ? toks(e[1]).filter(function (x) { return !STOP[x]; }) : [] }; });
+  }
+  function flagOf(cc) { var c = cc === 'UK' ? 'GB' : cc === 'EL' ? 'GR' : cc; return /^[A-Z]{2}$/.test(c) ? String.fromCharCode(55356, 56806 + c.charCodeAt(0) - 65, 55356, 56806 + c.charCodeAt(1) - 65) : ''; }
+  // Devuelve { strong, weak }: strong = el nombre entero está en la pregunta («queso manchego», «champagne»); weak = solo comparten palabras
+  function giFor(query, lang) {
+    var out = { strong: [], weak: [], signal: false, req: [] };
+    if (!GI.arr || !GI.arr.length) return out;
+    var qn = ' ' + norm(query) + ' ', all = toks(query).filter(function (x) { return !STOP[x]; });
+    var req = all.filter(function (x) { return !GI_OPT[x] && !GEN[x]; });
+    out.signal = GI_SIGNAL.test(qn); out.req = req;
+    if (!req.length || norm(query).length < 3) return out;
+    var sc = [];
+    GI.arr.forEach(function (g) {
+      var k, q, ok = true, nm = 0;
+      for (k = 0; k < req.length; k++) { q = req[k]; var a = Math.max(fieldBest(q, g.nt), g.at.length ? fieldBest(q, g.at) : 0); if (a < 0.85) { ok = false; break; } nm += a; }
+      if (!ok) return;
+      var cover = g.nt.every(function (n) { return all.some(function (q) { return ts(q, n) >= 0.85; }); });
+      sc.push({ g: g, strong: cover, s: nm / req.length + (cover ? 1 + g.nt.length / 10 : -g.nt.length / 100) });
+    });
+    sc.sort(function (a, b) { return b.s - a.s; });
+    var seen = {};
+    sc.forEach(function (x) {
+      var e = x.g.e, pg = GI.pages[x.g.cc]; if (!pg || seen[e[6] + x.g.cc]) return; seen[e[6] + x.g.cc] = 1;
+      var base = pg[lang === 'es' ? 'es' : 'en'] || pg.en; if (!base) return;
+      var nm = {}, sub = {};
+      L.forEach(function (l) { nm[l] = e[0]; sub[l] = (GI_TY[l] || GI_TY.en)[e[4]] + ' · ' + flagOf(x.g.cc) + ' ' + x.g.cc + (e[5] ? ' · ' + e[5] : ''); });
+      var r = { t: 'gi', u: base + e[6] + '/', n: nm, s: sub };
+      (x.strong ? out.strong : out.weak).push(r);
+    });
+    out.strong = out.strong.slice(0, 5); out.weak = out.weak.slice(0, 3);
+    return out;
+  }
+  // Orden en la lista: las denominaciones con el nombre completo van delante, salvo que el primer resultado sea ya justo lo escrito («Rioja» sigue abriendo la región, «denominación de origen rioja» abre la denominación)
+  function withGi(base, query, lang, rest) {
+    var g = giFor(query, lang), top = base[0], same = top && g.req.length === 1 && toks(top.n[lang] || '').indexOf(g.req[0]) >= 0, front = g.strong.length && !(top && (exactTitle(top, query, lang) || same) && !g.signal);
+    return (front ? g.strong : []).concat(base, front ? [] : g.strong.slice(0, 2), g.weak, rest || []);
+  }
   function serCtx() { try { if (!/paises\.html$/.test(global.location.pathname)) return null; var c = new URLSearchParams(global.location.search).get('c'); return c && /^[A-Za-z]{2}$/.test(c) ? c.toUpperCase() : null; } catch (e) { return null; } }
   function loadSeries() {
     var cc = serCtx(); if (!cc || !global.DISeries) return Promise.resolve();
@@ -282,12 +333,13 @@
       STATE.results = SUGGEST.map(function (u) { return by[u]; }).filter(Boolean);
       html = chipsHtml(l) + '<div class="ds-head">' + esc(t.popular) + '</div><ul id="ds-list" role="listbox">' + STATE.results.map(function (e, i) { return item(e, l, i); }).join('') + '</ul><div class="ds-msg">' + esc(TRYQ.honest[l] || TRYQ.honest.es) + '</div>';
     } else {
-      var r = search(q, l); r.list = seriesFor(q, l).concat(r.list, companiesFor(q, l), newsFor(q, l)); STATE.results = r.list;
+      var r = search(q, l); r.list = withGi(seriesFor(q, l).concat(r.list), q, l, companiesFor(q, l).concat(newsFor(q, l))); STATE.results = r.list;
       if (serCtx() && norm(q).length >= 2 && !SER.arr) loadSeries().then(function () { if (STATE.open && STATE.q === q) renderResults(); });
+      if (norm(q).length >= 3 && !GI.arr) loadGi().then(function () { if (STATE.open && STATE.q === q) renderResults(); });
       if (norm(q).length >= 3 && !CO.arr) loadCompanies().then(function () { if (STATE.open && STATE.q === q) renderResults(); });
       if (norm(q).length >= 3 && !NEWS.arr) loadNews().then(function () { if (STATE.open && STATE.q === q) renderResults(); });
       if (!r.list.length) html = '<div class="ds-msg">' + esc(t.empty) + ' «' + esc(q.trim()) + '». ' + esc(t.tryTxt) + '</div>' + chipsHtml(l) + '<div class="ds-msg">' + esc(TRYQ.honest[l] || TRYQ.honest.es) + '</div>';
-      else html = (r.partial ? '<div class="ds-head">' + esc(t.partial) + '</div>' : '') + '<ul id="ds-list" role="listbox">' + r.list.map(function (e, i) { return item(e, l, i); }).join('') + '</ul>';
+      else html = (r.partial && !(r.list[0] && r.list[0].t === 'gi') ? '<div class="ds-head">' + esc(t.partial) + '</div>' : '') + '<ul id="ds-list" role="listbox">' + r.list.map(function (e, i) { return item(e, l, i); }).join('') + '</ul>';
     }
     body.innerHTML = html; mark(); answerFor(q, l);
     Array.prototype.forEach.call(body.querySelectorAll('.ds-try button'), function (b) { b.addEventListener('click', function () { var i = document.getElementById('ds-input'); i.value = b.getAttribute('data-q'); STATE.sel = 0; renderResults(); i.focus(); }); });
@@ -334,7 +386,7 @@
           if (STATE.q !== q || !STATE.open) return;
           setAns(a ? m.render(a, l, esc) : '');
           var tg = enterTarget(q, l, a, STATE.results);
-          STATE.ans = (a && ((a.cards || []).filter(function (c) { return c.href; })[0] || {}).href || (a && a.link && a.link.href)) || null;
+          STATE.ans = (a && ((a.cards || []).filter(function (c) { return c.href; })[0] || {}).href || (a && a.link && a.link.href)) || null; if (a && a.intent && a.intent.q && (a.intent.kind === 'price' || a.intent.kind === 'change') && a.intent.product) ANS.env.prev = { query: a.intent.q };
           if (tg && tg.ans && STATE.sel === 0) STATE.sel = -1; mark();   // si no se ha movido, Enter abre el dato de la respuesta (o el resultado que es exactamente lo escrito)
         });
       }).then(function () { settle(q); }, function () { setAns(''); settle(q); });
@@ -352,6 +404,6 @@
   function load() {
     return fetch(href('data/search-index.json')).then(function (r) { if (!r.ok) throw Error('x'); return r.json(); }).then(function (d) { IDX = d.entries; prep(IDX); voc(); }).catch(function () { var b = document.getElementById('ds-body'); if (b) b.innerHTML = '<div class="ds-msg">' + esc(tx().loadFail) + '</div>'; });
   }
-  global.DehesaSearch = { open: open, close: close, _tokScore: tokScore, match: match, _search: function (q, l) { return search(q, l || 'es'); }, _enter: function (q, l, a) { return enterTarget(q, l || 'es', a, search(q, l || 'es').list); }, _load: function (entries) { IDX = entries; prep(IDX); voc(); }, _norm: norm };
+  global.DehesaSearch = { open: open, close: close, _tokScore: tokScore, match: match, _search: function (q, l) { return search(q, l || 'es'); }, _enter: function (q, l, a) { return enterTarget(q, l || 'es', a, withGi(search(q, l || 'es').list, q, l || 'es')); }, _loadGi: function (d, pg) { giSet(d, pg); }, _gi: function (q, l) { return withGi(search(q, l || 'es').list, q, l || 'es'); }, _load: function (entries) { IDX = entries; prep(IDX); voc(); }, _norm: norm };
   if (global.__diSearchWantOpen) { var w = global.__diSearchWantOpen; global.__diSearchWantOpen = false; open(typeof w === 'string' ? w : undefined); }
 })(typeof window !== 'undefined' ? window : globalThis);

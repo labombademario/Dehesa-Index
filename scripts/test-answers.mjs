@@ -19,6 +19,7 @@ const latest = r => JSON.parse(fs.readFileSync(D('prices/latest/' + r + '.json')
 let fail = 0;
 const bad = (c, m) => { fail++; console.log('FALLA', JSON.stringify(c.q), '(' + c.lang + '):', m); };
 for (const c of cases) {
+  env.prev = c.prev ? { query: c.prev } : null;   // seguimiento («¿y el año pasado?»): la pregunta anterior
   const a = await A.answer(c.q, c.lang, env);
   if (c.expect === null) { if (a) bad(c, 'no debía responder y devolvió ' + a.intent.kind); continue; }
   if (!a) { bad(c, 'no respondió (esperaba ' + c.expect.kind + ')'); continue; }
@@ -29,6 +30,22 @@ for (const c of cases) {
   if (e.state && i.states[0] !== e.state) bad(c, 'estado ' + i.states + ' != ' + e.state);
   if (e.cardRegions) { const got = a.cards.map(x => x.region).sort(); if (JSON.stringify(got) !== JSON.stringify(e.cardRegions.slice().sort())) bad(c, 'tarjetas de ' + got + ' != ' + e.cardRegions); }
   if (e.noCards && a.cards.length) bad(c, 'no debía haber tarjetas');
+  if (e.topic && i.topic !== e.topic) bad(c, 'tema ' + i.topic + ' != ' + e.topic);
+  if (e.link && !(a.link && a.link.href === e.link)) bad(c, 'enlace ' + (a.link && a.link.href) + ' != ' + e.link);
+  if (e.whenCheck || e.yearAgo) { // fecha pedida: cada cifra es un punto del histórico publicado (nunca interpolado) del mes pedido, o la del año anterior (±21 días) al último dato
+    if (!a.when) bad(c, 'no es una respuesta con fecha');
+    if (!a.cards.length) bad(c, 'sin tarjetas');
+    for (const k of a.cards) {
+      const h = JSON.parse(fs.readFileSync(D('prices/history/' + k.region + '/' + k.product + '.json'), 'utf8')).history;
+      const dt = x => { const p = String(x.period), M = { JAN: 1, FEB: 2, MAR: 3, APR: 4, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, OCT: 10, NOV: 11, DEC: 12 }; if (M[p]) return Date.UTC(x.year, M[p] - 1, 1); const m = /^(\d{1,2})(?:-(\d{1,2}))?$/.exec(p); return m ? Date.UTC(x.year, +m[1] - 1, m[2] ? +m[2] : 1) : null; };
+      const pts = h.map(x => ({ t: dt(x), v: x.value, y: x.year })).filter(x => x.t != null);
+      let want;
+      if (e.yearAgo) { const last = pts[pts.length - 1], tg = last.t - 365 * 86400000; want = pts.filter(x => Math.abs(x.t - tg) <= 21 * 86400000).sort((p, q) => Math.abs(p.t - tg) - Math.abs(q.t - tg))[0]; }
+      else want = pts.filter(x => new Date(x.t).getUTCFullYear() === e.whenCheck.year && (!e.whenCheck.month || new Date(x.t).getUTCMonth() + 1 === e.whenCheck.month)).pop();
+      if (!want) bad(c, 'el histórico no tiene ese dato y la respuesta lo dio'); else if (want.v !== k.value) bad(c, 'cifra ' + k.value + ' distinta del histórico ' + want.v);
+      if (!k.dateTxt) bad(c, 'tarjeta sin fecha');
+    }
+  }
   if (e.mustMatchData && a.cards.length) { // cada cifra mostrada es la observación original
     for (const k of a.cards) { const o = latest(k.region).find(x => x.id === k.id); if (!o || o.value !== k.value || o.observationDate !== k.date) bad(c, 'cifra distinta de la del dato ' + k.id); }
   }

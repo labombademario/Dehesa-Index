@@ -842,14 +842,95 @@
     }, function () { return null; });
   }
 
+  // Fecha pedida en la pregunta («trigo en marzo de 2025», «maíz 2024», «¿y el año pasado?»): se busca ese dato en el histórico publicado; si no existe, se dice, y nunca se interpola
+  var MON = { enero: 1, febrero: 2, marzo: 3, abril: 4, mayo: 5, junio: 6, julio: 7, agosto: 8, septiembre: 9, setiembre: 9, octubre: 10, noviembre: 11, diciembre: 12, january: 1, february: 2, march: 3, april: 4, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12, janvier: 1, fevrier: 2, mars: 3, avril: 4, mai: 5, juin: 6, juillet: 7, aout: 8, septembre: 9, octobre: 10, novembre: 11, decembre: 12, gennaio: 1, febbraio: 2, aprile: 4, maggio: 5, giugno: 6, luglio: 7, settembre: 9, ottobre: 10, dicembre: 12 };
+  var REL_YEAR = /\b(el ano pasado|ano pasado|hace un ano|last year|a year ago|l annee derniere|annee derniere|il y a un an|l anno scorso|anno scorso|un anno fa)\b/;
+  function whenIntent(qn) {
+    var rel = REL_YEAR.exec(qn), my = /\b(20[0-3]\d)\b/.exec(qn), m = null, rest = qn;
+    if (rel) return { rel: true, rest: qn.replace(REL_YEAR, ' ').replace(/\b(y|and|et|e)\b/g, ' ').replace(/\s+/g, ' ').trim() };
+    if (!my) return null;
+    qn.split(' ').forEach(function (w) { if (MON[w]) m = MON[w]; });
+    if (m) rest = rest.replace(new RegExp('\\b(' + Object.keys(MON).join('|') + ')\\b'), ' ');
+    rest = rest.replace(my[0], ' ').replace(/\b(de|del|in|en|di|dans|durante|during|of)\b/g, ' ').replace(/\s+/g, ' ').trim();
+    return { y: +my[1], m: m, rest: rest };
+  }
+  var WH_T = {
+    es: { none: 'No tenemos un dato publicado de {p} para {w}. El último publicado es de {l}.', note: 'Dato histórico tal como se publicó; no se interpola ni se estima.', rel: 'hace un año', last: 'el último dato' },
+    en: { none: 'We have no published {p} figure for {w}. The latest published is from {l}.', note: 'Historical figure as published; nothing is interpolated or estimated.', rel: 'a year earlier', last: 'the latest figure' },
+    fr: { none: 'Nous n’avons pas de donnée publiée pour {p} en {w}. La dernière publiée date de {l}.', note: 'Donnée historique telle que publiée ; rien n’est interpolé ni estimé.', rel: 'un an plus tôt', last: 'la dernière donnée' },
+    it: { none: 'Non abbiamo un dato pubblicato per {p} a {w}. L’ultimo pubblicato è di {l}.', note: 'Dato storico come pubblicato; nulla viene interpolato o stimato.', rel: 'un anno prima', last: 'l’ultimo dato' }
+  };
+  function perTxt(freq, y, m, d, lang) {
+    try { return new Date(Date.UTC(y, m - 1, d || 1)).toLocaleDateString(lang, freq === 'monthly' ? { month: 'long', year: 'numeric', timeZone: 'UTC' } : { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); } catch (e) { return y + '-' + m; }
+  }
+  function rPriceAt(intent, wh, lang, env) {
+    var t = tx(lang), w = WH_T[lang] || WH_T.es, slug = intent.product.slug, pn = pname(intent.product, lang);
+    var whTxt = wh.rel ? w.rel : (wh.m ? perTxt('monthly', wh.y, wh.m, 1, lang) : String(wh.y));
+    return obsFor(env, slug, intent.regions).then(function (obs) {
+      if (!obs.length) return rPrice(intent, lang, env, false);
+      return Promise.all([J(env, 'instrument-identity.json'), J(env, 'market-labels.json')]).then(function (d) {
+        env.identityData = d[0]; env.marketData = d[1];
+        return Promise.all(obs.map(function (o) { return J(env, 'prices/history/' + o.region + '/' + o.product + '.json').then(function (h) { return { o: o, h: h }; }); }));
+      }).then(function (rows) {
+        var cards = [], lastTxt = '';
+        rows.forEach(function (r) {
+          var pts = (r.h && r.h.history || []).map(function (x) { return { t: histDate(x), v: x.value, y: x.year, p: x }; }).filter(function (x) { return x.t && typeof x.v === 'number'; });
+          if (!pts.length) return;
+          var last = pts[pts.length - 1], pick = null, freq = r.h.frequency;
+          lastTxt = perTxt(freq, new Date(last.t).getUTCFullYear(), new Date(last.t).getUTCMonth() + 1, new Date(last.t).getUTCDate(), lang);
+          if (wh.rel) { var tg = last.t - 365 * 86400000; pts.forEach(function (x) { var dd = Math.abs(x.t - tg); if (dd <= 21 * 86400000 && (!pick || dd < pick.dd)) pick = { dd: dd, x: x }; }); pick = pick && pick.x; }
+          else pts.forEach(function (x) { var dt = new Date(x.t); if (dt.getUTCFullYear() === wh.y && (!wh.m || dt.getUTCMonth() + 1 === wh.m)) pick = x; });
+          if (!pick || !pick.v) return;
+          var o2 = {}; Object.keys(r.o).forEach(function (k) { o2[k] = r.o[k]; });
+          var dt2 = new Date(pick.t); o2.value = pick.v; o2.changePct = null; o2.observationDate = dt2.toISOString().slice(0, 10);
+          var c = card(env, o2, lang); c.dateTxt = perTxt(freq, dt2.getUTCFullYear(), dt2.getUTCMonth() + 1, dt2.getUTCDate(), lang); c.date = o2.observationDate; c.changePct = null;
+          cards.push(c);
+        });
+        var link = { href: env.href('producto.html?p=' + encodeURIComponent(slug)), label: t.open };
+        if (!cards.length) return { kind: 'price', heading: pn, cards: [], notes: [fmt(w.none, { p: pn, w: whTxt, l: lastTxt || '—' })], link: link, when: true };
+        return { kind: 'price', heading: pn + ' · ' + whTxt, cards: cards, notes: (cards.length > 1 ? [t.notComp] : []).concat([w.note]), link: link, when: true };
+      });
+    });
+  }
+
+  // Temas sin cifra propia en la respuesta: llevan a la página que los trata (aranceles, tipos de cambio, denominaciones). No se inventa ningún dato.
+  var TOPIC_T = {
+    tariff: { es: ['Aranceles agroalimentarios', 'Las tarifas por producto y país están en la página de aranceles; aquí no se calcula ninguna.', 'Ver aranceles'], en: ['Agri-food tariffs', 'Tariffs by product and country are on the tariffs page; none is calculated here.', 'See tariffs'], fr: ['Droits de douane agroalimentaires', 'Les droits par produit et par pays sont sur la page des droits de douane; aucun n’est calculé ici.', 'Voir les droits de douane'], it: ['Dazi agroalimentari', 'I dazi per prodotto e paese sono nella pagina dei dazi; qui non se ne calcola nessuno.', 'Vedi i dazi'] },
+    fx: { es: ['Tipos de interés y de cambio', 'Los tipos de cambio y de interés oficiales están en la página de cada país; aquí no se convierte ninguna cifra.', 'Ver tipos de cambio'], en: ['Interest and exchange rates', 'Official exchange and interest rates are on each country page; no figure is converted here.', 'See exchange rates'], fr: ['Taux d’intérêt et de change', 'Les taux de change et d’intérêt officiels sont sur la page de chaque pays; aucun chiffre n’est converti ici.', 'Voir les taux de change'], it: ['Tassi di interesse e di cambio', 'I tassi di cambio e di interesse ufficiali sono nella pagina di ogni paese; qui non si converte nessuna cifra.', 'Vedi i tassi di cambio'] },
+    gihub: { es: ['Denominaciones de origen protegidas', 'Todas las DOP, IGP y ETG del registro europeo, con buscador por país y producto.', 'Ver las denominaciones'], en: ['Protected designations of origin', 'All PDO, PGI and TSG names in the European register, searchable by country and product.', 'See the designations'], fr: ['Appellations d’origine protégées', 'Toutes les AOP, IGP et STG du registre européen, avec recherche par pays et par produit.', 'Voir les appellations'], it: ['Denominazioni di origine protette', 'Tutte le DOP, IGP e STG del registro europeo, con ricerca per paese e prodotto.', 'Vedi le denominazioni'] },
+    ginews: { es: ['Novedades de denominaciones', 'Denominaciones registradas, modificadas y solicitudes en trámite, tal como las publica el registro europeo.', 'Ver las novedades'], en: ['Designation news', 'Newly registered, amended and pending applications, as published by the EU register.', 'See the news'], fr: ['Nouveautés des appellations', 'Appellations enregistrées, modifiées et demandes en cours, telles que publiées par le registre européen.', 'Voir les nouveautés'], it: ['Novità delle denominazioni', 'Denominazioni registrate, modificate e domande in corso, come pubblicate dal registro europeo.', 'Vedi le novità'] }
+  };
+  var TOPIC_URL = { tariff: { all: 'aranceles.html' }, fx: { all: 'paises.html?c=EU&g=rates' }, gihub: { es: 'denominaciones/', en: 'en/designations/', fr: 'fr/appellations/', it: 'it/denominazioni/' }, ginews: { es: 'denominaciones/novedades/', en: 'en/designations/news/', fr: 'fr/appellations/nouveautes/', it: 'it/denominazioni/novita/' } };
+  var GI_WORDS = /\b(dop|igp|etg|aop|aoc|stg|pdo|pgi|tsg|docg?|igt|denominacion|denominaciones|denominazione|denominazioni|appellation|appellations|designation|designations|origen|origin|origine|protegida|protegidas|protected|protette|protegee|protegees|de|del|la|el|los|las|of|the|d|di|delle|des|du|et|y|e|and|protegido|protegidos|en|in|et)\b/g;
+  function topicIntent(qn) {
+    if (/\b(arancel|aranceles|tariff|tariffs|droits? de douane|dazi|dazio|tarifs douaniers)\b/.test(qn)) return 'tariff';
+    if (/\b(tipos? de cambio|exchange rates?|taux de change|tass[oi] di cambio|eur ?usd|euro dolar|euro dollar|dolar euro|dollar euro|euro to dollar|euro en dolares)\b/.test(qn)) return 'fx';
+    var gi = /\b(dop|igp|etg|aop|aoc|stg|pdo|pgi|tsg|denominacion|denominaciones|denominazione|denominazioni|appellation|appellations|designation|designations)\b/.test(qn);
+    if (!gi) return null;
+    if (/\b(novedades|novedad|nuevas|nuevos|recientes|ultimas|news|new|latest|recent|nouveautes|nouvelles|nouveaux|recentes|novita|nuove|ultime)\b/.test(qn)) return 'ginews';
+    var rest = qn.replace(GI_WORDS, ' ').replace(/\s+/g, ' ').trim();
+    return rest ? null : 'gihub';
+  }
+  function rTopic(k, lang, env) {
+    var t = TOPIC_T[k][lang] || TOPIC_T[k].es, u = TOPIC_URL[k];
+    return { kind: 'topic', heading: t[0], cards: [], notes: [t[1]], link: { href: env.href(u.all || u[lang] || u.es), label: t[2] }, intent: { kind: 'topic', topic: k, product: null, regions: [], states: [], countries: [], full: false } };
+  }
+
   function answer(query, lang, env) {
     lang = LANGS.indexOf(lang) >= 0 ? lang : 'es';
     var qn = ' ' + norm(query) + ' ', ci = companyIntent(qn);
     if (ci) return rCompanies(ci, lang, env);
+    var tp = topicIntent(qn); if (tp) return Promise.resolve(rTopic(tp, lang, env));
     var durum = DURUM_RE.test(qn) && !DURUM_NOT.test(qn);
     if (durum) query = qn.replace(DURUM_RE, ' trigo ').replace(/ +/g, ' ').trim();
     var uh = unitHint(qn); if (uh && uh.q) query = uh.q; else uh = null;
-    var intent; try { intent = parse(query, lang, env); } catch (e) { return Promise.resolve(null); }
+    var intent, wh = whenIntent(qn), whenOn = false;
+    try { intent = parse(query, lang, env); } catch (e) { return Promise.resolve(null); }
+    if (wh) {   // fecha o «el año pasado»: solo cambia la respuesta de precio de un producto; las demás preguntas siguen como estaban
+      var i2 = null; try { i2 = parse(wh.rest, lang, env); } catch (e) { i2 = null; }
+      if (!(i2 && i2.product && (i2.kind === 'price' || i2.kind === 'change')) && env.prev && env.prev.query && (!intent || wh.rel)) { try { i2 = parse(env.prev.query, lang, env); } catch (e) { i2 = null; } if (i2) query = env.prev.query; }
+      if (i2 && i2.product && !i2.product.fv && (i2.kind === 'price' || i2.kind === 'change')) { intent = i2; intent.kind = 'price'; whenOn = true; }
+    }
     if (!intent) return Promise.resolve(null);
     if (uh && (intent.kind === 'price' || intent.kind === 'change') && !(intent.regions && intent.regions.length) && !(intent.states && intent.states.length) && !(intent.countries && intent.countries.length)) intent.regions = [uh.region]; else uh = null;
     if (durum) {
@@ -866,7 +947,7 @@
     else if (intent.product && intent.product.fv && intent.kind !== 'country') return Promise.resolve(null);
     switch (intent.kind) {
       case 'fv': p = rFV(intent, lang, env); break;
-      case 'price': p = rPrice(intent, lang, env, false); break;
+      case 'price': p = whenOn ? rPriceAt(intent, wh, lang, env) : rPrice(intent, lang, env, false); break;
       case 'change': p = rPrice(intent, lang, env, true); break;
       case 'local': p = rLocal(intent, lang, env); break;
       case 'premium': p = rPremium(intent, lang, env); break;
@@ -881,7 +962,7 @@
       case 'compare': p = rCompare(intent, lang, env); break;
       default: p = Promise.resolve(null);
     }
-    return p.then(function (a) { if (a && uh) (a.notes = a.notes || []).push(UH_NOTE[lang] || UH_NOTE.es); if (a) a.intent = { kind: intent.kind, product: intent.product && intent.product.slug, pair: intent.pair && intent.pair.map(function (x) { return x.slug; }), lands: intent.lands, crop: intent.crop, scopes: intent.scopes, attrs: intent.attrs, dir: intent.dir, regions: intent.regions, states: intent.states, countries: intent.countries, full: !!intent.full }; return a; }, function () { return null; });
+    return p.then(function (a) { if (a && uh) (a.notes = a.notes || []).push(UH_NOTE[lang] || UH_NOTE.es); if (a) a.intent = { kind: intent.kind, product: intent.product && intent.product.slug, pair: intent.pair && intent.pair.map(function (x) { return x.slug; }), lands: intent.lands, crop: intent.crop, scopes: intent.scopes, attrs: intent.attrs, dir: intent.dir, regions: intent.regions, states: intent.states, countries: intent.countries, full: !!intent.full, q: whenOn ? (env.prev && env.prev.query && query === env.prev.query ? query : wh.rest) : query }; return a; }, function () { return null; });
   }
 
   /* ---------- HTML ---------- */

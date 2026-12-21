@@ -7,6 +7,7 @@
 import fs from 'fs'; import path from 'path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..'), D = p => path.join(ROOT, 'data', p);
 const J = p => JSON.parse(fs.readFileSync(D(p), 'utf8'));
+const S_norm = x => String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const LANGS = ['es', 'en', 'fr', 'it'];
 const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/œ/g, 'oe').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, ' ').trim();
 const deacc = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '');
@@ -142,6 +143,16 @@ for (const l of LANGS) {
 /* ---------- 8. calendario ---------- */
 const CAL = { es: ['cuándo sale el WASDE', 'cuándo se publica el WASDE', 'calendario de informes', 'cuándo sale el cattle on feed', 'cuándo sale el crop progress'], en: ['when is the WASDE', 'next WASDE release', 'report calendar', 'when is cattle on feed released', 'crop progress release date'], fr: ['quand sort le WASDE', 'calendrier des rapports', 'date du prochain WASDE'], it: ['quando esce il WASDE', 'calendario dei rapporti', 'data del prossimo WASDE'] };
 for (const l of LANGS) CAL[l].forEach(q => add('cal', q, l, { prefix: 'calendario.html' }));
+// Denominaciones de origen: el nombre (único en todo el registro) lleva a su ficha. Se toman unas 700, repartidas, en es y en en.
+{
+  const gi = JSON.parse(fs.readFileSync(D('gi/search.json'), 'utf8')), pg = JSON.parse(fs.readFileSync(D('gi/pages.json'), 'utf8')).c;
+  const cnt = {}; gi.items.forEach(e => { const k = S_norm(e[0]); cnt[k] = (cnt[k] || 0) + 1; });
+  // fuera: nombres que son también el de una región (la región gana a propósito, como «Rioja»), y nombres en alfabeto no latino (el buscador normaliza a letras latinas)
+  const regs = {}; JSON.parse(fs.readFileSync(D('search-index.json'), 'utf8')).entries.filter(e => /^region\.html/.test(e.u)).forEach(e => { ['es', 'en', 'fr', 'it'].forEach(l => { regs[S_norm(String((e.n || {})[l] || '').split(' (')[0])] = 1; }); });
+  const uniq = gi.items.filter(e => cnt[S_norm(e[0])] === 1 && pg[gi.cs[e[2]]] && e[0].length >= 5 && !regs[S_norm(e[0])] && !/[^\u0000-\u024f]/.test(e[0]));
+  const step = Math.max(1, Math.floor(uniq.length / 350));
+  uniq.filter((e, i) => i % step === 0).forEach(e => { const cc = gi.cs[e[2]]; for (const l of ['es', 'en']) add('gi', e[0], l, { exact: pg[cc][l] + e[6] + '/' }); });
+}
 
 const cats = {}; out.forEach(c => { cats[c.cat] = (cats[c.cat] || 0) + 1; });
 fs.writeFileSync(path.join(ROOT, 'scripts/search-bench.json'), '[\n' + out.map(c => JSON.stringify(c)).join(',\n') + '\n]\n');

@@ -714,7 +714,7 @@ sources:
   - id: mapa-gi
     name: Update Spanish designation figures (MAPA)
     cron: ['40 6 4 * *']
-    pre: ['python3 -m pip install --quiet openpyxl']
+    pre: ['bash scripts/trust-fnmt.sh', 'python3 -m pip install --quiet openpyxl']
     script: scripts/update-mapa-gi.py
     timeout: 15
     script_timeout: 10
