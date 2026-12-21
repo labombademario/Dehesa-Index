@@ -53,8 +53,18 @@ for (const l of ['es', 'en', 'fr', 'it']) {   // productos
     put(f, '\n    ' + block(t.cty, from, TOPHUB.map(cc => hubs[l][cc]).filter(Boolean).map(h => ({ dir: h.dir, name: h.name })))); n++; }
 }
 // portada en espanol: enlaces rastreables a los paises y a las portadas por idioma (los precios ya estan en index.html) (el resto de la portada se pinta con JS)
-{ const f = 'index.html', h = read(f), SA = '<!--home-xlinks:start-->', SB = '<!--home-xlinks:end-->';
+{ const f = 'index.html'; let h = read(f); const SA = '<!--home-xlinks:start-->', SB = '<!--home-xlinks:end-->';
   const hs = Object.values(hubs.es).map(x => ({ dir: x.dir, name: x.name }));
   const html = SA + '<h2 style="font-size:16px;margin:20px 0 8px">Datos agrarios por país</h2>\n      <p class="di-movers-hint" style="line-height:1.9">' + li('', hs) + '</p>\n      <p class="di-movers-hint">English: <a href="en/">Agricultural prices and statistics</a> · Français : <a href="fr/">Prix et statistiques agricoles</a> · Italiano: <a href="it/">Prezzi e statistiche agricole</a></p>' + SB;
+  // indice plegado de secciones: las paginas raiz del sitemap que no tienen otro enlace HTML fijo en la portada (el menu se pinta con JS)
+  const SC = '<!--home-secciones:start-->', SD = '<!--home-secciones:end-->';
+  const rest = h.replace(new RegExp(SC + '[\\s\\S]*?' + SD), '');
+  const secs = [...read('sitemap.xml').matchAll(/<loc>https:\/\/dehesaindex\.com\/([a-z0-9-]+)<\/loc>/g)].map(m => m[1])
+    .filter(u => fs.existsSync(u + '.html') && !new RegExp('href="/?' + u + '(\\.html)?"').test(rest))
+    .map(u => { const m = /<title>([^<]*)<\/title>/.exec(read(u + '.html')); return m ? { dir: u + '.html', name: m[1].replace(/\s*\|\s*Dehesa Index\s*$/, '').replace(/&amp;/g, '&').trim() } : null; })
+    .filter(Boolean).sort((x, y) => x.name.localeCompare(y.name, 'es'));
+  const sec = SC + (secs.length ? '<details style="margin:20px 0 8px"><summary style="font-size:16px;font-weight:700;cursor:pointer">Todas las secciones (' + secs.length + ')</summary>\n      <p class="di-movers-hint" style="line-height:1.9">' + li('', secs) + '</p></details>' : '') + SD;
+  const html2 = rest.includes(SA) ? (h.includes(SC) ? h.replace(new RegExp(SC + '[\\s\\S]*?' + SD), () => sec) : h.replace(SA, () => sec + '\n      ' + SA)) : h;
+  if (html2 !== h) { h = html2; fs.writeFileSync(f, h); }
   if (h.includes(SA)) fs.writeFileSync(f, h.replace(new RegExp(SA + '[\\s\\S]*?' + SB), html)); else console.log('index.html: falta el marcador home-xlinks'); }
 console.log('enlaces cruzados en', n, 'paginas');

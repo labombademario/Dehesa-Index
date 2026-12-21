@@ -306,6 +306,14 @@ function mapaBlock(g, c, lg, up) {
   if (rows.length < 2) return '';
   return '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.h) + '</h2>\n    <div class="di-card" style="padding:6px 16px;overflow-x:auto;margin-bottom:12px"><table style="border-collapse:collapse;width:100%;min-width:320px;font-size:14px"><caption style="text-align:left;font-size:12px;padding:8px 6px;color:var(--muted,#5b6b60)">' + esc(t.cap(MAPA.year)) + '</caption><tbody>' + rows.join('') + '</tbody></table></div>\n    <p class="di-movers-hint">' + esc(t.src) + ': <a href="' + esc(MAPA.source.url) + '" rel="noopener">' + esc(MAPA.source.name) + '</a></p>\n';
 }
+function baseTitle(lg, c, g) {
+  const t = T[lg], dt = t.d, P = PROD[lg], cname = CN[c.cc][lg], ab = (TYPE[g.t] || TYPE.GI)[lg], sing = P.sing[g.p] || P.sing[g.kind] || '', name = nm(g);
+  let title = seoTitle(dt.title(name, ab, sing, cname));
+  if (title.length > 65) title = seoTitle(dt.title(name, ab, sing, cname).split(/ [:—-] /)[0].replace(/ \(([A-Z]{2,4})\)$/, '') + ' (' + ab + ')');
+  if (title.length > 65) { const n1 = (g.n[0] || name); title = seoTitle(n1.length > 58 ? n1.slice(0, 57).replace(/\s+\S*$/, '') + '… (' + ab + ')' : n1 + ' (' + ab + ')'); }
+  return title;
+}
+const DUP = new Map(), DUPC = new Map();   // cuantas fichas comparten titulo (en total y dentro del mismo pais)
 function detailPage(lg, c, g) {
   const t = T[lg], dt = t.d, P = PROD[lg], cname = CN[c.cc][lg], url = urlD(lg, c, g), up = upOf(lg, 2);
   const ab = (TYPE[g.t] || TYPE.GI)[lg], tl = TLONG[lg][g.t] || TLONG[lg].GI;
@@ -315,9 +323,7 @@ function detailPage(lg, c, g) {
   const date = g.d ? dfmt(g.d, lg) : (g.y ? String(g.y) : '');
   const lead = dt.lead(name, tl, ab, cname, catLabel, date || '–');
   const meaning = dt[g.t] + (g.kind === 'wine' && g.t === 'PDO' ? dt.wineP : g.kind === 'wine' && g.t === 'PGI' ? dt.wineG : '');
-  let title = seoTitle(dt.title(name, ab, sing, cname));
-  if (title.length > 65) title = seoTitle(dt.title(name, ab, sing, cname).split(/ [:—-] /)[0].replace(/ \(([A-Z]{2,4})\)$/, '') + ' (' + ab + ')');
-  if (title.length > 65) { const n1 = (g.n[0] || name); title = seoTitle(n1.length > 58 ? n1.slice(0, 57).replace(/\s+\S*$/, '') + '… (' + ab + ')' : n1 + ' (' + ab + ')'); }
+  let title = baseTitle(lg, c, g);
   const rows = [];
   const R = (k, v) => v ? rows.push('<tr><th scope="row" style="text-align:left;padding:8px 6px;font-weight:600;width:42%">' + esc(k) + '</th><td style="padding:8px 6px">' + v + '</td></tr>') : 0;
   R(dt.type, esc(ab + ' · ' + tl));
@@ -342,7 +348,16 @@ function detailPage(lg, c, g) {
     if (sib.length < 10 && b !== g && !sib.includes(b)) sib.push(b);
   }
   const sibs = sortL(sib, lg);
-  const desc = lead;
+  // nombres repetidos (el mismo en varios paises, o dos registros en el mismo pais): titulo y descripcion propios, para que no compitan entre si
+  const dupKey = lg + '|' + title;
+  let desc = lead;
+  if ((DUP.get(dupKey) || 0) > 1) {
+    const all = (DUPC.get(lg + '|' + title + '|' + c.cc) || 0) > 1, extra = all && g.f ? g.f : cname;
+    const tail = ' (' + ab + ', ' + extra + ')', max = 65 - tail.length;
+    const base = name.length > max ? name.slice(0, max - 1).replace(/\s+\S*$/, '') + '…' : name;
+    title = seoTitle(base + tail);
+    if (all && g.f) desc = g.f + ' · ' + lead;
+  }
   const ld = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'WebPage', name: title.replace(/ \| Dehesa Index$/, ''), description: seoDesc(desc), url, inLanguage: lg, dateModified: c.gen || genAll, isAccessibleForFree: true, license: 'https://creativecommons.org/licenses/by/4.0/', isBasedOn: 'https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/', about: { '@type': 'Thing', name, description: tl + ' (' + ab + ') · ' + catLabel + ' · ' + cname }, publisher: { '@type': 'Organization', name: 'Dehesa Index', url: SITE } },
     crumbs([[t.home, SITE + '/'], [t.hubSee, urlC(lg)], [cname, urlC(lg, c)], [name, url]])] };
@@ -404,6 +419,7 @@ const searchItems = [];
 const csList = countries.map(c => c.cc);
 for (const c of countries) for (const g of c.all) searchItems.push([g.n[0], (g.tr && g.tr[0]) || '', csList.indexOf(c.cc), g.p, Math.max(0, TY.indexOf(g.t)), g.y || 0, g.s]);
 searchItems.sort((a, b) => a[0].localeCompare(b[0], 'en'));
+for (const lg of DETAIL) for (const c of countries) for (const g of c.all) { const k = lg + '|' + baseTitle(lg, c, g); DUP.set(k, (DUP.get(k) || 0) + 1); DUPC.set(k + '|' + c.cc, (DUPC.get(k + '|' + c.cc) || 0) + 1); }
 for (const lg of LG) {
   const t = T[lg], hasDetail = DETAIL.includes(lg), P = PROD[lg];
   for (const c of countries) {

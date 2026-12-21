@@ -463,9 +463,11 @@
     return '<div style="display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 4px">' + ORDER.map(function (k) { return '<a class="di-link-btn" href="producto.html?p=' + k + '" data-p="' + k + '" style="' + (k === SEL.p ? 'font-weight:700;border-color:var(--gold,#a9491f);' : '') + '">' + (EMO[k] ? '<span class="di-emoji" aria-hidden="true">' + EMO[k] + '</span> ' : '') + esc(nm[k] || k) + '</a>'; }).join('') + '</div>';
   }
 
-  // canonical y og:url propios por producto (la pagina es una sola con ?p=): cada URL del sitemap se declara a si misma
+  // canonical y og:url: si el producto tiene ficha estatica (precios/<p>/), esa es la canonica en el idioma activo; si no, la propia URL
+  var LANDING = 'maiz cerdo arroz leche pollo cebada avena colza huevos oliva azucar urea diesel'.split(' ');
+  var LSLUG = { en: { maiz: 'corn', cerdo: 'hogs', arroz: 'rice', leche: 'milk', pollo: 'chicken', cebada: 'barley', avena: 'oats', colza: 'rapeseed', huevos: 'eggs', oliva: 'olive-oil', azucar: 'sugar', urea: 'urea', diesel: 'diesel' }, fr: { maiz: 'mais', cerdo: 'porc', arroz: 'riz', leche: 'lait', pollo: 'poulet', cebada: 'orge', avena: 'avoine', colza: 'colza', huevos: 'oeufs', oliva: 'huile-olive', azucar: 'sucre', urea: 'uree', diesel: 'gazole' }, it: { maiz: 'mais', cerdo: 'suino', arroz: 'riso', leche: 'latte', pollo: 'pollo', cebada: 'orzo', avena: 'avena', colza: 'colza', huevos: 'uova', oliva: 'olio-oliva', azucar: 'zucchero', urea: 'urea', diesel: 'gasolio' } }, LDIR = { en: 'en/prices', fr: 'fr/prix', it: 'it/prezzi' };
   function setCanonical() {
-    var u = 'https://dehesaindex.com/producto?p=' + SEL.p, c = document.querySelector('link[rel="canonical"]'), o = document.querySelector('meta[property="og:url"]');
+    var u = 'https://dehesaindex.com/' + (LANDING.indexOf(SEL.p) > -1 ? (LSLUG[lang()] ? LDIR[lang()] + '/' + LSLUG[lang()][SEL.p] : 'precios/' + SEL.p) + '/' : 'producto?p=' + SEL.p), c = document.querySelector('link[rel="canonical"]'), o = document.querySelector('meta[property="og:url"]');
     if (c) c.setAttribute('href', u); if (o) o.setAttribute('content', u);
   }
   function render() {
