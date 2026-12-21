@@ -3,7 +3,7 @@
  "country": "PL",
  "source": "sejm_eli",
  "status": "OK",
- "checkedAt": "2026-12-15",
+ "checkedAt": "2026-12-21",
  "baseline": {
   "fingerprints": {
    "DU/2023/412": {
@@ -129,6 +129,12 @@
     "title": "Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 listopada 2026 r. w sprawie wprowadzenia czasowego zakazu przebywania na określonym obszarze w strefie nadgranicznej przyległej do granicy państwowej z Republiką Białorusi",
     "date": "2026-11-23",
     "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1550"
+   },
+   {
+    "id": "DU/2026/1740",
+    "title": "Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce",
+    "date": "2026-11-06",
+    "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/1740"
    }
   ],
   "lastScanned": null,
@@ -150,7 +156,8 @@
   "texto nuevo: Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 listopada 2026 r. w sprawie stawki uzupełniającego wsparcia dochodów dla młodych r (2026-11-24)",
   "texto nuevo: Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 listopada 2026 r. w sprawie stawki uzupełniającego redystrybucyjnego wsparcia doch (2026-11-24)",
   "texto nuevo: Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi z dnia 24 listopada 2026 r. w sprawie stawki podstawowego wsparcia dochodów do celów zrównow (2026-11-24)",
-  "texto nuevo: Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 listopada 2026 r. w sprawie wprowadzenia czasowego zakazu przebywania n (2026-11-23)"
+  "texto nuevo: Rozporządzenie Ministra Spraw Wewnętrznych i Administracji z dnia 23 listopada 2026 r. w sprawie wprowadzenia czasowego zakazu przebywania n (2026-11-23)",
+  "texto nuevo: Ustawa z dnia 6 listopada 2026 r. o zmianie ustawy - Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce (2026-11-06)"
  ],
  "note": "Vigilancia de la ley del Plan Estratégico y búsqueda de reglamentos nuevos en el Dziennik Ustaw desde el 1 de septiembre de 2026. Los textos que aparecen son candidatos: no se interpretan."
 }
