@@ -35,7 +35,9 @@ PROD = {"Cereals": ("cereals", "Cereales"), "Lleguminoses": ("pulses", "Legumino
         "TOTAL": ("total", "Índice general")}
 def find_xls():
     h = get(PAGE).decode("utf-8", "replace")
-    c = sorted(set(re.findall(r'href="([^"]*Plantilla_indexs_mensuals_anuals_compostos_2020_(\d{4})_20\.xls)"', h)), key=lambda x: x[1])
+    # Dos nombres conocidos: Plantilla_indexs_mensuals_anuals_compostos_2020_AAAA_20.xls (hasta dic. 2026)
+    # e indexs-mensuals-anuals-compostos-2020-AAAA-20.xls (en gencat.cat, desde dic. 2026).
+    c = sorted(set(re.findall(r'href="([^"]*(?:Plantilla_indexs_mensuals_anuals_compostos_2020_|indexs-mensuals-anuals-compostos-2020-)(\d{4})[_-]20\.xls)"', h)), key=lambda x: x[1])
     if not c: raise RuntimeError("no se encuentra el fichero de índices base 2020 en la página")
     u = c[-1][0]; return ("https://agricultura.gencat.cat" + u) if u.startswith("/") else u
 def parse(path):
