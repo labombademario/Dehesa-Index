@@ -1,0 +1,57 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Cifras anuales por denominacion de Espana (MAPA)",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "generatedAt",
+  "year",
+  "source",
+  "items"
+ ],
+ "properties": {
+  "schemaVersion": {
+   "type": "integer"
+  },
+  "generatedAt": {
+   "type": "string"
+  },
+  "year": {
+   "type": "integer",
+   "minimum": 2008
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "name",
+    "url"
+   ]
+  },
+  "items": {
+   "type": "object",
+   "minProperties": 40,
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "k"
+    ],
+    "properties": {
+     "k": {
+      "enum": [
+       "oil",
+       "cheese",
+       "honey",
+       "rice"
+      ]
+     }
+    },
+    "additionalProperties": {
+     "type": [
+      "number",
+      "string"
+     ]
+    }
+   }
+  }
+ }
+}

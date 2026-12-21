@@ -8,6 +8,7 @@
    al texto legal y al pliego. Los nombres de pais, de data/app/v1/countries.json. Nada se estima. Escribe tambien data/gi/search.json (indice del buscador) y
    reescribe el bloque marcado gi-pages de sitemap.xml. Se ejecuta desde scripts/build-seo-pages.mjs (antes de seo-gate.mjs). Uso: node scripts/build-gi-pages.mjs */
 import fs from 'node:fs';
+import vm from 'node:vm';
 import { createHash } from 'node:crypto';
 import { seoTitle, seoDesc, socialMeta } from './lib_seo.mjs';
 const read = f => fs.readFileSync(f, 'utf8'), SITE = 'https://dehesaindex.com';
@@ -269,6 +270,42 @@ const tableOf = (lg, t, c, list, hasDetail) => '<div class="di-card" style="padd
   (hasDetail ? t.thS : t.th).map((h, i) => '<th scope="col" style="text-align:' + (i === 2 ? 'right' : 'left') + ';padding:8px 6px;font-size:11px">' + esc(h) + '</th>').join('') + '</tr></thead><tbody>' + rowsOf(lg, c, t, sortL(list, lg), hasDetail) + '</tbody></table></div>';
 
 /* ---------- pagina de denominacion ---------- */
+/* Region de la denominacion (FR/IT): enlace a la pagina de region y a otras denominaciones de la misma region. Solo si la region consta en los datos y su pagina existe. */
+const REGN = (() => { try { const w = {}; vm.runInNewContext(fs.readFileSync('js/region-names.js', 'utf8'), { window: w }); return w.DehesaRegionNames || {}; } catch (e) { return {}; } })();
+const REGROOT = { es: 'regiones', en: 'en/regions', fr: 'fr/regions', it: 'it/regioni' }, LIDX = { en: 0, es: 1, fr: 2, it: 3 };
+const slugR = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const RT = { es: { h: 'Región', pre: 'Zona de producción en', other: 'Otras denominaciones de', prof: 'Perfil agrario de' }, en: { h: 'Region', pre: 'Production area in', other: 'Other designations in', prof: 'Farm profile of' }, fr: { h: 'Région', pre: 'Zone de production en', other: 'Autres appellations en', prof: 'Profil agricole de' }, it: { h: 'Regione', pre: 'Zona di produzione in', other: 'Altre denominazioni in', prof: 'Profilo agricolo di' } };
+function regionBlock(g, c, lg, up) {
+  if (!Array.isArray(g.r) || !g.r.length || !REGN[c.cc]) return '';
+  const t = RT[lg]; let h = '';
+  for (const r of g.r.slice(0, 3)) {
+    const raw = REGN[c.cc][r]; if (!raw) continue; const a = raw.split('|'), rn = a[LIDX[lg]] || a[0], slug = slugR(rn);
+    const csr = { FR: ['france', 'francia', 'france', 'francia'], IT: ['italy', 'italia', 'italie', 'italia'] }[c.cc]; if (!csr) continue;
+    const dir = REGROOT[lg] + '/' + csr[LIDX[lg]] + '/' + slug + '/'; if (!fs.existsSync(dir + 'index.html')) continue;
+    const others = sortL(c.all.filter(x => x !== g && x.t === g.t && Array.isArray(x.r) && x.r.includes(r)), lg).slice(0, 8);
+    h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.h) + ': ' + esc(rn) + '</h2>\n    <p><a href="' + up + dir + '">' + esc(t.prof + ' ' + rn) + '</a>' + (others.length ? ' · ' + esc(t.other + ' ' + rn) + ': ' + others.map(x => '<a href="../' + x.s + '/">' + esc(nm(x)) + '</a>').join(' · ') : '') + '</p>\n';
+  }
+  return h;
+}
+/* ---- Descarga abierta en CSV (data/gi/csv/<PAIS>.csv y all.csv): lista de denominaciones del registro eAmbrosia (CC BY 4.0), con su fuente ---- */
+const CSVT = { es: { a: 'Descargar la lista en CSV', n: 'Datos abiertos: CC BY 4.0, © Unión Europea (eAmbrosia). Cita: Dehesa Index con la fuente original.' }, en: { a: 'Download the list as CSV', n: 'Open data: CC BY 4.0, © European Union (eAmbrosia). Please cite Dehesa Index with the original source.' }, fr: { a: 'Télécharger la liste en CSV', n: 'Données ouvertes : CC BY 4.0, © Union européenne (eAmbrosia). Merci de citer Dehesa Index et la source d’origine.' }, it: { a: 'Scarica l’elenco in CSV', n: 'Dati aperti: CC BY 4.0, © Unione europea (eAmbrosia). Citare Dehesa Index e la fonte originale.' } };
+const csvLink = (lg, up, cc) => '    <p class="di-movers-hint"><a href="' + up + 'data/gi/csv/' + cc + '.csv" download>' + esc(CSVT[lg].a) + ' (' + cc + ')</a> · ' + esc(CSVT[lg].n) + '</p>\n';
+/* Cifras anuales del MAPA por denominacion (solo Espana: aceites, quesos, mieles, arroces). Se copian tal cual; nada se estima. */
+const MAPA = readJ('data/gi/ES-mapa.json');
+const MP = {
+  es: { h: 'Cifras del sector (MAPA)', cap: y => 'Año ' + y + '. Datos que publica el Ministerio de Agricultura, Pesca y Alimentación para esta denominación.', src: 'Fuente', u: { ha: 'ha', t: 't', kg: 'kg', m: 'M€' },
+    L: { ha: 'Superficie inscrita', farmers: 'Agricultores inscritos', mills: 'Almazaras o industrias inscritas', packers: 'Envasadoras o comercializadoras', prot_t: 'Producto protegido', sold_kg: 'Comercializado en total', value_m: 'Valor económico', farms: 'Explotaciones ganaderas inscritas', dairies: 'Queserías', prot_kg: 'Producto protegido', hives: 'Colmenas inscritas', producers: 'Productores inscritos' } },
+  en: { h: 'Sector figures (MAPA)', cap: y => 'Year ' + y + '. Figures published by Spain’s Ministry of Agriculture, Fisheries and Food for this designation.', src: 'Source', u: { ha: 'ha', t: 't', kg: 'kg', m: 'M EUR' },
+    L: { ha: 'Registered area', farmers: 'Registered farmers', mills: 'Registered mills or processors', packers: 'Packers and marketers', prot_t: 'Protected product', sold_kg: 'Total marketed', value_m: 'Economic value', farms: 'Registered livestock farms', dairies: 'Dairies', prot_kg: 'Protected product', hives: 'Registered hives', producers: 'Registered producers' } }
+};
+const MU = { ha: 'ha', prot_t: 't', sold_kg: 'kg', value_m: 'm', prot_kg: 'kg' };
+function mapaBlock(g, c, lg, up) {
+  if (c.cc !== 'ES' || !MAPA || !MAPA.items || !MAPA.items[g.f]) return '';
+  const t = MP[lg] || MP.en, it = MAPA.items[g.f], order = ['ha', 'hives', 'farmers', 'producers', 'farms', 'mills', 'dairies', 'packers', 'prot_t', 'prot_kg', 'sold_kg', 'value_m'];
+  const rows = order.filter(k => it[k] != null).map(k => '<tr><th scope="row" style="text-align:left;padding:8px 6px;font-weight:600">' + esc(t.L[k]) + '</th><td style="padding:8px 6px;text-align:right">' + esc(nf(it[k], lg === 'es' ? 'es' : 'en') + (MU[k] ? ' ' + t.u[MU[k]] : '')) + '</td></tr>');
+  if (rows.length < 2) return '';
+  return '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.h) + '</h2>\n    <div class="di-card" style="padding:6px 16px;overflow-x:auto;margin-bottom:12px"><table style="border-collapse:collapse;width:100%;min-width:320px;font-size:14px"><caption style="text-align:left;font-size:12px;padding:8px 6px;color:var(--muted,#5b6b60)">' + esc(t.cap(MAPA.year)) + '</caption><tbody>' + rows.join('') + '</tbody></table></div>\n    <p class="di-movers-hint">' + esc(t.src) + ': <a href="' + esc(MAPA.source.url) + '" rel="noopener">' + esc(MAPA.source.name) + '</a></p>\n';
+}
 function detailPage(lg, c, g) {
   const t = T[lg], dt = t.d, P = PROD[lg], cname = CN[c.cc][lg], url = urlD(lg, c, g), up = upOf(lg, 2);
   const ab = (TYPE[g.t] || TYPE.GI)[lg], tl = TLONG[lg][g.t] || TLONG[lg].GI;
@@ -313,8 +350,10 @@ function detailPage(lg, c, g) {
   h += '    <div class="di-page-head"><h1>' + esc(name) + ' <span class="di-gi-tag di-gi-' + esc(g.t) + '" style="font-size:13px;vertical-align:middle">' + esc(ab) + '</span></h1><p>' + esc(lead) + '</p></div>\n';
   h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(dt.sheet) + '</h2>\n    <div class="di-card" style="padding:6px 16px;overflow-x:auto;margin-bottom:12px"><table style="border-collapse:collapse;width:100%;min-width:320px;font-size:14px"><caption style="text-align:left;font-size:12px;padding:8px 6px;color:var(--muted,#5b6b60)">' + esc(dt.sheetCap) + '</caption><tbody>' + rows.join('') + '</tbody></table></div>\n';
   h += priceBlock(g, c, lg, up);
+  h += mapaBlock(g, c, lg, up);
   h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(dt.mean) + '</h2>\n    <p>' + esc(meaning) + '</p>\n    <p class="di-movers-hint">' + esc(dt.about) + '</p>\n';
   if (sibs.length) h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(dt.same(cname, catLabel)) + '</h2>\n    <p>' + sibs.map(x => '<a href="../' + x.s + '/">' + esc(nm(x)) + '</a>').join(' · ') + '</p>\n';
+  h += regionBlock(g, c, lg, up);
   h += '    <p style="margin:16px 0"><a class="di-btn-gold-solid" href="../">' + esc(dt.moreC(c.all.length) + ' ' + cname) + ' →</a> <a href="../../" style="margin-left:12px">' + esc(dt.hub) + '</a></p>\n';
   h += '    <p class="di-movers-hint">' + esc(t.src) + ': <a href="https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/" rel="noopener">' + esc(t.fuente) + '</a> · ' + esc(t.lic) + ': ' + esc(t.licT) + ' · ' + esc(t.upd) + ' ' + (c.gen || genAll) + '. ' + esc(t.note) + ' <a href="' + up + t.metodo + '">' + esc(t.methodology) + '</a></p>\n';
   h += foot(lg, up);
@@ -398,6 +437,7 @@ for (const lg of LG) {
     h += '    <p style="margin:16px 0"><a class="di-btn-gold-solid" href="' + up + 'paises.html?c=' + c.cc + '">' + esc(t.open + ' · ' + cname) + ' →</a></p>\n';
     h += '    <p class="di-movers-hint">' + esc(t.src) + ': <a href="https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/" rel="noopener">' + esc(t.fuente) + '</a> · ' + esc(t.lic) + ': ' + esc(t.licT) + ' · ' + esc(t.upd) + ' ' + (c.gen || genAll) + '. ' + esc(t.note) + ' <a href="' + up + t.metodo + '">' + esc(t.methodology) + '</a></p>\n';
     h += '    <h2 style="font-size:17px;margin-top:22px">' + esc(t.others) + '</h2>\n    <p>' + countries.filter(x => x !== c).map(x => '<a href="../' + x.slug[lg] + '/">' + esc(CN[x.cc][lg]) + '</a>').join(' · ') + ' · <a href="../">' + esc(t.hubSee) + '</a></p>\n';
+    h += csvLink(lg, up, c.cc);
     h += foot(lg, up);
     out.push([url.replace(SITE + '/', ''), h]); urls.push(url);
     if (hasDetail) for (const g of c.all) { out.push([urlD(lg, c, g).replace(SITE + '/', ''), detailPage(lg, c, g)]); urls.push(urlD(lg, c, g)); }
@@ -419,6 +459,7 @@ for (const lg of LG) {
   h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.pickC) + '</h2>\n    <ul>\n' + countries.map(c => '      <li><a href="' + c.slug[lg] + '/">' + esc(CN[c.cc][lg]) + '</a> — ' + esc(t.count(c)) + '</li>').join('\n') + '\n    </ul>\n';
   h += '    <p class="di-movers-hint">' + esc(t.src) + ': <a href="https://ec.europa.eu/agriculture/eambrosia/geographical-indications-register/" rel="noopener">' + esc(t.fuente) + '</a> · ' + esc(t.lic) + ': ' + esc(t.licT) + ' · <a href="' + up + t.metodo + '">' + esc(t.methodology) + '</a></p>\n';
   h += '    <script type="application/json" id="gi-cfg">' + JSON.stringify(cfg).replace(/</g, '\\u003c') + '</script>\n';
+  h += csvLink(lg, up, 'all').replace(' (all)', '');
   h += foot(lg, up, '<script src="' + up + 'js/gi-search.js?v=' + SEARCH_V + '" defer></script>\n');
   out.push([url.replace(SITE + '/', ''), h]); urls.push(url);
 }
@@ -427,6 +468,16 @@ for (const lg of LG) newsPage(lg);
 for (const lg of LG) fs.rmSync(ROOT[lg], { recursive: true, force: true });
 for (const [p, h] of out) { fs.mkdirSync(p, { recursive: true }); fs.writeFileSync(p + 'index.html', h); }
 fs.writeFileSync('data/gi/pages.json', JSON.stringify({ schemaVersion: 1, detail: DETAIL, c: Object.fromEntries(countries.map(c => [c.cc, Object.fromEntries(LG.map(l => [l, ROOT[l] + '/' + c.slug[l] + '/']))])) }));
+{
+  const q = v => { v = String(v == null ? '' : v); return /[",\n;]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  const HDR = ['country', 'category', 'name', 'type', 'registered', 'last_amendment', 'region_codes', 'producer_group', 'producer_group_web', 'eambrosia_file_no', 'page_url', 'source'];
+  const KN = { wine: 'wine', cheese: 'cheese', food: 'food', spirit: 'spirit drink' };
+  fs.mkdirSync('data/gi/csv', { recursive: true });
+  const rowsOf = c => ['wine', 'cheese', 'food', 'spirit'].flatMap(k => (c[k] || []).map(g => [c.cc, KN[k], nm(g), g.t, g.d || (g.y ? String(g.y) : ''), g.m || '', (g.r || []).join(' '), g.g ? g.g.n : '', g.g && g.g.u ? 'https://' + g.g.u : '', g.f || '', urlD('en', c, g), 'European Commission, eAmbrosia (CC BY 4.0)']));
+  const all = [];
+  for (const c of countries) { const r = rowsOf(c); all.push(...r); fs.writeFileSync('data/gi/csv/' + c.cc + '.csv', '\ufeff' + [HDR, ...r].map(x => x.map(q).join(',')).join('\n') + '\n'); }
+  fs.writeFileSync('data/gi/csv/all.csv', '\ufeff' + [HDR, ...all].map(x => x.map(q).join(',')).join('\n') + '\n');
+}
 fs.writeFileSync('data/gi/search.json', JSON.stringify({ schemaVersion: 1, generatedAt: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), cs: csList, ty: TY, items: searchItems }));
 let sm = read('sitemap.xml'); const A = '  <!-- gi-pages:start -->', Z = '  <!-- gi-pages:end -->';
 const block = A + '\n' + urls.sort().map(u => '  <url><loc>' + u + '</loc></url>').join('\n') + '\n' + Z;

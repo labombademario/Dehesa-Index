@@ -711,6 +711,17 @@ sources:
     check: python3 scripts/validate-data.py --no-report --files data/gi/FR-geo.json data/gi/FR-inao.json
     data: [gi/FR-geo.json, gi/FR-inao.json]
     message: Zona y categoría de las denominaciones francesas (INAO)
+  - id: mapa-gi
+    name: Update Spanish designation figures (MAPA)
+    cron: ['40 6 4 * *']
+    pre: ['python3 -m pip install --quiet openpyxl']
+    script: scripts/update-mapa-gi.py
+    timeout: 15
+    script_timeout: 10
+    continue: true
+    check: python3 scripts/validate-data.py --no-report --files data/gi/ES-mapa.json
+    data: [gi/ES-mapa.json]
+    message: Cifras anuales por denominación de España (MAPA)
   - id: uk-trade
     name: Update UK trade (HMRC)
     cron: ['50 17 * * 3']
@@ -2333,7 +2344,7 @@ sources:
     timeout: 10
     continue: true
     data: []
-    extra: ['!datos', '!precios', '!regiones', '!denominaciones', '!en', '!fr', '!it', '!blog', '!index.html', '!blog.html', '!sitemap.xml', '!sitemap-lastmod.json', '!data/gi/search.json', '!data/gi/pages.json']
+    extra: ['!datos', '!precios', '!regiones', '!denominaciones', '!en', '!fr', '!it', '!blog', '!index.html', '!blog.html', '!sitemap.xml', '!sitemap-lastmod.json', '!data/gi/search.json', '!data/gi/pages.json', '!data/gi/csv']
     check: node scripts/qa-seo.mjs
     message: Páginas SEO por país y categoría
   - id: mb-cattle

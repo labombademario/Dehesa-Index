@@ -976,6 +976,10 @@
    "gi-pending",
    []
   ],
+  "gi/ES-mapa.json": [
+   "gi-mapa",
+   []
+  ],
   "gi/FR-geo.json": [
    "gi-fr-geo",
    [
