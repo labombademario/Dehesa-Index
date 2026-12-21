@@ -49,12 +49,23 @@ def load(args):
         p = args[args.index('--from') + 1]
         d = json.load(gzip.open(p) if p.endswith('.gz') else open(p, encoding='utf-8'))
         return d['content'] if isinstance(d, dict) else d
-    rows, page = [], 0
+    # Paginas de 2000 (el maximo que sirve la API). Con paginas de 1000 la API repite una ficha en dos paginas y se
+    # salta otra (21-dic-2026: Dominio de Valdepusa dos veces, falta Valtiendas). Se quitan las repeticiones
+    # identicas y, si al final no estan todas las fichas que declara la fuente (totalElements), se falla cerrado.
+    rows, seen, page, total = [], {}, 0, None
     while True:
-        j = get_json(API + '?page=%d&size=1000&sort=giIdentifier' % page)
-        rows += j.get('content') or []
+        j = get_json(API + '?page=%d&size=2000&sort=giIdentifier' % page)
+        if total is None: total = j.get('totalElements')
+        for x in (j.get('content') or []):
+            k = x.get('giIdentifier')
+            if k in seen:
+                if json.dumps(x, sort_keys=True) != seen[k]: raise RuntimeError('eAmbrosia: ficha %s repetida con contenido distinto' % k)
+                continue
+            seen[k] = json.dumps(x, sort_keys=True); rows.append(x)
         if j.get('last') or not j.get('content') or page > 20: break
         page += 1
+    if isinstance(total, int) and len(rows) != total:
+        raise RuntimeError('eAmbrosia: %d fichas distintas y la fuente declara %d (paginacion inestable)' % (len(rows), total))
     return rows
 def cn(x): return {str(c.get('cnText') or '') for c in (x.get('cnClassification') or [])}
 def legal_uri(x):
