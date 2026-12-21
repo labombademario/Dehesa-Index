@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T18:02:00Z",
+ "generatedAt": "2026-12-21T18:18:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 338,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-21T15:08:01.312872+00:00",
   "repoGeneratedAt": "2026-12-21T15:08:01.312872+00:00",
-  "checkedAt": "2026-12-21T18:02:00Z"
+  "checkedAt": "2026-12-21T18:18:00Z"
  },
  "pipelines": [
   {
@@ -1233,13 +1233,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T05:33:40Z",
+    "startedAt": "2026-12-21T18:08:26Z",
     "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49471970783"
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50865708556"
    },
    "recent": {
-    "runs": 8,
-    "success": 8,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -1305,13 +1305,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T05:39:00Z",
-    "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49472680269"
+    "startedAt": "2026-12-21T18:11:36Z",
+    "durationSec": 33,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50866309835"
    },
    "recent": {
-    "runs": 8,
-    "success": 8,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -1377,13 +1377,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T05:27:10Z",
-    "durationSec": 35,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49471093012"
+    "startedAt": "2026-12-21T18:04:18Z",
+    "durationSec": 43,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50864911269"
    },
    "recent": {
-    "runs": 8,
-    "success": 8,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -1473,13 +1473,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T05:43:19Z",
-    "durationSec": 33,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49473269716"
+    "startedAt": "2026-12-21T18:15:13Z",
+    "durationSec": 34,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50867009106"
    },
    "recent": {
-    "runs": 8,
-    "success": 8,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -1497,13 +1497,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T05:43:08Z",
-    "durationSec": 37,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49473243595"
+    "startedAt": "2026-12-21T18:14:34Z",
+    "durationSec": 35,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50866875953"
    },
    "recent": {
-    "runs": 8,
-    "success": 8,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -2711,9 +2711,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-20T14:43:19Z",
-    "durationSec": 33,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50639084604"
+    "startedAt": "2026-12-21T18:05:48Z",
+    "durationSec": 36,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50865204087"
    },
    "recent": {
     "runs": 10,
@@ -5584,7 +5584,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-21T18:17:00Z",
+   "nextRun": "2026-12-21T21:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5922,7 +5922,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-21T18:10:00Z",
+   "nextRun": "2026-12-21T21:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5973,7 +5973,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-21T17:44:36Z"
+     "lastChange": "2026-12-21T18:05:24Z"
     },
     {
      "path": "data/source-candidates.json",
