@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T01:14:00Z",
+ "generatedAt": "2026-12-21T02:42:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
+  "ok": 336,
   "late": 2,
-  "error": 16,
+  "error": 15,
   "not_run": 3,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-20T21:37:28.773787+00:00",
   "repoGeneratedAt": "2026-12-20T21:37:28.773787+00:00",
-  "checkedAt": "2026-12-21T01:14:00Z"
+  "checkedAt": "2026-12-21T02:42:00Z"
  },
  "pipelines": [
   {
@@ -1682,7 +1682,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-20T17:36:17Z"
+     "lastChange": "2026-12-21T02:32:23Z"
     }
    ],
    "last": {
@@ -2494,21 +2494,20 @@
    "nextRun": "2027-01-05T10:50:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-20T17:27:23Z",
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-21T02:31:59Z",
     "durationSec": 28,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50646353308",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR: no se encuentra el fichero de índices base 2020 en la página"
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50714915447"
    },
    "recent": {
-    "runs": 5,
-    "success": 4,
+    "runs": 6,
+    "success": 5,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 384.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-es-climate-provinces.yml",
@@ -5875,7 +5874,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-20T17:36:17Z"
+     "lastChange": "2026-12-21T02:32:23Z"
     }
    ],
    "last": {
@@ -5951,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-21T00:45:40Z"
+     "lastChange": "2026-12-21T01:17:15Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8377,7 +8376,7 @@
    "crons": [
     "30 2 * * *"
    ],
-   "nextRun": "2026-12-21T02:30:00Z",
+   "nextRun": "2026-12-22T02:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8546,7 +8545,7 @@
    "crons": [
     "37 2,8,14,20 * * *"
    ],
-   "nextRun": "2026-12-21T02:37:00Z",
+   "nextRun": "2026-12-21T08:37:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8583,9 +8582,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-20T02:26:00Z",
-    "durationSec": 35,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50570311990"
+    "startedAt": "2026-12-21T02:43:21Z",
+    "durationSec": 31,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50716210582"
    },
    "recent": {
     "runs": 10,
