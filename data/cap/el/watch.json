@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "country": "EL",
  "source": "agrotikianaptixi_gr",
- "status": "OK",
+ "status": "UNREACHABLE",
  "checkedAt": "2026-12-15",
  "baseline": {
   "fingerprints": {},
@@ -65,5 +65,6 @@
   "texto nuevo: Επικαιροποίηση καταλόγου προμηθευτών και παρόχων υπηρεσιών της ΕΥΔ ΣΣ ΚΑΠ (2026-12-02)",
   "texto nuevo: Δημοσιεύθηκε η έκθεση του Εργαστηρίου Καλών Πρακτικών για την αξιολόγηση της στήριξης της βιολογικής γεωργίας από την ΚΑΠ (2026-12-10)"
  ],
- "note": "Vigilancia del RSS de la web oficial del Plan Estratégico de la PAC (agrotikianaptixi.gr) desde el 25 de octubre de 2026. Los textos que aparecen son candidatos: no se interpretan."
+ "note": "Vigilancia del RSS de la web oficial del Plan Estratégico de la PAC (agrotikianaptixi.gr) desde el 25 de octubre de 2026. Los textos que aparecen son candidatos: no se interpretan.",
+ "lastError": "ParseError: mismatched tag: line 93, column 2"
 }
