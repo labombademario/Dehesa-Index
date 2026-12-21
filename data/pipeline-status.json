@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T17:40:00Z",
+ "generatedAt": "2026-12-21T17:58:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 338,
   "late": 2,
   "error": 14,
-  "not_run": 2,
+  "not_run": 3,
   "unknown": 0
  },
  "global": "error",
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-21T15:08:01.312872+00:00",
   "repoGeneratedAt": "2026-12-21T15:08:01.312872+00:00",
-  "checkedAt": "2026-12-21T17:40:00Z"
+  "checkedAt": "2026-12-21T17:58:00Z"
  },
  "pipelines": [
   {
@@ -1257,13 +1257,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T05:11:20Z",
-    "durationSec": 39,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49468956649"
+    "startedAt": "2026-12-21T17:55:32Z",
+    "durationSec": 32,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50863262529"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -1449,13 +1449,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-15T04:59:06Z",
-    "durationSec": 32,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49467317046"
+    "startedAt": "2026-12-21T17:51:31Z",
+    "durationSec": 33,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50862508301"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -3052,9 +3052,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-20T14:39:54Z",
-    "durationSec": 38,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50638719405"
+    "startedAt": "2026-12-21T17:58:53Z",
+    "durationSec": 29,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50863874869"
    },
    "recent": {
     "runs": 10,
@@ -4933,9 +4933,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-20T14:23:45Z",
+    "startedAt": "2026-12-21T17:50:27Z",
     "durationSec": 40,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50637022576"
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50862308037"
    },
    "recent": {
     "runs": 10,
@@ -5368,6 +5368,19 @@
    "consecutiveFailures": 0
   },
   {
+   "workflow": "update-mapa-gi.yml",
+   "name": "Update Spanish designation figures (MAPA)",
+   "crons": [
+    "40 6 4 * *"
+   ],
+   "nextRun": "2027-01-04T06:40:00Z",
+   "files": [],
+   "last": null,
+   "recent": null,
+   "status": "not_run",
+   "expectedEveryHours": 744.0
+  },
+  {
    "workflow": "update-mars-us.yml",
    "name": "Dehesa Data — USDA AMS MARS (harina de soja)",
    "crons": [
@@ -5693,9 +5706,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-20T14:23:57Z",
-    "durationSec": 41,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50637044740"
+    "startedAt": "2026-12-21T17:50:33Z",
+    "durationSec": 36,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50862326283"
    },
    "recent": {
     "runs": 10,
@@ -5960,7 +5973,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-21T17:26:44Z"
+     "lastChange": "2026-12-21T17:44:36Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6332,9 +6345,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-20T14:40:01Z",
-    "durationSec": 36,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50638732753"
+    "startedAt": "2026-12-21T17:58:37Z",
+    "durationSec": 42,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50863825833"
    },
    "recent": {
     "runs": 10,
