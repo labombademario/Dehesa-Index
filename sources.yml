@@ -690,7 +690,7 @@ sources:
     log: eurostat-depth-log.txt
     message: Datos Eurostat ES, FR, DK, NL, BE, DE y UE-27 (profundidad)
   - id: eambrosia
-    name: Update protected designations of origin, wine and cheese (eAmbrosia)
+    name: Update protected designations of origin, wine, cheese, food and spirits (eAmbrosia)
     cron: ['35 5 * * 1']
     script: scripts/update-eambrosia.py
     timeout: 20
@@ -699,7 +699,7 @@ sources:
     check: python3 scripts/validate-data.py --no-report --files $(git ls-files -m -o --exclude-standard data/gi)
     data: [gi/index.json, gi-log.txt]
     extra: ['!data/gi']
-    message: Denominaciones de origen de vinos y quesos (eAmbrosia, Comisión Europea)
+    message: Denominaciones de origen de vinos, quesos, alimentos y bebidas espirituosas (eAmbrosia, Comisión Europea)
   - id: inao-geo
     name: Update French designation areas and categories (INAO)
     cron: ['20 5 2 * *']
@@ -2333,7 +2333,7 @@ sources:
     timeout: 10
     continue: true
     data: []
-    extra: ['!datos', '!precios', '!regiones', '!denominaciones', '!en', '!fr', '!it', '!blog', '!index.html', '!blog.html', '!sitemap.xml', '!sitemap-lastmod.json']
+    extra: ['!datos', '!precios', '!regiones', '!denominaciones', '!en', '!fr', '!it', '!blog', '!index.html', '!blog.html', '!sitemap.xml', '!sitemap-lastmod.json', '!data/gi/search.json', '!data/gi/pages.json']
     check: node scripts/qa-seo.mjs
     message: Páginas SEO por país y categoría
   - id: mb-cattle

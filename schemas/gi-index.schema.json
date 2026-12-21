@@ -39,7 +39,44 @@
   },
   "countries": {
    "type": "object",
-   "minProperties": 20
+   "minProperties": 20,
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "wine",
+     "cheese",
+     "food",
+     "spirit",
+     "pdo",
+     "pgi"
+    ],
+    "properties": {
+     "wine": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "cheese": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "food": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "spirit": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "pdo": {
+      "type": "integer",
+      "minimum": 0
+     },
+     "pgi": {
+      "type": "integer",
+      "minimum": 0
+     }
+    }
+   }
   }
  }
 }

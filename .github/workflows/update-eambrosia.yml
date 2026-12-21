@@ -1,5 +1,5 @@
 # GENERADO por scripts/gen-workflows.py a partir de sources.yml. No editar a mano.
-name: Update protected designations of origin, wine and cheese (eAmbrosia)
+name: Update protected designations of origin, wine, cheese, food and spirits (eAmbrosia)
 on:
   schedule:
     - cron: '35 5 * * 1'
@@ -34,7 +34,7 @@ jobs:
         continue-on-error: true
       - name: Publicar
         if: always() && steps.qa.outcome != 'failure'
-        run: bash scripts/publish-data.sh "Denominaciones de origen de vinos y quesos (eAmbrosia, Comisión Europea)" data/gi/index.json data/gi-log.txt data/gi data/revisions.json
+        run: bash scripts/publish-data.sh "Denominaciones de origen de vinos, quesos, alimentos y bebidas espirituosas (eAmbrosia, Comisión Europea)" data/gi/index.json data/gi-log.txt data/gi data/revisions.json
       - name: Cierre (rojo si hubo datos invalidos o un paso fallo)
         if: always()
         uses: ./.github/actions/finish
