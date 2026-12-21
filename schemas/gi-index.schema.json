@@ -40,7 +40,7 @@
   "countries": {
    "type": "object",
    "minProperties": 20,
-   "additionalProperties": {
+   "additionalSchema": {
     "type": "object",
     "required": [
      "wine",

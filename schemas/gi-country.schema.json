@@ -85,12 +85,12 @@
        "integer",
        "null"
       ],
-      "description": "Año de registro en la UE (registration.registrationDate de la API v2)"
+      "title": "Año de registro en la UE (registration.registrationDate de la API v2)"
      },
      "d": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-      "description": "Fecha de registro"
+      "title": "Fecha de registro"
      },
      "id": {
       "type": "string",
@@ -112,7 +112,7 @@
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
       "minLength": 2,
-      "description": "Slug de la pagina, unico dentro del pais"
+      "title": "Slug de la pagina, unico dentro del pais"
      },
      "k": {
       "type": "string",
@@ -131,21 +131,21 @@
        "spice",
        "other"
       ],
-      "description": "Categoria del alimento (solo en food), derivada de la Nomenclatura Combinada"
+      "title": "Categoria del alimento (solo en food), derivada de la Nomenclatura Combinada"
      },
      "dc": {
       "type": "integer",
-      "description": "Id del adjunto publico con el pliego o documento unico (api/v1/attachments/<id>)"
+      "title": "Id del adjunto publico con el pliego o documento unico (api/v1/attachments/<id>)"
      },
      "am": {
       "type": "integer",
       "minimum": 1,
-      "description": "Modificaciones aprobadas"
+      "title": "Modificaciones aprobadas"
      },
      "m": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-      "description": "Fecha de la ultima modificacion aprobada"
+      "title": "Fecha de la ultima modificacion aprobada"
      },
      "r": {
       "type": "array",
@@ -195,12 +195,12 @@
        "integer",
        "null"
       ],
-      "description": "Año de registro en la UE (registration.registrationDate de la API v2)"
+      "title": "Año de registro en la UE (registration.registrationDate de la API v2)"
      },
      "d": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-      "description": "Fecha de registro"
+      "title": "Fecha de registro"
      },
      "id": {
       "type": "string",
@@ -222,7 +222,7 @@
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
       "minLength": 2,
-      "description": "Slug de la pagina, unico dentro del pais"
+      "title": "Slug de la pagina, unico dentro del pais"
      },
      "k": {
       "type": "string",
@@ -241,21 +241,21 @@
        "spice",
        "other"
       ],
-      "description": "Categoria del alimento (solo en food), derivada de la Nomenclatura Combinada"
+      "title": "Categoria del alimento (solo en food), derivada de la Nomenclatura Combinada"
      },
      "dc": {
       "type": "integer",
-      "description": "Id del adjunto publico con el pliego o documento unico (api/v1/attachments/<id>)"
+      "title": "Id del adjunto publico con el pliego o documento unico (api/v1/attachments/<id>)"
      },
      "am": {
       "type": "integer",
       "minimum": 1,
-      "description": "Modificaciones aprobadas"
+      "title": "Modificaciones aprobadas"
      },
      "m": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-      "description": "Fecha de la ultima modificacion aprobada"
+      "title": "Fecha de la ultima modificacion aprobada"
      },
      "r": {
       "type": "array",
@@ -305,12 +305,12 @@
        "integer",
        "null"
       ],
-      "description": "Año de registro en la UE (registration.registrationDate de la API v2)"
+      "title": "Año de registro en la UE (registration.registrationDate de la API v2)"
      },
      "d": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-      "description": "Fecha de registro"
+      "title": "Fecha de registro"
      },
      "id": {
       "type": "string",
@@ -332,7 +332,7 @@
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
       "minLength": 2,
-      "description": "Slug de la pagina, unico dentro del pais"
+      "title": "Slug de la pagina, unico dentro del pais"
      },
      "k": {
       "type": "string",
@@ -351,21 +351,21 @@
        "spice",
        "other"
       ],
-      "description": "Categoria del alimento (solo en food), derivada de la Nomenclatura Combinada"
+      "title": "Categoria del alimento (solo en food), derivada de la Nomenclatura Combinada"
      },
      "dc": {
       "type": "integer",
-      "description": "Id del adjunto publico con el pliego o documento unico (api/v1/attachments/<id>)"
+      "title": "Id del adjunto publico con el pliego o documento unico (api/v1/attachments/<id>)"
      },
      "am": {
       "type": "integer",
       "minimum": 1,
-      "description": "Modificaciones aprobadas"
+      "title": "Modificaciones aprobadas"
      },
      "m": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-      "description": "Fecha de la ultima modificacion aprobada"
+      "title": "Fecha de la ultima modificacion aprobada"
      },
      "r": {
       "type": "array",
@@ -415,12 +415,12 @@
        "integer",
        "null"
       ],
-      "description": "Año de registro en la UE (registration.registrationDate de la API v2)"
+      "title": "Año de registro en la UE (registration.registrationDate de la API v2)"
      },
      "d": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-      "description": "Fecha de registro"
+      "title": "Fecha de registro"
      },
      "id": {
       "type": "string",
@@ -442,7 +442,7 @@
       "type": "string",
       "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
       "minLength": 2,
-      "description": "Slug de la pagina, unico dentro del pais"
+      "title": "Slug de la pagina, unico dentro del pais"
      },
      "k": {
       "type": "string",
@@ -461,21 +461,21 @@
        "spice",
        "other"
       ],
-      "description": "Categoria del alimento (solo en food), derivada de la Nomenclatura Combinada"
+      "title": "Categoria del alimento (solo en food), derivada de la Nomenclatura Combinada"
      },
      "dc": {
       "type": "integer",
-      "description": "Id del adjunto publico con el pliego o documento unico (api/v1/attachments/<id>)"
+      "title": "Id del adjunto publico con el pliego o documento unico (api/v1/attachments/<id>)"
      },
      "am": {
       "type": "integer",
       "minimum": 1,
-      "description": "Modificaciones aprobadas"
+      "title": "Modificaciones aprobadas"
      },
      "m": {
       "type": "string",
       "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
-      "description": "Fecha de la ultima modificacion aprobada"
+      "title": "Fecha de la ultima modificacion aprobada"
      },
      "r": {
       "type": "array",
