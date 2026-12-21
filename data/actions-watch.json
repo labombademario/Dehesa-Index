@@ -1,16 +1,16 @@
 {
  "schemaVersion": 1,
- "checkedAt": "2026-12-14",
+ "checkedAt": "2026-12-21",
  "used": {
   "actions": {
-   "actions/checkout@v6": 368,
+   "actions/checkout@v6": 372,
    "actions/setup-node@v6": 32,
    "actions/upload-artifact@v6": 1,
    "actions/setup-python@v6": 15,
    "actions/cache@v4": 2
   },
   "runners": {
-   "24.04": 368
+   "24.04": 372
   },
   "node": {
    "22": 32
@@ -28,9 +28,9 @@
    "name": "actions/checkout",
    "current": "v6",
    "latest": "v7",
-   "uses": 368,
+   "uses": 372,
    "severity": "update",
-   "text": "actions/checkout: se usa v6 en 368 sitio(s) y ya existe v7 (cambiarlo en scripts/gen-workflows.py y en los workflows escritos a mano, y regenerar)"
+   "text": "actions/checkout: se usa v6 en 372 sitio(s) y ya existe v7 (cambiarlo en scripts/gen-workflows.py y en los workflows escritos a mano, y regenerar)"
   },
   {
    "kind": "action",
