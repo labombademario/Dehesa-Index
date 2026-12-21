@@ -3,7 +3,7 @@
  "country": "DE",
  "source": "bmleh_de",
  "status": "OK",
- "checkedAt": "2026-12-15",
+ "checkedAt": "2026-12-21",
  "baseline": {
   "fingerprints": {
    "anpassungen": {
@@ -50,8 +50,8 @@
     "label": "BMLEH: Anpassungen der Direktzahlungen"
    },
    "oeko": {
-    "sha256": "924a25a803e17a0a245937f2dfe78c09049f2d20fe23ae21d43d2c48a26a0b9c",
-    "chars": 28334,
+    "sha256": "b99bfcb17f18bea346d3366c5eeebc3fe13eeb10c74f82e0fb89222e9c699d72",
+    "chars": 28314,
     "label": "BMLEH: Öko-Regelungen"
    },
    "gap": {
