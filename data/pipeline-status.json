@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T15:29:00Z",
+ "generatedAt": "2026-12-21T15:57:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 337,
+  "ok": 338,
   "late": 2,
-  "error": 15,
+  "error": 14,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-21T15:08:01.312872+00:00",
   "repoGeneratedAt": "2026-12-21T15:08:01.312872+00:00",
-  "checkedAt": "2026-12-21T15:29:00Z"
+  "checkedAt": "2026-12-21T15:57:00Z"
  },
  "pipelines": [
   {
@@ -1080,7 +1080,7 @@
    "crons": [
     "35 15 * * 1,4"
    ],
-   "nextRun": "2026-12-21T15:35:00Z",
+   "nextRun": "2026-12-24T15:35:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2168,21 +2168,20 @@
    "nextRun": "2026-12-28T05:35:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "workflow_dispatch",
-    "startedAt": "2026-12-21T14:45:25Z",
-    "durationSec": 176,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50825666391",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · File \"/home/runner/work/Dehesa-Index/Dehesa-Index/scripts/update-eambrosia.py\", line 338, in <module>"
+    "startedAt": "2026-12-21T15:44:58Z",
+    "durationSec": 114,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50837547704"
    },
    "recent": {
     "runs": 10,
     "success": 6,
     "failed": 4
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 4
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-el-drought.yml",
@@ -4713,7 +4712,7 @@
    "crons": [
     "30 15 * * 1,4"
    ],
-   "nextRun": "2026-12-21T15:30:00Z",
+   "nextRun": "2026-12-24T15:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5548,7 +5547,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-21T15:47:00Z",
+   "nextRun": "2026-12-21T18:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5961,7 +5960,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-21T15:15:49Z"
+     "lastChange": "2026-12-21T15:31:46Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8079,9 +8078,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-20T12:42:09Z",
-    "durationSec": 46,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50626576803"
+    "startedAt": "2026-12-21T15:53:03Z",
+    "durationSec": 49,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50839169655"
    },
    "recent": {
     "runs": 10,
