@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T13:26:00Z",
+ "generatedAt": "2026-12-21T13:43:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 336,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-21T05:35:03.110185+00:00",
   "repoGeneratedAt": "2026-12-21T05:35:03.110185+00:00",
-  "checkedAt": "2026-12-21T13:26:00Z"
+  "checkedAt": "2026-12-21T13:43:00Z"
  },
  "pipelines": [
   {
@@ -1132,7 +1132,7 @@
    "crons": [
     "40 13 * * 1,4"
    ],
-   "nextRun": "2026-12-21T13:40:00Z",
+   "nextRun": "2026-12-24T13:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2170,19 +2170,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-14T23:26:39Z",
-    "durationSec": 65,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49417837293",
+    "startedAt": "2026-12-21T13:28:31Z",
+    "durationSec": 60,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50811236220",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · Traceback (most recent call last):"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 8,
+    "failed": 2
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-el-drought.yml",
@@ -5950,7 +5950,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-21T13:07:54Z"
+     "lastChange": "2026-12-21T13:29:42Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6486,7 +6486,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-21T13:40:00Z",
+   "nextRun": "2026-12-21T21:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -6496,8 +6496,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50702800721"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
