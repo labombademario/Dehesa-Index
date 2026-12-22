@@ -1,12 +1,9 @@
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/COMEXCOP/FDS_COMEXCOP.zip
-agreste: intento 1/6 fallido (HTTP Error 400: Bad Request)
-agreste: intento 2/6 fallido (HTTP Error 400: Bad Request)
-agreste: intento 3/6 fallido (HTTP Error 400: Bad Request)
-ok cop 2007 series 2024 - 2026 parcial 2026-09
+ok cop 2011 series 2024 - 2026 parcial 2026-10
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/COMEXLAIT/FDS_COMEXLAIT.zip
-ok lait 1296 series 2024 - 2026 parcial 2026-09
+ok lait 1296 series 2024 - 2026 parcial 2026-10
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/COMEXOEUFS/FDS_COMEXOEUFS.zip
-ok oeufs 1344 series 1999 - 2026 parcial 2026-09
+ok oeufs 1350 series 1999 - 2026 parcial 2026-10
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/COMEXIAA/FDS_COMEXIAA.zip
-ok iaa 2178 series 2024 - 2026 parcial 2026-09
+ok iaa 2178 series 2024 - 2026 parcial 2026-10
 series de catalogo: 152
