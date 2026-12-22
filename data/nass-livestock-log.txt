@@ -21,8 +21,8 @@ frigoríficos VEAL filas 70 usadas 70
 frigoríficos MILK filas 270 usadas 0
 frigoríficos WHEY filas 770 usadas 0
 leche existencias lácteos secos filas 270 usadas 270
-leche producción estados filas 5537 usadas 4382
-leche producción nacional filas 976 usadas 186
+leche producción estados filas 5585 usadas 4430
+leche producción nacional filas 978 usadas 188
 leche precio recibido filas 200 usadas 190
 vacas lecheras filas 0 usadas 0
 vacas lecheras nacional filas 0 usadas 0
@@ -117,8 +117,8 @@ CHEESE producción filas 1906 usadas 70
  • LAMB & MUTTON, COLD STORAGE, FROZEN - STOCKS, MEASURED IN LB | LB | nac 70 2026-10 | estados 0
  • LAMB & MUTTON, SLAUGHTER, COMMERCIAL - PRODUCTION, MEASURED IN LB | LB | nac 70 2026-10 | estados 0
  • MILK - PRICE RECEIVED, MEASURED IN $ / CWT | $ / CWT | nac 70 2026-10 | estados 0
- • MILK - PRODUCTION, MEASURED IN LB | LB | nac 70 2026-10 | estados 49
- • MILK - PRODUCTION, MEASURED IN LB / HEAD | LB / HEAD | nac 70 2026-10 | estados 24
+ • MILK - PRODUCTION, MEASURED IN LB | LB | nac 71 2026-11 | estados 49
+ • MILK - PRODUCTION, MEASURED IN LB / HEAD | LB / HEAD | nac 71 2026-11 | estados 24
  • MILK, DRY, NONFAT, HUMAN - STOCKS, MEASURED IN LB | LB | nac 70 2026-10 | estados 0
  • MILK, DRY, SKIM, ANIMAL - PRICE RECEIVED, MEASURED IN CENTS / LB | CENTS / LB | nac 60 2025-12 | estados 0
  • MILK, DRY, SKIM, ANIMAL - STOCKS, MEASURED IN LB | LB | nac 70 2026-10 | estados 0
