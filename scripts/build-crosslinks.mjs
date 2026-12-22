@@ -63,7 +63,7 @@ for (const l of ['es', 'en', 'fr', 'it']) {   // productos
     .filter(u => fs.existsSync(u + '.html') && !new RegExp('href="/?' + u + '(\\.html)?"').test(rest))
     .map(u => { const m = /<title>([^<]*)<\/title>/.exec(read(u + '.html')); return m ? { dir: u + '.html', name: m[1].replace(/\s*\|\s*Dehesa Index\s*$/, '').replace(/&amp;/g, '&').trim() } : null; })
     .filter(Boolean).sort((x, y) => x.name.localeCompare(y.name, 'es'));
-  const sec = SC + (secs.length ? '<details style="margin:20px 0 8px"><summary style="font-size:16px;font-weight:700;cursor:pointer">Todas las secciones (' + secs.length + ')</summary>\n      <p class="di-movers-hint" style="line-height:1.9">' + li('', secs) + '</p></details>' : '') + SD;
+  const sec = SC + (secs.length ? '<details style="margin:20px 0 8px"><summary style="font-size:16px;font-weight:700;cursor:pointer;min-height:44px;line-height:44px">Todas las secciones (' + secs.length + ')</summary>\n      <p class="di-movers-hint" style="line-height:1.9">' + li('', secs) + '</p></details>' : '') + SD;
   const html2 = rest.includes(SA) ? (h.includes(SC) ? h.replace(new RegExp(SC + '[\\s\\S]*?' + SD), () => sec) : h.replace(SA, () => sec + '\n      ' + SA)) : h;
   if (html2 !== h) { h = html2; fs.writeFileSync(f, h); }
   if (h.includes(SA)) fs.writeFileSync(f, h.replace(new RegExp(SA + '[\\s\\S]*?' + SB), html)); else console.log('index.html: falta el marcador home-xlinks'); }
