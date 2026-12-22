@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T19:48:31.746Z",
+  "generatedAt": "2026-12-22T22:31:48.840Z",
   "status": "informational",
   "rules": [
     {
@@ -569,21 +569,21 @@
     },
     {
       "type": "period_move",
+      "product": "diesel_agr_ab",
+      "region": "ca",
+      "sourceId": "alberta_ag",
+      "severity": "high",
+      "changePct": -22.04,
+      "observationDate": "2026-12-01"
+    },
+    {
+      "type": "period_move",
       "product": "gas_natural_ab",
       "region": "ca",
       "sourceId": "alberta_ag",
       "severity": "high",
-      "changePct": 19.13,
-      "observationDate": "2026-11-01"
-    },
-    {
-      "type": "period_move",
-      "product": "heno_ab",
-      "region": "ca",
-      "sourceId": "alberta_ag",
-      "severity": "watch",
-      "changePct": -7.14,
-      "observationDate": "2026-11-01"
+      "changePct": 16.97,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
@@ -668,21 +668,30 @@
     },
     {
       "type": "period_move",
-      "product": "gasolina_agr_ab",
+      "product": "leche_ternero_ab",
       "region": "ca",
       "sourceId": "alberta_ag",
       "severity": "high",
-      "changePct": -19.76,
-      "observationDate": "2026-11-01"
+      "changePct": 10.78,
+      "observationDate": "2026-12-01"
     },
     {
       "type": "period_move",
-      "product": "propano_ab",
+      "product": "mineral_vacuno_ab",
+      "region": "ca",
+      "sourceId": "alberta_ag",
+      "severity": "watch",
+      "changePct": 5.91,
+      "observationDate": "2026-12-01"
+    },
+    {
+      "type": "period_move",
+      "product": "sulfato_amonico_ab",
       "region": "ca",
       "sourceId": "alberta_ag",
       "severity": "high",
-      "changePct": 10.12,
-      "observationDate": "2026-11-01"
+      "changePct": 12.89,
+      "observationDate": "2026-12-01"
     }
   ],
   "policy": {
