@@ -557,6 +557,14 @@
   }
  },
  "prefixes": {
+  "data/us-cash-bids/history/": {
+   "class": "RUNTIME",
+   "note": "Historico de pujas al contado por estado y producto. precios-locales.js lo descarga solo para los rangos largos, a partir de la ruta que da el manifest.",
+   "via": {
+    "file": "js/precios-locales.js",
+    "pattern": "states[st].commodities[c].history"
+   }
+  },
   "data/ams/": {
    "class": "RUNTIME",
    "note": "mercados.js descarga data/ams/<id>.json bajo demanda (un informe cada vez).",
