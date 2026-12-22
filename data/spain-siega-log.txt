@@ -1,1 +1,1 @@
-OK: 13 series; ultimo mes 2026-08; actualizacion del modelo del MAPA: 2026-12-13T02:05:31.51
+OK: 13 series; ultimo mes 2026-10; actualizacion del modelo del MAPA: 2026-12-20T02:15:08.923
