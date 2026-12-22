@@ -407,18 +407,43 @@
   function countryTotal(D, pick, y) { var s = 0, n = 0, k; for (k in D.regions) { var p = pick(D.regions[k]); var v = p ? ycell(p, y) : null; if (v == null) return null; s += v; n++; } return n ? s : null; }
   function euNote(cc) { return cite('eurostat', '', tt().euNote + (cc === 'FR' ? tt().frNote : '')); }
   function sharePct(v, tot) { return tot ? nf(v / tot * 100, v / tot < .1 ? 1 : 0) + ' %' : '<span style="color:var(--text-faint)">—</span>'; }
+  var cmpScope = 'c'; try { if (localStorage.getItem('dehesaIndexCmpScope') === 'e') cmpScope = 'e'; } catch (e) {}
+  var CMPL = { // [es, en, fr, it]
+    lab: ['Comparar con', 'Compare with', 'Comparer avec', 'Confronta con'], eu: ['Europa', 'Europe', 'Europe', 'Europa'],
+    intro: ['Entre las {n} regiones de {c} con dato en {y}: puesto {a} en volumen y puesto {b} en precio (1.º = mayor subida).', 'Among the {n} regions in {c} with data for {y}: rank {a} for volume and rank {b} for price (1st = largest rise).', 'Parmi les {n} régions ({c}) avec données pour {y} : {a}e rang pour le volume et {b}e rang pour le prix (1er = plus forte hausse).', 'Tra le {n} regioni ({c}) con dati per il {y}: posizione {a} per il volume e {b} per il prezzo (1ª = maggiore aumento).'],
+    open: ['Ver las {n} regiones de {c}', 'See all {n} regions in {c}', 'Voir les {n} régions : {c}', 'Vedi le {n} regioni: {c}'],
+    note: ['Cambio frente al año anterior de la producción agraria total (índices de Eurostat), de mayor a menor volumen. Medallas: las tres regiones con mayor subida de volumen.', 'Change from the previous year in total agricultural output (Eurostat indices), sorted by volume. Medals: the three regions with the largest rise in volume.', 'Variation par rapport à l’année précédente de la production agricole totale (indices d’Eurostat), classée par volume. Médailles : les trois régions avec la plus forte hausse en volume.', 'Variazione rispetto all’anno precedente della produzione agricola totale (indici Eurostat), in ordine di volume. Medaglie: le tre regioni con il maggior aumento di volume.'] };
+  if (!window.__rgCmp) { window.__rgCmp = 1; document.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('[data-cmpscope]') : null; if (!b) return; var box = b.closest('.rg-cmp'), v = b.getAttribute('data-cmpscope'); if (!box) return;
+    cmpScope = v; try { localStorage.setItem('dehesaIndexCmpScope', v); } catch (err) {}
+    Array.prototype.forEach.call(box.querySelectorAll('[data-cmpscope]'), function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-cmpscope') === v ? 'true' : 'false'); });
+    Array.prototype.forEach.call(box.querySelectorAll('[data-cmp]'), function (x) { x.hidden = x.getAttribute('data-cmp') !== v; });
+  }); }
   function cmpEaa(CP, x, t) {
-    var rows = CP && CP.rows, own, i, ks = {}, a, b, n, tb;
+    var rows = CP && CP.rows, own = null, i, ks = {}, n, mine, cfg = C[x.c], li4 = { es: 0, en: 1, fr: 2, it: 3 }[lang()] || 0;
     if (!rows || rows.length < 20) return '';
-    n = rows.length; own = null;
+    n = rows.length;
     for (i = 0; i < n; i++) { ks[rows[i][0]] = 1; if (rows[i][0] === x.c && rows[i][1] === x.r) own = rows[i]; }
     if (!own) return '';
-    a = 1 + rows.filter(function (r) { return r[2] > own[2]; }).length; b = 1 + rows.filter(function (r) { return r[3] > own[3]; }).length;
-    tb = rows.slice().sort(function (p, q) { return q[2] - p[2]; }).map(function (r) {
-      var cf = C[r[0]], me = r[0] === x.c && r[1] === x.r, nmx = cf ? nm(cf, r[1]) : r[1];
-      return [(me ? '<strong>' : '') + '<a href="region.html?c=' + r[0] + '&amp;r=' + r[1] + '">' + esc(nmx) + '</a>' + (me ? '</strong>' : ''), esc((cf ? cf.flag + ' ' : '') + (cf ? cf.country[li()] || cf.country[0] : r[0])), r[2] != null ? esc(pct(r[2] - 100)) : '–', r[3] != null ? esc(pct(r[3] - 100)) : '–'];
-    });
-    return '<p style="margin:10px 0 0;font-size:13px">' + esc(t.cmpIntro.replace('{n}', n).replace('{k}', Object.keys(ks).length).replace('{y}', CP.year).replace('{a}', a).replace('{b}', b)) + '</p><details style="margin-top:6px"><summary style="cursor:pointer;font-size:13px;font-weight:600">' + esc(t.cmpOpen.replace('{n}', n)) + '</summary>' + table(t.cmpCols, tb, 380) + '<p class="di-movers-hint" style="margin:4px 0 0">' + esc(t.cmpNote) + '</p></details>';
+    mine = rows.filter(function (r) { return r[0] === x.c; });
+    var view = function (list, intro, open, note, withCountry) {
+      var a = 1 + list.filter(function (r) { return r[2] > own[2]; }).length, b = 1 + list.filter(function (r) { return r[3] > own[3]; }).length;
+      var tb = list.slice().sort(function (p, q) { return q[2] - p[2]; }).map(function (r, ix) {
+        var cf = C[r[0]], me = r[0] === x.c && r[1] === x.r, nmx = cf ? nm(cf, r[1]) : r[1];
+        var row = [(ix < 3 ? '<span aria-hidden="true" style="margin-right:5px">' + MEDI[ix] + '</span>' : numTag(ix + 1)) + (me ? '<strong>' : '') + '<a href="region.html?c=' + r[0] + '&amp;r=' + r[1] + '">' + esc(nmx) + '</a>' + (me ? '</strong>' : '')];
+        if (withCountry) row.push(esc((cf ? cf.flag + ' ' : '') + (cf ? cf.country[li()] || cf.country[0] : r[0])));
+        row.push(r[2] != null ? esc(pct(r[2] - 100)) : '–', r[3] != null ? esc(pct(r[3] - 100)) : '–'); return row;
+      });
+      var cols = withCountry ? t.cmpCols : [t.cmpCols[0], t.cmpCols[2], t.cmpCols[3]];
+      return '<p style="margin:8px 0 0;font-size:13px">' + esc(intro.replace('{a}', a).replace('{b}', b)) + '</p><details style="margin-top:6px"><summary style="cursor:pointer;font-size:13px;font-weight:600">' + esc(open) + '</summary>' + table(cols, tb, withCountry ? 380 : 300) + '<p class="di-movers-hint" style="margin:4px 0 0">' + esc(note) + '</p></details>';
+    };
+    var all = function () { return view(rows, t.cmpIntro.replace('{n}', n).replace('{k}', Object.keys(ks).length).replace('{y}', CP.year), t.cmpOpen.replace('{n}', n), CMPL.note[li4] + ' ' + t.cmpNote, true); };
+    if (mine.length < 3 || !cfg) return all();
+    var cn = cfg.country[li()] || cfg.country[0], fill = function (s) { return s.replace('{n}', mine.length).replace('{c}', cn).replace('{y}', CP.year); };
+    var btn = function (v, label) { return '<button type="button" class="sec-btn" data-cmpscope="' + v + '" aria-pressed="' + (cmpScope === v ? 'true' : 'false') + '">' + esc(label) + '</button>'; };
+    return '<div class="rg-cmp" style="margin-top:12px"><div class="sec-bar" role="group" aria-label="' + esc(CMPL.lab[li4]) + '"><span class="sec-lab">' + esc(CMPL.lab[li4]) + '</span>' + btn('c', cfg.flag + ' ' + cn) + btn('e', CMPL.eu[li4]) + '</div>'
+      + '<div data-cmp="c"' + (cmpScope === 'c' ? '' : ' hidden') + '>' + view(mine, fill(CMPL.intro[li4]), fill(CMPL.open[li4]), CMPL.note[li4], false) + '</div>'
+      + '<div data-cmp="e"' + (cmpScope === 'e' ? '' : ' hidden') + '>' + all() + '</div></div>';
   }
   function euEaa(x) {
     return Promise.all([euData(x.c), get('data/eu-regions-eaa-compare.json')]).then(function (R) {
@@ -840,10 +865,11 @@
       if (my !== seq) return; var el = document.getElementById('rg-main'); if (!el) return; var miss = [];
       // vista por sector (js/sector.js): lo de la otra vista se pliega al final, no se borra; lo común se ve siempre
       var SEC = window.DehesaSector, toc = [], tocA = [], tocB = [], barA = [], barB = [], main = [], folded = [], first = [];
-      out.forEach(function (h, i) { var k = MODS[ST.c][i][0]; if (!h) { if (!OPTIONAL[k]) miss.push(t[MOD_NAME[k]]); return; }
+      out.forEach(function (h, i) { var k = MODS[ST.c][i][0]; if (!h) { if (!OPTIONAL[k] && t[MOD_NAME[k]]) miss.push(t[MOD_NAME[k]]); return; }
+        var lbl = t[MOD_NAME[k]] || blockTitle(h) || k;   // muchos bloques (municipios, distritos…) solo tienen nombre en su propio titulo
         var blk = '<div id="rg-' + k + '" class="rg-blk">' + h + '</div>', sec = SEC ? SEC.ofModule(k) : 'common';
         if (SEC && !SEC.visible(sec)) { folded.push(blk); return; }
-        var lead = SEC && SEC.get() !== 'all' && sec !== 'common', a = '<a href="#rg-' + k + '">' + esc(t[MOD_NAME[k]] || k) + '</a>'; (lead ? first : main).push(blk); (lead ? tocA : tocB).push(a); (lead ? barA : barB).push(['rg-' + k, t[MOD_NAME[k]] || k]); });
+        var lead = SEC && SEC.get() !== 'all' && sec !== 'common', a = '<a href="#rg-' + k + '">' + esc(lbl) + '</a>'; (lead ? first : main).push(blk); (lead ? tocA : tocB).push(a); (lead ? barA : barB).push(['rg-' + k, lbl]); });
       toc = tocA.concat(tocB); var barItems = barA.concat(barB);
       var html = (SEC ? '<div id="rg-sector">' + SEC.barHtml() + '</div>' : '') + first.join('') + main.join('') + (folded.length ? SEC.foldHtml(folded.length, folded.join('')) : '');
       if (miss.length) html += '<section class="di-card" style="padding:14px 18px;margin-top:14px"><b>' + esc(t.missing) + '</b><p class="di-movers-hint" style="margin:6px 0 0">' + esc(t.missingHint) + ' ' + esc(miss.join(', ')) + '.</p></section>';
@@ -853,6 +879,7 @@
       if (SEC) SEC.bind(document.getElementById('rg-sector'), function () { render(); });
     });
   }
+  function blockTitle(h) { var m = /<h2[^>]*>([^<]+)<\/h2>/.exec(h); return m ? m[1].replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&') : ''; }
   /* Barra de secciones en una sola fila, como la ficha de pais (js/shared.js frBar): las primeras partidas a la vista y el resto en «Más datos ▾» */
   var MORE_L = { es: 'Más datos', en: 'More data', fr: 'Plus de données', it: 'Altri dati' };
   function regionBar(items) {
