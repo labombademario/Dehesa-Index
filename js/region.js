@@ -407,7 +407,7 @@
   function countryTotal(D, pick, y) { var s = 0, n = 0, k; for (k in D.regions) { var p = pick(D.regions[k]); var v = p ? ycell(p, y) : null; if (v == null) return null; s += v; n++; } return n ? s : null; }
   function euNote(cc) { return cite('eurostat', '', tt().euNote + (cc === 'FR' ? tt().frNote : '')); }
   function sharePct(v, tot) { return tot ? nf(v / tot * 100, v / tot < .1 ? 1 : 0) + ' %' : '<span style="color:var(--text-faint)">—</span>'; }
-  var cmpScope = 'c'; try { if (localStorage.getItem('dehesaIndexCmpScope') === 'e') cmpScope = 'e'; } catch (e) {}
+  var cmpScope = 'c';   // no se guarda en el navegador: al entrar sale siempre el propio pais
   var CMPL = { // [es, en, fr, it]
     lab: ['Comparar con', 'Compare with', 'Comparer avec', 'Confronta con'], eu: ['Europa', 'Europe', 'Europe', 'Europa'],
     intro: ['Entre las {n} regiones de {c} con dato en {y}: puesto {a} en volumen y puesto {b} en precio (1.º = mayor subida).', 'Among the {n} regions in {c} with data for {y}: rank {a} for volume and rank {b} for price (1st = largest rise).', 'Parmi les {n} régions ({c}) avec données pour {y} : {a}e rang pour le volume et {b}e rang pour le prix (1er = plus forte hausse).', 'Tra le {n} regioni ({c}) con dati per il {y}: posizione {a} per il volume e {b} per il prezzo (1ª = maggiore aumento).'],
@@ -415,7 +415,7 @@
     note: ['Cambio frente al año anterior de la producción agraria total (índices de Eurostat), de mayor a menor volumen. Medallas: las tres regiones con mayor subida de volumen.', 'Change from the previous year in total agricultural output (Eurostat indices), sorted by volume. Medals: the three regions with the largest rise in volume.', 'Variation par rapport à l’année précédente de la production agricole totale (indices d’Eurostat), classée par volume. Médailles : les trois régions avec la plus forte hausse en volume.', 'Variazione rispetto all’anno precedente della produzione agricola totale (indici Eurostat), in ordine di volume. Medaglie: le tre regioni con il maggior aumento di volume.'] };
   if (!window.__rgCmp) { window.__rgCmp = 1; document.addEventListener('click', function (e) {
     var b = e.target.closest ? e.target.closest('[data-cmpscope]') : null; if (!b) return; var box = b.closest('.rg-cmp'), v = b.getAttribute('data-cmpscope'); if (!box) return;
-    cmpScope = v; try { localStorage.setItem('dehesaIndexCmpScope', v); } catch (err) {}
+    cmpScope = v;
     Array.prototype.forEach.call(box.querySelectorAll('[data-cmpscope]'), function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-cmpscope') === v ? 'true' : 'false'); });
     Array.prototype.forEach.call(box.querySelectorAll('[data-cmp]'), function (x) { x.hidden = x.getAttribute('data-cmp') !== v; });
   }); }
