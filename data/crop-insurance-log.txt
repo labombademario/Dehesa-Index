@@ -12,11 +12,11 @@ sob 2021 capital 136685205293 prima 13719114375 subvencion 8609618263 indemnizac
 col 2021 indemnizacion por causa 9610434269 frente a SOB 9610434268 (100.00%)
 sob 2022 capital 173585645621 prima 18392853033 subvencion 11633273076 indemnizacion 19428774741 polizas 1193414
 col 2022 indemnizacion por causa 19428774741 frente a SOB 19428774741 (100.00%)
-sob 2023 capital 181619955557 prima 18105506889 subvencion 11328431210 indemnizacion 17796203208 polizas 1230395
-col 2023 indemnizacion por causa 17796203208 frente a SOB 17796203208 (100.00%)
-sob 2024 capital 158674093276 prima 15882777126 subvencion 9881600430 indemnizacion 15178935192 polizas 1218352
-col 2024 indemnizacion por causa 15178935192 frente a SOB 15178935192 (100.00%)
-sob 2025 capital 159338475148 prima 16830189077 subvencion 10586780121 indemnizacion 11671764987 polizas 1326390
-col 2025 indemnizacion por causa 11671764988 frente a SOB 11671764987 (100.00%)
-sob 2026 capital 168153788566 prima 18911891791 subvencion 13150419907 indemnizacion 8969731155 polizas 1692114
-col 2026 indemnizacion por causa 8969731155 frente a SOB 8969731155 (100.00%)
+sob 2023 capital 181619961344 prima 18105505248 subvencion 11328441085 indemnizacion 17795930560 polizas 1230395
+col 2023 indemnizacion por causa 17795930560 frente a SOB 17795930560 (100.00%)
+sob 2024 capital 158669040215 prima 15881866472 subvencion 9880882928 indemnizacion 15176365389 polizas 1218357
+col 2024 indemnizacion por causa 15176365389 frente a SOB 15176365389 (100.00%)
+sob 2025 capital 159334786875 prima 16829724468 subvencion 10586374146 indemnizacion 11679872993 polizas 1326385
+col 2025 indemnizacion por causa 11679872994 frente a SOB 11679872993 (100.00%)
+sob 2026 capital 168122553018 prima 18905213335 subvencion 13145669850 indemnizacion 9532071609 polizas 1691672
+col 2026 indemnizacion por causa 9532071609 frente a SOB 9532071609 (100.00%)
