@@ -1,7 +1,4 @@
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/BulConj/2612_Bulletin.zip
-agreste: intento 1/6 fallido (HTTP Error 400: Bad Request)
-agreste: intento 2/6 fallido (HTTP Error 400: Bad Request)
-agreste: intento 3/6 fallido (HTTP Error 400: Bad Request)
 ok Grandes cultures-Production 57 series 1704 puntos
 ok Céréales 35 series 2172 puntos
 ok Oléoprotéagineux 17 series 1065 puntos
