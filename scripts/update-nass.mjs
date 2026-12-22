@@ -2,12 +2,14 @@
 // USDA NASS Quick Stats: ganadería y lácteo (livestock) y precios pagados por los agricultores (prices).
 // Uso: node scripts/update-nass.mjs livestock|prices|crops|received   Clave: NASS_API_KEY
 // Copia las cifras tal como las publica NASS (sin recalcular ni estimar). Cada serie = short_desc de Quick Stats.
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
+import { keepPrevious } from './lib/nass-keep.mjs';
 const KEY = process.env.NASS_API_KEY; if (!KEY) { console.error('falta NASS_API_KEY'); process.exit(1); }
 const MODE = process.argv[2];
 const B = 'https://quickstats.nass.usda.gov/api/api_GET/';
 const Y0 = new Date().getUTCFullYear() - 5;
 const MON = { JAN: 1, FEB: 2, MAR: 3, APR: 4, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, OCT: 10, NOV: 11, DEC: 12 };
+let FAILED = 0;
 async function q(params) {
   const p = new URLSearchParams({ key: KEY, format: 'JSON', year__GE: String(Y0), ...params });
   let err = '';
@@ -20,7 +22,7 @@ async function q(params) {
     } catch (e) { err = e.message; }
     await new Promise(z => setTimeout(z, 3000 * (i + 1)));
   }
-  console.log('ERROR', JSON.stringify(params), err); return [];
+  console.log('ERROR', JSON.stringify(params), err); FAILED++; return [];
 }
 function period(r) {
   const y = r.year, rp = String(r.reference_period_desc || '').toUpperCase().trim();
@@ -124,5 +126,10 @@ for (const k of Object.keys(store).sort()) {
   console.log(' •', k, '|', s.u, '| nac', nat.length, nat.length ? nat[nat.length - 1][0] : '', '| estados', Object.keys(sts).length);
 }
 if (total < 5) { console.error('series insuficientes'); process.exit(1); }
+if (FAILED) { // se publica lo nuevo, se conserva lo que falta y la ejecucion queda en rojo
+  const prev = JSON.parse(await readFile('data/nass-' + MODE + '.json', 'utf8').catch(e => { if (e.code === 'ENOENT') return '{}'; throw e; }));
+  console.log(FAILED, 'consultas fallidas; puntos conservados de la descarga anterior:', keepPrevious(out, prev));
+  process.exitCode = 1;
+}
 await writeFile('data/nass-' + MODE + '.json', JSON.stringify(out) + '\n', 'utf8');
-console.log('series:', total);
+console.log('series:', Object.keys(out.series).length);
