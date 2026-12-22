@@ -2,7 +2,7 @@
 
 Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estado, la duracion y la proxima ejecucion de cada uno estan en `data/pipeline-status.json`.
 
-369 workflows (318 generados desde `sources.yml`, 51 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
+371 workflows (319 generados desde `sources.yml`, 52 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
 
 ## Hallazgos a revisar (no son fallos: un script o una salida compartida puede ser intencionado)
 
@@ -279,6 +279,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | deploy-cloudflare.yml | a mano | varias veces al dia | check-deploy-limits.mjs | - | - |
 | e2e-full.yml | a mano | semanal (1) | e2e-variants.mjs | - | - |
 | fetch-fao-areas.yml | a mano | manual / por evento | - | - | - |
+| indexnow.yml | a mano | diaria | indexnow.py | - | - |
 | monitor-web.yml | a mano | varias veces al dia | alert-web-issue.mjs, check-live.mjs, rerun-cancelled.py | - | - |
 | refresh-observatory.yml | a mano | manual / por evento | build-observatory.py, build-pipeline-status.py, build-readme-status.py | - | - |
 | release-dispatch.yml | a mano | 2 veces al dia | release-dispatch.py | - | - |
@@ -300,7 +301,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-denmark-depth.yml | generado | semanal (4) | detect-revisions.py, gen-workflows.py, update-denmark-depth.py | denmark-depth.json | finish, validate-files |
 | update-denmark.yml | a mano | semanal (2,5) | update-dst-denmark.py | denmark-prices.json | finish, validate-files |
 | update-drought.yml | a mano | 2 veces/semana | update-drought.mjs | drought.json | finish, validate-files |
-| update-eambrosia.yml | generado | semanal (1) | detect-revisions.py, gen-workflows.py, update-eambrosia.py | gi/index.json | finish, validate-files |
+| update-eambrosia.yml | generado | semanal (1) | detect-revisions.py, gen-workflows.py, update-eambrosia.py | gi/index.json, gi/pending.json | finish, validate-files |
 | update-el-drought.yml | generado | diaria | detect-revisions.py, gen-workflows.py, update-el-drought.py | el-drought.json | finish, validate-files |
 | update-el-elgo.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-el-elgo.py | el-elgo/dairy.json, el-elgo/meat.json, el-elgo/milk.json | finish, validate-files |
 | update-el-elstat.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-el-elstat.py | el-elstat/accounts.json, el-elstat/prices.json, el-elstat/regions.json | finish, validate-files |
@@ -342,6 +343,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-land-fr-it.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-land-fr-it.py | france-land/land.json, italy-land/land.json | finish, validate-files |
 | update-land-pl.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-land-pl.py | poland-land/land.json | finish, validate-files |
 | update-legal-review.yml | generado | diaria | check-legal.py, detect-revisions.py, gen-workflows.py | legal-review.json | finish, validate-files |
+| update-mapa-gi.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-mapa-gi.py | gi/ES-mapa.json | finish, validate-files |
 | update-mars-us.yml | a mano | 2 veces/semana | update-ams-nfdm.mjs, update-mars-us.mjs | - | price-engine, publish |
 | update-mb-cattle.yml | generado | 2 veces/semana | detect-revisions.py, gen-workflows.py, update-mb-cattle.py | mb-markets/cattle.json | finish, validate-files |
 | update-mb-grains.yml | generado | 3 veces/semana | detect-revisions.py, gen-workflows.py, update-mb-grains.py | mb-markets/grains.json | finish, validate-files |

@@ -30,7 +30,6 @@
      "st",
      "id"
     ],
-    "additionalProperties": false,
     "properties": {
      "c": {
       "type": "string",
@@ -62,7 +61,7 @@
        "APPLIED",
        "PUBLISHED"
       ],
-      "description": "APPLIED: solicitud presentada; PUBLISHED: publicada para oposiciones"
+      "title": "APPLIED: solicitud presentada; PUBLISHED: publicada para oposiciones"
      },
      "f": {
       "type": [

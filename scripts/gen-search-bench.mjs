@@ -149,7 +149,9 @@ for (const l of LANGS) CAL[l].forEach(q => add('cal', q, l, { prefix: 'calendari
   const cnt = {}; gi.items.forEach(e => { const k = S_norm(e[0]); cnt[k] = (cnt[k] || 0) + 1; });
   // fuera: nombres que son también el de una región (la región gana a propósito, como «Rioja»), y nombres en alfabeto no latino (el buscador normaliza a letras latinas)
   const regs = {}; JSON.parse(fs.readFileSync(D('search-index.json'), 'utf8')).entries.filter(e => /^region\.html/.test(e.u)).forEach(e => { ['es', 'en', 'fr', 'it'].forEach(l => { regs[S_norm(String((e.n || {})[l] || '').split(' (')[0])] = 1; }); });
-  const uniq = gi.items.filter(e => cnt[S_norm(e[0])] === 1 && pg[gi.cs[e[2]]] && e[0].length >= 5 && !regs[S_norm(e[0])] && !/[^\u0000-\u024f]/.test(e[0]));
+  // tambien fuera los nombres de una sola palabra que son un pais o parte del nombre de una region («Malta», «Venezia»): ahi gana el lugar
+  const places = {}; JSON.parse(fs.readFileSync(D('search-index.json'), 'utf8')).entries.filter(e => /^(region|paises)\.html\?/.test(e.u)).forEach(e => { ['es', 'en', 'fr', 'it'].forEach(l => S_norm(String((e.n || {})[l] || '')).split(/[^a-z0-9]+/).forEach(w => { if (w) places[w] = 1; })); });
+  const uniq = gi.items.filter(e => cnt[S_norm(e[0])] === 1 && pg[gi.cs[e[2]]] && e[0].length >= 5 && !regs[S_norm(e[0])] && !places[S_norm(e[0])] && !/[^\u0000-\u024f]/.test(e[0]));
   const step = Math.max(1, Math.floor(uniq.length / 350));
   uniq.filter((e, i) => i % step === 0).forEach(e => { const cc = gi.cs[e[2]]; for (const l of ['es', 'en']) add('gi', e[0], l, { exact: pg[cc][l] + e[6] + '/' }); });
 }

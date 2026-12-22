@@ -135,14 +135,13 @@
      },
      "g": {
       "type": "object",
-      "additionalProperties": false,
       "required": ["n"],
       "properties": {
        "n": { "type": "string", "minLength": 1 },
        "a": { "type": "string" },
-       "u": { "type": "string", "description": "Web del grupo, sin esquema" }
+       "u": { "type": "string", "title": "Web del grupo, sin esquema" }
       },
-      "description": "Grupo reconocido (consejo regulador o consorcio) segun eAmbrosia"
+      "title": "Grupo reconocido (consejo regulador o consorcio) segun eAmbrosia"
      },
      "dc": {
       "type": "integer",
@@ -256,14 +255,13 @@
      },
      "g": {
       "type": "object",
-      "additionalProperties": false,
       "required": ["n"],
       "properties": {
        "n": { "type": "string", "minLength": 1 },
        "a": { "type": "string" },
-       "u": { "type": "string", "description": "Web del grupo, sin esquema" }
+       "u": { "type": "string", "title": "Web del grupo, sin esquema" }
       },
-      "description": "Grupo reconocido (consejo regulador o consorcio) segun eAmbrosia"
+      "title": "Grupo reconocido (consejo regulador o consorcio) segun eAmbrosia"
      },
      "dc": {
       "type": "integer",
@@ -377,14 +375,13 @@
      },
      "g": {
       "type": "object",
-      "additionalProperties": false,
       "required": ["n"],
       "properties": {
        "n": { "type": "string", "minLength": 1 },
        "a": { "type": "string" },
-       "u": { "type": "string", "description": "Web del grupo, sin esquema" }
+       "u": { "type": "string", "title": "Web del grupo, sin esquema" }
       },
-      "description": "Grupo reconocido (consejo regulador o consorcio) segun eAmbrosia"
+      "title": "Grupo reconocido (consejo regulador o consorcio) segun eAmbrosia"
      },
      "dc": {
       "type": "integer",
@@ -498,14 +495,13 @@
      },
      "g": {
       "type": "object",
-      "additionalProperties": false,
       "required": ["n"],
       "properties": {
        "n": { "type": "string", "minLength": 1 },
        "a": { "type": "string" },
-       "u": { "type": "string", "description": "Web del grupo, sin esquema" }
+       "u": { "type": "string", "title": "Web del grupo, sin esquema" }
       },
-      "description": "Grupo reconocido (consejo regulador o consorcio) segun eAmbrosia"
+      "title": "Grupo reconocido (consejo regulador o consorcio) segun eAmbrosia"
      },
      "dc": {
       "type": "integer",

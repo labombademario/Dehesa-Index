@@ -14,7 +14,7 @@ big = {f: (ROOT / f).stat().st_size for f in files if (ROOT / f).exists() and (R
 def strip_js(s):
     s = re.sub(r'/\*.*?\*/', '', s, flags=re.S); return re.sub(r'(^|[^:\'"])//[^\n]*', r'\1', s)
 runtime_src = {}
-for p in list((ROOT / 'js').glob('*.js')) + list(ROOT.glob('*.html')) + [ROOT / 'sw.js']:
+for p in list((ROOT / 'js').glob('*.js')) + list(ROOT.glob('*.html')) + [ROOT / 'sw.js'] + [ROOT / h / 'index.html' for h in ('denominaciones', 'en/designations', 'fr/appellations', 'it/denominazioni')]:
     if p.exists(): runtime_src[p.relative_to(ROOT).as_posix()] = strip_js(p.read_text(encoding='utf-8', errors='ignore')) if p.suffix == '.js' else p.read_text(encoding='utf-8', errors='ignore')
 other = {}
 for p in list((ROOT / 'scripts').glob('*.py')) + list((ROOT / 'scripts').glob('*.mjs')) + list((ROOT / '.github').rglob('*.yml')):

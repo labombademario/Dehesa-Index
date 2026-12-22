@@ -118,6 +118,10 @@
     "pattern": "data/us-arcplc/' + x.r + '.json"
    }
   },
+  "data/gi/csv/all.csv": {
+   "class": "RUNTIME",
+   "note": "Lista completa de denominaciones en CSV. Solo se descarga si se pulsa el enlace de los indices de denominaciones (build-gi-pages.mjs)."
+  },
   "data/gi/FR-geo.json": {
    "class": "RUNTIME",
    "note": "Zonas de produccion de las denominaciones francesas (INAO), poligonos simplificados. El navegador lo descarga solo al pulsar «Ver zona» (270 KB gz)."

@@ -240,6 +240,9 @@
   // Orden en la lista: las denominaciones con el nombre completo van delante, salvo que el primer resultado sea ya justo lo escrito («Rioja» sigue abriendo la región, «denominación de origen rioja» abre la denominación)
   function withGi(base, query, lang, rest) {
     var g = giFor(query, lang), top = base[0], same = top && g.req.length === 1 && toks(top.n[lang] || '').indexOf(g.req[0]) >= 0, front = g.strong.length && !(top && (exactTitle(top, query, lang) || same) && !g.signal);
+    // nombre completo de varias palabras escrito tal cual («Olio di Calabria», «Costa Toscana»): la denominación gana a la región que comparte una de ellas
+    var ex = g.strong[0];
+    if (ex && toks(query).filter(function (t) { return !STOP[t]; }).length > 1 && toks(ex.n[lang] || '').join(' ') === toks(query).join(' ')) front = true;
     return (front ? g.strong : []).concat(base, front ? [] : g.strong.slice(0, 2), g.weak, rest || []);
   }
   function serCtx() { try { if (!/paises\.html$/.test(global.location.pathname)) return null; var c = new URLSearchParams(global.location.search).get('c'); return c && /^[A-Za-z]{2}$/.test(c) ? c.toUpperCase() : null; } catch (e) { return null; } }

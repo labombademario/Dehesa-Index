@@ -2,8 +2,8 @@
   "_doc": "Presupuesto de crecimiento del repositorio. Los limites duros de GitHub son 100 MB por fichero y ~5 GB por repo (recomendado <1 GB). Aqui nos ponemos margenes mucho mas estrictos.",
   "maxFileMB": 25,
   "warnFileMB": 10,
-  "maxDataTreeMB": 520,
-  "warnDataTreeMB": 470,
+  "maxDataTreeMB": 650,
+  "warnDataTreeMB": 600,
   "maxPackMB": 1000,
   "warnPackMB": 800,
   "dirBudgets": {
@@ -18,5 +18,5 @@
     "data/history.json": "historico completo de precios (fuente de la capa ligera data/prices/history/*, que es lo que carga el navegador)",
     "data/latest.json": "ultimas observaciones (el navegador usa data/prices/latest/*)"
   },
-  "_docDataTree": "16-oct-2026: limite de data/ subido de 250 a 300 MB (aviso 270). Medido: 254 MB tras compactar latest.json e history.json (-4,7 MB). El crecimiento viene de contenido nuevo pedido (paquete descargable CSV/Excel ~10 MB, referencias de liquidacion, paises nuevos), no de ficheros duplicados; GitHub mide el repo en 219 MB (recomendado < 1 GB). Siguiente paso si vuelve a avisar: particionar data/series y data/ams por ano (docs/REPO_GROWTH.md)."
+  "_docDataTree": "22-dic-2026: limite de data/ subido de 520 a 650 MB (aviso 600) a peticion de Mario; medido 520,4 MB. 16-oct-2026: limite de data/ subido de 250 a 300 MB (aviso 270). Medido: 254 MB tras compactar latest.json e history.json (-4,7 MB). El crecimiento viene de contenido nuevo pedido (paquete descargable CSV/Excel ~10 MB, referencias de liquidacion, paises nuevos), no de ficheros duplicados; GitHub mide el repo en 219 MB (recomendado < 1 GB). Siguiente paso si vuelve a avisar: particionar data/series y data/ams por ano (docs/REPO_GROWTH.md)."
 }

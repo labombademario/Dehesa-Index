@@ -30,7 +30,7 @@
   "items": {
    "type": "object",
    "minProperties": 40,
-   "additionalProperties": {
+   "additionalSchema": {
     "type": "object",
     "required": [
      "k"
@@ -45,7 +45,7 @@
       ]
      }
     },
-    "additionalProperties": {
+    "additionalSchema": {
      "type": [
       "number",
       "string"
