@@ -1,2 +1,3 @@
-escaneo: 161 numeros probados, 0 ediciones,  0 sin respuesta
-sin ediciones nuevas: se conserva lo publicado
+escaneo: 161 numeros probados, 1 ediciones,  0 sin respuesta
+ok IraGcu26164 {'kind': 'Gcu', 'tries': 1, 'published': '2026-12-16', 'status': 'ok', 'edition': '2026-12'}
+series de catalogo: 39
