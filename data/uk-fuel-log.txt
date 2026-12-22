@@ -1,5 +1,5 @@
-CSV https://assets.publishing.service.gov.uk/media/6b20196b06c5a490a9c7309f/CSV__2018_-__.csv
-uk-fuel-diesel-pump 1228 ['2026-12-14', 184.74]
-uk-fuel-petrol-pump 1228 ['2026-12-14', 150.6]
-uk-fuel-diesel-duty 1228 ['2026-12-14', 52.95]
-uk-fuel-diesel-vat 1228 ['2026-12-14', 20.0]
+CSV https://assets.publishing.service.gov.uk/media/6b29431fe5a4867a05ed2a3b/CSV__2018_-__.csv
+uk-fuel-diesel-pump 1229 ['2026-12-21', 181.7]
+uk-fuel-petrol-pump 1229 ['2026-12-21', 148.3]
+uk-fuel-diesel-duty 1229 ['2026-12-21', 52.95]
+uk-fuel-diesel-vat 1229 ['2026-12-21', 20.0]
