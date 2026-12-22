@@ -253,6 +253,21 @@ def previous_regions():
             for e in d.get(k) or []:
                 if e.get('r'): out[(f.stem, e['id'])] = e['r']
     return out
+def es_table():
+    return json.loads((Path(__file__).resolve().parent / 'es-gi-ccaa.json').read_text(encoding='utf-8'))
+
+
+def es_regions(doc):
+    def key(f):
+        m = re.match(r'(P[DG]O?I?-ES(?:\+FR)?)-([AN]?)0*(\d+)', str(f or ''))
+        return m and m.group(1) + '-' + m.group(2) + m.group(3)
+    tab = es_table()['items']
+    n = 0
+    for k in KINDS:
+        for e in doc.get(k) or []:
+            r = tab.get(key(e.get('f')))
+            if r: e['r'] = r; n += 1
+    return n
 def group_of(x):
     """Grupo reconocido (consejo regulador o consorcio) que publica eAmbrosia: solo nombre, direccion y web de la organizacion (sin correos ni telefonos)."""
     rp = x.get('recognisedProducer')
@@ -322,6 +337,8 @@ def main():
             for k in KINDS:
                 for g in out['FR'][k]:
                     if ('FR', g['id']) in prev_r: g['r'] = prev_r[('FR', g['id'])]
+    # Espana: comunidad autonoma segun los listados del MAPA (scripts/es-gi-ccaa.json), cruzados por numero de expediente; lo que no esta alli no se asigna
+    if 'ES' in out: log('Espana: comunidad asignada a', es_regions(out['ES']), 'denominaciones')
     # Dinamarca: la zona de cada vino sale del pliego de condiciones (Fodevarestyrelsen) y se asigna a unidades NUTS 3; los quesos no tienen zona
     DK_NUTS3 = {'Bornholm': ['DK014'], 'Dons': ['DK032'], 'Fyn': ['DK031'], 'Jylland': ['DK032', 'DK041', 'DK042', 'DK050'], 'Sjælland': ['DK011', 'DK012', 'DK013', 'DK021', 'DK022']}
     for e in (out.get('DK') or {}).get('wine', []):
@@ -365,6 +382,7 @@ def main():
         doc = {'schemaVersion': 2, 'generatedAt': now, 'country': c, 'source': src}
         for k in KINDS: doc[k] = v[k]
         if c == 'IT' and it_used: doc['regionSource'] = {'name': 'Listados abiertos de las regiones: ' + ', '.join(it_used), 'url': 'https://www.dati.gov.it/', 'license': 'CC BY 4.0 / CC0 según la región', 'partial': True}
+        if c == 'ES': doc['regionSource'] = es_table()['regionSource']
         if c == 'DK': doc['regionSource'] = {'name': 'Pliegos de condiciones de cada denominación (Fødevarestyrelsen): zona leída en cada pliego y asignada por Dehesa Index a las unidades NUTS 3 (Eurostat/GISCO). Los quesos (Danablu, Danbo…) no tienen zona en el pliego', 'url': 'https://foedevarestyrelsen.dk/', 'license': 'Asignación propia a partir de textos de normas públicas', 'map': 'nuts3'}
         if c == 'FR': doc['regionSource'] = {'name': 'INAO, aires géographiques des AOC/AOP et des IGP/IG (data.gouv.fr)', 'url': 'https://www.data.gouv.fr/datasets/aires-geographiques-des-aoc-aop', 'license': 'Licence Ouverte / Open Licence 2.0 (Etalab)'}
         (d / ('%s.json' % c)).write_text(json.dumps(doc, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')

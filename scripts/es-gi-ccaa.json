@@ -1,0 +1,1164 @@
+{
+"_doc": "Comunidad autonoma de cada denominacion espanola, por numero de expediente UE, segun los tres listados del MAPA (agroalimentarios, vinos, espirituosas) actualizados a 2-jul-2026. Las supraautonomicas no llevan comunidad en el listado y no se asignan. Tharsys, Rosee des Pyrenees Catalanes y Ternera de los Pirineos Catalanes figuran en el listado por nombre, con el expediente truncado o distinto.",
+"source": [
+"https://www.mapa.gob.es/es/dam/jcr:cbf59404-a3e7-4077-ae12-8659611b3ead/01_agro.2026-07-03-12-59-50.pdf",
+"https://www.mapa.gob.es/es/dam/jcr:f9643333-ef75-4a2f-8864-afd1ade63fd1/02_vinos.2026-07-03-13-01-22.pdf",
+"https://www.mapa.gob.es/es/dam/jcr:3f4cdcb4-bb47-48f9-8e0c-934c8fa35c64/03_bbee.2026-07-03-13-02-29.pdf"
+],
+"regionSource": {
+"name": "MAPA, listados de DOP e IGP por comunidad autónoma (actualizados a 2 de julio de 2026). Las supraautonómicas, como Rioja, Cava o Jabugo, no figuran en ninguna comunidad",
+"url": "https://www.mapa.gob.es/es/alimentacion/temas/calidad-diferenciada/dop-igp",
+"license": "reutilización citando la fuente"
+},
+"items": {
+"PDO-ES-103": [
+"AR"
+],
+"PDO-ES-1051": [
+"IB"
+],
+"PDO-ES-112": [
+"CM"
+],
+"PDO-ES-114": [
+"VC"
+],
+"PDO-ES-115": [
+"CL"
+],
+"PDO-ES-1161": [
+"CT"
+],
+"PDO-ES-118": [
+"AR"
+],
+"PDO-ES-1196": [
+"CB"
+],
+"PDO-ES-121": [
+"EX"
+],
+"PDO-ES-1226": [
+"CT"
+],
+"PDO-ES-1230": [
+"VC"
+],
+"PDO-ES-1268": [
+"EX"
+],
+"PDO-ES-1302": [
+"CN"
+],
+"PDO-ES-137": [
+"AN"
+],
+"PDO-ES-151": [
+"VC"
+],
+"PDO-ES-165": [
+"GA"
+],
+"PDO-ES-168": [
+"MC"
+],
+"PDO-ES-169": [
+"AN"
+],
+"PDO-ES-172": [
+"CN"
+],
+"PDO-ES-187": [
+"CT"
+],
+"PDO-ES-1895": [
+"CM"
+],
+"PDO-ES-198": [
+"EX"
+],
+"PDO-ES-202": [
+"VC"
+],
+"PDO-ES-204": [
+"MC"
+],
+"PDO-ES-2085": [
+"CM"
+],
+"PDO-ES-2086": [
+"VC"
+],
+"PDO-ES-213": [
+"EX"
+],
+"PDO-ES-219": [
+"AN"
+],
+"PDO-ES-2228": [
+"CM"
+],
+"PDO-ES-233": [
+"EX"
+],
+"PDO-ES-2348": [
+"CL"
+],
+"PDO-ES-243": [
+"AN"
+],
+"PDO-ES-244": [
+"AN"
+],
+"PDO-ES-245": [
+"CT"
+],
+"PDO-ES-2465": [
+"IB"
+],
+"PDO-ES-2481": [
+"CL"
+],
+"PDO-ES-2485": [
+"CL"
+],
+"PDO-ES-251": [
+"RI"
+],
+"PDO-ES-2585": [
+"AR"
+],
+"PDO-ES-2592": [
+"CL"
+],
+"PDO-ES-260": [
+"AS"
+],
+"PDO-ES-261": [
+"EX"
+],
+"PDO-ES-2621": [
+"EX"
+],
+"PDO-ES-263": [
+"IB"
+],
+"PDO-ES-2642": [
+"RI"
+],
+"PDO-ES-2643": [
+"RI"
+],
+"PDO-ES-273": [
+"AN"
+],
+"PDO-ES-274": [
+"CT"
+],
+"PDO-ES-2812": [
+"MD"
+],
+"PDO-ES-2828": [
+"EX"
+],
+"PDO-ES-2863": [
+"IB"
+],
+"PDO-ES-2870": [
+"CM"
+],
+"PDO-ES-2875": [
+"AN"
+],
+"PDO-ES-2880": [
+"CM"
+],
+"PDO-ES-2980": [
+"VC"
+],
+"PDO-ES-3003": [
+"CM"
+],
+"PDO-ES-3035": [
+"AR"
+],
+"PDO-ES-307": [
+"AS"
+],
+"PDO-ES-308": [
+"AS"
+],
+"PDO-ES-312": [
+"RI"
+],
+"PDO-ES-315": [
+"MC"
+],
+"PDO-ES-321": [
+"EX"
+],
+"PDO-ES-326": [
+"CL"
+],
+"PDO-ES-327": [
+"AN"
+],
+"PDO-ES-336": [
+"CT"
+],
+"PDO-ES-3369": [
+"CL"
+],
+"PDO-ES-341": [
+"AN"
+],
+"PDO-ES-359": [
+"GA"
+],
+"PDO-ES-443": [
+"GA"
+],
+"PDO-ES-45": [
+"CN"
+],
+"PDO-ES-46": [
+"CT"
+],
+"PDO-ES-497": [
+"GA"
+],
+"PDO-ES-506": [
+"AN"
+],
+"PDO-ES-509": [
+"GA"
+],
+"PDO-ES-53": [
+"AN"
+],
+"PDO-ES-54": [
+"AN"
+],
+"PDO-ES-55": [
+"VC"
+],
+"PDO-ES-562": [
+"CM"
+],
+"PDO-ES-590": [
+"CM"
+],
+"PDO-ES-605": [
+"CN"
+],
+"PDO-ES-636": [
+"CT"
+],
+"PDO-ES-642": [
+"CM"
+],
+"PDO-ES-658": [
+"AN"
+],
+"PDO-ES-69": [
+"AN"
+],
+"PDO-ES-695": [
+"NC"
+],
+"PDO-ES-698": [
+"CT"
+],
+"PDO-ES-70": [
+"CT"
+],
+"PDO-ES-71": [
+"AN"
+],
+"PDO-ES-718": [
+"AS"
+],
+"PDO-ES-72": [
+"CT"
+],
+"PDO-ES-723": [
+"AN"
+],
+"PDO-ES-724": [
+"AN"
+],
+"PDO-ES-726": [
+"AN"
+],
+"PDO-ES-74": [
+"VC"
+],
+"PDO-ES-75": [
+"VC"
+],
+"PDO-ES-76": [
+"EX"
+],
+"PDO-ES-760": [
+"AN"
+],
+"PDO-ES-767": [
+"RI"
+],
+"PDO-ES-78": [
+"AR"
+],
+"PDO-ES-785": [
+"AN"
+],
+"PDO-ES-79": [
+"CM"
+],
+"PDO-ES-797": [
+"AR"
+],
+"PDO-ES-80": [
+"NC"
+],
+"PDO-ES-81": [
+"AS"
+],
+"PDO-ES-817": [
+"AR"
+],
+"PDO-ES-83": [
+"CM"
+],
+"PDO-ES-84": [
+"CB"
+],
+"PDO-ES-849": [
+"AN"
+],
+"PDO-ES-85": [
+"CB"
+],
+"PDO-ES-86": [
+"EX"
+],
+"PDO-ES-866": [
+"CN"
+],
+"PDO-ES-87": [
+"CM"
+],
+"PDO-ES-88": [
+"GA"
+],
+"PDO-ES-89": [
+"CL"
+],
+"PDO-ES-90": [
+"CB"
+],
+"PDO-ES-9083": [
+"IB"
+],
+"PDO-ES-91": [
+"NC"
+],
+"PDO-ES-94": [
+"CT"
+],
+"PDO-ES-943": [
+"CN"
+],
+"PDO-ES-A1038": [
+"IB"
+],
+"PDO-ES-A1040": [
+"CN"
+],
+"PDO-ES-A1056": [
+"IB"
+],
+"PDO-ES-A111": [
+"CN"
+],
+"PDO-ES-A1114": [
+"GA"
+],
+"PDO-ES-A1119": [
+"GA"
+],
+"PDO-ES-A112": [
+"CN"
+],
+"PDO-ES-A1123": [
+"GA"
+],
+"PDO-ES-A1128": [
+"GA"
+],
+"PDO-ES-A113": [
+"CN"
+],
+"PDO-ES-A1132": [
+"GA"
+],
+"PDO-ES-A114": [
+"CN"
+],
+"PDO-ES-A115": [
+"CN"
+],
+"PDO-ES-A119": [
+"AS"
+],
+"PDO-ES-A1250": [
+"CN"
+],
+"PDO-ES-A127": [
+"NC"
+],
+"PDO-ES-A1295": [
+"EX"
+],
+"PDO-ES-A1422": [
+"CT"
+],
+"PDO-ES-A1423": [
+"CT"
+],
+"PDO-ES-A1475": [
+"AN"
+],
+"PDO-ES-A1478": [
+"AN"
+],
+"PDO-ES-A1479": [
+"AN"
+],
+"PDO-ES-A1480": [
+"AN"
+],
+"PDO-ES-A1481": [
+"AN"
+],
+"PDO-ES-A1482": [
+"AN"
+],
+"PDO-ES-A1483": [
+"AN"
+],
+"PDO-ES-A1485": [
+"AN"
+],
+"PDO-ES-A1511": [
+"CN"
+],
+"PDO-ES-A1522": [
+"AR"
+],
+"PDO-ES-A1523": [
+"CT"
+],
+"PDO-ES-A1525": [
+"MD"
+],
+"PDO-ES-A1526": [
+"VC"
+],
+"PDO-ES-A1548": [
+"CT"
+],
+"PDO-ES-A1549": [
+"CT"
+],
+"PDO-ES-A1550": [
+"CT"
+],
+"PDO-ES-A1551": [
+"CT"
+],
+"PDO-ES-A1555": [
+"CT"
+],
+"PDO-ES-A1556": [
+"CT"
+],
+"PDO-ES-A1557": [
+"CT"
+],
+"PDO-ES-A1560": [
+"CT"
+],
+"PDO-ES-A180": [
+"AR"
+],
+"PDO-ES-A182": [
+"NC"
+],
+"PDO-ES-A183": [
+"NC"
+],
+"PDO-ES-A184": [
+"NC"
+],
+"PDO-ES-A247": [
+"AR"
+],
+"PDO-ES-A43": [
+"AR"
+],
+"PDO-ES-A44": [
+"CM"
+],
+"PDO-ES-A45": [
+"CM"
+],
+"PDO-ES-A46": [
+"CM"
+],
+"PDO-ES-A47": [
+"CM"
+],
+"PDO-ES-A48": [
+"CM"
+],
+"PDO-ES-A49": [
+"CM"
+],
+"PDO-ES-A50": [
+"CM"
+],
+"PDO-ES-A51": [
+"CM"
+],
+"PDO-ES-A510": [
+"CN"
+],
+"PDO-ES-A52": [
+"CM"
+],
+"PDO-ES-A53": [
+"CM"
+],
+"PDO-ES-A534": [
+"AR"
+],
+"PDO-ES-A536": [
+"MC"
+],
+"PDO-ES-A54": [
+"CM"
+],
+"PDO-ES-A55": [
+"CM"
+],
+"PDO-ES-A56": [
+"CM"
+],
+"PDO-ES-A57": [
+"CM"
+],
+"PDO-ES-A58": [
+"CM"
+],
+"PDO-ES-A60": [
+"CM"
+],
+"PDO-ES-A606": [
+"MC"
+],
+"PDO-ES-A613": [
+"CL"
+],
+"PDO-ES-A614": [
+"CL"
+],
+"PDO-ES-A615": [
+"CL"
+],
+"PDO-ES-A622": [
+"CL"
+],
+"PDO-ES-A626": [
+"CL"
+],
+"PDO-ES-A631": [
+"CL"
+],
+"PDO-ES-A634": [
+"CL"
+],
+"PDO-ES-A646": [
+"CL"
+],
+"PDO-ES-A732": [
+"PV"
+],
+"PDO-ES-A741": [
+"PV"
+],
+"PDO-ES-A746": [
+"PV"
+],
+"PDO-ES-A747": [
+"CL"
+],
+"PDO-ES-A872": [
+"VC"
+],
+"PDO-ES-A874": [
+"VC"
+],
+"PDO-ES-A882": [
+"CL"
+],
+"PDO-ES-A886": [
+"CL"
+],
+"PDO-ES-A889": [
+"CL"
+],
+"PDO-ES-A940": [
+"VC"
+],
+"PDO-ES-A941": [
+"VC"
+],
+"PDO-ES-A975": [
+"CN"
+],
+"PDO-ES-A980": [
+"CN"
+],
+"PDO-ES-N1634": [
+"CM"
+],
+"PDO-ES-N1637": [
+"VC"
+],
+"PDO-ES-N1665": [
+"VC"
+],
+"PDO-ES-N1876": [
+"NC"
+],
+"PGI-ES+FR-104": [
+"CT"
+],
+"PGI-ES+FR-1042": [
+"CT"
+],
+"PGI-ES+FR-1343": [
+"CT"
+],
+"PGI-ES-100": [
+"AS"
+],
+"PGI-ES-101": [
+"CL"
+],
+"PGI-ES-102": [
+"CL"
+],
+"PGI-ES-103": [
+"CL"
+],
+"PGI-ES-1037": [
+"IB"
+],
+"PGI-ES-104": [
+"GA"
+],
+"PGI-ES-1052": [
+"AN"
+],
+"PGI-ES-11": [
+"CM"
+],
+"PGI-ES-1133": [
+"GA"
+],
+"PGI-ES-1134": [
+"CL"
+],
+"PGI-ES-1174": [
+"CL"
+],
+"PGI-ES-119": [
+"CT"
+],
+"PGI-ES-12": [
+"GA"
+],
+"PGI-ES-1210": [
+"AN"
+],
+"PGI-ES-1211": [
+"AN"
+],
+"PGI-ES-1218": [
+"AN"
+],
+"PGI-ES-1235": [
+"MC"
+],
+"PGI-ES-124": [
+"MD"
+],
+"PGI-ES-1282": [
+"CL"
+],
+"PGI-ES-130": [
+"NC"
+],
+"PGI-ES-1308": [
+"CT"
+],
+"PGI-ES-1355": [
+"GA"
+],
+"PGI-ES-138": [
+"CL"
+],
+"PGI-ES-139": [
+"NC"
+],
+"PGI-ES-152": [
+"VC"
+],
+"PGI-ES-154": [
+"CT"
+],
+"PGI-ES-1563": [
+"VC"
+],
+"PGI-ES-1564": [
+"VC"
+],
+"PGI-ES-167": [
+"CT"
+],
+"PGI-ES-171": [
+"CT"
+],
+"PGI-ES-173": [
+"CT"
+],
+"PGI-ES-175": [
+"PV"
+],
+"PGI-ES-182": [
+"AS"
+],
+"PGI-ES-185": [
+"CB"
+],
+"PGI-ES-1868": [
+"IB"
+],
+"PGI-ES-1869": [
+"IB"
+],
+"PGI-ES-1878": [
+"NC"
+],
+"PGI-ES-1891": [
+"VC"
+],
+"PGI-ES-1892": [
+"VC"
+],
+"PGI-ES-1893": [
+"VC"
+],
+"PGI-ES-1894": [
+"VC"
+],
+"PGI-ES-1911": [
+"GA"
+],
+"PGI-ES-1912": [
+"GA"
+],
+"PGI-ES-1913": [
+"GA"
+],
+"PGI-ES-1914": [
+"GA"
+],
+"PGI-ES-1943": [
+"CN"
+],
+"PGI-ES-1944": [
+"AN"
+],
+"PGI-ES-1945": [
+"CT"
+],
+"PGI-ES-1946": [
+"CT"
+],
+"PGI-ES-1953": [
+"IB"
+],
+"PGI-ES-1973": [
+"IB"
+],
+"PGI-ES-2017": [
+"MD"
+],
+"PGI-ES-205": [
+"GA"
+],
+"PGI-ES-2058": [
+"AS"
+],
+"PGI-ES-212": [
+"NC"
+],
+"PGI-ES-220": [
+"EX"
+],
+"PGI-ES-2238": [
+"GA"
+],
+"PGI-ES-228": [
+"CM"
+],
+"PGI-ES-2307": [
+"CL"
+],
+"PGI-ES-2308": [
+"GA"
+],
+"PGI-ES-232": [
+"CT"
+],
+"PGI-ES-2321": [
+"GA"
+],
+"PGI-ES-2322": [
+"AN"
+],
+"PGI-ES-2343": [
+"AN"
+],
+"PGI-ES-2393": [
+"AN"
+],
+"PGI-ES-2459": [
+"IB"
+],
+"PGI-ES-2619": [
+"EX"
+],
+"PGI-ES-262": [
+"CL"
+],
+"PGI-ES-2631": [
+"CM"
+],
+"PGI-ES-2633": [
+"AR"
+],
+"PGI-ES-264": [
+"CL"
+],
+"PGI-ES-2644": [
+"MC"
+],
+"PGI-ES-267": [
+"CL"
+],
+"PGI-ES-268": [
+"RI"
+],
+"PGI-ES-275": [
+"RI"
+],
+"PGI-ES-277": [
+"IB"
+],
+"PGI-ES-2777": [
+"AS"
+],
+"PGI-ES-278": [
+"GA"
+],
+"PGI-ES-2787": [
+"GA"
+],
+"PGI-ES-2796": [
+"EX"
+],
+"PGI-ES-280": [
+"AN"
+],
+"PGI-ES-281": [
+"AN"
+],
+"PGI-ES-2876": [
+"CT"
+],
+"PGI-ES-2897": [
+"CL"
+],
+"PGI-ES-291": [
+"CM"
+],
+"PGI-ES-2920": [
+"CL"
+],
+"PGI-ES-2936": [
+"CN"
+],
+"PGI-ES-2959": [
+"NC"
+],
+"PGI-ES-2963": [
+"CM"
+],
+"PGI-ES-3012": [
+"IB"
+],
+"PGI-ES-3038": [
+"CL"
+],
+"PGI-ES-309": [
+"AN"
+],
+"PGI-ES-310": [
+"GA"
+],
+"PGI-ES-311": [
+"CL"
+],
+"PGI-ES-313": [
+"CL"
+],
+"PGI-ES-3179": [
+"AR"
+],
+"PGI-ES-3349": [
+"CB"
+],
+"PGI-ES-3367": [
+"CL"
+],
+"PGI-ES-346": [
+"AN"
+],
+"PGI-ES-464": [
+"GA"
+],
+"PGI-ES-469": [
+"GA"
+],
+"PGI-ES-47": [
+"CM"
+],
+"PGI-ES-478": [
+"CB"
+],
+"PGI-ES-480": [
+"GA"
+],
+"PGI-ES-486": [
+"GA"
+],
+"PGI-ES-492": [
+"CL"
+],
+"PGI-ES-510": [
+"GA"
+],
+"PGI-ES-511": [
+"CM"
+],
+"PGI-ES-56": [
+"AN"
+],
+"PGI-ES-608": [
+"CM"
+],
+"PGI-ES-609": [
+"GA"
+],
+"PGI-ES-616": [
+"GA"
+],
+"PGI-ES-632": [
+"CL"
+],
+"PGI-ES-654": [
+"RI"
+],
+"PGI-ES-664": [
+"AN"
+],
+"PGI-ES-673": [
+"PV"
+],
+"PGI-ES-69": [
+"CL"
+],
+"PGI-ES-696": [
+"AS"
+],
+"PGI-ES-705": [
+"CL"
+],
+"PGI-ES-725": [
+"EX"
+],
+"PGI-ES-761": [
+"AN"
+],
+"PGI-ES-867": [
+"CN"
+],
+"PGI-ES-880": [
+"CT"
+],
+"PGI-ES-890": [
+"AN"
+],
+"PGI-ES-942": [
+"CN"
+],
+"PGI-ES-945": [
+"AN"
+],
+"PGI-ES-95": [
+"CT"
+],
+"PGI-ES-96": [
+"AR"
+],
+"PGI-ES-97": [
+"IB"
+],
+"PGI-ES-99": [
+"VC"
+],
+"PGI-ES-A103": [
+"IB"
+],
+"PGI-ES-A110": [
+"IB"
+],
+"PGI-ES-A1173": [
+"VC"
+],
+"PGI-ES-A1255": [
+"GA"
+],
+"PGI-ES-A1257": [
+"GA"
+],
+"PGI-ES-A1259": [
+"GA"
+],
+"PGI-ES-A128": [
+"NC"
+],
+"PGI-ES-A129": [
+"CB"
+],
+"PGI-ES-A130": [
+"CB"
+],
+"PGI-ES-A1300": [
+"EX"
+],
+"PGI-ES-A1362": [
+"AR"
+],
+"PGI-ES-A1402": [
+"AN"
+],
+"PGI-ES-A1404": [
+"AN"
+],
+"PGI-ES-A1405": [
+"AN"
+],
+"PGI-ES-A1406": [
+"AN"
+],
+"PGI-ES-A1407": [
+"AN"
+],
+"PGI-ES-A1408": [
+"AN"
+],
+"PGI-ES-A1409": [
+"AN"
+],
+"PGI-ES-A1410": [
+"AN"
+],
+"PGI-ES-A1411": [
+"AN"
+],
+"PGI-ES-A1412": [
+"AN"
+],
+"PGI-ES-A1414": [
+"AN"
+],
+"PGI-ES-A1415": [
+"AN"
+],
+"PGI-ES-A1416": [
+"AN"
+],
+"PGI-ES-A1417": [
+"AN"
+],
+"PGI-ES-A1418": [
+"AN"
+],
+"PGI-ES-A1419": [
+"AN"
+],
+"PGI-ES-A181": [
+"AR"
+],
+"PGI-ES-A244": [
+"AR"
+],
+"PGI-ES-A245": [
+"AR"
+],
+"PGI-ES-A246": [
+"AR"
+],
+"PGI-ES-A511": [
+"RI"
+],
+"PGI-ES-A59": [
+"CM"
+],
+"PGI-ES-A607": [
+"MC"
+],
+"PGI-ES-A608": [
+"MC"
+],
+"PGI-ES-A870": [
+"IB"
+],
+"PGI-ES-A875": [
+"IB"
+],
+"PGI-ES-A947": [
+"IB"
+],
+"PGI-ES-A948": [
+"CL"
+],
+"PGI-ES-A960": [
+"IB"
+]
+}
+}

@@ -270,7 +270,7 @@ const tableOf = (lg, t, c, list, hasDetail) => '<div class="di-card" style="padd
   (hasDetail ? t.thS : t.th).map((h, i) => '<th scope="col" style="text-align:' + (i === 2 ? 'right' : 'left') + ';padding:8px 6px;font-size:11px">' + esc(h) + '</th>').join('') + '</tr></thead><tbody>' + rowsOf(lg, c, t, sortL(list, lg), hasDetail) + '</tbody></table></div>';
 
 /* ---------- pagina de denominacion ---------- */
-/* Region de la denominacion (FR/IT): enlace a la pagina de region y a otras denominaciones de la misma region. Solo si la region consta en los datos y su pagina existe. */
+/* Region de la denominacion (ES/FR/IT): enlace a la pagina de region y a otras denominaciones de la misma region. Solo si la region consta en los datos y su pagina existe. */
 const REGN = (() => { try { const w = {}; vm.runInNewContext(fs.readFileSync('js/region-names.js', 'utf8'), { window: w }); return w.DehesaRegionNames || {}; } catch (e) { return {}; } })();
 const REGROOT = { es: 'regiones', en: 'en/regions', fr: 'fr/regions', it: 'it/regioni' }, LIDX = { en: 0, es: 1, fr: 2, it: 3 };
 const slugR = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -280,7 +280,7 @@ function regionBlock(g, c, lg, up) {
   const t = RT[lg]; let h = '';
   for (const r of g.r.slice(0, 3)) {
     const raw = REGN[c.cc][r]; if (!raw) continue; const a = raw.split('|'), rn = a[LIDX[lg]] || a[0], slug = slugR(rn);
-    const csr = { FR: ['france', 'francia', 'france', 'francia'], IT: ['italy', 'italia', 'italie', 'italia'] }[c.cc]; if (!csr) continue;
+    const csr = { ES: ['spain', 'espana', 'espagne', 'spagna'], FR: ['france', 'francia', 'france', 'francia'], IT: ['italy', 'italia', 'italie', 'italia'] }[c.cc]; if (!csr) continue;
     const dir = REGROOT[lg] + '/' + csr[LIDX[lg]] + '/' + slug + '/'; if (!fs.existsSync(dir + 'index.html')) continue;
     const others = sortL(c.all.filter(x => x !== g && x.t === g.t && Array.isArray(x.r) && x.r.includes(r)), lg).slice(0, 8);
     h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.h) + ': ' + esc(rn) + '</h2>\n    <p><a href="' + up + dir + '">' + esc(t.prof + ' ' + rn) + '</a>' + (others.length ? ' · ' + esc(t.other + ' ' + rn) + ': ' + others.map(x => '<a href="../' + x.s + '/">' + esc(nm(x)) + '</a>').join(' · ') : '') + '</p>\n';

@@ -762,6 +762,7 @@
   MODS.UK.push(['tiff', ukTiff]); MOD_NAME.tiff = 'tiff'; OPTIONAL.tiff = 1; ['es', 'en', 'fr', 'it'].forEach(function (l) { if (T[l]) T[l].tiff = TIFFT[l].t; });
   if (MODS.FR) MODS.FR.push(['gi', regGi]);
   if (MODS.IT) MODS.IT.push(['gi', regGi]);
+  if (MODS.ES) MODS.ES.push(['gi', regGi]);
   ['es', 'en', 'fr', 'it'].forEach(function (l) { if (T[l]) T[l].gi = GIT[l][0]; });
   (function () {
     if (!window.DehesaRegionMore) return;
