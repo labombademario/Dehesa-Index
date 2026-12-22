@@ -18,7 +18,7 @@
  "summary": {
   "files": 209,
   "excluded": 0,
-  "rows": 76930
+  "rows": 76948
  },
  "files": [
   {
@@ -4382,13 +4382,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 59,
+   "rows": 60,
    "first": "2022-01",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/amoniaco_ab.csv",
    "xlsx": "data/pack/ca/amoniaco_ab.xlsx",
-   "csvBytes": 14410,
-   "xlsxBytes": 9765
+   "csvBytes": 14653,
+   "xlsxBytes": 9810
   },
   {
    "product": "avena",
@@ -4692,13 +4692,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/potasa_ab.csv",
    "xlsx": "data/pack/ca/potasa_ab.xlsx",
-   "csvBytes": 4279,
-   "xlsxBytes": 7693
+   "csvBytes": 4512,
+   "xlsxBytes": 7746
   },
   {
    "product": "colza",
@@ -5033,13 +5033,13 @@
    "unit": "kwh",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 59,
+   "rows": 60,
    "first": "2022-01",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/electricidad_ab.csv",
    "xlsx": "data/pack/ca/electricidad_ab.xlsx",
-   "csvBytes": 14188,
-   "xlsxBytes": 9670
+   "csvBytes": 14427,
+   "xlsxBytes": 9713
   },
   {
    "product": "map_ab",
@@ -5064,13 +5064,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/map_ab.csv",
    "xlsx": "data/pack/ca/map_ab.xlsx",
-   "csvBytes": 4317,
-   "xlsxBytes": 7711
+   "csvBytes": 4552,
+   "xlsxBytes": 7764
   },
   {
    "product": "gas_natural_ab",
@@ -5095,13 +5095,13 @@
    "unit": "gj",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 59,
+   "rows": 60,
    "first": "2022-01",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/gas_natural_ab.csv",
    "xlsx": "data/pack/ca/gas_natural_ab.xlsx",
-   "csvBytes": 13889,
-   "xlsxBytes": 9685
+   "csvBytes": 14123,
+   "xlsxBytes": 9730
   },
   {
    "product": "gasolina_agr_ab",
@@ -5126,13 +5126,13 @@
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/gasolina_agr_ab.csv",
    "xlsx": "data/pack/ca/gasolina_agr_ab.xlsx",
-   "csvBytes": 4374,
-   "xlsxBytes": 7754
+   "csvBytes": 4612,
+   "xlsxBytes": 7805
   },
   {
    "product": "gasolina_ca",
@@ -5188,13 +5188,13 @@
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 59,
+   "rows": 60,
    "first": "2022-01",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/diesel_agr_ab.csv",
    "xlsx": "data/pack/ca/diesel_agr_ab.xlsx",
-   "csvBytes": 14011,
-   "xlsxBytes": 9749
+   "csvBytes": 14247,
+   "xlsxBytes": 9794
   },
   {
    "product": "guisante_verde_ab",
@@ -5281,13 +5281,13 @@
    "unit": "ton_corta",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 59,
+   "rows": 60,
    "first": "2022-01",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/heno_ab.csv",
    "xlsx": "data/pack/ca/heno_ab.xlsx",
-   "csvBytes": 13244,
-   "xlsxBytes": 9717
+   "csvBytes": 13467,
+   "xlsxBytes": 9761
   },
   {
    "product": "huevos",
@@ -5684,13 +5684,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/mineral_vacuno_ab.csv",
    "xlsx": "data/pack/ca/mineral_vacuno_ab.xlsx",
-   "csvBytes": 4330,
-   "xlsxBytes": 7758
+   "csvBytes": 4566,
+   "xlsxBytes": 7808
   },
   {
    "product": "novillo_ab",
@@ -5808,13 +5808,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/iniciador_ternero_ab.csv",
    "xlsx": "data/pack/ca/iniciador_ternero_ab.xlsx",
-   "csvBytes": 4608,
-   "xlsxBytes": 7768
+   "csvBytes": 4859,
+   "xlsxBytes": 7817
   },
   {
    "product": "pienso_cerdo_ab",
@@ -5839,13 +5839,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/pienso_cerdo_ab.csv",
    "xlsx": "data/pack/ca/pienso_cerdo_ab.xlsx",
-   "csvBytes": 4526,
-   "xlsxBytes": 7772
+   "csvBytes": 4773,
+   "xlsxBytes": 7817
   },
   {
    "product": "pienso_broiler_ab",
@@ -5870,13 +5870,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/pienso_broiler_ab.csv",
    "xlsx": "data/pack/ca/pienso_broiler_ab.xlsx",
-   "csvBytes": 4555,
-   "xlsxBytes": 7758
+   "csvBytes": 4802,
+   "xlsxBytes": 7805
   },
   {
    "product": "pollo",
@@ -5963,13 +5963,13 @@
    "unit": "litro",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/propano_ab.csv",
    "xlsx": "data/pack/ca/propano_ab.xlsx",
-   "csvBytes": 4119,
-   "xlsxBytes": 7722
+   "csvBytes": 4343,
+   "xlsxBytes": 7772
   },
   {
    "product": "queso_bloque_ca",
@@ -6087,13 +6087,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/sulfato_amonico_ab.csv",
    "xlsx": "data/pack/ca/sulfato_amonico_ab.xlsx",
-   "csvBytes": 4480,
-   "xlsxBytes": 7723
+   "csvBytes": 4724,
+   "xlsxBytes": 7776
   },
   {
    "product": "suplemento_cebo_ab",
@@ -6118,13 +6118,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/suplemento_cebo_ab.csv",
    "xlsx": "data/pack/ca/suplemento_cebo_ab.xlsx",
-   "csvBytes": 4438,
-   "xlsxBytes": 7748
+   "csvBytes": 4678,
+   "xlsxBytes": 7801
   },
   {
    "product": "suplemento_cerdo_ab",
@@ -6149,13 +6149,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/suplemento_cerdo_ab.csv",
    "xlsx": "data/pack/ca/suplemento_cerdo_ab.xlsx",
-   "csvBytes": 4347,
-   "xlsxBytes": 7757
+   "csvBytes": 4584,
+   "xlsxBytes": 7807
   },
   {
    "product": "leche_ternero_ab",
@@ -6180,13 +6180,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 18,
+   "rows": 19,
    "first": "2025-06",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/leche_ternero_ab.csv",
    "xlsx": "data/pack/ca/leche_ternero_ab.xlsx",
-   "csvBytes": 4546,
-   "xlsxBytes": 7743
+   "csvBytes": 4792,
+   "xlsxBytes": 7795
   },
   {
    "product": "trigo",
@@ -6304,13 +6304,13 @@
    "unit": "tonelada",
    "currency": "CAD",
    "frequency": "monthly",
-   "rows": 59,
+   "rows": 60,
    "first": "2022-01",
-   "last": "2026-11",
+   "last": "2026-12",
    "csv": "data/pack/ca/urea_ab.csv",
    "xlsx": "data/pack/ca/urea_ab.xlsx",
-   "csvBytes": 13078,
-   "xlsxBytes": 9702
+   "csvBytes": 13298,
+   "xlsxBytes": 9747
   },
   {
    "product": "vaca",

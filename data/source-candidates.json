@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T16:50:09Z",
+ "generatedAt": "2026-12-22T23:04:15Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -1779,18 +1779,12 @@
    "country": "FR",
    "scope": "integrated",
    "institution": "France — Agreste / SSP, Infos Rapides (lait, grandes cultures, commerce extérieur)",
-   "dataset": "Ya integrada (63 series en el catalogo unificado)",
+   "dataset": "Ya integrada (39 series en el catalogo unificado)",
    "products": [
-    "barley",
     "cattle",
     "fruit",
-    "maize",
     "milk",
-    "potato",
-    "rapeseed",
-    "sheep",
-    "sugar",
-    "wheat"
+    "sheep"
    ],
    "productsConfirmed": true,
    "metrics": [
@@ -2156,7 +2150,7 @@
    "country": "CA",
    "scope": "integrated",
    "institution": "Alberta Agriculture and Irrigation — Alberta Farm Input Prices",
-   "dataset": "Ya integrada (55 series en el catalogo unificado)",
+   "dataset": "Ya integrada (54 series en el catalogo unificado)",
    "products": [
     "barley",
     "cattle",
@@ -10417,7 +10411,7 @@
    "country": "US",
    "scope": "integrated",
    "institution": "USDA National Agricultural Statistics Service (Quick Stats)",
-   "dataset": "Ya integrada (1123 series en el catalogo unificado)",
+   "dataset": "Ya integrada (1120 series en el catalogo unificado)",
    "products": [
     "barley",
     "butter",
