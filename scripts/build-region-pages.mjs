@@ -260,28 +260,61 @@ const NS = {
   fr: { out: (y, v, p) => 'Production agricole en ' + y + ' : ' + v + (p ? ' (' + p + ')' : ''), ag: (v, p) => 'Exportations agroalimentaires : ' + v + (p ? ' (' + p + ')' : ''), cash: (y, v, n) => 'Recettes agricoles en espèces en ' + y + ' : ' + v + (n ? ' ; revenu net, ' + n : '') + '.', dr: (d, p, q) => 'Sécheresse modérée ou pire le ' + d + ' : ' + p + ' de la superficie' + (q ? ' (avant : ' + q + ')' : ''), mix: (a, b) => 'La part principale : ' + a + (b ? ' ; premier poste, ' + b : '') + '.', top: (n, v, y) => 'Culture la plus étendue : ' + n + ', ' + v + ' (' + y + ').', land: (n, v) => 'Groupe de cultures le plus étendu : ' + n + ' (' + v + ').', uaa: (v, y) => 'Surface agricole utilisée : ' + v + ' (' + y + ').', cof: (v, d, p) => 'Bovins à l’engraissement : ' + v + ' (' + d + '), ' + p + ' sur un an.', auTop: (n, v, p) => 'Premier produit : ' + n + ' (' + v + ', ' + p + ').', farms: (n, y, a) => 'Exploitations : ' + n + ' (' + y + ')' + (a ? ', ' + a + ' ha en moyenne' : '') + '.', rank: (k, h) => ', ' + k + ' parmi les ' + h + ' avec données' },
   it: { out: (y, v, p) => 'Produzione agricola nel ' + y + ': ' + v + (p ? ' (' + p + ')' : ''), ag: (v, p) => 'Esportazioni agroalimentari: ' + v + (p ? ' (' + p + ')' : ''), cash: (y, v, n) => 'Ricavi agricoli in contanti nel ' + y + ': ' + v + (n ? '; reddito netto, ' + n : '') + '.', dr: (d, p, q) => 'Siccità moderata o peggiore il ' + d + ': ' + p + ' della superficie' + (q ? ' (prima: ' + q + ')' : ''), mix: (a, b) => 'La quota maggiore è ' + a + (b ? '; prima voce, ' + b : '') + '.', top: (n, v, y) => 'Coltura con più superficie: ' + n + ', ' + v + ' (' + y + ').', land: (n, v) => 'Gruppo di colture più esteso: ' + n + ' (' + v + ').', uaa: (v, y) => 'Superficie agricola utilizzata: ' + v + ' (' + y + ').', cof: (v, d, p) => 'Bovini in ingrasso: ' + v + ' (' + d + '), ' + p + ' in un anno.', auTop: (n, v, p) => 'Primo prodotto: ' + n + ' (' + v + ', ' + p + ').', farms: (n, y, a) => 'Aziende: ' + n + ' (' + y + ')' + (a ? ', ' + a + ' ha in media' : '') + '.', rank: (k, h) => ', ' + k + ' tra le ' + h + ' con dati' }
 };
-function narr(c, r, lg, F, rank, rn) {
+// cuatro cifras grandes arriba: solo datos de la propia region; lo que sale aqui no se repite en "En pocas palabras"
+const KP = {
+  es: { out: 'Producción agraria', ag: 'Exportaciones agroalimentarias', cash: 'Ingresos agrarios', net: 'renta neta', yoy: 'en un año', uaa: 'Superficie agraria útil', top: 'cultivo con más superficie', arTop: 'cultivo con más producción', sown: 'Superficie sembrada', forest: 'Bosque plantado', cattle: 'Vacuno', cof: 'Vacuno en cebadero', ofx: 'de las exportaciones', farms: 'Explotaciones', dr: 'Sequía moderada o peor', area: 'de la superficie', of: 'de', rank: { out: 'Puesto en producción', au: 'Puesto en exportaciones', dr: 'Puesto en sequía', ar: 'Puesto en soja' } },
+  en: { out: 'Agricultural output', ag: 'Agri-food exports', cash: 'Farm cash receipts', net: 'net income', yoy: 'in a year', uaa: 'Agricultural area', top: 'largest crop by area', arTop: 'largest crop by output', sown: 'Sown area', forest: 'Planted forest', cattle: 'Cattle', cof: 'Cattle on feed', ofx: 'of exports', farms: 'Holdings', dr: 'Moderate drought or worse', area: 'of the area', of: 'of', rank: { out: 'Rank by output', au: 'Rank by exports', dr: 'Drought rank', ar: 'Soybean rank' } },
+  fr: { out: 'Production agricole', ag: 'Exportations agroalimentaires', cash: 'Recettes agricoles', net: 'revenu net', yoy: 'sur un an', uaa: 'Surface agricole utilisée', top: 'culture la plus étendue', arTop: 'culture la plus produite', sown: 'Surface semée', forest: 'Forêt plantée', cattle: 'Bovins', cof: 'Bovins à l’engraissement', ofx: 'des exportations', farms: 'Exploitations', dr: 'Sécheresse modérée ou pire', area: 'de la superficie', of: 'sur', rank: { out: 'Rang en production', au: 'Rang à l’export', dr: 'Rang sécheresse', ar: 'Rang en soja' } },
+  it: { out: 'Produzione agricola', ag: 'Esportazioni agroalimentari', cash: 'Ricavi agricoli', net: 'reddito netto', yoy: 'in un anno', uaa: 'Superficie agricola utilizzata', top: 'coltura più estesa', arTop: 'coltura più prodotta', sown: 'Superficie seminata', forest: 'Bosco piantato', cattle: 'Bovini', cof: 'Bovini in ingrasso', ofx: 'delle esportazioni', farms: 'Aziende', dr: 'Siccità moderata o peggiore', area: 'della superficie', of: 'su', rank: { out: 'Posizione per produzione', au: 'Posizione per export', dr: 'Posizione per siccità', ar: 'Posizione per soia' } }
+};
+function kpis(c, r, lg, F, rank) {
+  const X = F.X || {}, t = S[lg], n = NT[lg], f = mk(lg), W = KP[lg], li = LI[lg], mi = { es: 0, en: 1, fr: 2, it: 3 }[lg];
+  const d = iso => { const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(iso || ''); if (!m) return String(iso); return new Intl.DateTimeFormat(LOC[lg], m[3] ? { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' } : { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(Date.UTC(+m[1], +m[2] - 1, +(m[3] || 1)))); };
+  const T = (key, label, value, unit, note) => ({ key, label, value, unit: unit || '', note: String(note || '') });
+  const t1 = X.out ? T('out', W.out, f.nf(X.out.v), t.eur, X.out.y + (X.out.yoy != null ? ', ' + f.pct(X.out.yoy) + ' ' + W.yoy : ''))
+    : X.ag ? T('ag', W.ag, f.nf(X.ag.v), t.aud, (X.y || '') + (X.ag.yoy != null ? ', ' + f.pct(X.ag.yoy) + ' ' + W.yoy : ''))
+    : X.cash ? T('cash', W.cash, f.nf(X.cash.v), t.cad, X.cash.y + (X.cash.net != null ? ', ' + W.net + ' ' + f.nf(X.cash.net) + ' ' + t.cad : ''))
+    : X.arTop ? T('arTop', ARN[X.arTop.k][mi], X.arTop.prod >= 1e6 ? f.nf(X.arTop.prod / 1e6, 1) : f.nf(X.arTop.prod, 0), X.arTop.prod >= 1e6 ? 'Mt' : 't', W.arTop + ', ' + X.arTop.c + (X.arTop.share != null ? ' (' + f.nf(X.arTop.share, 1) + ' % ' + ({ es: 'nacional', en: 'of national', fr: 'du national', it: 'del nazionale' })[lg] + ')' : ''))
+    : X.cattle != null ? T('cattle', W.cattle, f.nf(X.cattle, 0), '', X.y) : null;
+  const t2 = X.uaa ? T(X.cropTop ? 'area' : 'uaa', W.uaa, f.nf(X.uaa.v), t.hth, X.uaa.y)
+    : X.top ? T('top', X.top.name, X.top.unit === 'acres' && X.top.a >= 1e6 ? f.nf(X.top.a / 1e6, 1) : f.nf(X.top.a), X.top.unit === 'acres' ? (X.top.a >= 1e6 ? 'M acres' : 'acres') : t.hth, W.top + ', ' + X.top.yr)
+    : X.arTop && X.arTop.sown ? T('sown', W.sown, f.nf(X.arTop.sown, 0), 'ha', X.arTop.c)
+    : X.forest ? T('forest', W.forest, f.nf(X.forest, 0), 'ha', D.uy.forest.year) : null;
+  let t3 = null;
+  if (X.an) { const it = X.an.items.slice().sort((a, b) => b.v - a.v); t3 = T('an', EAN[it[0].k][li], f.nf(it[0].v), t.headk, X.an.y + (it.length > 1 ? '; ' + it.slice(1).map(z => EAN[z.k][li].toLowerCase() + ' ' + f.nf(z.v)).join(', ') : '')); }
+  else if (X.cof) t3 = T('cof', W.cof, f.nf(X.cof.cur), t.kh, d(X.cof.date) + ', ' + f.pct((X.cof.cur / X.cof.ago - 1) * 100) + ' ' + W.yoy);
+  else if (X.auTop) t3 = T('auTop', TAU[lg][AUK[X.auTop.k]], f.nf(X.auTop.v), t.aud, f.nf(X.auTop.share, 0) + ' % ' + W.ofx);
+  const rk = rank && rank.n >= 3 && W.rank[rank.metric] ? rank : null;
+  const out = [t1, t2, t3].filter(Boolean);
+  if (X.dr && out.length < (rk ? 3 : 4)) out.push(T('dr', W.dr, f.nf(X.dr.v, 1), '%', W.area + ', ' + d(X.dr.date)));
+  if (X.farms && out.length < (rk ? 3 : 4)) out.push(T('farms', W.farms, f.nf(X.farms.hld, 0), '', X.farms.y));
+  if (rk) out.push(T('rank', W.rank[rk.metric], rk.k + ' ' + W.of + ' ' + rk.n, '', n.rkIn(t.heads[c] || '').trim() + (rk.metric === 'dr' ? ' ' + n.rkDr : '')));
+  if (out.length < 2) return { html: '', used: {} };
+  const used = {}; out.forEach(k => { used[k.key] = 1; });
+  return { used, html: '    <div class="di-kpis">\n' + out.map(k => '      <div class="di-kpi' + (k.key === 'rank' ? ' di-kpi-rank' : '') + '"><span class="di-kpi-label">' + esc(k.label) + '</span><span class="di-kpi-value">' + esc(k.value) + (k.unit ? ' <small>' + esc(k.unit) + '</small>' : '') + '</span><span class="di-kpi-note">' + esc(k.note) + '</span></div>').join('\n') + '\n    </div>\n' };
+}
+function narr(c, r, lg, F, rank, rn, used) {
   const X = F.X || {}, t = S[lg], n = NT[lg], f = mk(lg), mo = (lg === 'es' ? ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'] : lg === 'en' ? ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] : lg === 'fr' ? ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'] : ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic']);
   const d = iso => { const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(iso || ''); return m ? (m[3] ? (lg === 'en' ? mo[+m[2] - 1] + ' ' + +m[3] + ', ' : +m[3] + ' ' + mo[+m[2] - 1] + ' ') + m[1] : mo[+m[2] - 1] + ' ' + m[1]) : String(iso); };
   const ha = t.hth;
-  const S4 = NS[lg], li = LI[lg], o2 = [], rk = rank && rank.n >= 3 ? rank : null;
+  const S4 = NS[lg], li = LI[lg], o2 = [], U = used || {}, rk = rank && rank.n >= 3 && !U.rank ? rank : null;
   const tail = m => rk && rk.metric === m ? S4.rank(n.rk(rk.k, rk.n), (t.heads[c] || '').toLowerCase()) + (m === 'dr' ? ' ' + n.rkDr : '') : '';
   const low = k => EL[k][li].toLowerCase(), pc = v => f.nf(v, 0) + ' %';
-  if (X.out) o2.push(S4.out(X.out.y, f.nf(X.out.v) + ' ' + t.eur, X.out.yoy != null ? f.pct(X.out.yoy) : '') + tail('out') + '.');
-  if (X.ag) o2.push(S4.ag(f.nf(X.ag.v) + ' ' + t.aud, X.ag.yoy != null ? f.pct(X.ag.yoy) : '') + tail('au') + '.');
-  if (X.cash) o2.push(S4.cash(X.cash.y, f.nf(X.cash.v) + ' ' + t.cad, X.cash.net != null ? f.nf(X.cash.net) + ' ' + t.cad : ''));
-  if (X.dr) o2.push(S4.dr(d(X.dr.date), f.nf(X.dr.v, 1) + ' %', X.dr.prev != null ? f.nf(X.dr.prev, 1) + ' %' : '') + tail('dr') + '.');
+  if (!U.out && X.out) o2.push(S4.out(X.out.y, f.nf(X.out.v) + ' ' + t.eur, X.out.yoy != null ? f.pct(X.out.yoy) : '') + tail('out') + '.');
+  if (!U.ag && X.ag) o2.push(S4.ag(f.nf(X.ag.v) + ' ' + t.aud, X.ag.yoy != null ? f.pct(X.ag.yoy) : '') + tail('au') + '.');
+  if (!U.cash && X.cash) o2.push(S4.cash(X.cash.y, f.nf(X.cash.v) + ' ' + t.cad, X.cash.net != null ? f.nf(X.cash.net) + ' ' + t.cad : ''));
+  if (!U.dr && X.dr) o2.push(S4.dr(d(X.dr.date), f.nf(X.dr.v, 1) + ' %', X.dr.prev != null ? f.nf(X.dr.prev, 1) + ' %' : '') + tail('dr') + '.');
   if (X.mix && X.mix.length) { const big = X.mix.slice().sort((a, b) => b.pct - a.pct)[0]; o2.push(S4.mix(low(big.k) + ' (' + pc(big.pct) + ')', X.mixTop ? low(X.mixTop.k) + ' (' + pc(X.mixTop.pct) + ')' : '')); }
-  if (X.auTop) o2.push(S4.auTop(TAU[lg][AUK[X.auTop.k]].toLowerCase(), f.nf(X.auTop.v) + ' ' + t.aud, pc(X.auTop.share)));
-  if (X.top) o2.push(S4.top(X.top.name.toLowerCase(), f.nf(X.top.a) + ' ' + (X.top.unit === 'acres' ? 'acres' : ha), X.top.yr));
-  if (X.arTop) o2.push(NT2[lg].ar(ARN[X.arTop.k][{ es: 0, en: 1, fr: 2, it: 3 }[lg]], X.arTop, f).split(/\. (?=[A-ZÀ-Ý])/)[0].replace(/\.?$/, '.'));
+  if (!U.auTop && X.auTop) o2.push(S4.auTop(TAU[lg][AUK[X.auTop.k]].toLowerCase(), f.nf(X.auTop.v) + ' ' + t.aud, pc(X.auTop.share)));
+  if (!U.top && X.top) o2.push(S4.top(X.top.name.toLowerCase(), f.nf(X.top.a) + ' ' + (X.top.unit === 'acres' ? 'acres' : ha), X.top.yr));
+  if (!U.arTop && X.arTop) o2.push(NT2[lg].ar(ARN[X.arTop.k][{ es: 0, en: 1, fr: 2, it: 3 }[lg]], X.arTop, f).split(/\. (?=[A-ZÀ-Ý])/)[0].replace(/\.?$/, '.'));
   if (rk && rk.metric === 'ar') o2.push(n.rkOf(rn, n.rkMet.ar + n.rkIn(t.heads[c] || ''), n.rk(rk.k, rk.n)));
-  if (X.uaa) o2.push(X.cropTop ? S4.land(EC[X.cropTop.k][li].toLowerCase(), f.nf(X.cropTop.a) + ' ' + ha) : S4.uaa(f.nf(X.uaa.v) + ' ' + ha, X.uaa.y));
-  if (X.an) o2.push(NT2[lg].an(X.an.items.map(z => EAN[z.k][li].toLowerCase() + ' ' + f.nf(z.v)), X.an.y, t.headk));
-  if (X.cof) o2.push(S4.cof(f.nf(X.cof.cur) + ' ' + t.kh, d(X.cof.date), f.pct((X.cof.cur / X.cof.ago - 1) * 100)));
-  if (X.farms) o2.push(S4.farms(f.nf(X.farms.hld, 0), X.farms.y, X.farms.ha ? f.nf(X.farms.ha / X.farms.hld, 1) : ''));
+  if (!U.uaa && X.uaa) o2.push(X.cropTop ? S4.land(EC[X.cropTop.k][li].toLowerCase(), f.nf(X.cropTop.a) + ' ' + ha) : S4.uaa(f.nf(X.uaa.v) + ' ' + ha, X.uaa.y));
+  if (!U.an && X.an) o2.push(NT2[lg].an(X.an.items.map(z => EAN[z.k][li].toLowerCase() + ' ' + f.nf(z.v)), X.an.y, t.headk));
+  if (!U.cof && X.cof) o2.push(S4.cof(f.nf(X.cof.cur) + ' ' + t.kh, d(X.cof.date), f.pct((X.cof.cur / X.cof.ago - 1) * 100)));
+  if (!U.farms && X.farms) o2.push(S4.farms(f.nf(X.farms.hld, 0), X.farms.y, X.farms.ha ? f.nf(X.farms.ha / X.farms.hld, 1) : ''));
   if (X.dr && !X.dr.monthly && X.dr.max != null) o2.push(n.drMax(X.dr, f, d));
-  return o2.length >= 2 || (o2.length && rk) ? o2.slice(0, 4) : [];
+  return o2.length >= 2 || (o2.length && (rk || used && Object.keys(used).length)) ? o2.slice(0, 4) : [];
 }
 /* ---- paginas ---- */
 const STATIC = {};   // c -> region -> 'pais/slug' de la pagina estatica en espanol (el seo-gate quita las que quedan en noindex)
@@ -386,7 +419,8 @@ for (const c of CORDER) {
         { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Dehesa Index', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: cname, item: urlR(lg, c) }, { '@type': 'ListItem', position: 3, name: rn, item: url }] }] };
       let h = head(lg, title, desc, url, alt, ld, up);
       h += '    <div class="di-page-head"><h1>' + esc(t.h1(rn, cname)) + '</h1><p>' + esc(t.lead(rn, cname, F.head, t.kindS[c])) + '</p></div>\n';
-      { const NR = narr(c, r, lg, F, RK[r], rn); if (NR.length) h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(NT[lg].head) + '</h2>\n    <p>' + NR.map(esc).join(' ') + '</p>\n    <p class="di-movers-hint" style="margin:-4px 0 8px">' + esc(NT[lg].src) + '</p>\n'; }
+      const KPI = kpis(c, r, lg, F, RK[r]); h += KPI.html;
+      { const NR = narr(c, r, lg, F, RK[r], rn, KPI.used); if (NR.length) h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(NT[lg].head) + '</h2>\n    <p>' + NR.map(esc).join(' ') + '</p>\n    <p class="di-movers-hint" style="margin:-4px 0 8px">' + esc(NT[lg].src) + '</p>\n'; }
       for (const b of F.B.map((x, i) => [x, i]).sort((a, c) => (BRANK[a[0].k] ?? 65) - (BRANK[c[0].k] ?? 65) || a[1] - c[1]).map(x => x[0])) h += '    <h2 style="font-size:17px;margin:18px 0 6px">' + esc(t.tbl[b.k]) + '</h2>\n    ' + table(b.cols, b.rows) + (b.note ? '\n    <p class="di-movers-hint" style="margin:-4px 0 8px">' + esc(b.note) + '</p>' : '') + '\n';
       h += companiesBlock(c, r, lg, rn, up);
       h += giBlock(c, r, lg, rn, up);

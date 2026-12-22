@@ -3260,3 +3260,13 @@ a.di-nav-chip { min-width: 0; gap: 7px; padding-left: 10px; padding-right: 10px;
 .di-sec li a { font-weight: 600; font-size: 15px; text-decoration: none; border-bottom: 1px solid var(--border, #c9c1a8); }
 .di-sec li span { display: block; font-size: 13px; line-height: 1.4; color: var(--text-muted, #5f5944); margin-top: 2px; }
 .di-sec [hidden] { display: none; }
+
+/* paginas de region: cifras grandes arriba */
+.di-kpis { display: flex; flex-wrap: wrap; gap: 8px; margin: -10px 0 18px; }
+.di-kpi { flex: 1 1 calc(50% - 8px); min-width: 0; display: flex; flex-direction: column; gap: 3px; padding: 12px; background: var(--surface); border: 1px solid var(--border-strong); border-radius: 10px; }
+.di-kpi-label, .di-kpi-note { font-size: 12.5px; line-height: 1.35; color: var(--text-muted); overflow-wrap: anywhere; }
+.di-kpi-value { font-family: 'Source Serif 4', Georgia, serif; font-size: 27px; font-weight: 700; line-height: 1.12; color: var(--text); }
+.di-kpi-value small { font-size: 14px; font-weight: 600; white-space: nowrap; }
+.di-kpi-rank { background: var(--accent); border-color: var(--accent); }
+.di-kpi-rank .di-kpi-label, .di-kpi-rank .di-kpi-value, .di-kpi-rank .di-kpi-note { color: var(--accent-ink); }
+@media (min-width: 700px) { .di-kpi { flex-basis: 0; } }
