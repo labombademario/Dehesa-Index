@@ -17,7 +17,7 @@ const urls = []; sm.replace(MARK, (all, a, name, body) => { body.split('\n').for
 const info = new Map();
 for (const u of urls) { let h; try { h = fs.readFileSync(fileOf(u), 'utf8'); } catch (e) { continue; } info.set(u, { h, q: pageQuality(h) }); }
 const leaf = u => info.get(u).q.rows > 0;
-const ok = new Set(); for (const [u, i] of info) if (leaf(u) && !isThinLeaf(i.q, u)) ok.add(u);
+const ok = new Set(); for (const [u, i] of info) if (leaf(u) && !isThinLeaf(i.q, u, i.h)) ok.add(u);
 for (const [u, i] of info) {       // hubs: enlaces relativos a hojas indexables
   if (leaf(u)) continue;
   const base = new URL(u), art = (/<article[\s\S]*?<\/article>/.exec(i.h) || [i.h])[0];

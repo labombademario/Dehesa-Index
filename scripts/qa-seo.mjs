@@ -59,7 +59,7 @@ let gated = 0;
 for (const dir of ['datos', 'precios', 'regiones', 'en/regions', 'fr/regions', 'it/regioni', 'en/prices', 'fr/prix', 'it/prezzi', 'denominaciones', 'en/designations', 'fr/appellations', 'it/denominazioni']) {
   const walk = async d => { for (const e of await readdir(path.join(root, d), { withFileTypes: true })) { const rel = d + '/' + e.name; if (e.isDirectory()) { await walk(rel); continue; } if (e.name !== 'index.html') continue;
     const h = await readFile(path.join(root, rel), 'utf8'), u = ORIGIN + '/' + d + '/', q = pageQuality(h); if (q.rows === 0) continue;   // los hubs (sin tabla) se evaluan por sus enlaces
-    const thin = isThinLeaf(q, u), no = h.includes(NOINDEX), inSm = locs.includes(u);
+    const thin = isThinLeaf(q, u, h), no = h.includes(NOINDEX), inSm = locs.includes(u);
     ok(thin === no, rel + ': ' + (thin ? 'pocos datos (' + q.rows + ' filas, ' + q.words + ' palabras) pero sin noindex' : 'con datos suficientes pero con noindex')); ok(!(thin && inSm), rel + ': pocos datos y en el sitemap'); if (thin) gated++; } };
   await walk(dir);
 }

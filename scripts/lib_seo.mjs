@@ -46,4 +46,18 @@ export function pageQuality(html) {
   const words = art.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
   return { rows, words };
 }
-export function isThinLeaf(q, u) { const g = isProduct(u) ? GATE.product : GATE; return q.rows < g.minRows || q.words < g.minWords; }
+/* 22-dic-2026 (caida en Google desde el 27-oct): fichas flojas fuera del indice. Siguen en la web. Para deshacerlo, borrar isWeakSheet y regenerar.
+   - datos/<cc>-<grupo>/: WEAK.maxRows series o menos, o el periodo mas reciente de la tabla es WEAK.lastYear o anterior.
+   - ficha de denominacion: sin grupo de productores reconocido. */
+export const WEAK = { maxRows: 5, lastYear: 2024 };
+export function isWeakSheet(q, u, html) {
+  if (!html) return false;
+  if (/\/datos\/(en\/)?[^/]+\/$/.test(u)) {
+    const years = [...html.matchAll(/<tr><td>(?:(?!<\/td>)[\s\S])*<\/td><td[^>]*>(?:(?!<\/td>)[\s\S])*<\/td><td>((?:(?!<\/td>)[\s\S])*)<\/td>/g)]
+      .flatMap(m => (m[1].match(/20\d\d/g) || []).map(Number));
+    return q.rows <= WEAK.maxRows || (years.length > 0 && Math.max(...years) <= WEAK.lastYear);
+  }
+  if (/\/(denominaciones|en\/designations)\/[^/]+\/[^/]+\/$/.test(u)) return !/>(Grupo reconocido|Recognised producer group)</.test(html);
+  return false;
+}
+export function isThinLeaf(q, u, html) { const g = isProduct(u) ? GATE.product : GATE; return q.rows < g.minRows || q.words < g.minWords || isWeakSheet(q, u, html); }
