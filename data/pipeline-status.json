@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-23T07:39:00Z",
+ "generatedAt": "2026-12-23T09:10:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 337,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-23T06:03:06.774834+00:00",
   "repoGeneratedAt": "2026-12-23T06:03:06.774834+00:00",
-  "checkedAt": "2026-12-23T07:39:00Z"
+  "checkedAt": "2026-12-23T09:10:00Z"
  },
  "pipelines": [
   {
@@ -239,7 +239,7 @@
    "crons": [
     "50 7 * * *"
    ],
-   "nextRun": "2026-12-23T07:50:00Z",
+   "nextRun": "2026-12-24T07:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -576,7 +576,7 @@
    "crons": [
     "40 7 * * *"
    ],
-   "nextRun": "2026-12-23T07:40:00Z",
+   "nextRun": "2026-12-24T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2189,7 +2189,7 @@
    "crons": [
     "2 8 * * *"
    ],
-   "nextRun": "2026-12-23T08:02:00Z",
+   "nextRun": "2026-12-24T08:02:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2573,7 +2573,7 @@
    "crons": [
     "10 8 2,9,16,23 * *"
    ],
-   "nextRun": "2026-12-23T08:10:00Z",
+   "nextRun": "2027-01-02T08:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2588,7 +2588,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 240.0,
+   "expectedEveryHours": 168.0,
    "consecutiveFailures": 0
   },
   {
@@ -2717,7 +2717,7 @@
    "crons": [
     "30 8 * * *"
    ],
-   "nextRun": "2026-12-23T08:30:00Z",
+   "nextRun": "2026-12-24T08:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3058,7 +3058,7 @@
    "crons": [
     "25 8 * * *"
    ],
-   "nextRun": "2026-12-23T08:25:00Z",
+   "nextRun": "2026-12-24T08:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3082,7 +3082,7 @@
    "crons": [
     "40 7 * * *"
    ],
-   "nextRun": "2026-12-23T07:40:00Z",
+   "nextRun": "2026-12-24T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3538,7 +3538,7 @@
    "crons": [
     "50 7 * * 3"
    ],
-   "nextRun": "2026-12-23T07:50:00Z",
+   "nextRun": "2026-12-30T07:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3658,7 +3658,7 @@
    "crons": [
     "40 7 * * 3"
    ],
-   "nextRun": "2026-12-23T07:40:00Z",
+   "nextRun": "2026-12-30T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4795,7 +4795,7 @@
    "crons": [
     "55 7 * * *"
    ],
-   "nextRun": "2026-12-23T07:55:00Z",
+   "nextRun": "2026-12-24T07:55:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4867,7 +4867,7 @@
    "crons": [
     "55 7 * * 3"
    ],
-   "nextRun": "2026-12-23T07:55:00Z",
+   "nextRun": "2026-12-30T07:55:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4891,7 +4891,7 @@
    "crons": [
     "50 7 * * 3"
    ],
-   "nextRun": "2026-12-23T07:50:00Z",
+   "nextRun": "2026-12-30T07:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4939,7 +4939,7 @@
    "crons": [
     "5 8 * * *"
    ],
-   "nextRun": "2026-12-23T08:05:00Z",
+   "nextRun": "2026-12-24T08:05:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5059,7 +5059,7 @@
    "crons": [
     "58 7 * * *"
    ],
-   "nextRun": "2026-12-23T07:58:00Z",
+   "nextRun": "2026-12-24T07:58:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5640,7 +5640,7 @@
    "crons": [
     "50 8 * * 3"
    ],
-   "nextRun": "2026-12-23T08:50:00Z",
+   "nextRun": "2026-12-30T08:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5664,7 +5664,7 @@
    "crons": [
     "35 8 * * 3"
    ],
-   "nextRun": "2026-12-23T08:35:00Z",
+   "nextRun": "2026-12-30T08:35:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5712,7 +5712,7 @@
    "crons": [
     "10 8 * * *"
    ],
-   "nextRun": "2026-12-23T08:10:00Z",
+   "nextRun": "2026-12-24T08:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5933,7 +5933,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-23T09:10:00Z",
+   "nextRun": "2026-12-23T12:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5984,7 +5984,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-23T06:00:46Z"
+     "lastChange": "2026-12-23T07:43:17Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6351,7 +6351,7 @@
    "crons": [
     "20 8 * * *"
    ],
-   "nextRun": "2026-12-23T08:20:00Z",
+   "nextRun": "2026-12-24T08:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8415,10 +8415,10 @@
    "files": [],
    "last": {
     "conclusion": "success",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-12-23T01:26:23Z",
-    "durationSec": 37,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51218353265"
+    "event": "schedule",
+    "startedAt": "2026-12-23T08:59:29Z",
+    "durationSec": 38,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51292480962"
    },
    "recent": {
     "runs": 10,
@@ -8580,7 +8580,7 @@
    "crons": [
     "37 2,8,14,20 * * *"
    ],
-   "nextRun": "2026-12-23T08:37:00Z",
+   "nextRun": "2026-12-23T14:37:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8590,8 +8590,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51210818295"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -8661,7 +8661,7 @@
    "crons": [
     "40 7 * * 3"
    ],
-   "nextRun": "2026-12-23T07:40:00Z",
+   "nextRun": "2026-12-30T07:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
