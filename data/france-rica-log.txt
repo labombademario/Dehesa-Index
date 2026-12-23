@@ -1,4 +1,4 @@
 descargando https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/RICA-SeriesLongues/RICA_s%C3%A9ries_longues.xlsx
-agreste: intento 1/6 fallido (HTTP Error 400: Bad Request)
-ok 83 indicadores 16 OTEX 24 regiones 72 indicadores en euros constantes 1988 - 2024
+año base de los euros constantes (coincidencias por año, series 4456): [(2025, 4103), (2003, 358), (2004, 356)]
+ok 85 indicadores 16 OTEX 24 regiones 72 indicadores en euros constantes 1988 - 2025
 series de catalogo: 133
