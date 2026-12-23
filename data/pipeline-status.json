@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-23T02:28:00Z",
+ "generatedAt": "2026-12-23T02:46:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
+  "ok": 336,
   "late": 2,
-  "error": 17,
+  "error": 16,
   "not_run": 3,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-22T23:07:04.971610+00:00",
   "repoGeneratedAt": "2026-12-22T23:07:04.971610+00:00",
-  "checkedAt": "2026-12-23T02:28:00Z"
+  "checkedAt": "2026-12-23T02:46:00Z"
  },
  "pipelines": [
   {
@@ -1682,7 +1682,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-23T01:26:55Z"
+     "lastChange": "2026-12-23T02:43:52Z"
     }
    ],
    "last": {
@@ -4396,21 +4396,20 @@
    "nextRun": "2026-12-29T08:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-22T16:42:53Z",
-    "durationSec": 53,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51104952589",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien)"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-23T02:43:19Z",
+    "durationSec": 38,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51230766988"
    },
    "recent": {
     "runs": 10,
     "success": 9,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-fr-saa.yml",
@@ -5898,7 +5897,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-23T01:26:55Z"
+     "lastChange": "2026-12-23T02:43:52Z"
     }
    ],
    "last": {
@@ -5974,7 +5973,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-23T02:14:11Z"
+     "lastChange": "2026-12-23T02:31:02Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8401,7 +8400,7 @@
    "crons": [
     "30 2 * * *"
    ],
-   "nextRun": "2026-12-23T02:30:00Z",
+   "nextRun": "2026-12-24T02:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8570,7 +8569,7 @@
    "crons": [
     "37 2,8,14,20 * * *"
    ],
-   "nextRun": "2026-12-23T02:37:00Z",
+   "nextRun": "2026-12-23T08:37:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
