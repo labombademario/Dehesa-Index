@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T23:04:15Z",
+ "generatedAt": "2026-12-23T05:59:58Z",
  "policy": {
   "doc": "Cola de descubrimiento de fuentes. NO concede licencias ni activa ingestas: el estado se calcula desde data/license-registry.json con scripts/source_gate.py.",
   "states": {
@@ -10411,7 +10411,7 @@
    "country": "US",
    "scope": "integrated",
    "institution": "USDA National Agricultural Statistics Service (Quick Stats)",
-   "dataset": "Ya integrada (1120 series en el catalogo unificado)",
+   "dataset": "Ya integrada (1123 series en el catalogo unificado)",
    "products": [
     "barley",
     "butter",
