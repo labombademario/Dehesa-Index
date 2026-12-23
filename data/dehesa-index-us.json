@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T03:36:56.390Z",
+  "generatedAt": "2026-12-23T16:02:52.312Z",
   "region": "us",
   "base": {
     "period": "2024-10",
@@ -180,7 +180,7 @@
     },
     {
       "product": "urea",
-      "reason": "sin serie verificada"
+      "reason": "historia insuficiente para el periodo del índice"
     },
     {
       "product": "dap",
@@ -451,5 +451,5 @@
     "es": "Índice mensual base 100 = 2024-10. Cada serie verificada se convierte a media mensual y se reexpresa a base 100; cada grupo es la media simple de sus series; el índice es la media ponderada de los grupos (Cereales 33.33, Ganadería 33.33, Lácteos 20, Energía 13.33). Solo usa series REAL de data/latest.json; las series sin historia suficiente se excluyen y se listan. Huecos aislados de un mes en el origen se rellenan con el mes anterior y se declaran en gapFilledMonths. No mezcla monedas: cada serie se reexpresa en su propia unidad (números índice), por lo que es una medida de evolución, no un precio. No es asesoramiento financiero.",
     "en": "Monthly index, base 100 = 2024-10. Each verified series is converted to a monthly average and rebased to 100; each group is the simple mean of its series; the index is the weighted mean of groups (Cereals 33.33, Livestock 33.33, Dairy 20, Energy 13.33). It uses only verified series from data/latest.json; series without enough history are excluded and listed. Each series is rebased in its own unit, so it measures evolution, not a price. Not financial advice."
   },
-  "limits": "Solo EE. UU. (USDA NASS, USDA AMS, EIA). Sin grupo de fertilizantes: no hay serie verificada de fertilizantes de EE. UU. (la urea de DTN no tiene licencia pública); el resto de pesos se reescala. Cordero no tiene serie mensual de NASS. Petróleo WTI en lugar de Brent. Base 2024-10 (la de la UE) porque la harina de soja de AMS solo tiene historia desde sep-2024."
+  "limits": "Solo EE. UU. (USDA NASS, USDA AMS, EIA). Sin grupo de fertilizantes: no hay serie verificada de fertilizantes de EE. UU. (la urea de Illinois es de un solo estado y no llega al periodo base); el resto de pesos se reescala. Cordero no tiene serie mensual de NASS. Petróleo WTI en lugar de Brent. Base 2024-10 (la de la UE) porque la harina de soja de AMS solo tiene historia desde sep-2024."
 }

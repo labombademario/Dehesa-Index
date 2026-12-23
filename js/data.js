@@ -507,10 +507,10 @@
       id: 'fertilizantes', nameKey: 'fertilizantes',
       products: [
         { nameKey: 'urea', imperialUnitKey: 'ton_corta', imperialKgPerUnit: 907.185, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
-          us: { price: 489, changePct: 0.6, history: [470, 475, 480, 478, 482, 486, 489], currency: 'USD', kgPerUnit: 907.185 },
+          us: { price: 770, changePct: 0, history: [752.5,752.5,752.5,722,722,722,770,770,770,770,770,770], currency: 'USD', kgPerUnit: 907.185 },
           eu: { price: 414.4, changePct: -1.3333, history: [392.5,415.4,472.0,725.6,856.9,770.5,453.1,400.0,390.0,407.5,420.0,414.4], currency: 'USD', kgPerUnit: 1000},
           uk: { price: 476.00, changePct: 0.5, history: [465, 468, 470, 472, 474, 475, 476], currency: 'GBP', kgPerUnit: 1000 },
-          quoteTypes: { us: { type: 'indice', market: 'Sin fuente verificada' }, eu: { type: 'referencia', market: 'Banco Mundial' }, uk: { type: 'indice', market: 'AHDB (urea granulada 46% N, cotización media GB)' } } },
+          quoteTypes: { us: { type: 'referencia', market: 'USDA AMS (urea 46-0-0, Illinois, distribuidor)' }, eu: { type: 'referencia', market: 'Banco Mundial' }, uk: { type: 'indice', market: 'AHDB (urea granulada 46% N, cotización media GB)' } } },
         { nameKey: 'dap', imperialUnitKey: 'ton_corta', imperialKgPerUnit: 907.185, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
           us: { price: 735, changePct: 0.7, history: [710, 715, 720, 722, 725, 730, 735], currency: 'USD', kgPerUnit: 907.185 },
           eu: { price: 741, changePct: 0.4065, history: [604, 600, 605, 658, 697, 709, 722, 729, 731, 734, 738, 741], currency: 'EUR', kgPerUnit: 1000 },
@@ -812,9 +812,10 @@
       status: 'verified', verifiedAt: '2026-12-17T18:54:01.497Z'
     },
     'fertilizantes-urea-us': {
-      sourceId: 'dtn_fertilizer', frequency: 'weekly',
-      methodology: 'PENDIENTE: la ficha muestra 489 USD/ton corta, pero DTN publicó el 23/09/2026 un promedio de 659 USD/ton para urea, observado el 14–18/09/2026. DTN no define “ton” en ese registro; no equipararlo a tonelada métrica ni al valor visible sin reconciliar la unidad y el período.',
-      comparability: 'directional', observationDate: null, publicationDate: null, status: 'pending', verifiedAt: null
+      sourceId: 'usda_ams_mars', frequency: 'weekly',
+      methodology: 'USDA AMS Market News, Illinois Production Cost Report (informe 3195, quincenal): precio medio de la urea 46-0-0 declarado por distribuidores de Illinois, FOB. Es el precio de Illinois, no la media de EE. UU. El informe solo indica «dolares por tonelada»; se trata como tonelada corta (2.000 lb), la habitual en EE. UU. La fecha de observacion y de publicacion es la del informe.',
+      comparability: 'directional', observationDate: '2026-12-11', publicationDate: '2026-12-11',
+      status: 'verified', verifiedAt: '2026-12-23T15:00:24Z'
     },
     'fertilizantes-urea-eu': {
       sourceId: 'world_bank', frequency: 'monthly',

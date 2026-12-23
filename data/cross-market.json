@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-23T03:36:56.286Z",
+  "generatedAt": "2026-12-23T16:02:52.188Z",
   "methodology": {
     "method": "Pearson correlation of period returns on common dates after tested lag offsets.",
     "minimumPeriods": 6,
@@ -116,6 +116,60 @@
       "interpretation": "Asociación estadística descriptiva en cambios; no es una predicción ni demuestra causalidad.",
       "coverageStart": "2012-09-01",
       "coverageEnd": "2026-10-01"
+    },
+    {
+      "id": "fertiliser_to_cereal__urea|us|usda_ams_mars|weekly__maiz|eu|eu_agrifood|weekly",
+      "label": "Fertilizante → cereal",
+      "seriesA": {
+        "product": "urea",
+        "region": "us",
+        "sourceId": "usda_ams_mars"
+      },
+      "seriesB": {
+        "product": "maiz",
+        "region": "eu",
+        "sourceId": "eu_agrifood"
+      },
+      "frequency": "weekly",
+      "lagPeriods": 1,
+      "commonPeriods": 23,
+      "window": "12–23 periods",
+      "correlationReturns": -0.1849,
+      "direction": "negative",
+      "strength": "weak",
+      "confidence": "low",
+      "confidenceScore": 15,
+      "hypothesis": "La variación del coste del fertilizante y la variación del cereal pueden mostrar co-movimiento con rezagos, pero la relación depende de mercado, estructura de costes y otras variables.",
+      "interpretation": "Asociación estadística descriptiva en cambios; no es una predicción ni demuestra causalidad.",
+      "coverageStart": "2025-01-01",
+      "coverageEnd": "2026-12-01"
+    },
+    {
+      "id": "fertiliser_to_cereal__urea|us|usda_ams_mars|weekly__trigo|eu|eu_agrifood|weekly",
+      "label": "Fertilizante → cereal",
+      "seriesA": {
+        "product": "urea",
+        "region": "us",
+        "sourceId": "usda_ams_mars"
+      },
+      "seriesB": {
+        "product": "trigo",
+        "region": "eu",
+        "sourceId": "eu_agrifood"
+      },
+      "frequency": "weekly",
+      "lagPeriods": 1,
+      "commonPeriods": 23,
+      "window": "12–23 periods",
+      "correlationReturns": -0.3549,
+      "direction": "negative",
+      "strength": "weak",
+      "confidence": "low",
+      "confidenceScore": 28,
+      "hypothesis": "La variación del coste del fertilizante y la variación del cereal pueden mostrar co-movimiento con rezagos, pero la relación depende de mercado, estructura de costes y otras variables.",
+      "interpretation": "Asociación estadística descriptiva en cambios; no es una predicción ni demuestra causalidad.",
+      "coverageStart": "2025-01-01",
+      "coverageEnd": "2026-12-01"
     },
     {
       "id": "energy_to_cereal__eurostat_energy_input_index|eu|eurostat|quarterly__eurostat_cereals_output_index|eu|eurostat|quarterly",

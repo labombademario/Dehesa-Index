@@ -1,14 +1,14 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T13:42:35.170Z",
+  "generatedAt": "2026-12-23T16:02:51.496Z",
   "scope": {
-    "latestObservations": 209,
-    "historyObservations": 49613,
-    "verified": 209,
+    "latestObservations": 210,
+    "historyObservations": 49639,
+    "verified": 210,
     "pending": 0,
     "stale": 3,
     "freshness": {
-      "FRESH": 65,
+      "FRESH": 66,
       "LIVE": 140,
       "DELAYED": 2,
       "HISTORICAL": 1,
@@ -3348,6 +3348,22 @@
       "frequency": "monthly",
       "historyPoints": 563,
       "ageDays": 23,
+      "freshness": "FRESH",
+      "stale": false
+    },
+    {
+      "id": "di_fertilizantes_urea_us",
+      "product": "urea",
+      "region": "us",
+      "sourceId": "usda_ams_mars",
+      "status": "verified",
+      "comparability": "directional",
+      "observationDate": "2026-12-11",
+      "publicationDate": "2026-12-11",
+      "verifiedAt": "2026-12-23T15:00:24Z",
+      "frequency": "weekly",
+      "historyPoints": 26,
+      "ageDays": 12,
       "freshness": "FRESH",
       "stale": false
     },

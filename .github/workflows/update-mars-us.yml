@@ -34,6 +34,9 @@ jobs:
       - name: Update AMS nonfat dry milk (US)
         run: bash scripts/annotate-failure.sh node scripts/update-ams-nfdm.mjs
 
+      - name: Urea de Illinois (USDA AMS, informe 3195 ya descargado)
+        run: bash scripts/annotate-failure.sh python3 scripts/update-us-urea.py
+
       - uses: ./.github/actions/price-engine
       - name: Publicar
         uses: ./.github/actions/publish

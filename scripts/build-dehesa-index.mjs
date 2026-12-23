@@ -28,7 +28,7 @@ const REGIONS={
  {id:'pienso',weight:15,members:['harina_soja']},
  {id:'fertilizantes',weight:10,members:['urea','dap','potasa']},
  {id:'energia',weight:10,members:['diesel','petroleo_wti','gas_natural']}
- ],limits:'Solo EE. UU. (USDA NASS, USDA AMS, EIA). Sin grupo de fertilizantes: no hay serie verificada de fertilizantes de EE. UU. (la urea de DTN no tiene licencia pública); el resto de pesos se reescala. Cordero no tiene serie mensual de NASS. Petróleo WTI en lugar de Brent. Base 2024-10 (la de la UE) porque la harina de soja de AMS solo tiene historia desde sep-2024.'}
+ ],limits:'Solo EE. UU. (USDA NASS, USDA AMS, EIA). Sin grupo de fertilizantes: no hay serie verificada de fertilizantes de EE. UU. (la urea de Illinois es de un solo estado y no llega al periodo base); el resto de pesos se reescala. Cordero no tiene serie mensual de NASS. Petróleo WTI en lugar de Brent. Base 2024-10 (la de la UE) porque la harina de soja de AMS solo tiene historia desde sep-2024.'}
 };
 const BASE='2024-10'; // primer mes completo con todas las series semanales
 const pad=n=>String(n).padStart(2,'0');

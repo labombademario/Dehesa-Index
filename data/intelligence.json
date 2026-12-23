@@ -1,6 +1,6 @@
 {
   "schemaVersion": "2.0",
-  "generatedAt": "2026-12-23T03:36:55.832Z",
+  "generatedAt": "2026-12-23T16:02:51.715Z",
   "engine": "Dehesa Intelligence Engine 2.0",
   "methodology": {
     "noSyntheticSeries": true,
@@ -3535,6 +3535,25 @@
       "periodChangePct": 9.428129829984556,
       "yoyPct": null,
       "volatility": 0.10487137308816256,
+      "points": 26,
+      "coverageStart": "2024-11-01",
+      "coverageEnd": "2026-12-01",
+      "status": "verified",
+      "comparability": "directional"
+    },
+    {
+      "id": "di_fertilizantes_urea_us",
+      "product": "urea",
+      "region": "us",
+      "sourceId": "usda_ams_mars",
+      "frequency": "weekly",
+      "unit": "ton_corta",
+      "currency": "USD",
+      "latest": 770,
+      "observationDate": "2026-12-01",
+      "periodChangePct": 0,
+      "yoyPct": null,
+      "volatility": 0.09381249302246991,
       "points": 26,
       "coverageStart": "2024-11-01",
       "coverageEnd": "2026-12-01",
