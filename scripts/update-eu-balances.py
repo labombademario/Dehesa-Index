@@ -6,7 +6,7 @@ import sys, tempfile, time, urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_supply_balances as B
-URL = "https://circabc.europa.eu/sd/a/2f20cdb4-6113-48d8-9990-b1ac7edd2e2a/Cereals_bs_EUROPA_EU.xlsx"
+URL = "https://circabc.europa.eu/rest/download/2f20cdb4-6113-48d8-9990-b1ac7edd2e2a"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; Dehesa-Index-data-bot/1.0; +https://dehesaindex.com)"}
 def download():
     last = None
