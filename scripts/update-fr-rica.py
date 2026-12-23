@@ -4,7 +4,7 @@
 
 Fuente: libro «RICA series longues» (ficha disaron/RICA-SeriesLongues). Explotaciones de Francia metropolitana con produccion bruta estandar (PBS) > 25 000 EUR
 (15 000 EUR en los DROM). Cada fila es orientacion tecnico-economica (OTEX) x clase de dimension economica (CDEX) x indicador (83), una columna por año.
-- national.json: Francia metropolitana, OTEX x CDEX, EUR corrientes (todos los indicadores) y EUR constantes de 2024 (solo los indicadores que cambian con la inflacion).
+- national.json: Francia metropolitana, OTEX x CDEX, EUR corrientes (todos los indicadores) y EUR constantes del año base que publica Agreste (solo los indicadores que cambian con la inflacion).
 - regional.json: antiguas regiones (22) x OTEX, todas las clases, EUR corrientes, indicadores clave.
 - by-size.json: antiguas regiones x clase, todas las OTEX, EUR corrientes, indicadores clave.
 Una celda vacia es null: el RICA no la difunde si hay menos de 20 explotaciones en la muestra. Nada se estima. Si la descarga falla se conserva lo publicado."""
@@ -171,6 +171,22 @@ def main():
         if curmap.get(k) != v:
             put(conn, [k[0], k[1], k[2]], v)
             changed.add(ind_id[ind])
+    # año base de los euros constantes: el unico año en que constantes y corrientes coinciden en todos los indicadores que cambian (Agreste lo mueve cada año)
+    votes, nser = {}, 0
+    for (oi, ci, iid), cv in curmap.items():
+        kv = conn.get(oi, {}).get(ci, {}).get(iid)
+        if not kv:
+            continue
+        nser += 1
+        for j in range(len(ys)):
+            if cv[j] is not None and kv[j] is not None and abs(cv[j] - kv[j]) <= 0.5:
+                votes[ys[j]] = votes.get(ys[j], 0) + 1
+    top = sorted(votes.items(), key=lambda t: -t[1])
+    log("año base de los euros constantes (coincidencias por año, series %d):" % nser, top[:3])
+    if not top or top[0][1] < 0.9 * nser or (len(top) > 1 and top[1][1] > 0.5 * nser):
+        log("no se puede deducir el año base de los euros constantes: no se publica")
+        sys.exit(1)
+    BASE = top[0][0]
     # comprobaciones minimas antes de publicar
     tot = nat.get("all", {}).get("all", {}).get("rcai")
     if not tot or sum(1 for v in tot if v is not None) < 30 or len(nat) < 14:
@@ -183,6 +199,10 @@ def main():
     if ys3 != ys or ys4 != ys:
         log("años distintos en las hojas regionales")
         sys.exit(1)
+    # Agreste renombro los agregados en dic. 2026 ("France entiere", "France metropolitaine"); se mantienen las claves ya publicadas
+    AREA_ALIAS = {"France entière": "France", "France métropolitaine": "France hors DROM"}
+    reg_rows = [(AREA_ALIAS.get(g, g), o, ind, v) for g, o, ind, v in reg_rows]
+    size_rows = [(AREA_ALIAS.get(g, g), c, ind, v) for g, c, ind, v in size_rows]
     regional, regions = {}, []
     for g, o, ind, v in reg_rows:
         oi = OTEX.get(o)
@@ -202,14 +222,14 @@ def main():
              "otex": {i: {"fr": o, "en": OTEX_EN[i]} for o, i in OTEX.items()}, "cdex": {"all": {"fr": "Toutes", "en": CDEX_EN["all"]}, "small": {"fr": "Petites structures - PBS inférieure ou égale à 100 000 €", "en": CDEX_EN["small"]},
              "medium": {"fr": "Moyennes structures - PBS comprise entre 100 000 et 250 000 €", "en": CDEX_EN["medium"]}, "large": {"fr": "Grandes structures - PBS supérieure ou égale à 250 000 €", "en": CDEX_EN["large"]}},
              "indicators": [dict(id=ind_id[l], fr=l, unit=unit_of(l), key=l in key_by_label, constant=ind_id[l] in changed, **({"en": key_by_label[l][1]} if l in key_by_label else {})) for l in labels],
-             "regions": regions, "constantBase": 2024}
+             "regions": regions, "constantBase": BASE}
     dump = lambda p, o: (OUT / p).write_text(json.dumps(o, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     dump("index.json", index)
     dump("national.json", {"schemaVersion": 1, "generatedAt": now, "years": ys, "area": "France hors DROM", "current": nat, "constant": conn})
     dump("regional.json", {"schemaVersion": 1, "generatedAt": now, "years": ys, "basis": "current", "data": regional})
     dump("by-size.json", {"schemaVersion": 1, "generatedAt": now, "years": ys, "basis": "current", "data": bysize})
     log("ok", len(labels), "indicadores", len(nat), "OTEX", len(regions), "regiones", len(changed), "indicadores en euros constantes", ys[0], "-", ys[-1])
-    st = stats(index, nat, conn, regional, ys, now)
+    st = stats(index, nat, conn, regional, ys, now, BASE)
     n = len(st["countries"]["FR"]["series"])
     if n < 60:
         log("pocas series de catalogo (%d): no se escribe france-rica-stats.json" % n)
@@ -228,7 +248,7 @@ def mk(sid, label, unit, ys, vals):
             "changePct": round((last / prev - 1) * 100, 2) if prev and prev > 0 and last is not None else None, "points": pts, "sourceGroup": "agreste-rica"}
 
 
-def stats(index, nat, conn, regional, ys, now):
+def stats(index, nat, conn, regional, ys, now, base):
     ind = {i["id"]: i for i in index["indicators"]}
     out = []
 
@@ -246,7 +266,7 @@ def stats(index, nat, conn, regional, ys, now):
             add(mk("fr-rica-nat-%s" % i, "Farm accounts: %s, all farms, France (RICA)" % lab(i), u, ys, v))
     v = conn.get("all", {}).get("all", {}).get("rcai")
     if v:
-        add(mk("fr-rica-nat-rcai-real", "Farm accounts: Current result before tax, constant 2024 euros, all farms, France (RICA)", "€", ys, v))
+        add(mk("fr-rica-nat-rcai-real", "Farm accounts: Current result before tax, constant %d euros, all farms, France (RICA)" % base, "€", ys, v))
     for o, oid in OTEX.items():
         if oid == "all":
             continue
