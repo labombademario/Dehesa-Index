@@ -135,6 +135,10 @@ def build(nat, months):
                     d[sp]["heads"][i], d[sp]["carcass"][i] = row[sp]
     return periods, N, cc, notes
 
+# Descuadres que trae el propio libro del MAPA, ya revisados: se publican tal cual, sin corregirlos, y se anotan.
+# Solo pasan con estas cifras exactas (suma de comunidades, total nacional); cualquier otro descuadre sigue rechazando el libro.
+KNOWN_OVER = {("2026-08", "ovino", "heads"): (515310.0, 509527.0), ("2026-08", "ovino", "carcass"): (7274.0, 7183.9)}
+
 def validate(periods, N, cc, nat):
     errs = []; warns = []
     n = len(periods)
@@ -166,7 +170,10 @@ def validate(periods, N, cc, nat):
         for sp in SPECIES:
             for kind in ("heads", "carcass"):
                 s = sum(d[sp][kind][i] for d in cc.values() if d[sp][kind][i] is not None); t = N[sp][kind][i]
-                if t is not None and s > t * 1.005 + 1: errs.append("%s %s %s: las comunidades suman %s y el nacional %s" % (p, sp, kind, round(s, 1), round(t, 1)))
+                if t is not None and s > t * 1.005 + 1:
+                    msg = "%s %s %s: las comunidades suman %s y el nacional %s" % (p, sp, kind, round(s, 1), round(t, 1))
+                    if KNOWN_OVER.get((p, sp, kind)) == (round(s, 1), round(t, 1)): warns.append(msg + " (descuadre conocido de la fuente)")
+                    else: errs.append(msg)
     return errs, warns
 
 def now(): return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -221,6 +228,11 @@ def main():
     P, N2, cc2, revs = merge(old, periods, N, cc)
     for p, o, n in revs[:30]: log("revision del MAPA: %s %s -> %s" % (p, o, n))
     if len(revs) > 30: log("... y %d revisiones mas" % (len(revs) - 30))
+    for (p, sp, kind), (suma, _) in KNOWN_OVER.items():
+        if not any(w.startswith("%s %s %s:" % (p, sp, kind)) for w in warns): continue
+        hit = next((x for x in notes if (x["period"], x["species"], x["kind"]) == (p, sp, kind)), None)
+        if hit is None: hit = {"period": p, "species": sp, "kind": kind, "national": round(N[sp][kind][periods.index(p)], 3)}; notes.append(hit)
+        hit["ccaaSum"] = suma
     for x in notes: log("INCOHERENCIA de la fuente (hoja mensual vs serie nacional):", x)
     keep = [x for x in (old or {}).get("notes", []) if x["period"] not in {y["period"] for y in notes} and x["period"] not in periods]
     allnotes = sorted(keep + notes, key=lambda x: (x["period"], x["species"], x["kind"]))

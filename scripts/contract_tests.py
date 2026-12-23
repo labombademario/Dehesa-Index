@@ -2838,7 +2838,10 @@ def spain_slaughter(doc, errs, warns, stats):
         for s in m.SPECIES:
             for k in ("heads", "carcass"):
                 t = N[s][k][i]; v = [d[s][k][i] for d in doc["ccaa"].values() if d[s][k][i] is not None]
-                if t is not None and v and sum(v) > t * 1.005 + 1: errs.append("spain-slaughter %s %s %s: las comunidades suman mas que el nacional" % (p, s, k))
+                if t is None or not v or sum(v) <= t * 1.005 + 1: continue
+                known = m.KNOWN_OVER.get((p, s, k)) == (round(sum(v), 1), round(t, 1))   # descuadre revisado de la fuente: solo con estas cifras exactas y anotado
+                if not (known and any((x["period"], x["species"], x["kind"]) == (p, s, k) and x.get("ccaaSum") for x in doc["notes"])):
+                    errs.append("spain-slaughter %s %s %s: las comunidades suman mas que el nacional" % (p, s, k))
     stats["spain-slaughter meses"] = n
 
 

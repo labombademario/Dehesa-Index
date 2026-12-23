@@ -89,6 +89,7 @@ CASES = [
  ("spain-slaughter/slaughter.json", "cabezas negativas", lambda d: _ssl(d)["heads"].__setitem__(-1, -1)),
  ("spain-slaughter/slaughter.json", "peso canal imposible", lambda d: d["national"]["porcino"]["carcass"].__setitem__(-1, 9e6)),
  ("spain-slaughter/slaughter.json", "comunidades que superan el nacional", lambda d: d["ccaa"]["galicia"]["bovino"]["heads"].__setitem__(-1, 9e7)),
+ ("spain-slaughter/slaughter.json", "descuadre conocido sin anotar", lambda d: [x.pop("ccaaSum", None) for x in d["notes"]]),
  ("spain-slaughter/slaughter.json", "comunidad que falta", lambda d: d["ccaa"].pop("galicia")),
  ("spain-slaughter/slaughter.json", "serie mas corta que los periodos", lambda d: d["national"]["ovino"]["heads"].pop()),
  ("spain-slaughter/slaughter.json", "libro que no es el ultimo periodo", lambda d: d["report"].__setitem__("last", "2025-01")),

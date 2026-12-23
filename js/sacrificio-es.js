@@ -31,11 +31,31 @@
     return o.length ? o : null;
   }
   function nf(l, x, n) { try { return x.toLocaleString(l, { minimumFractionDigits: n, maximumFractionDigits: n }); } catch (e) { return x.toFixed(n); } }
+  // Descuadres de la fuente (las comunidades suman más que el total nacional): se muestran tal cual y se avisa en la nota, solo mientras el archivo los traiga.
+  var OVER = {
+    es: ['En {m}, en {s} las comunidades suman {a} cabezas y el total nacional es {b}: así viene en el libro del MAPA y no se corrige.', 'es-ES'],
+    en: ['In {m}, for {s} the communities add up to {a} head while the national total is {b}: this is how the MAPA workbook reports it and it is not corrected.', 'en-US'],
+    fr: ['En {m}, pour {s} les communautés totalisent {a} têtes et le total national est de {b} : c’est ainsi dans le classeur du MAPA, sans correction.', 'fr-FR'],
+    it: ['A {m}, per {s} le comunità sommano {a} capi e il totale nazionale è {b}: così riporta la cartella del MAPA, senza correzioni.', 'it-IT']
+  };
+  var baseNote = {};
+  function overNote(d) {
+    var list = (d.notes || []).filter(function (n) { return n.ccaaSum && n.kind === 'heads'; });
+    Object.keys(OVER).forEach(function (l, i) {
+      if (baseNote[l] === undefined) baseNote[l] = T[l].note;
+      T[l].note = baseNote[l] + list.map(function (n) {
+        var it = ITEMS.filter(function (x) { return x[0] === n.species; })[0], date = new Date(n.period + '-01T00:00:00Z');
+        return ' ' + OVER[l][0].replace('{m}', date.toLocaleDateString(OVER[l][1], { month: 'long', year: 'numeric', timeZone: 'UTC' }))
+          .replace('{s}', it[1][i].toLowerCase()).replace('{a}', nf(OVER[l][1], n.ccaaSum, 0)).replace('{b}', nf(OVER[l][1], n.national, 0));
+      }).join('');
+    });
+  }
   window.GNSlaughter = window.CAExplorer.create({
     id: 'gn-ess', tabsHost: 'gn-ca-tabs', usBody: 'gn-body', usExtra: '#cof, #nd, #nl', country: 'ES', tabKey: 'ES-SACRIFICIO', nat: 'ES', map: 'DEHESA_ES_CCAA', noRegionLink: true, texts: T, items: items, defaultItem: 'bovino', defaultMeasure: 'heads', cite: 'mapa_es',
     load: function () {
       return fetch('data/spain-slaughter/slaughter.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (d) {
         if (!d || !d.periods) return null;
+        overNote(d);
         var D = { doc: d, provinces: { ES: 1 }, slug: {} }; Object.keys(d.ccaa).forEach(function (s) { if (CODE[s]) { D.provinces[CODE[s]] = 1; D.slug[CODE[s]] = s; } }); return D;
       });
     },
