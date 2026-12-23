@@ -5,7 +5,7 @@ aves 192 valores
 huevos 41323-0001 33 valores
 tabla demasiado grande 41323-0004 desde 2015
 huevos 41323-0004 304 valores
-censo 41312-0001 99 valores
-censo 41313-0001 66 valores
-censo 41314-0001 15 valores
+censo 41312-0001 102 valores
+censo 41313-0001 68 valores
+censo 41314-0001 16 valores
 fruta 264 valores
