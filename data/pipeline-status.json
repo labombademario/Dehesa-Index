@@ -1,23 +1,23 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-23T20:45:00Z",
+ "generatedAt": "2026-12-23T21:03:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 336,
+  "ok": 337,
   "late": 2,
-  "error": 17,
+  "error": 16,
   "not_run": 2,
   "unknown": 0
  },
  "global": "error",
  "deploy": {
-  "status": "error",
+  "status": "ok",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 7.0,
-  "prodGeneratedAt": "2026-12-23T13:45:27.967892+00:00",
+  "lagHours": 0.0,
+  "prodGeneratedAt": "2026-12-23T20:45:14.896521+00:00",
   "repoGeneratedAt": "2026-12-23T20:45:14.896521+00:00",
-  "checkedAt": "2026-12-23T20:45:00Z"
+  "checkedAt": "2026-12-23T21:03:00Z"
  },
  "pipelines": [
   {
@@ -749,9 +749,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-18T20:28:31Z",
-    "durationSec": 41,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50378327467"
+    "startedAt": "2026-12-23T20:55:03Z",
+    "durationSec": 38,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51435973297"
    },
    "recent": {
     "runs": 10,
@@ -1061,14 +1061,14 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-16T22:47:21Z",
-    "durationSec": 42,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49924534002"
+    "startedAt": "2026-12-23T20:55:22Z",
+    "durationSec": 69,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51436035622"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 10,
+    "failed": 0
    },
    "status": "ok",
    "expectedEveryHours": 168.0,
@@ -1682,7 +1682,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-23T16:52:42Z"
+     "lastChange": "2026-12-23T20:55:35Z"
     }
    ],
    "last": {
@@ -4701,21 +4701,20 @@
    "nextRun": "2026-12-30T15:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-12-17T01:40:11Z",
-    "durationSec": 133,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49952614886",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · sacrificios 41331-0001 nat 593 valores · sacrificios 41331-0002 month 2416 valores | aves 192 valores | huevos 41323-0001 33 valores | tabla demasiado grande 41323-0004 desde 2015 | huevos 41323-0004 304 valores | FALLO: RuntimeError G"
+    "conclusion": "success",
+    "event": "schedule",
+    "startedAt": "2026-12-23T20:52:10Z",
+    "durationSec": 86,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51435437095"
    },
    "recent": {
     "runs": 10,
     "success": 7,
     "failed": 3
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 2
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-germany.yml",
@@ -5908,7 +5907,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-23T16:52:42Z"
+     "lastChange": "2026-12-23T20:55:35Z"
     }
    ],
    "last": {
@@ -5984,7 +5983,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-23T20:43:05Z"
+     "lastChange": "2026-12-23T20:48:59Z"
     },
     {
      "path": "data/source-candidates.json",
