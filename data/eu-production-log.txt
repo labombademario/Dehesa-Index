@@ -52,6 +52,6 @@ descartada eu-prod-sk-sugar-slovakia-yield: 2 puntos, ultimo 2024
 sugar: 65 filas, +9 series
 descartada eu-prod-cy-olive-oil-monthly: 65 puntos, ultimo 2020-12
 descartada eu-prod-mt-olive-oil-monthly: 18 puntos, ultimo 2015-11
-olive: 674 filas, +7 series
+olive: 675 filas, +7 series
 MANTENIDO cereal: 611 series del fichero anterior (la fuente fallo; se reintenta en la proxima ejecucion)
 MANTENIDO oilseeds: 449 series del fichero anterior (la fuente fallo; se reintenta en la proxima ejecucion)
