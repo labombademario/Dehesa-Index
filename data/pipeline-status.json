@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-24T17:17:00Z",
+ "generatedAt": "2026-12-24T18:42:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-24T10:21:47.457938+00:00",
   "repoGeneratedAt": "2026-12-24T10:21:47.457938+00:00",
-  "checkedAt": "2026-12-24T17:17:00Z"
+  "checkedAt": "2026-12-24T18:42:00Z"
  },
  "pipelines": [
   {
@@ -167,7 +167,7 @@
    "crons": [
     "10 18 * * 4"
    ],
-   "nextRun": "2026-12-24T18:10:00Z",
+   "nextRun": "2026-12-31T18:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2676,9 +2676,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-23T17:55:21Z",
-    "durationSec": 90,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51400130381"
+    "startedAt": "2026-12-24T17:47:16Z",
+    "durationSec": 96,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51637518930"
    },
    "recent": {
     "runs": 10,
@@ -5596,7 +5596,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-24T18:17:00Z",
+   "nextRun": "2026-12-24T21:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5627,8 +5627,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51563081915"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -5934,7 +5934,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-24T18:10:00Z",
+   "nextRun": "2026-12-24T21:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5985,7 +5985,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-24T17:03:38Z"
+     "lastChange": "2026-12-24T17:20:46Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6073,8 +6073,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51624138368"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -7508,7 +7508,7 @@
    "crons": [
     "40 18 * * 4"
    ],
-   "nextRun": "2026-12-24T18:40:00Z",
+   "nextRun": "2026-12-31T18:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
