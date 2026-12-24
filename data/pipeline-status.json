@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-24T16:22:00Z",
+ "generatedAt": "2026-12-24T16:29:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 334,
+  "ok": 335,
   "late": 2,
-  "error": 19,
+  "error": 18,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-24T10:21:47.457938+00:00",
   "repoGeneratedAt": "2026-12-24T10:21:47.457938+00:00",
-  "checkedAt": "2026-12-24T16:22:00Z"
+  "checkedAt": "2026-12-24T16:29:00Z"
  },
  "pipelines": [
   {
@@ -411,21 +411,20 @@
    "nextRun": "2026-12-31T07:55:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T15:15:51Z",
-    "durationSec": 109,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51612751891",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO unemp RuntimeError(\"<HTTPError 503: 'Service Temporarily Unavailable'>\")"
+    "startedAt": "2026-12-17T14:45:47Z",
+    "durationSec": 50,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50079591243"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 9,
-    "failed": 1
+    "failed": 0
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-au-states.yml",
@@ -5985,7 +5984,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-24T16:09:25Z"
+     "lastChange": "2026-12-24T16:25:16Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6863,9 +6862,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T15:45:51Z",
-    "durationSec": 48,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50092489938"
+    "startedAt": "2026-12-24T16:25:12Z",
+    "durationSec": 43,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51624358438"
    },
    "recent": {
     "runs": 10,
