@@ -1,0 +1,1225 @@
+[
+ {
+  "q": "lluvia en Cáceres",
+  "lang": "es",
+  "expect": {
+   "more": "rain",
+   "place": "10"
+  }
+ },
+ {
+  "q": "cuánto ha llovido en Extremadura",
+  "lang": "es",
+  "expect": {
+   "more": "rain",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "rainfall in Seville",
+  "lang": "en",
+  "expect": {
+   "more": "rain",
+   "place": "41"
+  }
+ },
+ {
+  "q": "pluie à Séville",
+  "lang": "fr",
+  "expect": {
+   "more": "rain",
+   "place": "41"
+  }
+ },
+ {
+  "q": "pioggia a Siviglia",
+  "lang": "it",
+  "expect": {
+   "more": "rain",
+   "place": "41"
+  }
+ },
+ {
+  "q": "temperatura en Andalucía",
+  "lang": "es",
+  "expect": {
+   "more": "rain",
+   "place": "AN"
+  }
+ },
+ {
+  "q": "sequía en Extremadura",
+  "lang": "es",
+  "expect": {
+   "more": "rain",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "lluvia en Granada",
+  "lang": "es",
+  "expect": {
+   "more": "rain",
+   "place": "18"
+  }
+ },
+ {
+  "q": "precio de la tierra en Extremadura",
+  "lang": "es",
+  "expect": {
+   "more": "land",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "precio de la tierra en Jaén",
+  "lang": "es",
+  "expect": {
+   "more": "land",
+   "place": "23"
+  }
+ },
+ {
+  "q": "alquiler de tierra en Extremadura",
+  "lang": "es",
+  "expect": {
+   "more": "land",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "alquiler tierra de olivar en Jaén",
+  "lang": "es",
+  "expect": {
+   "more": "land",
+   "place": "23"
+  }
+ },
+ {
+  "q": "farmland price in Andalusia",
+  "lang": "en",
+  "expect": {
+   "more": "land",
+   "place": "AN"
+  }
+ },
+ {
+  "q": "prix de la terre en Andalousie",
+  "lang": "fr",
+  "expect": {
+   "more": "land",
+   "place": "AN"
+  }
+ },
+ {
+  "q": "prezzo della terra in Andalusia",
+  "lang": "it",
+  "expect": {
+   "more": "land",
+   "place": "AN"
+  }
+ },
+ {
+  "q": "dónde es más cara la tierra en España",
+  "lang": "es",
+  "expect": {
+   "more": "landrank",
+   "top": "CN"
+  }
+ },
+ {
+  "q": "cuántas ovejas hay en Extremadura",
+  "lang": "es",
+  "expect": {
+   "more": "live",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "cuántas vacas hay en España",
+  "lang": "es",
+  "expect": {
+   "more": "live"
+  }
+ },
+ {
+  "q": "vacas lecheras en Galicia",
+  "lang": "es",
+  "expect": {
+   "more": "live",
+   "place": "GA"
+  }
+ },
+ {
+  "q": "how many sheep are there in Extremadura",
+  "lang": "en",
+  "expect": {
+   "more": "live",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "combien de moutons en Estrémadure",
+  "lang": "fr",
+  "expect": {
+   "more": "live",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "quante pecore ci sono in Estremadura",
+  "lang": "it",
+  "expect": {
+   "more": "live",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "dónde hay más vacas en España",
+  "lang": "es",
+  "expect": {
+   "more": "liverank"
+  }
+ },
+ {
+  "q": "qué provincia tiene más cerdos ibéricos",
+  "lang": "es",
+  "expect": {
+   "more": "liverank"
+  }
+ },
+ {
+  "q": "qué comunidad tiene más cabras",
+  "lang": "es",
+  "expect": {
+   "more": "liverank"
+  }
+ },
+ {
+  "q": "cabezas sacrificadas de porcino en 2025",
+  "lang": "es",
+  "expect": {
+   "more": "slau"
+  }
+ },
+ {
+  "q": "sacrificio de corderos en Aragón",
+  "lang": "es",
+  "expect": {
+   "more": "slau",
+   "place": "AR"
+  }
+ },
+ {
+  "q": "producción de leche en Galicia",
+  "lang": "es",
+  "expect": {
+   "more": "milk",
+   "place": "GA"
+  }
+ },
+ {
+  "q": "qué comunidad produce más leche",
+  "lang": "es",
+  "expect": {
+   "more": "milkrank"
+  }
+ },
+ {
+  "q": "arroz Extremadura",
+  "lang": "es",
+  "expect": {
+   "more": "crop",
+   "place": "EX"
+  }
+ },
+ {
+  "q": "producción de vino en La Rioja",
+  "lang": "es",
+  "expect": {
+   "more": "crop",
+   "place": "RI"
+  }
+ },
+ {
+  "q": "superficie de olivar en Jaén",
+  "lang": "es",
+  "expect": {
+   "more": "crop",
+   "place": "23"
+  }
+ },
+ {
+  "q": "production d'olives en Andalousie",
+  "lang": "fr",
+  "expect": {
+   "more": "crop",
+   "place": "AN"
+  }
+ },
+ {
+  "q": "produzione di olive in Andalusia",
+  "lang": "it",
+  "expect": {
+   "more": "crop",
+   "place": "AN"
+  }
+ },
+ {
+  "q": "qué comunidad produce más aceituna",
+  "lang": "es",
+  "expect": {
+   "more": "croprank"
+  }
+ },
+ {
+  "q": "qué provincia produce más cerezas",
+  "lang": "es",
+  "expect": {
+   "more": "croprank"
+  }
+ },
+ {
+  "q": "which region of Spain produces the most olives",
+  "lang": "en",
+  "expect": {
+   "more": "croprank"
+  }
+ },
+ {
+  "q": "precio del aceite de oliva virgen extra en Jaén",
+  "lang": "es",
+  "expect": {
+   "more": "oil",
+   "place": "23"
+  }
+ },
+ {
+  "q": "olive oil price in Jaen",
+  "lang": "en",
+  "expect": {
+   "more": "oil",
+   "place": "23"
+  }
+ },
+ {
+  "q": "precio de la cebada en Burgos",
+  "lang": "es",
+  "expect": {
+   "more": "lonja",
+   "place": "09"
+  }
+ },
+ {
+  "q": "precio del trigo en Badajoz",
+  "lang": "es",
+  "expect": {
+   "more": "lonja",
+   "place": "06",
+   "noCards": true
+  }
+ },
+ {
+  "q": "precio de la leche en Soria",
+  "lang": "es",
+  "expect": {
+   "more": "jcyl",
+   "place": "42"
+  }
+ },
+ {
+  "q": "precio del tomate en Almería",
+  "lang": "es",
+  "expect": {
+   "more": "natprice",
+   "place": "04"
+  }
+ },
+ {
+  "q": "precio del lechón",
+  "lang": "es",
+  "expect": {
+   "more": "pmn"
+  }
+ },
+ {
+  "q": "jamón ibérico de bellota precio",
+  "lang": "es",
+  "expect": {
+   "more": "jcyl"
+  }
+ },
+ {
+  "q": "quién es el mayor exportador de trigo",
+  "lang": "es",
+  "expect": {
+   "more": "world"
+  }
+ },
+ {
+  "q": "qué país produce más almendras",
+  "lang": "es",
+  "expect": {
+   "more": "world"
+  }
+ },
+ {
+  "q": "largest wheat exporters",
+  "lang": "en",
+  "expect": {
+   "more": "world"
+  }
+ },
+ {
+  "q": "premier exportateur de blé",
+  "lang": "fr",
+  "expect": {
+   "more": "world"
+  }
+ },
+ {
+  "q": "maggiore esportatore di grano",
+  "lang": "it",
+  "expect": {
+   "more": "world"
+  }
+ },
+ {
+  "q": "mayor productor de cerdo",
+  "lang": "es",
+  "expect": {
+   "more": "world"
+  }
+ },
+ {
+  "q": "máximo histórico del aceite de oliva",
+  "lang": "es",
+  "expect": {
+   "more": "stat"
+  }
+ },
+ {
+  "q": "media del maíz en 2024",
+  "lang": "es",
+  "expect": {
+   "more": "stat"
+  }
+ },
+ {
+  "q": "mínimo histórico del trigo",
+  "lang": "es",
+  "expect": {
+   "more": "stat"
+  }
+ },
+ {
+  "q": "highest corn price ever",
+  "lang": "en",
+  "expect": {
+   "more": "stat"
+  }
+ },
+ {
+  "q": "prix maximum historique du blé",
+  "lang": "fr",
+  "expect": {
+   "more": "stat"
+  }
+ },
+ {
+  "q": "prezzo massimo storico del mais",
+  "lang": "it",
+  "expect": {
+   "more": "stat"
+  }
+ },
+ {
+  "q": "alquiler de tierra en Iowa",
+  "lang": "es",
+  "expect": {
+   "more": "usland"
+  }
+ },
+ {
+  "q": "cash rent Iowa",
+  "lang": "en",
+  "expect": {
+   "more": "usland"
+  }
+ },
+ {
+  "q": "cuándo se cobra la PAC",
+  "lang": "es",
+  "expect": {
+   "more": "pacdate"
+  }
+ },
+ {
+  "q": "when is the CAP paid in Spain",
+  "lang": "en",
+  "expect": {
+   "more": "pacdate"
+  }
+ },
+ {
+  "q": "subvenciones para jóvenes agricultores",
+  "lang": "es",
+  "expect": {
+   "more": "aid",
+   "noCards": true
+  }
+ },
+ {
+  "q": "margen del maíz",
+  "lang": "es",
+  "expect": {
+   "more": "topic",
+   "noCards": true
+  }
+ },
+ {
+  "q": "cuánto cuesta producir un litro de leche",
+  "lang": "es",
+  "expect": {
+   "more": "topic",
+   "noCards": true
+  }
+ },
+ {
+  "q": "empresas de aceite en Jaén",
+  "lang": "es",
+  "expect": {
+   "more": "topic",
+   "noCards": true
+  }
+ },
+ {
+  "q": "precio luz para riego",
+  "lang": "es",
+  "expect": {
+   "more": "topic",
+   "noCards": true
+  }
+ },
+ {
+  "q": "mayor exportador de pistolas",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "hotel en Madrid",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "restaurantes en Sevilla",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "ternero pasero Extremadura",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "cuántas personas viven en Extremadura",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "mayor productor de coches",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "cebada hace 5 años",
+  "lang": "es",
+  "expect": {
+   "kind": "price",
+   "product": "cebada",
+   "yearsAgo": 5
+  }
+ },
+ {
+  "q": "corn price 5 years ago",
+  "lang": "en",
+  "expect": {
+   "kind": "price",
+   "product": "maiz",
+   "yearsAgo": 5
+  }
+ },
+ {
+  "q": "compara leche España y Francia",
+  "lang": "es",
+  "expect": {
+   "kind": "country",
+   "product": "leche",
+   "nCards": 2
+  }
+ },
+ {
+  "q": "exportaciones de cerdo de España a China",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "exp",
+    "key": "0203",
+    "partner": "CN"
+   }
+  }
+ },
+ {
+  "q": "cerdo de España a China",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "exp",
+    "key": "0203",
+    "partner": "CN"
+   }
+  }
+ },
+ {
+  "q": "exportaciones de cerdo españolas a china",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "exp",
+    "key": "0203",
+    "partner": "CN"
+   }
+  }
+ },
+ {
+  "q": "a quién vende España el aceite de oliva",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "exp",
+    "key": "1509",
+    "partner": null
+   }
+  }
+ },
+ {
+  "q": "quién compra más vino español",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "exp",
+    "key": "2204",
+    "partner": null
+   }
+  }
+ },
+ {
+  "q": "de dónde importa España el maíz",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "imp",
+    "key": "1005",
+    "partner": null
+   }
+  }
+ },
+ {
+  "q": "importaciones de maíz de Ucrania",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "imp",
+    "key": "1005",
+    "partner": "UA"
+   }
+  }
+ },
+ {
+  "q": "exportaciones de trigo de Francia a Argelia",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "absent": true,
+   "trade": {
+    "s": "FR",
+    "dir": "exp",
+    "key": "1001",
+    "partner": null
+   }
+  }
+ },
+ {
+  "q": "cuánto queso vende Holanda a Alemania",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "NL",
+    "dir": "exp",
+    "key": "0406",
+    "partner": "DE"
+   }
+  }
+ },
+ {
+  "q": "exportaciones de soja de EE. UU. a China",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "US",
+    "dir": "exp",
+    "key": "soja",
+    "partner": "CN"
+   }
+  }
+ },
+ {
+  "q": "exportaciones de soja de Brasil a España",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "imp",
+    "key": "1201",
+    "partner": "BR"
+   }
+  }
+ },
+ {
+  "q": "importaciones de soja de España desde Brasil",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "imp",
+    "key": "1201",
+    "partner": "BR"
+   }
+  }
+ },
+ {
+  "q": "exportaciones de trigo de Canadá a China",
+  "lang": "es",
+  "expect": {
+   "more": "trade",
+   "noCards": true
+  }
+ },
+ {
+  "q": "Spain pork exports to China",
+  "lang": "en",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "ES",
+    "dir": "exp",
+    "key": "0203",
+    "partner": "CN"
+   }
+  }
+ },
+ {
+  "q": "who does Italy sell wine to",
+  "lang": "en",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "IT",
+    "dir": "exp",
+    "key": "2204",
+    "partner": null
+   }
+  }
+ },
+ {
+  "q": "beef imports from Ireland to the UK",
+  "lang": "en",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "UK",
+    "dir": "imp",
+    "key": "0201-0202",
+    "partner": "IE"
+   }
+  }
+ },
+ {
+  "q": "where does Germany import corn from",
+  "lang": "en",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "DE",
+    "dir": "imp",
+    "key": "1005",
+    "partner": null
+   }
+  }
+ },
+ {
+  "q": "importations de porc d'Espagne en France",
+  "lang": "fr",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "FR",
+    "dir": "imp",
+    "key": "0203",
+    "partner": "ES"
+   }
+  }
+ },
+ {
+  "q": "à qui la France vend le blé",
+  "lang": "fr",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "FR",
+    "dir": "exp",
+    "key": "1001",
+    "partner": null
+   }
+  }
+ },
+ {
+  "q": "esportazioni di vino dall'Italia agli Stati Uniti",
+  "lang": "it",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "IT",
+    "dir": "exp",
+    "key": "2204",
+    "partner": "US"
+   }
+  }
+ },
+ {
+  "q": "importazioni di grano dell'Italia dal Canada",
+  "lang": "it",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "IT",
+    "dir": "imp",
+    "key": "1001",
+    "partner": "CA"
+   }
+  }
+ },
+ {
+  "q": "a chi vende l'Italia il vino",
+  "lang": "it",
+  "expect": {
+   "more": "trade",
+   "trade": {
+    "s": "IT",
+    "dir": "exp",
+    "key": "2204",
+    "partner": null
+   }
+  }
+ },
+ {
+  "q": "cuántas vacas hay en Bretaña",
+  "lang": "es",
+  "expect": {
+   "more": "wlive",
+   "cc": "FR",
+   "place": "BRE",
+   "src": "eu:animals:A2000"
+  }
+ },
+ {
+  "q": "cerdos en Lombardía",
+  "lang": "es",
+  "expect": {
+   "more": "wlive",
+   "cc": "IT",
+   "place": "LOM",
+   "src": "eu:animals:A3100"
+  }
+ },
+ {
+  "q": "vacas en Baviera",
+  "lang": "es",
+  "expect": {
+   "more": "wlive",
+   "cc": "DE",
+   "place": "BY",
+   "src": "eu:animals:A2000"
+  }
+ },
+ {
+  "q": "cuántos cerdos hay en Iowa",
+  "lang": "es",
+  "expect": {
+   "more": "wlive",
+   "cc": "US",
+   "place": "IA",
+   "src": "us:HOGS - INVENTORY"
+  }
+ },
+ {
+  "q": "ovejas en Escocia",
+  "lang": "es",
+  "expect": {
+   "more": "wlive",
+   "cc": "UK",
+   "place": "UKM",
+   "src": "eu:animals:A4100"
+  }
+ },
+ {
+  "q": "cuántas vacas hay en Florida Uruguay",
+  "lang": "es",
+  "expect": {
+   "more": "wlive",
+   "cc": "UY",
+   "place": "FD"
+  }
+ },
+ {
+  "q": "how many cows are there in Texas",
+  "lang": "en",
+  "expect": {
+   "more": "wlive",
+   "cc": "US",
+   "place": "TX",
+   "src": "us:CATTLE, INCL CALVES - INVENTORY"
+  }
+ },
+ {
+  "q": "combien de vaches en Bretagne",
+  "lang": "fr",
+  "expect": {
+   "more": "wlive",
+   "cc": "FR",
+   "place": "BRE",
+   "src": "eu:animals:A2000"
+  }
+ },
+ {
+  "q": "quanti suini ci sono in Lombardia",
+  "lang": "it",
+  "expect": {
+   "more": "wlive",
+   "cc": "IT",
+   "place": "LOM",
+   "src": "eu:animals:A3100"
+  }
+ },
+ {
+  "q": "qué región de Italia tiene más cerdos",
+  "lang": "es",
+  "expect": {
+   "more": "wliverank",
+   "cc": "IT",
+   "src": "eu:animals:A3100"
+  }
+ },
+ {
+  "q": "qué región de Polonia tiene más vacas lecheras",
+  "lang": "es",
+  "expect": {
+   "more": "wliverank",
+   "cc": "PL",
+   "src": "eu:animals:A2300F"
+  }
+ },
+ {
+  "q": "qué región de Francia produce más trigo",
+  "lang": "es",
+  "expect": {
+   "more": "wcroprank",
+   "cc": "FR",
+   "src": "eu:crops:C1110"
+  }
+ },
+ {
+  "q": "qué estado de EE. UU. produce más maíz",
+  "lang": "es",
+  "expect": {
+   "more": "wcroprank",
+   "cc": "US",
+   "src": "usc:CORN, GRAIN - PRODUCTION, MEASURED IN BU"
+  }
+ },
+ {
+  "q": "qué provincia de Canadá produce más colza",
+  "lang": "es",
+  "expect": {
+   "more": "wcroprank",
+   "cc": "CA",
+   "src": "ca:canola-rapeseed"
+  }
+ },
+ {
+  "q": "qué provincia argentina produce más soja",
+  "lang": "es",
+  "expect": {
+   "more": "wcroprank",
+   "cc": "AR",
+   "src": "ar:soja"
+  }
+ },
+ {
+  "q": "quale regione italiana produce più grano duro",
+  "lang": "it",
+  "expect": {
+   "more": "wcroprank",
+   "cc": "IT",
+   "src": "eu:crops:C1120"
+  }
+ },
+ {
+  "q": "quelle région de France produit le plus de blé",
+  "lang": "fr",
+  "expect": {
+   "more": "wcroprank",
+   "cc": "FR",
+   "src": "eu:crops:C1110"
+  }
+ },
+ {
+  "q": "producción de maíz en Iowa",
+  "lang": "es",
+  "expect": {
+   "more": "wcrop",
+   "cc": "US",
+   "place": "IA",
+   "src": "usc:CORN, GRAIN - PRODUCTION, MEASURED IN BU"
+  }
+ },
+ {
+  "q": "producción de trigo en Saskatchewan",
+  "lang": "es",
+  "expect": {
+   "more": "wcrop",
+   "cc": "CA",
+   "place": "SK",
+   "src": "ca:wheat-all"
+  }
+ },
+ {
+  "q": "producción de soja en Córdoba Argentina",
+  "lang": "es",
+  "expect": {
+   "more": "wcrop",
+   "cc": "AR",
+   "place": "X",
+   "src": "ar:soja"
+  }
+ },
+ {
+  "q": "wheat production in Kansas",
+  "lang": "en",
+  "expect": {
+   "more": "wcrop",
+   "cc": "US",
+   "place": "KS",
+   "src": "usc:WHEAT - PRODUCTION, MEASURED IN BU"
+  }
+ },
+ {
+  "q": "production de maïs en Nouvelle-Aquitaine",
+  "lang": "fr",
+  "expect": {
+   "more": "wcrop",
+   "cc": "FR",
+   "place": "NAQ",
+   "src": "eu:crops:C1500"
+  }
+ },
+ {
+  "q": "olive nelle Marche",
+  "lang": "it",
+  "expect": {
+   "more": "wcrop",
+   "cc": "IT",
+   "place": "MAR"
+  }
+ },
+ {
+  "q": "producción de trigo en Victoria",
+  "lang": "es",
+  "expect": {
+   "more": "wcrop",
+   "noCards": true,
+   "cc": "AU",
+   "place": "VIC"
+  }
+ },
+ {
+  "q": "qué estado de Estados Unidos produce más leche",
+  "lang": "es",
+  "expect": {
+   "more": "wmilkrank",
+   "cc": "US",
+   "src": "us:MILK - PRODUCTION, MEASURED IN LB"
+  }
+ },
+ {
+  "q": "lluvia en Bretaña",
+  "lang": "es",
+  "expect": {
+   "more": "wrain",
+   "cc": "FR",
+   "place": "BRE"
+  }
+ },
+ {
+  "q": "lluvia en Toscana",
+  "lang": "es",
+  "expect": {
+   "more": "wrain",
+   "cc": "IT",
+   "place": "TOS",
+   "src": "rain:region-grid-climate/IT.json"
+  }
+ },
+ {
+  "q": "lluvia en Baviera",
+  "lang": "es",
+  "expect": {
+   "more": "wrain",
+   "cc": "DE",
+   "place": "BY",
+   "src": "rain:de-climate-laender.json"
+  }
+ },
+ {
+  "q": "lluvia en Texas",
+  "lang": "es",
+  "expect": {
+   "more": "wrain",
+   "cc": "US",
+   "place": "TX"
+  }
+ },
+ {
+  "q": "lluvia en Escocia",
+  "lang": "es",
+  "expect": {
+   "more": "wrain",
+   "cc": "UK",
+   "place": "UKM"
+  }
+ },
+ {
+  "q": "lluvia en Alentejo",
+  "lang": "es",
+  "expect": {
+   "more": "wrain",
+   "noCards": true,
+   "cc": "PT",
+   "place": "ALE"
+  }
+ },
+ {
+  "q": "lluvia en Córdoba Argentina",
+  "lang": "es",
+  "expect": {
+   "more": "wrain",
+   "noCards": true,
+   "cc": "AR",
+   "place": "X"
+  }
+ },
+ {
+  "q": "rainfall in Tuscany",
+  "lang": "en",
+  "expect": {
+   "more": "wrain",
+   "cc": "IT",
+   "place": "TOS",
+   "src": "rain:region-grid-climate/IT.json"
+  }
+ },
+ {
+  "q": "precio de la tierra en Lombardía",
+  "lang": "es",
+  "expect": {
+   "more": "wland",
+   "cc": "IT",
+   "place": "LOM",
+   "src": "land:italy"
+  }
+ },
+ {
+  "q": "precio de la tierra en Bretaña",
+  "lang": "es",
+  "expect": {
+   "more": "wland",
+   "cc": "FR",
+   "place": "BRE"
+  }
+ },
+ {
+  "q": "precio de la tierra en Alentejo",
+  "lang": "es",
+  "expect": {
+   "more": "wland",
+   "cc": "PT",
+   "place": "ALE"
+  }
+ },
+ {
+  "q": "dónde es más cara la tierra en Italia",
+  "lang": "es",
+  "expect": {
+   "more": "wlandrank",
+   "cc": "IT",
+   "src": "land:italy"
+  }
+ },
+ {
+  "q": "precio del trigo en Bretaña",
+  "lang": "es",
+  "expect": {
+   "more": "wprice",
+   "cc": "FR",
+   "place": "BRE"
+  }
+ },
+ {
+  "q": "exports to Spain",
+  "lang": "en",
+  "expect": null
+ },
+ {
+  "q": "exportaciones de tornillos de España a China",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "cuántos coches hay en Baviera",
+  "lang": "es",
+  "expect": null
+ },
+ {
+  "q": "best restaurants in Tuscany",
+  "lang": "en",
+  "expect": null
+ }
+]

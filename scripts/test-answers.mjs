@@ -14,8 +14,55 @@ const idx = JSON.parse(fs.readFileSync(D('search-index.json'), 'utf8')).entries;
 const products = A.productsFrom(idx);
 const env = { today: '2026-10-01', products, tokScore: globalThis.DehesaSearch._tokScore, href: u => u,
   provider: { json: p => new Promise((res, rej) => { try { res(JSON.parse(fs.readFileSync(D(p), 'utf8'))); } catch (e) { rej(e); } }) } };
-const cases = ['answers-cases.json', 'answers-cases-extra.json'].flatMap(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', f), 'utf8')));   // extra: ~600 consultas generadas por plantillas (precio, variación, región, estado, comercio, balance, calendario, negativas)
+const cases = ['answers-cases.json', 'answers-cases-extra.json', 'answers-cases-more.json'].flatMap(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', f), 'utf8')));   // extra: ~600 consultas generadas por plantillas (precio, variación, región, estado, comercio, balance, calendario, negativas)
 const latest = r => JSON.parse(fs.readFileSync(D('prices/latest/' + r + '.json'), 'utf8')).observations;
+// Parte 2 (js/answers-more.js): cada cifra de «raw» se vuelve a calcular aquí leyendo el fichero original, sin usar el código de la web
+const J = p => JSON.parse(fs.readFileSync(D(p), 'utf8')), lastNN = a => { for (let i = a.length - 1; i >= 0; i--) if (a[i] != null) return i; return -1; };
+const PV = {}; for (const [k, p] of Object.entries(J('spain-crops/crops-cereales.json').provinces)) PV[k] = p;
+const CC = { PV: '01 20 48', CM: '02 13 16 19 45', VC: '03 12 46', AN: '04 11 14 18 21 23 29 41', IB: '07', CL: '05 09 24 34 37 40 42 47 49', EX: '06 10', CT: '08 17 25 43', GA: '15 27 32 36', AR: '22 44 50', RI: '26', MD: '28', MC: '30', NC: '31', AS: '33', CN: '35 38', CB: '39' };
+const SL = { EX: 'extremadura', AR: 'aragon', GA: 'galicia', CL: 'cyl', CT: 'cataluna', AN: 'andalucia', AS: 'asturias', CB: 'cantabria', NC: 'navarra', PV: 'paisvasco', CM: 'clm' };
+const provs = p => !p ? ['ES'] : CC[p] ? CC[p].split(' ') : [p], cu = p => CC[p] ? p : Object.keys(CC).find(k => CC[k].split(' ').includes(p)), add = a => a.reduce((x, y) => x + y, 0), near = (a, b) => Math.abs(a - b) <= 1e-6 * Math.max(1, Math.abs(b));
+function moreCheck(c, a) {
+  const k = a.intent.more, p = a.intent.place, raw = (a.cards[0] || {}).raw || [], out = [], eq = (n, got, want) => { if (typeof want !== 'number' || !near(got, want)) out.push(n + ': ' + got + ' != ' + want); };
+  if (a.cards.length && k !== 'stat' && k !== 'natprice' && k !== 'wprice' && a.cards.some(x => !x.raw && k !== 'pacdate')) out.push('tarjeta sin cifras comprobables');
+  for (const x of a.cards) { if (!x.dateTxt && !x.date) out.push('tarjeta sin fecha'); if (!x.source && !x.src) out.push('tarjeta sin fuente'); if (!x.sid) out.push('tarjeta sin cita'); }
+  if (k === 'rain') { const u = CC[p] ? J('region-grid-climate/ES.json').units.find(x => x.mapId === p) : J('es-climate-provinces.json').provinces.find(x => x.id === p), m = u.months[u.months.length - 1]; eq('lluvia', raw[0].v, m.precipMm); eq('temperatura', raw[1].v, m.tempC); }
+  if (k === 'land') { const d = J('spain-land/land.json'), rent = /arrend|alquiler|rent/i.test(c.q); raw.forEach(r => { const s = rent ? d.rent.ccaa[cu(p)][r.k] : CC[p] ? d.price.ccaa[p][r.k] : [d.price.prov.values[p][r.k]]; eq('tierra ' + r.k, r.v, s[lastNN(s)]); }); }
+  if (k === 'landrank') { const d = J('spain-land/land.json').price.ccaa, l = Object.keys(d).filter(x => x !== 'ES').map(x => [x, d[x].PT[d[x].PT.length - 1]]).sort((x, y) => y[1] - x[1]); raw.forEach((r, i) => { if (r.k !== l[i][0]) out.push('orden ' + r.k); eq(r.k, r.v, l[i][1]); }); }
+  if (k === 'live') { const sp = { ovejas: 'ovino', sheep: 'ovino', moutons: 'ovino', pecore: 'ovino', vacas: 'bovino' }[Object.keys({ ovejas: 1, sheep: 1, moutons: 1, pecore: 1, vacas: 1 }).find(w => c.q.includes(w))], d = J('spain-livestock/livestock-' + sp + '.json'), j = d.periods.length - 1; eq('censo', raw[0].v, add(provs(p).map(x => d.v[x][/lecheras/.test(c.q) ? '11' : '01'][j]))); }
+  if (k === 'liverank') { const s = /ibéricos/.test(c.q) ? ['porcino', '27'] : /cabras/.test(c.q) ? ['caprino', '01'] : ['bovino', '01'], d = J('spain-livestock/livestock-' + s[0] + '.json'), j = d.periods.length - 1, prov = /provincia/.test(c.q), l = (prov ? Object.keys(PV) : Object.keys(CC)).map(x => [x, add((prov ? [x] : provs(x)).map(y => (d.v[y] && d.v[y][s[1]] || [])[j] || 0))]).sort((x, y) => y[1] - x[1]); raw.forEach((r, i) => { if (r.k !== l[i][0]) out.push('orden ' + r.k + ' != ' + l[i][0]); eq(r.k, r.v, l[i][1]); }); }
+  if (k === 'slau') { const d = J('spain-slaughter/slaughter.json'), y = /20\d\d/.exec(c.q), h = p ? d.ccaa[SL[cu(p)]][raw[0].k].heads : d.national[raw[0].k].heads; eq('sacrificio', raw[0].v, y ? add(h.filter((v, i) => d.periods[i].startsWith(y[0]) && v != null)) : h[lastNN(h)]); }
+  if (k === 'milk') { const s = J('spain-milk/infolac.json').ccaa[SL[cu(p)]].production; eq('leche', raw[0].v, s[lastNN(s)]); }
+  if (k === 'crop' || k === 'croprank') { const d = ['cereales', 'vinedo', 'olivar', 'frutales'].map(g => J('spain-crops/crops-' + g + '.json')), look = code => { for (const f of d) { const q = f.campaigns[Object.keys(f.campaigns).sort().pop()].crops.find(x => x.c === code); if (q) return q; } }, i = /superficie/.test(c.q) ? 0 : 4;
+    if (k === 'crop') eq('cultivo', raw[0].v, add(provs(p).map(x => (look(raw[0].k).v[x] || [])[i] || 0)));
+    else { const q = look(/cerezas/.test(c.q) ? 'NC2420' : 'OL1000'), prov = /provincia/.test(c.q), l = (prov ? Object.keys(PV) : Object.keys(CC)).map(x => [x, add((prov ? [x] : provs(x)).map(y => (q.v[y] || [])[i] || 0))]).sort((x, y) => y[1] - x[1]); raw.forEach((r, n) => { if (r.k !== l[n][0]) out.push('orden ' + r.k); eq(r.k, r.v, l[n][1]); }); } }
+  if (k === 'oil') { const s = J('eu/aceite.json').series.find(x => x.id === 'extra-virgin-olive-oil-up-to-0-8'); a.cards.forEach(x => eq('aceite', x.raw[0].v, s.regions.find(r => r.c === 'ES' && r.m === x.raw[0].k).last[1])); }
+  if (k === 'lonja') { const M = Object.values(J('views/lonjas.json').countries.ES).flat(); a.cards.forEach(x => { if (!M.some(m => m.m + '|' + m.var === x.raw[0].k && m.p[m.p.length - 1][1] === x.raw[0].v && m.p[m.p.length - 1][0] === x.period)) out.push('lonja ' + x.raw[0].k); if (x.raw[0].k.split('|')[0] !== PV[p]) out.push('otra provincia: ' + x.raw[0].k); }); }
+  if (k === 'jcyl') { const s = J('es-jcyl-prices.json').products.find(x => x.name === (/jam/.test(c.q) ? 'CERDO CEBO IBÉRICO' : 'LECHE DE VACA')).series[raw[0].k]; eq('jcyl', raw[0].v, s[s.length - 1][1]); }
+  if (k === 'pmn') { const s = J('spain-prices/pmn.json').series.find(x => x.id === raw[0].k).v; eq('pmn', raw[0].v, s[lastNN(s)]); }
+  if (k === 'usland') { const d = J('us-states/IA.json').series; raw.forEach(r => { const q = d[r.k].points; eq(r.k, r.v, q[q.length - 1][1]); }); }
+  if (k === 'world') { const id = { trigo: 'trigo', cerdo: 'cerdo' }[a.intent.product], d = J(id ? 'supply-demand.json' : 'world-production.json').commodities.find(x => x.id === (id || a.intent.product)), at = /produc/.test(c.q) ? 'production' : 'exports', y = d.latestMarketYear, l = Object.keys(d.countries).map(x => [x, (d.countries[x].years[y] || {})[at] || 0]).sort((x, z) => z[1] - x[1]); raw.forEach((r, i) => { if (r.k !== l[i][0]) out.push('orden ' + r.k); eq(r.k, r.v, l[i][1]); }); }
+  if (k === 'stat') { const y = (/20\d\d/.exec(c.q) || [])[0]; a.cards.forEach(x => { const h = J('prices/history/' + x.region + '/' + x.product + '.json').history.filter(z => z.value && (!y || String(z.year) === y)).map(z => z.value), t = a.intent.stat; eq('stat ' + x.region, x.value, t === 'max' ? Math.max(...h) : t === 'min' ? Math.min(...h) : add(h) / h.length); }); }
+  // regiones de otros países y comercio: «src» y «trade» del caso dicen de qué fichero y clave sale; aquí se lee ese fichero y se compara
+  const e = c.expect, z = s => s && s.length ? s[s.length - 1] : null;
+  if (e.cc && a.intent.cc !== e.cc) out.push('país ' + a.intent.cc + ' != ' + e.cc);
+  if (e.src) { const [t, g, code] = e.src.split(':'), rest = e.src.slice(t.length + 1); let V = {};   // región -> [periodo, valor]
+    if (t === 'eu') { const R0 = J('eu-regions-' + e.cc.toLowerCase() + '.json').regions; for (const r in R0) { const x = (R0[r][g] || {})[code], s = g === 'crops' ? x && x.prod : x; if (z(s)) V[r] = z(s); } }
+    if (t === 'us' || t === 'usc') { const s = J(t === 'us' ? 'nass-livestock.json' : 'nass-crops.json').series[rest].s; for (const r in s) if (r !== 'OT' && z(s[r])) V[r] = z(s[r]); }
+    if (t === 'ca') { const P = J('canada-provinces.json').provinces; for (const r in P) if (r !== 'CA' && P[r].crops && P[r].crops[rest]) V[r] = z(P[r].crops[rest].prod); }
+    if (t === 'ar') { const P = J('ar-provinces.json'); for (const r in P.provinces) { const x = P.provinces[r][rest] && P.provinces[r][rest][P.lastCampaign]; if (x) V[r] = [P.lastCampaign, x[2]]; } }
+    if (t === 'land') { const d = J('italy-land/land.json'); for (const r in d.regions) V[r] = [d.years[d.years.length - 1], d.regions[r][d.years.length - 1]]; }
+    if (t === 'rain') { const m = z(J(rest).units.find(u => (u.mapId || u.region) === p).months); eq('lluvia', raw[0].v, m.precipMm); eq('temperatura', raw[1].v, m.tempC); }
+    else if (p) eq('dato de ' + p, raw[0].v, V[p] && V[p][1]);
+    else { const per = a.cards[0].period, l = Object.entries(V).filter(([, v]) => v && String(v[0]) === per).sort((x, y) => y[1][1] - x[1][1]); if (l.length < 2) out.push('sin regiones'); raw.forEach((r, i) => { if (!l[i] || r.k !== l[i][0]) out.push('orden ' + r.k); else eq(r.k, r.v, l[i][1][1]); }); } }
+  if (e.trade) { const q = e.trade, d = J('views/trade-products/' + q.s + '.json'), x = d.reporters[q.s][q.key][q.dir], i = d.years.length - 1, norm = v => v === 'GB' ? 'UK' : v === 'GR' ? 'EL' : v, l = x.partners.filter(y => y.v[i] != null).sort((y, w) => w.v[i] - y.v[i]);
+    if (a.intent.cc !== q.s && !/Brasil a España/.test(c.q)) out.push('país ' + a.intent.cc);
+    if (q.partner) { const y = l.find(w => norm(w.c) === q.partner); if (!y || raw.length !== 1) out.push('no da el destino'); else eq('comercio', raw[0].v, y.v[i]); } else raw.forEach((r, n) => { if (r.k !== q.key + '|' + l[n].c) out.push('orden ' + r.k); eq(r.k, r.v, l[n].v[i]); });
+    if (q.total) eq('total', a.cards[0].total, x.world[i]);
+    if (e.absent && !a.notes.some(n => /no está entre/.test(n))) out.push('no avisa de que falta el destino'); }
+  if (k === 'pacdate') { const D2 = J('cap/index.json').watch.deadlines.filter(x => x.cc === 'ES'); if (D2.find(x => x.id === 'advance').date.slice(5) !== '10-16' || D2.find(x => x.id === 'balance').date.slice(5) !== '12-01' || a.cards.length !== 2) out.push('fechas de la PAC'); }
+  return out;
+}
 let fail = 0;
 const bad = (c, m) => { fail++; console.log('FALLA', JSON.stringify(c.q), '(' + c.lang + '):', m); };
 for (const c of cases) {
@@ -24,6 +71,8 @@ for (const c of cases) {
   if (c.expect === null) { if (a) bad(c, 'no debía responder y devolvió ' + a.intent.kind); continue; }
   if (!a) { bad(c, 'no respondió (esperaba ' + c.expect.kind + ')'); continue; }
   const e = c.expect, i = a.intent;
+  if (e.more) { if (i.more !== e.more) { bad(c, 'tipo ' + (i.more || i.kind) + ' != ' + e.more); continue; } if (e.place && i.place !== e.place) bad(c, 'lugar ' + i.place + ' != ' + e.place); if (!e.noCards && !a.cards.length) bad(c, 'sin tarjetas'); moreCheck(c, a).forEach(m => bad(c, m)); if (e.top && a.cards[0].raw[0].k !== e.top) bad(c, 'primero ' + a.cards[0].raw[0].k); if (e.noCards && a.cards.length) bad(c, 'no debía haber tarjetas'); if (!A.render(a, c.lang, String)) bad(c, 'no se pinta'); continue; }
+  if (e.yearsAgo) { for (const k of a.cards) { const h = J('prices/history/' + k.region + '/' + k.product + '.json').history, l = h[h.length - 1]; if (!h.some(x => x.value === k.value && l.year - x.year === e.yearsAgo)) bad(c, 'la cifra no es de hace ' + e.yearsAgo + ' años'); } if (!a.cards.length) bad(c, 'sin tarjetas'); }
   if (e.kind && i.kind !== e.kind) bad(c, 'kind ' + i.kind + ' != ' + e.kind);
   if (e.product && i.product !== e.product) bad(c, 'producto ' + i.product + ' != ' + e.product);
   if (e.regions && JSON.stringify(i.regions.slice().sort()) !== JSON.stringify(e.regions.slice().sort())) bad(c, 'regiones ' + i.regions + ' != ' + e.regions);

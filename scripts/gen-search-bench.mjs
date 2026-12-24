@@ -99,7 +99,7 @@ const RTPL = { es: ['precio de {p} en {r}', '{p} {r}'], en: ['{p} price in {r}',
 for (const r of Object.keys(RN)) {
   const have = new Set(J('prices/latest/' + r + '.json').observations.map(o => o.product));
   for (const f of FAM) { if (!f[3] || !have.has(f[3])) continue;
-    for (const l of LANGS) RTPL[l].forEach(t => add('region', t.replace('{p}', f[1][l]).replace('{r}', RN[r][l]), l, { urls: ['producto.html?p=' + f[3]], region: r })); }
+    for (const l of LANGS) RTPL[l].forEach(t => add('region', t.replace('{p}', f[1][l]).replace('{r}', RN[r][l]), l, { urls: [f[3] === 'urea' && r === 'us' ? 'insumos.html' : 'producto.html?p=' + f[3]], region: r })); }   // urea en EE. UU.: se abre la lista por estados, no el dato de uno solo
 }
 
 /* ---------- 4. país solo ---------- */

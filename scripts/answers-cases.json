@@ -578,7 +578,7 @@
  {
   "q": "exportaciones de trigo de España",
   "lang": "es",
-  "expect": null
+  "expect": { "more": "trade", "trade": { "s": "ES", "dir": "exp", "key": "1001", "total": true } }
  },
  {
   "q": "cuándo sale el WASDE",

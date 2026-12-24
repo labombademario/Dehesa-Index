@@ -87,7 +87,7 @@
  {
   "q": "precio de la urea en EE. UU.",
   "lang": "es",
-  "u": "producto.html?p=urea"
+  "u": "insumos.html"
  },
  {
   "q": "gasoil agrícola",
@@ -693,5 +693,20 @@
   "q": "prezzo di lamopne",
   "lang": "it",
   "u": "producto.html?p=frambuesa"
+ },
+ {
+  "q": "exportaciones de cerdo españolas a china",
+  "lang": "es",
+  "u": "comercio-pais.html?c=ES&p=0203"
+ },
+ {
+  "q": "ternero pasero extremadura",
+  "lang": "es",
+  "noEnter": true
+ },
+ {
+  "q": "mayor exportador de pistolas",
+  "lang": "es",
+  "noEnter": true
  }
 ]

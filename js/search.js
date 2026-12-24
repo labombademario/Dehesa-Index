@@ -20,11 +20,12 @@
   var GEN = {}; 'precio precios price prices prix prezzo prezzi cotizacion cotizaciones quote quotes cotation cotations cours quotazione quotazioni cuanto vale valen cuesta cuestan hoy actual actuales ahora much combien coute coutent aujourd hui quanto costa costano oggi attuale today current now latest ultimo ultimos ultima'.split(' ').forEach(function (w) { GEN[w] = 1; });
   var SUGGEST = ['precios.html?tab=cereales&product=cereales%3Atrigo', 'precios.html?tab=cereales&product=cereales%3Amaiz', 'precios.html?tab=lacteos&product=lacteos%3Aleche', 'precios.html?tab=fertilizantes&product=fertilizantes%3Aurea', 'oferta-demanda.html?c=soja', 'cultivos.html?crop=corn', 'clima.html', 'mapa.html?layer=exp&sd=trigo'];
   var TRYQ = { h: { es: 'Pregunta directamente', en: 'Ask directly', fr: 'Posez la question', it: 'Chiedi direttamente' }, q: {
-    es: ['precio del trigo', 'maíz en Iowa', 'trigo vs maíz', 'qué ha subido más', 'existencias de soja', 'precio de la tierra en Baviera', 'exportaciones de España a Francia', 'cuándo sale el WASDE'],
-    en: ['wheat price', 'corn in Iowa', 'wheat vs corn', 'biggest rises', 'soybean stocks', 'wheat harvest in Bavaria', 'Spain exports to Germany', 'when is the WASDE'],
-    fr: ['prix du blé', 'maïs en Iowa', 'blé et maïs', 'plus fortes hausses', 'stocks de soja', 'terres agricoles en Bavière', 'exportations de la France vers l’Allemagne', 'quand sort le WASDE'],
-    it: ['prezzo del grano', 'mais in Iowa', 'grano e mais', 'maggiori rialzi', 'scorte di soia', 'prezzo della terra in Baviera', 'esportazioni della Spagna', 'quando esce il WASDE'] },
+    es: ['precio del trigo', 'maíz en Iowa', 'trigo vs maíz', 'qué ha subido más', 'existencias de soja', 'precio de la tierra en Baviera', 'exportaciones de España a Francia', 'cuándo sale el WASDE', 'lluvia en Cáceres', 'mayor exportador de trigo', 'cerdo de España a China', 'vacas en Bretaña'],
+    en: ['wheat price', 'corn in Iowa', 'wheat vs corn', 'biggest rises', 'soybean stocks', 'wheat harvest in Bavaria', 'Spain exports to Germany', 'when is the WASDE', 'rainfall in Seville', 'largest wheat exporter', 'Spain pork exports to China', 'how many cows in Texas'],
+    fr: ['prix du blé', 'maïs en Iowa', 'blé et maïs', 'plus fortes hausses', 'stocks de soja', 'terres agricoles en Bavière', 'exportations de la France vers l’Allemagne', 'quand sort le WASDE', 'pluie à Séville', 'premier exportateur de blé', 'vin de France vers les États-Unis', 'vaches en Bretagne'],
+    it: ['prezzo del grano', 'mais in Iowa', 'grano e mais', 'maggiori rialzi', 'scorte di soia', 'prezzo della terra in Baviera', 'esportazioni della Spagna', 'quando esce il WASDE', 'pioggia a Siviglia', 'maggiore esportatore di grano', 'a chi vende l’Italia il vino', 'suini in Lombardia'] },
     honest: { es: 'Solo respondemos con datos publicados, con su unidad, fecha y fuente. Si no hay dato, no inventamos una cifra.', en: 'We only answer with published data, with its unit, date and source. If there is no data, we do not make up a figure.', fr: 'Nous ne répondons qu’avec des données publiées, avec leur unité, leur date et leur source. S’il n’y a pas de donnée, nous n’inventons pas de chiffre.', it: 'Rispondiamo solo con dati pubblicati, con unità, data e fonte. Se il dato non c’è, non inventiamo una cifra.' } };
+  var WEAK = { es: ['No he entendido toda la pregunta', 'Prueba con un producto, un lugar o un año. Abajo tienes lo que más se parece.'], en: ['I did not understand the whole question', 'Try a product, a place or a year. The closest matches are below.'], fr: ['Je n’ai pas compris toute la question', 'Essayez un produit, un lieu ou une année. Les résultats les plus proches sont ci-dessous.'], it: ['Non ho capito tutta la domanda', 'Prova con un prodotto, un luogo o un anno. Sotto trovi i risultati più vicini.'] };
   function chipsHtml(l) { return '<div class="ds-head">' + esc(TRYQ.h[l] || TRYQ.h.es) + '</div><div class="ds-try">' + (TRYQ.q[l] || TRYQ.q.es).map(function (q) { return '<button type="button" data-q="' + esc(q) + '">' + esc(q) + '</button>'; }).join('') + '</div>'; }
   var IDX = null, INDEX_URL = null, ROOT = null, STATE = { open: false, sel: 0, results: [], q: '' };
 
@@ -84,6 +85,7 @@
       if (best < 1) { var o = 0, k; for (k = 0; k < L.length; k++) if (L[k] !== lang) o = Math.max(o, fieldBest(q, e._t[L[k]]) * 0.7); best = Math.max(best, o); }  // 0.7: «pesca» (es) es la pesca, no el melocotón italiano
       if (best < 1) best = Math.max(best, fieldBest(q, e._k) * 0.7, fieldBest(q, e._s[lang]) * 0.3);
       if (strict && best < 0.65) best = 0;   // resultados parciales (no encajan todas las palabras): solo palabras que coinciden de verdad, no erratas («mañana» no es «manzana»)
+      if (strict && q.length <= 2 && best < 0.9 && fieldBest(q, e._k) < 1) best = 0;   // el «es» de «quién es el mayor…» no es el principio de «escarola»
       if (best > 0) hit++;
       total += best;
     }
@@ -128,13 +130,23 @@
   // («Cereales», «Calendario», «Precio de los piensos»): entonces esa página, aunque la respuesta hable de un producto o un país.
   function bare(s) { return toks(s).filter(function (t) { return !STOP[t]; }).join(' '); }
   function exactTitle(e, q, l) { var b = bare(q); return !!b && (bare(e.n[l]) === b || L.some(function (x) { return x !== l && bare(e.n[x]) === b; }) && bare(e.n[l]) !== ''); }
+  // Resultado parcial: ninguna entrada contiene todas las palabras. Sirve de sugerencia en la lista, pero Enter no la abre salvo que recoja casi toda la pregunta
+  // (antes «mayor exportador de trigo» abría la escarola y «lluvia en Cáceres» Suecia, por coincidir una sola palabra).
+  function weakTop(q, l, top) {
+    if (!top || top.t === 'gi' || top.t === 'company' || top.t === 'news') return false;
+    var qs = toks(q).filter(function (t) { return !STOP[t] && !GEN[t]; }); if (qs.length < 2) return false;
+    var W = top._t ? top._t[l].concat(top._k, top._a, top._s[l]) : []; L.forEach(function (x) { if (top._t && x !== l) W = W.concat(top._t[x]); });
+    var hit = qs.filter(function (t) { return fieldBest(t, W) >= 0.45; }).length, tt = (top._t && top._t[l] || []).filter(function (w) { return !STOP[w]; });
+    if (hit && tt.length && tt.length <= 3 && tt.every(function (w) { return qs.some(function (t) { return tokScore(t, w) >= 0.95; }); })) return false;   // «almendra comuna»: el título entero (Almendra) está en la pregunta
+    return hit < qs.length && !(hit >= 3 && hit / qs.length >= 0.6);
+  }
   function enterTarget(q, l, a, list) {
     var top = list && list[0], ah = a && (((a.cards || []).filter(function (c) { return c.href; })[0] || {}).href || (a.link && a.link.href));
     if (top && exactTitle(top, q, l) && !(a && a.intent && a.intent.full && bare(a.heading || '') === bare(q))) {
       var m = /product=[^&%]+%3A([^&]+)/.exec(top.u), same = m && a && a.intent && a.intent.product === decodeURIComponent(m[1]);
       if (!same || !ah) return { u: top.u, ext: !!top.ext, ans: false };
     }
-    return ah ? { u: ah, ans: true } : top ? { u: top.u, ext: !!top.ext, ans: false } : null;
+    return ah ? { u: ah, ans: true } : top && !weakTop(q, l, top) ? { u: top.u, ext: !!top.ext, ans: false } : null;
   }
   // Noticias: data/news.json se baja solo cuando se busca (>= 3 letras); no entra en el indice estatico porque cambia cada 3 h.
   var NEWS = { arr: null, p: null };
@@ -329,7 +341,7 @@
   }
   function renderResults() {
     var t = tx(), l = lang(), q = document.getElementById('ds-input').value, body = document.getElementById('ds-body'), html = '';
-    STATE.q = q; STATE.ans = null; if (STATE.sel < 0) STATE.sel = 0; if (!norm(q)) setAns('');
+    STATE.q = q; STATE.ans = null; STATE.weak = false; if (STATE.sel < 0) STATE.sel = 0; if (!norm(q)) setAns('');
     if (!IDX) { body.innerHTML = '<div class="ds-msg">…</div>'; return; }
     if (!norm(q)) {
       var by = {}; IDX.forEach(function (e) { by[e.u] = e; });
@@ -345,16 +357,20 @@
       else html = (r.partial && !(r.list[0] && r.list[0].t === 'gi') ? '<div class="ds-head">' + esc(t.partial) + '</div>' : '') + '<ul id="ds-list" role="listbox">' + r.list.map(function (e, i) { return item(e, l, i); }).join('') + '</ul>';
     }
     body.innerHTML = html; mark(); answerFor(q, l);
-    Array.prototype.forEach.call(body.querySelectorAll('.ds-try button'), function (b) { b.addEventListener('click', function () { var i = document.getElementById('ds-input'); i.value = b.getAttribute('data-q'); STATE.sel = 0; renderResults(); i.focus(); }); });
+    wireTry(body);
     Array.prototype.forEach.call(body.querySelectorAll('li'), function (li) { li.addEventListener('mousemove', function () { var i = +li.getAttribute('data-i'); if (i !== STATE.sel) { STATE.sel = i; mark(); } }); li.querySelector('a').addEventListener('click', function () { close(); }); });
   }
   // Respuestas directas (fase 1): módulos y datos se cargan solo al buscar; sin servidor ni IA externa.
   var ANS = { mod: null, env: null, cache: {}, timer: null };
+  function wireTry(box) { Array.prototype.forEach.call(box.querySelectorAll('.ds-try button'), function (b) { b.addEventListener('click', function () { var i = document.getElementById('ds-input'); i.value = b.getAttribute('data-q'); STATE.sel = 0; renderResults(); i.focus(); }); }); }
+  function showWeak(l) {
+    setAns('<div class="ds-ans"><div class="ds-ans-h">' + esc(WEAK[l] ? WEAK[l][0] : WEAK.es[0]) + '</div><div class="ds-ans-n">' + esc((WEAK[l] || WEAK.es)[1]) + '</div></div>' + chipsHtml(l)); wireTry(document.getElementById('ds-ans'));
+  }
   function setAns(h) { var el = document.getElementById('ds-ans'); if (el) el.innerHTML = h; }
   function script(src) { return new Promise(function (res, rej) { var s = document.createElement('script'); s.src = href(src); s.onload = res; s.onerror = rej; document.head.appendChild(s); }); }
   function ansReady() {
     if (ANS.mod) return Promise.resolve(ANS.mod);
-    if (!ANS.p) ANS.p = (global.DIIdentity ? Promise.resolve() : script('js/instrument-identity.js')).then(function () { return global.DIUsdaCal ? 0 : script('js/usda-calendar.js'); }).then(function () { return global.DICite ? 0 : script('js/cite.js'); }).then(function () { return global.DICite ? global.DICite.load() : 0; }).then(function () { return global.DehesaAnswers ? 0 : script('js/answers.js'); }).then(function () { return global.DehesaRegionNames ? 0 : script('js/region-names.js').catch(function () { return 0; }); }).then(function () { return (global.DILabelTl ? Promise.resolve() : script('js/label-tl.js')).then(function () { return global.DILabelTl ? global.DILabelTl.load(lang()) : 0; }).catch(function () { return 0; }); }).then(function () {
+    if (!ANS.p) ANS.p = (global.DIIdentity ? Promise.resolve() : script('js/instrument-identity.js')).then(function () { return global.DIUsdaCal ? 0 : script('js/usda-calendar.js'); }).then(function () { return global.DICite ? 0 : script('js/cite.js'); }).then(function () { return global.DICite ? global.DICite.load() : 0; }).then(function () { return global.DehesaAnswersMore ? 0 : script('js/answers-more.js').catch(function () { return 0; }); }).then(function () { return global.DehesaAnswersWorld ? 0 : script('js/answers-world.js').catch(function () { return 0; }); }).then(function () { return global.DehesaAnswers ? 0 : script('js/answers.js'); }).then(function () { return global.DehesaRegionNames ? 0 : script('js/region-names.js').catch(function () { return 0; }); }).then(function () { return (global.DILabelTl ? Promise.resolve() : script('js/label-tl.js')).then(function () { return global.DILabelTl ? global.DILabelTl.load(lang()) : 0; }).catch(function () { return 0; }); }).then(function () {
       ANS.env = {
         products: global.DehesaAnswers.productsFrom ? global.DehesaAnswers.productsFrom(IDX || []) : (IDX || []).filter(function (e) { return e.t === 'product'; }).map(function (e) { var m = /product=([^&]+)/.exec(e.u); return m ? { slug: decodeURIComponent(m[1]).split(':')[1], names: e.n, kw: e.k, u: e.u } : null; }).filter(Boolean),   // answers.js antiguo en caché
         tokScore: tokScore, href: href,
@@ -368,13 +384,14 @@
   function waitEnter() {
     var q = STATE.q; clearTimeout(ANS.wt);
     ANS.go = q;
-    ANS.wt = setTimeout(function () { if (ANS.go === q && STATE.open && STATE.q === q) { ANS.go = null; if (STATE.sel === -1 && STATE.ans) { close(); global.location.href = STATE.ans; return; } var r = STATE.results[STATE.sel < 0 ? 0 : STATE.sel]; if (r) go(r); } }, 6000);   // red lenta: como mucho 6 s y se abre lo que haya
+    ANS.wt = setTimeout(function () { if (ANS.go === q && STATE.open && STATE.q === q) { ANS.go = null; if (STATE.sel === -1 && STATE.ans) { close(); global.location.href = STATE.ans; return; } if (STATE.sel <= 0 && weakTop(q, lang(), STATE.results[0])) return; var r = STATE.results[STATE.sel < 0 ? 0 : STATE.sel]; if (r) go(r); } }, 6000);   // red lenta: como mucho 6 s y se abre lo que haya
   }
   function settle(q) {
     if (ANS.pending === q) ANS.pending = null;
     if (ANS.go !== q || !STATE.open || STATE.q !== q) return;
     ANS.go = null; clearTimeout(ANS.wt);
     if (STATE.sel === -1 && STATE.ans) { close(); global.location.href = STATE.ans; return; }
+    if (STATE.weak && STATE.sel < 0) return;
     var r = STATE.results[STATE.sel < 0 ? 0 : STATE.sel]; if (r) go(r);
   }
   function answerFor(q, l) {
@@ -390,6 +407,8 @@
           setAns(a ? m.render(a, l, esc) : '');
           var tg = enterTarget(q, l, a, STATE.results);
           STATE.ans = (a && ((a.cards || []).filter(function (c) { return c.href; })[0] || {}).href || (a && a.link && a.link.href)) || null; if (a && a.intent && a.intent.q && (a.intent.kind === 'price' || a.intent.kind === 'change') && a.intent.product) ANS.env.prev = { query: a.intent.q };
+          STATE.weak = !a && weakTop(q, l, STATE.results[0]);
+          if (STATE.weak) { if (STATE.sel === 0) STATE.sel = -1; showWeak(l); }   // no se ha entendido: se dice, se sugieren preguntas y Enter no abre nada hasta que se elija
           if (tg && tg.ans && STATE.sel === 0) STATE.sel = -1; mark();   // si no se ha movido, Enter abre el dato de la respuesta (o el resultado que es exactamente lo escrito)
         });
       }).then(function () { settle(q); }, function () { setAns(''); settle(q); });

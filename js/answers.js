@@ -129,7 +129,7 @@
     ['milk-production', ['milk production', 'produccion de leche', 'production de lait', 'produzione di latte']], ['hogs-and-pigs', ['hogs and pigs']],
     ['grain-stocks', ['grain stocks', 'existencias de granos', 'existencias de cereales']], ['agricultural-prices', ['agricultural prices', 'precios agricolas']], ['cold-storage', ['cold storage']]
   ];
-  var FILLER = 'ofertas bids bid offres offerte agrarias agrarios agraria agrario agroalimentarias agroalimentarios agrarie agrari vers verso depuis desde hacia principal principales mayor mayores main largest biggest top premier première principale principaux plus grand grande primo prima principali maggiore della delle degli dei qui quien quienes who whom chi quoi an ans locales local locali locaux perfil perfiles profile profil profilo does do did sur sul sulla sullo nel nella nello negli dans au aux pour avec con per at from durante en el sobre hace precio precios price prices prix prezzo prezzi cuanto cuesta cuestan vale valen costar cost costa combien coute quanto how much is are what whats the cual cuales que quel quelle quali che es son hoy actual actuales ultimo ultima ultimos ultimas reciente recientes latest current now today aujourd hui dernier derniere derniers attuale oggi dato datos data donnee donnees dati lonja lonjas values value valor valores valeur valeurs valore valori se paga pagan pagado paid pay pays paye payes pagato pagati pagano ha han he este estos estas this cette ce questo questa quest dame dime muestrame muestra show me tell give donne dimmi mostrami ahora del de la el los las en of in for por para al y and et e le les du des di il lo da un una un l a to el cuando sale when what\'s pais paese paesi country page pagina pays mercado mercados market markets marche marches mercato mercati agricultura agriculture agricoltura acre acres cash spot ha han cotizacion cotizaciones cotiza cotation cotations cours quotazione quotazioni quote quotes esta estan sta stanno est sont has have had one une uno over currently actualmente attualmente actuellement en cours del sobre about on a ver vs versus frente contra entre between con with compara comparar compare comparer confronta confronto when next is quand sort rapport quando prossimo prochain proximo proxima'.split(' ');
+  var FILLER = 'ofertas bids bid offres offerte agrarias agrarios agraria agrario agroalimentarias agroalimentarios agrarie agrari vers verso depuis desde hacia principal principales mayor mayores main largest biggest top premier première principale principaux plus grand grande primo prima principali maggiore della delle degli dei qui quien quienes who whom chi quoi an ans locales local locali locaux perfil perfiles profile profil profilo does do did sur sul sulla sullo nel nella nello negli dans au aux pour avec con per at from durante en el sobre hace kilo kilos kilogramo precio precios price prices prix prezzo prezzi cuanto cuesta cuestan vale valen costar cost costa combien coute quanto how much is are what whats the cual cuales que quel quelle quali che es son hoy actual actuales ultimo ultima ultimos ultimas reciente recientes latest current now today aujourd hui dernier derniere derniers attuale oggi dato datos data donnee donnees dati lonja lonjas values value valor valores valeur valeurs valore valori se paga pagan pagado paid pay pays paye payes pagato pagati pagano ha han he este estos estas this cette ce questo questa quest dame dime muestrame muestra show me tell give donne dimmi mostrami ahora del de la el los las en of in for por para al y and et e le les du des di il lo da un una un l a to el cuando sale when what\'s pais paese paesi country page pagina pays mercado mercados market markets marche marches mercato mercati agricultura agriculture agricoltura acre acres cash spot ha han cotizacion cotizaciones cotiza cotation cotations cours quotazione quotazioni quote quotes esta estan sta stanno est sont has have had one une uno over currently actualmente attualmente actuellement en cours del sobre about on a ver vs versus frente contra entre between con with compara comparar compare comparer confronta confronto when next is quand sort rapport quando prossimo prochain proximo proxima'.split(' ');
 
   var TRADE_EXP = toSet('exportaciones exportacion exportar exporta exportan exports export exportations exportation exporte exportent esportazioni esportazione esporta esportano destino destinos destination destinations destinazione destinazioni vende venden vender sell sells selling vend vendent vendre vendono');
   var TRADE_IMP = toSet('importaciones importacion importar importa importan imports import importations importation importe importent importazioni importazione importano origen origenes origin origins origine origini compra compran comprar buy buys buying achete achetent acheter comprano');
@@ -399,6 +399,20 @@
         var sib = (env.products || []).filter(function (p) { return p.slug === base + '_' + suf; })[0];
         if (sib && sib.slug !== slug) return rPrice({ kind: intent.kind, product: sib, regions: [], states: [], countries: [] }, lang, env, wantY12);
       }
+      // Fertilizantes en EE. UU.: no hay serie nacional, pero sí los informes estatales de costes de USDA AMS (precio por estado, nunca una media inventada).
+      // Vale también cuando el panel tiene el dato de un solo estado (urea de Illinois): se enseñan todos.
+      var FERT = { urea: 'urea', amoniaco: 'amoniaco', dap: 'dap', map: 'map', potasa: 'potasa', uan: 'uan' };
+      var byState = !!(FERT[slug] && intent.regions.length === 1 && intent.regions[0] === 'us');
+      var stateList = function () { return J(env, 'us-fertilizers.json').then(function (d) {
+          var P = d && (d.products || []).filter(function (p) { return p.id === FERT[slug]; })[0];
+          if (!P || !P.states || !P.states.length) return null;
+          var Sh = root.DehesaShared, fd = function (p) { return Sh && Sh.fmtDate ? Sh.fmtDate(p, lang) : p; };
+          var cards = P.states.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }).slice(0, 4).map(function (x) {
+            return { sid: 'usda_ams_mars', trade: true, label: pn + ' · ' + x.state + (x.spec ? ' (' + x.spec + ')' : ''), id: x.state, value: x.avg, valueTxt: nf(x.avg, lang, 0) + ' USD/short ton', unit: 'USD/short ton', date: x.date, dateTxt: fd(x.date), src: 'USDA AMS', region: 'us', href: env.href('insumos.html') };
+          });
+          return { kind: 'price', heading: pn + ' · ' + REGN.us[lang], cards: cards, notes: [({ es: 'Precio medio por estado de los informes de costes de producción de USDA AMS. No es una media nacional.', en: 'State average from USDA AMS production cost reports. Not a national average.', fr: 'Prix moyen par État des rapports de coûts de production de l’USDA AMS. Ce n’est pas une moyenne nationale.', it: 'Prezzo medio per stato dai rapporti sui costi di produzione USDA AMS. Non è una media nazionale.' })[lang]], link: { href: env.href('insumos.html'), label: ({ es: 'Ver insumos', en: 'See inputs', fr: 'Voir les intrants', it: 'Vedi gli input' })[lang] } };
+        }); };
+      if (byState && obs.length) return stateList().then(function (r) { return r || rPrice({ kind: intent.kind, product: intent.product, regions: [], states: [], countries: [] }, lang, env, wantY12); });
       if (!obs.length) {
           var noneHere = function () {
           if (intent.regions.length) return obsFor(env, slug, null).then(function (all) {
@@ -408,17 +422,7 @@
           });
           return { kind: 'price', heading: pn, cards: [], notes: [t.none + ': ' + pn + '.'], link: intent.product.u ? { href: env.href(intent.product.u), label: t.open } : null };
         };
-        // Fertilizantes en EE. UU.: no hay serie nacional, pero sí los informes estatales de costes de USDA AMS (precio por estado, nunca una media inventada)
-        var FERT = { urea: 'urea', amoniaco: 'amoniaco', dap: 'dap', map: 'map', potasa: 'potasa', uan: 'uan' };
-        if (FERT[slug] && intent.regions.length === 1 && intent.regions[0] === 'us') return J(env, 'us-fertilizers.json').then(function (d) {
-          var P = d && (d.products || []).filter(function (p) { return p.id === FERT[slug]; })[0];
-          if (!P || !P.states || !P.states.length) return null;
-          var Sh = root.DehesaShared, fd = function (p) { return Sh && Sh.fmtDate ? Sh.fmtDate(p, lang) : p; };
-          var cards = P.states.slice().sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; }).slice(0, 4).map(function (x) {
-            return { sid: 'usda_ams_mars', trade: true, label: pn + ' · ' + x.state + (x.spec ? ' (' + x.spec + ')' : ''), id: x.state, value: x.avg, valueTxt: nf(x.avg, lang, 0) + ' USD/short ton', unit: 'USD/short ton', date: x.date, dateTxt: fd(x.date), src: 'USDA AMS', region: 'us', href: env.href('insumos.html') };
-          });
-          return { kind: 'price', heading: pn + ' · ' + REGN.us[lang], cards: cards, notes: [({ es: 'Precio medio por estado de los informes de costes de producción de USDA AMS. No es una media nacional.', en: 'State average from USDA AMS production cost reports. Not a national average.', fr: 'Prix moyen par État des rapports de coûts de production de l’USDA AMS. Ce n’est pas une moyenne nationale.', it: 'Prezzo medio per stato dai rapporti sui costi di produzione USDA AMS. Non è una media nazionale.' })[lang]], link: { href: env.href('insumos.html'), label: ({ es: 'Ver insumos', en: 'See inputs', fr: 'Voir les intrants', it: 'Vedi gli input' })[lang] } };
-        }).then(function (r) { return r || noneHere(); });
+        if (byState) return stateList().then(function (r) { return r || noneHere(); });
         // otra ficha de la misma familia con dato en esa región («huevos en el Reino Unido» -> huevos_todos_uk, «lamb UK» -> corderos_ni)
         if (intent.regions.length === 1) {
           var rg = intent.regions[0], fw = toks(pname(intent.product, 'es'))[0];
@@ -505,7 +509,7 @@
   var REGN2 = null;
   function partnerName(en, lang) { // nombre del país socio en el idioma de la pantalla (Intl.DisplayNames), o el original si no se reconoce
     try {
-      if (!REGN2) { REGN2 = {}; var dn = new Intl.DisplayNames(['en'], { type: 'region' }), A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', i, j, c, x; for (i = 0; i < 26; i++) for (j = 0; j < 26; j++) { c = A.charAt(i) + A.charAt(j); try { x = dn.of(c); } catch (e) { x = null; } if (x && x !== c) REGN2[x.toLowerCase()] = c; } REGN2['united states of america'] = 'US'; REGN2['united states'] = 'US'; REGN2['united kingdom'] = 'GB'; REGN2['south korea'] = 'KR'; REGN2['korea, republic of'] = 'KR'; REGN2['czechia'] = 'CZ'; }
+      if (!REGN2) { REGN2 = {}; var dn = new Intl.DisplayNames(['en'], { type: 'region' }), A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', i, j, c, x; for (i = 0; i < 26; i++) for (j = 0; j < 26; j++) { c = A.charAt(i) + A.charAt(j); try { x = dn.of(c); } catch (e) { x = null; } if (x && x !== c) REGN2[x.toLowerCase()] = c; } REGN2['united states of america'] = 'US'; REGN2['united states'] = 'US'; REGN2['united kingdom'] = 'GB'; REGN2['south korea'] = 'KR'; REGN2['korea, republic of'] = 'KR'; REGN2['czechia'] = 'CZ'; REGN2['turkey'] = 'TR'; REGN2['korea, south'] = 'KR'; REGN2['burma'] = 'MM'; REGN2['cote d\'ivoire'] = 'CI'; }
       var cc = REGN2[String(en).toLowerCase()]; if (!cc) return en; var r = new Intl.DisplayNames([lang], { type: 'region' }).of(cc); return r && r !== cc ? r : en;
     } catch (e) { return en; }
   }
@@ -611,6 +615,8 @@
   /* ---------- resolutores nuevos: oferta y demanda (USDA PSD), Alemania (Destatis), mayores variaciones, comparar productos ---------- */
   function kv(o) { o.kv = true; return o; }
   function scopeName(sc, lang) { if (REGN[sc]) return REGN[sc][lang]; var r = XC.filter(function (c) { return c[0] === sc; })[0]; return r ? r[1][lang] : sc; }
+  var PSDU = { '1000 MT': ['mil t', 'thousand t', 'milliers de t', 'mila t'], '1000 MT CWE': ['mil t (peso canal)', 'thousand t (carcass weight)', 'milliers de t (poids carcasse)', 'mila t (peso carcassa)'] };   // «1000 MT» del USDA son miles de toneladas: la misma cifra, escrita en cada idioma
+  function psdUnit(u, lang) { return PSDU[u] ? PSDU[u][{ es: 0, en: 1, fr: 2, it: 3 }[lang] || 0] : u; }
   function rSupply(intent, lang, env) {
     var t = tx(lang), u = t2(lang), slug = PSD[intent.product.slug], pn = pname(intent.product, lang);
     var link = { href: env.href('oferta-demanda.html?c=' + slug), label: fmt(u.supOpen, { p: pn }) };
@@ -629,11 +635,11 @@
         attrs.forEach(function (a) {
           if (typeof rec[a] !== 'number') { notes.push(fmt(u.supNone, { a: u.attrs[a].toLowerCase(), p: pn, c: nm })); return; }
           raw.push({ k: a, v: rec[a], prev: prev && typeof prev[a] === 'number' ? prev[a] : null });
-          lines.push(u.attrs[a] + ': ' + nf(rec[a], lang, 0) + ' ' + com.unit + (prev && typeof prev[a] === 'number' ? ' (' + u.prev + ': ' + nf(prev[a], lang, 0) + ')' : ''));
+          lines.push(u.attrs[a] + ': ' + nf(rec[a], lang, 0) + ' ' + psdUnit(com.unit, lang) + (prev && typeof prev[a] === 'number' ? ' (' + u.prev + ': ' + nf(prev[a], lang, 0) + ')' : ''));
         });
         if (!raw.length) return;
         var first = raw[0];
-        cards.push(kv({ sid: 'usda_fas_psd', title: pn + ' · ' + nm + ' · ' + fmt(u.camp, { y: y, y2: y + 1 }), big: lines.length === 1 ? nf(first.v, lang, 0) : null, bigUnit: com.unit, lines: lines.length === 1 ? (prev && first.prev !== null ? [u.prev + ': ' + nf(first.prev, lang, 0) + ' ' + com.unit] : []) : lines, period: String(com.publishedMonth || ''), dateTxt: dateTxt(com.publishedMonth, lang), source: 'USDA FAS · PSD Online', href: link.href, raw: raw, scope: sc, marketYear: y, com: slug }));
+        cards.push(kv({ sid: 'usda_fas_psd', title: pn + ' · ' + nm + ' · ' + fmt(u.camp, { y: y, y2: y + 1 }), big: lines.length === 1 ? nf(first.v, lang, 0) : null, bigUnit: psdUnit(com.unit, lang), lines: lines.length === 1 ? (prev && first.prev !== null ? [u.prev + ': ' + nf(first.prev, lang, 0) + ' ' + psdUnit(com.unit, lang)] : []) : lines, period: String(com.publishedMonth || ''), dateTxt: dateTxt(com.publishedMonth, lang), source: 'USDA FAS · PSD Online', href: link.href, raw: raw, scope: sc, marketYear: y, com: slug }));
       });
       if (!cards.length) { if (!notes.length) return null; return { kind: 'supply', heading: pn, cards: [], notes: notes, link: link }; }
       notes.unshift(u.supNote);
@@ -845,7 +851,10 @@
   // Fecha pedida en la pregunta («trigo en marzo de 2025», «maíz 2024», «¿y el año pasado?»): se busca ese dato en el histórico publicado; si no existe, se dice, y nunca se interpola
   var MON = { enero: 1, febrero: 2, marzo: 3, abril: 4, mayo: 5, junio: 6, julio: 7, agosto: 8, septiembre: 9, setiembre: 9, octubre: 10, noviembre: 11, diciembre: 12, january: 1, february: 2, march: 3, april: 4, june: 6, july: 7, august: 8, september: 9, october: 10, november: 11, december: 12, janvier: 1, fevrier: 2, mars: 3, avril: 4, mai: 5, juin: 6, juillet: 7, aout: 8, septembre: 9, octobre: 10, novembre: 11, decembre: 12, gennaio: 1, febbraio: 2, aprile: 4, maggio: 5, giugno: 6, luglio: 7, settembre: 9, ottobre: 10, dicembre: 12 };
   var REL_YEAR = /\b(el ano pasado|ano pasado|hace un ano|last year|a year ago|l annee derniere|annee derniere|il y a un an|l anno scorso|anno scorso|un anno fa)\b/;
+  var AGO_N = { dos: 2, tres: 3, cuatro: 4, cinco: 5, diez: 10, two: 2, three: 3, four: 4, five: 5, ten: 10, deux: 2, trois: 3, quatre: 4, cinq: 5, dix: 10, due: 2, tre: 3, quattro: 4, cinque: 5, dieci: 10 }, AGO_T = { es: 'hace {n} años', en: '{n} years earlier', fr: '{n} ans plus tôt', it: '{n} anni prima' };
   function whenIntent(qn) {
+    var ago = /\b(hace (\d{1,2}|dos|tres|cuatro|cinco|diez) anos|(\d{1,2}|two|three|four|five|ten) years ago|il y a (\d{1,2}|deux|trois|quatre|cinq|dix) ans|(\d{1,2}|due|tre|quattro|cinque|dieci) anni fa)\b/.exec(qn);
+    if (ago) { var nw = ago[2] || ago[3] || ago[4] || ago[5], nn = +nw || AGO_N[nw]; if (nn > 0) return { rel: true, n: nn, rest: qn.replace(ago[0], ' ').replace(/\s+/g, ' ').trim() }; }
     var rel = REL_YEAR.exec(qn), my = /\b(20[0-3]\d)\b/.exec(qn), m = null, rest = qn;
     if (rel) return { rel: true, rest: qn.replace(REL_YEAR, ' ').replace(/\b(y|and|et|e)\b/g, ' ').replace(/\s+/g, ' ').trim() };
     if (!my) return null;
@@ -865,7 +874,7 @@
   }
   function rPriceAt(intent, wh, lang, env) {
     var t = tx(lang), w = WH_T[lang] || WH_T.es, slug = intent.product.slug, pn = pname(intent.product, lang);
-    var whTxt = wh.rel ? w.rel : (wh.m ? perTxt('monthly', wh.y, wh.m, 1, lang) : String(wh.y));
+    var whTxt = wh.rel ? (wh.n > 1 ? fmt(AGO_T[lang] || AGO_T.es, { n: wh.n }) : w.rel) : (wh.m ? perTxt('monthly', wh.y, wh.m, 1, lang) : String(wh.y));
     return obsFor(env, slug, intent.regions).then(function (obs) {
       if (!obs.length) return rPrice(intent, lang, env, false);
       return Promise.all([J(env, 'instrument-identity.json'), J(env, 'market-labels.json')]).then(function (d) {
@@ -878,7 +887,7 @@
           if (!pts.length) return;
           var last = pts[pts.length - 1], pick = null, freq = r.h.frequency;
           lastTxt = perTxt(freq, new Date(last.t).getUTCFullYear(), new Date(last.t).getUTCMonth() + 1, new Date(last.t).getUTCDate(), lang);
-          if (wh.rel) { var tg = last.t - 365 * 86400000; pts.forEach(function (x) { var dd = Math.abs(x.t - tg); if (dd <= 21 * 86400000 && (!pick || dd < pick.dd)) pick = { dd: dd, x: x }; }); pick = pick && pick.x; }
+          if (wh.rel) { var tg = last.t - (wh.n > 1 ? Math.round(365.25 * wh.n) : 365) * 86400000; pts.forEach(function (x) { var dd = Math.abs(x.t - tg); if (dd <= 21 * 86400000 && (!pick || dd < pick.dd)) pick = { dd: dd, x: x }; }); pick = pick && pick.x; }
           else pts.forEach(function (x) { var dt = new Date(x.t); if (dt.getUTCFullYear() === wh.y && (!wh.m || dt.getUTCMonth() + 1 === wh.m)) pick = x; });
           if (!pick || !pick.v) return;
           var o2 = {}; Object.keys(r.o).forEach(function (k) { o2[k] = r.o[k]; });
@@ -916,8 +925,42 @@
     return { kind: 'topic', heading: t[0], cards: [], notes: [t[1]], link: { href: env.href(u.all || u[lang] || u.es), label: t[2] }, intent: { kind: 'topic', topic: k, product: null, regions: [], states: [], countries: [], full: false } };
   }
 
+  // Lo que necesita la parte 2 (js/answers-more.js): los mismos productos, precios, nombres y formatos de aquí, para no tener dos versiones de nada
+  function helpers(lang, env) {
+    curLang = lang;
+    return {
+      norm: norm, nf: nf, href: env.href, json: function (p) { return J(env, p); }, country: partnerName, pname: pname, open: function (l) { return tx(l).open; },
+      age: function (d) { return ageDays(d, env); }, stateName: function (c) { return STATE_NAME[c] || c; },
+      state: function (n) { var m = takePhrases(n, STATES); return m.found.length === 1 ? { code: m.found[0], n: m.n } : null; },
+      region: function (s) { var m = takePhrases(' ' + s + ' ', REGION_WORDS); return { regions: m.found, rest: m.n.trim() }; },
+      product: function (s, strict) { var w = toks(s).filter(function (x) { return !FILL[x] || x === 'grano'; }), p = w.length ? bestProduct(w, env, []) : null; return p && strict && !(w.length === 1 && ALIAS[w[0]]) && !w.every(function (x) { return p._w.some(function (y) { return env.tokScore(x, y) >= 0.8; }); }) ? null : p; },   // strict: sin erratas dudosas («gasolina» no es gasóleo)
+      price: function (q, l) { return base(q, l, env); },
+      obs: function (slug, regions) {
+        return obsFor(env, slug, regions).then(function (obs) {
+          return Promise.all([J(env, 'instrument-identity.json'), J(env, 'market-labels.json')]).then(function (d) { env.identityData = d[0]; env.marketData = d[1]; return Promise.all(obs.map(function (o) { return J(env, 'prices/history/' + o.region + '/' + o.product + '.json').then(function (h) {
+            return { o: o, freq: h && h.frequency, pts: (h && h.history || []).map(function (x) { var t = histDate(x); return t && typeof x.value === 'number' ? { d: new Date(t).toISOString().slice(0, 10), v: x.value } : null; }).filter(Boolean) }; }); })); });
+        });
+      },
+      card: function (o, v, d, l) { var o2 = {}; Object.keys(o).forEach(function (k) { o2[k] = o[k]; }); o2.value = v; o2.changePct = null; o2.observationDate = d; o2.publicationDate = null; return card(env, o2, l); }
+    };
+  }
+  // «compara leche España y Francia»: un producto en dos países, cada uno con su propia serie
+  function twoCountries(query, lang, env) {
+    var i = null; try { i = parse(query, lang, env); } catch (e) { return null; }
+    if (!i || i.kind !== 'country' || !i.product || i.product.fv || i.countries.length !== 2 || i.regions.length || !toks(query).some(function (w) { return CONNW[w]; })) return null;
+    return Promise.all(i.countries.map(function (c) { return rCountry({ kind: 'country', countries: [c], product: i.product }, lang, env); })).then(function (rr) {
+      var cards = [], names = []; rr.forEach(function (r, k) { var c = r && r.cards[0], row = COUNTRY_WORDS.filter(function (x) { return x[0] === i.countries[k]; })[0], nm = row ? row[1][lang] : i.countries[k]; names.push(nm); if (c) { c.label = nm + ' · ' + c.label; cards.push(c); } });
+      if (cards.length < 2) return null;
+      return { kind: 'country', heading: pname(i.product, lang) + ' · ' + names.join(' / '), cards: cards, notes: [tx(lang).notComp], link: { href: cards[0].href, label: tx(lang).countryLink }, intent: { kind: 'country', product: i.product.slug, regions: [], states: [], countries: i.countries, full: false } };
+    });
+  }
   function answer(query, lang, env) {
     lang = LANGS.indexOf(lang) >= 0 ? lang : 'es';
+    var M = MORE || root.DehesaAnswersMore, a = null;
+    if (M) { var full = null; try { full = fullProduct(query, env); } catch (e) { full = null; } if (!full) { a = M.answer(query, lang, helpers(lang, env)); var W = WORLD || root.DehesaAnswersWorld; if (!a && W) a = W.answer(query, lang, helpers(lang, env)); a = a || twoCountries(query, lang, env); } }
+    return a ? a.then(function (r) { return r || base(query, lang, env); }) : base(query, lang, env);
+  }
+  function base(query, lang, env) {
     var qn = ' ' + norm(query) + ' ', ci = companyIntent(qn);
     if (ci) return rCompanies(ci, lang, env);
     var tp = topicIntent(qn); if (tp) return Promise.resolve(rTopic(tp, lang, env));
@@ -998,6 +1041,7 @@
     return h + '</div>';
   }
 
+  var MORE = typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./answers-more.js') : null, WORLD = MORE ? require('./answers-world.js') : null;
   var API = { answer: answer, parse: parse, render: render, productsFrom: productsFrom, _norm: norm, _yoy: yoy };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.DehesaAnswers = API;
 })(typeof window !== 'undefined' ? window : globalThis);

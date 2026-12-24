@@ -349,7 +349,7 @@
  {"q":"drones agrícolas","lang":"es","expect":null},
  {"q":"cursos de agricultura","lang":"es","expect":null},
  {"q":"becas","lang":"es","expect":null},
- {"q":"subvención joven agricultor","lang":"es","expect":null},
+ {"q":"subvención joven agricultor","lang":"es","expect": { "more": "aid", "noCards": true }},
  {"q":"trabajo agrícola","lang":"es","expect":null},
  {"q":"temporeros","lang":"es","expect":null},
  {"q":"vacaciones","lang":"es","expect":null},
@@ -672,7 +672,7 @@
  {"q":"pagina paese Cile","lang":"it","expect":{"kind":"country"}},
  {"q":"vacas","lang":"es","expect":{"kind":"price","product":"vaca"}},
  {"q":"producción de leche en Francia","lang":"es","expect":null},
- {"q":"arrendamiento tierra Iowa","lang":"es","expect":null},
- {"q":"precio de la leche en Baviera","lang":"es","expect":null},
+ {"q":"arrendamiento tierra Iowa","lang":"es","expect": { "more": "usland" }},
+ {"q":"precio de la leche en Baviera","lang":"es","expect": { "more": "wprice", "cc": "DE", "place": "BY" }},
  {"q":"production de lait en France","lang":"fr","expect":null}
 ]
