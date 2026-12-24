@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-24T15:50:00Z",
+ "generatedAt": "2026-12-24T16:06:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-24T10:21:47.457938+00:00",
   "repoGeneratedAt": "2026-12-24T10:21:47.457938+00:00",
-  "checkedAt": "2026-12-24T15:50:00Z"
+  "checkedAt": "2026-12-24T16:06:00Z"
  },
  "pipelines": [
   {
@@ -196,13 +196,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T15:20:23Z",
-    "durationSec": 171,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50086966572"
+    "startedAt": "2026-12-24T15:53:30Z",
+    "durationSec": 144,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51619078849"
    },
    "recent": {
-    "runs": 9,
-    "success": 8,
+    "runs": 10,
+    "success": 9,
     "failed": 1
    },
    "status": "ok",
@@ -5985,7 +5985,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-24T15:37:22Z"
+     "lastChange": "2026-12-24T15:53:34Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6935,9 +6935,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T15:27:42Z",
-    "durationSec": 171,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50088557835"
+    "startedAt": "2026-12-24T15:58:38Z",
+    "durationSec": 178,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51619906555"
    },
    "recent": {
     "runs": 10,
@@ -6959,9 +6959,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T15:21:39Z",
-    "durationSec": 154,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50087240291"
+    "startedAt": "2026-12-24T15:54:28Z",
+    "durationSec": 158,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51619236117"
    },
    "recent": {
     "runs": 10,
