@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-23T20:39:26Z",
+ "generatedAt": "2026-12-24T01:25:28Z",
  "summary": {
   "files": 105,
   "errors": 0,
@@ -326,10 +326,10 @@
    ],
    "stats": {
     "series": 634,
-    "points": 6760,
+    "points": 6902,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T00:18:33Z",
+   "generatedAt": "2026-12-23T23:12:40Z",
    "info": [
     "ES/es-es-st-orgprod-r2000: salto 57 -> 2098 en 2018 (mediana previa 57) [KNOWN_VERIFIED_ANOMALY]",
     "ES/es-es-st-orgprod-r2000: salto 2098 -> 2030 en 2019 (mediana previa 57) [KNOWN_VERIFIED_ANOMALY]"
@@ -360,10 +360,10 @@
    ],
    "stats": {
     "series": 1587,
-    "points": 17010,
+    "points": 17456,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T00:37:52Z",
+   "generatedAt": "2026-12-23T23:32:30Z",
    "info": [
     "BG/bg-es-st-orgprod-p0000: salto 30154 -> 33296 en 2019 (mediana previa 1.08e+03) [KNOWN_VERIFIED_ANOMALY]",
     "BG/bg-es-st-orgprod-p0000: salto 33296 -> 29289 en 2020 (mediana previa 1.08e+03) [KNOWN_VERIFIED_ANOMALY]"
@@ -592,7 +592,7 @@
     "points": 929,
     "lines": 0
    },
-   "generatedAt": "2026-12-16T23:39:23Z",
+   "generatedAt": "2026-12-23T22:19:17Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -621,7 +621,7 @@
     "points": 4375,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T00:23:18Z",
+   "generatedAt": "2026-12-23T23:17:18Z",
    "info": [],
    "nWarnings": 12,
    "nErrors": 0
@@ -1015,7 +1015,7 @@
     "points": 1962,
     "lines": 0
    },
-   "generatedAt": "2026-12-22T21:25:55Z",
+   "generatedAt": "2026-12-23T21:17:13Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1031,7 +1031,7 @@
     "points": 5720,
     "lines": 0
    },
-   "generatedAt": "2026-12-18T20:29:07Z",
+   "generatedAt": "2026-12-23T20:55:35Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
