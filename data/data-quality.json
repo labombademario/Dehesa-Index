@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-24T10:13:23Z",
+ "generatedAt": "2026-12-24T16:25:47Z",
  "summary": {
   "files": 105,
   "errors": 0,
@@ -469,7 +469,7 @@
     "points": 25772,
     "lines": 0
    },
-   "generatedAt": "2026-12-09T20:46:14Z",
+   "generatedAt": "2026-12-24T13:44:51Z",
    "info": [
     "FR/fr-fish-ca-area-47: salto 343.1 -> 1391.9 en 2016 (mediana previa 20) [KNOWN_VERIFIED_ANOMALY]"
    ],
@@ -1075,7 +1075,7 @@
     "points": 9086,
     "lines": 0
    },
-   "generatedAt": "2026-12-23T14:08:02Z",
+   "generatedAt": "2026-12-24T14:10:33Z",
    "info": [],
    "nWarnings": 11,
    "nErrors": 0
@@ -1389,7 +1389,7 @@
     "points": 144,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T14:36:07Z",
+   "generatedAt": "2026-12-24T15:05:14Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1650,10 +1650,10 @@
    "warnings": [],
    "stats": {
     "series": 100,
-    "points": 15096,
+    "points": 15108,
     "lines": 0
    },
-   "generatedAt": "2026-12-17T15:23:08Z",
+   "generatedAt": "2026-12-24T15:55:47Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -2163,7 +2163,7 @@
     "points": 1649,
     "lines": 0
    },
-   "generatedAt": "2026-12-23T14:22:24Z",
+   "generatedAt": "2026-12-24T14:23:27Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
