@@ -1,6 +1,6 @@
-milk: 11628 filas, 81 meses (2020-01..2026-09)
-meat: 54686 filas, 81 meses; aves 980 filas
-dairy: 48544 filas lacteos, 7801 filas DOP, 81 meses
-escrito milk 46732 bytes
-escrito meat 102724 bytes
-escrito dairy 37811 bytes
+milk: 11765 filas, 82 meses (2020-01..2026-10)
+meat: 55312 filas, 82 meses; aves 989 filas
+dairy: 49107 filas lacteos, 7875 filas DOP, 82 meses
+escrito milk 46847 bytes
+escrito meat 103153 bytes
+escrito dairy 38145 bytes
