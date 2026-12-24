@@ -1,4 +1,4 @@
-unemp estados: 8
-epop estados: 8
-pop/age estados: 8 8
+FALLO unemp RuntimeError("<HTTPError 503: 'Service Temporarily Unavailable'>")
+FALLO epop RuntimeError("<HTTPError 503: 'Service Temporarily Unavailable'>")
+FALLO pop/age RuntimeError("<HTTPError 503: 'Service Temporarily Unavailable'>")
 escrito australia-states-macro.json 33 KB
