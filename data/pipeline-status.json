@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-24T16:29:00Z",
+ "generatedAt": "2026-12-24T16:39:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
+  "ok": 334,
   "late": 2,
-  "error": 18,
+  "error": 19,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-24T10:21:47.457938+00:00",
   "repoGeneratedAt": "2026-12-24T10:21:47.457938+00:00",
-  "checkedAt": "2026-12-24T16:29:00Z"
+  "checkedAt": "2026-12-24T16:39:00Z"
  },
  "pipelines": [
   {
@@ -411,20 +411,21 @@
    "nextRun": "2026-12-31T07:55:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-17T14:45:47Z",
-    "durationSec": 50,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50079591243"
+    "startedAt": "2026-12-24T16:23:52Z",
+    "durationSec": 629,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51612751891",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · no se pudo publicar tras 10 intentos · FALLO unemp RuntimeError(\"<HTTPError 503: 'Service Temporarily Unavailable'>\")"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 9,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-au-states.yml",
@@ -557,9 +558,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-23T16:43:58Z",
-    "durationSec": 38,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51385238624"
+    "startedAt": "2026-12-24T16:37:39Z",
+    "durationSec": 40,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51626416186"
    },
    "recent": {
     "runs": 10,
@@ -653,13 +654,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T15:52:47Z",
-    "durationSec": 101,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50093978388"
+    "startedAt": "2026-12-24T16:37:13Z",
+    "durationSec": 90,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51626348062"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -3280,9 +3281,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-17T15:53:01Z",
-    "durationSec": 43,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50094028503"
+    "startedAt": "2026-12-24T16:37:39Z",
+    "durationSec": 45,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51626416525"
    },
    "recent": {
     "runs": 10,
@@ -5269,9 +5270,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-21T19:14:38Z",
-    "durationSec": 35,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50878153139"
+    "startedAt": "2026-12-24T16:38:47Z",
+    "durationSec": 43,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51626593931"
    },
    "recent": {
     "runs": 10,
@@ -5945,14 +5946,14 @@
     },
     {
      "path": "data/series-registry.json",
-     "lastChange": "2026-12-24T08:50:18Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/watch"
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-24T10:17:40Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/product-compare.json",
@@ -5969,11 +5970,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-24T14:48:16Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-24T14:48:16Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/products"
@@ -5984,11 +5985,11 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-24T16:25:16Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-24T10:17:40Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -6012,30 +6013,30 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-24T10:17:40Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2026-12-24T08:50:18Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-24T10:17:40Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-24T10:17:40Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-24T10:17:40Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-24T10:17:40Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -6043,7 +6044,7 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-24T10:17:40Z"
+     "lastChange": "2026-12-24T16:34:05Z"
     },
     {
      "path": "data/home-explore.json",
@@ -6066,14 +6067,14 @@
    ],
    "last": {
     "conclusion": "success",
-    "event": "schedule",
-    "startedAt": "2026-12-24T10:11:14Z",
-    "durationSec": 390,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51562854223"
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-24T16:23:53Z",
+    "durationSec": 620,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51624138368"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
