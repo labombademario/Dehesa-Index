@@ -74,13 +74,19 @@ HAY YIELD NATIONAL filas 96 usadas 33
 HAY YIELD STATE filas 2831 usadas 1482
 HAY AREA HARVESTED NATIONAL filas 139 usadas 33
 HAY AREA HARVESTED STATE filas 5177 usadas 1559
+ERROR {"commodity_desc":"HAY","statisticcat_desc":"AREA PLANTED","agg_level_desc":"NATIONAL","source_desc":"SURVEY","year__GE":"2016"} HTTP 403
 HAY AREA PLANTED NATIONAL filas 0 usadas 0
+ERROR {"commodity_desc":"HAY","statisticcat_desc":"AREA PLANTED","agg_level_desc":"STATE","source_desc":"SURVEY","year__GE":"2016"} HTTP 403
 HAY AREA PLANTED STATE filas 0 usadas 0
-HAY PRODUCTION NATIONAL filas 126 usadas 63
-HAY PRODUCTION STATE filas 4230 usadas 2880
-OATS STOCKS NATIONAL filas 129 usadas 129
+ERROR {"commodity_desc":"HAY","statisticcat_desc":"PRODUCTION","agg_level_desc":"NATIONAL","source_desc":"SURVEY","year__GE":"2016"} HTTP 403
+HAY PRODUCTION NATIONAL filas 0 usadas 0
+ERROR {"commodity_desc":"HAY","statisticcat_desc":"PRODUCTION","agg_level_desc":"STATE","source_desc":"SURVEY","year__GE":"2016"} HTTP 403
+HAY PRODUCTION STATE filas 0 usadas 0
+ERROR {"commodity_desc":"OATS","statisticcat_desc":"STOCKS","agg_level_desc":"NATIONAL","source_desc":"SURVEY","year__GE":"2016"} HTTP 403
+OATS STOCKS NATIONAL filas 0 usadas 0
 RYE - PRODUCTION, MEASURED IN BU filas 11 usadas 11
-RYE - YIELD, MEASURED IN BU / ACRE filas 11 usadas 11
+ERROR {"commodity_desc":"RYE","short_desc":"RYE - YIELD, MEASURED IN BU / ACRE","agg_level_desc":"NATIONAL","source_desc":"SURVEY","year__GE":"2016"} HTTP 403
+RYE - YIELD, MEASURED IN BU / ACRE filas 0 usadas 0
 RYE - ACRES HARVESTED filas 22 usadas 11
 POTATOES - PRODUCTION, MEASURED IN CWT filas 22 usadas 11
 POTATOES - YIELD, MEASURED IN CWT / ACRE filas 22 usadas 11
@@ -136,25 +142,16 @@ RYE STOCKS NATIONAL filas 11 usadas 11
  • GRAPES - PRODUCTION, MEASURED IN TONS | TONS | nac 11 2026 | estados 0
  • GRAPES - YIELD, MEASURED IN TONS / ACRE | TONS / ACRE | nac 10 2025 | estados 0
  • HAY - ACRES HARVESTED | ACRES | nac 11 2026 | estados 49
- • HAY - PRODUCTION, MEASURED IN $ | $ | nac 10 2025 | estados 49
- • HAY - PRODUCTION, MEASURED IN TONS | TONS | nac 11 2026 | estados 49
  • HAY - YIELD, MEASURED IN TONS / ACRE | TONS / ACRE | nac 11 2026 | estados 49
  • HAY, (EXCL ALFALFA) - ACRES HARVESTED | ACRES | nac 11 2026 | estados 50
- • HAY, (EXCL ALFALFA) - PRODUCTION, MEASURED IN $ | $ | nac 10 2025 | estados 49
- • HAY, (EXCL ALFALFA) - PRODUCTION, MEASURED IN TONS | TONS | nac 11 2026 | estados 50
  • HAY, (EXCL ALFALFA) - YIELD, MEASURED IN TONS / ACRE | TONS / ACRE | nac 11 2026 | estados 50
  • HAY, ALFALFA - ACRES HARVESTED | ACRES | nac 11 2026 | estados 43
- • HAY, ALFALFA - PRODUCTION, MEASURED IN $ | $ | nac 10 2025 | estados 43
- • HAY, ALFALFA - PRODUCTION, MEASURED IN TONS | TONS | nac 11 2026 | estados 43
  • HAY, ALFALFA - YIELD, MEASURED IN TONS / ACRE | TONS / ACRE | nac 11 2026 | estados 43
  • OATS - ACRES HARVESTED | ACRES | nac 11 2026 | estados 30
  • OATS - ACRES PLANTED | ACRES | nac 11 2026 | estados 30
  • OATS - PRODUCTION, MEASURED IN $ | $ | nac 10 2025 | estados 30
  • OATS - PRODUCTION, MEASURED IN BU | BU | nac 11 2026 | estados 30
- • OATS - STOCKS, MEASURED IN BU | BU | nac 43 2026-09 | estados 0
  • OATS - YIELD, MEASURED IN BU / ACRE | BU / ACRE | nac 11 2026 | estados 30
- • OATS, OFF FARM - STOCKS, MEASURED IN BU | BU | nac 43 2026-09 | estados 0
- • OATS, ON FARM - STOCKS, MEASURED IN BU | BU | nac 43 2026-09 | estados 0
  • OLIVES - PRODUCTION, MEASURED IN TONS | TONS | nac 10 2025 | estados 0
  • OLIVES - YIELD, MEASURED IN TONS / ACRE | TONS / ACRE | nac 10 2025 | estados 0
  • PEANUTS - ACRES HARVESTED | ACRES | nac 11 2026 | estados 13
@@ -185,7 +182,6 @@ RYE STOCKS NATIONAL filas 11 usadas 11
  • RYE - ACRES HARVESTED | ACRES | nac 11 2026 | estados 0
  • RYE - PRODUCTION, MEASURED IN BU | BU | nac 11 2026 | estados 0
  • RYE - STOCKS, MEASURED IN BU | BU | nac 11 2026-06 | estados 0
- • RYE - YIELD, MEASURED IN BU / ACRE | BU / ACRE | nac 11 2026 | estados 0
  • SORGHUM - ACRES PLANTED | ACRES | nac 11 2026 | estados 15
  • SORGHUM, GRAIN - ACRES HARVESTED | ACRES | nac 11 2026 | estados 15
  • SORGHUM, GRAIN - PRODUCTION, MEASURED IN $ | $ | nac 10 2025 | estados 15
@@ -240,4 +236,5 @@ RYE STOCKS NATIONAL filas 11 usadas 11
  • WHEAT, WINTER, WHITE, HARD - PRODUCTION, MEASURED IN PCT BY TYPE | PCT BY TYPE | nac 0  | estados 21
  • WHEAT, WINTER, WHITE, SOFT - PRODUCTION, MEASURED IN BU | BU | nac 11 2026 | estados 0
  • WHEAT, WINTER, WHITE, SOFT - PRODUCTION, MEASURED IN PCT BY TYPE | PCT BY TYPE | nac 0  | estados 21
+6 consultas fallidas; puntos conservados de la descarga anterior: 3083
 series: 142
