@@ -1355,6 +1355,37 @@
    "xlsxBytes": 31313
   },
   {
+   "product": "urea",
+   "name": {
+    "es": "Urea",
+    "en": "Urea",
+    "fr": "Urée",
+    "it": "Urea"
+   },
+   "region": "us",
+   "place": {
+    "es": "EE. UU.",
+    "en": "US",
+    "fr": "États-Unis",
+    "it": "USA"
+   },
+   "source": "usda_ams_mars",
+   "sourceName": "USDA AMS Market News (MARS API)",
+   "license": "US-PD",
+   "verdict": "apto",
+   "attribution": "Source: U.S. Department of Agriculture (AMS Market News (MARS))",
+   "unit": "ton_corta",
+   "currency": "USD",
+   "frequency": "weekly",
+   "rows": 54,
+   "first": "2024-11-29",
+   "last": "2026-12-11",
+   "csv": "data/pack/us/urea.csv",
+   "xlsx": "data/pack/us/urea.xlsx",
+   "csvBytes": 8319,
+   "xlsxBytes": 9299
+  },
+  {
    "product": "vaca",
    "name": {
     "es": "Vaca (vacuno)",
@@ -1446,32 +1477,6 @@
    "xlsx": "data/pack/us/vacuno_vivo_us.xlsx",
    "csvBytes": 118788,
    "xlsxBytes": 26871
-  },
-  {
-   "product": "urea",
-   "name": {
-    "es": "urea",
-    "en": "urea",
-    "fr": "urea",
-    "it": "urea"
-   },
-   "region": "us",
-   "place": {},
-   "source": "usda_ams_mars",
-   "sourceName": "USDA AMS Market News (MARS API)",
-   "license": "US-PD",
-   "verdict": "apto",
-   "attribution": "Source: U.S. Department of Agriculture (AMS Market News (MARS))",
-   "unit": "ton_corta",
-   "currency": "USD",
-   "frequency": "weekly",
-   "rows": 54,
-   "first": "2024-11-29",
-   "last": "2026-12-11",
-   "csv": "data/pack/us/urea.csv",
-   "xlsx": "data/pack/us/urea.xlsx",
-   "csvBytes": 8319,
-   "xlsxBytes": 9093
   },
   {
    "product": "us_cereals_output_index",
