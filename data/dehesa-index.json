@@ -1,15 +1,15 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T19:39:44.174Z",
+  "generatedAt": "2026-12-24T19:52:44.850Z",
   "region": "eu",
   "base": {
     "period": "2024-10",
     "value": 100
   },
   "lastPeriod": "2026-11",
-  "value": 108.08,
-  "changeMoMPct": -1.72,
-  "changeYoYPct": 7.86,
+  "value": 108.35,
+  "changeMoMPct": -1.47,
+  "changeYoYPct": 8.13,
   "weights": {
     "cereales": 25,
     "ganaderia": 25,
@@ -44,7 +44,7 @@
     {
       "id": "lacteos",
       "weightPct": 15,
-      "value": 99.39,
+      "value": 101.23,
       "members": [
         "leche"
       ]
@@ -537,11 +537,11 @@
     },
     {
       "period": "2026-11",
-      "value": 108.08,
+      "value": 108.35,
       "groups": {
         "cereales": 94.36,
         "ganaderia": 106.07,
-        "lacteos": 99.39,
+        "lacteos": 101.23,
         "pienso": 103.6,
         "fertilizantes": 115.38,
         "energia": 159.82
