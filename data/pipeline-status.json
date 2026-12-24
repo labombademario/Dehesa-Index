@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-23T23:39:00Z",
+ "generatedAt": "2026-12-23T23:57:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 337,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-23T20:45:14.896521+00:00",
   "repoGeneratedAt": "2026-12-23T20:45:14.896521+00:00",
-  "checkedAt": "2026-12-23T23:39:00Z"
+  "checkedAt": "2026-12-23T23:57:00Z"
  },
  "pipelines": [
   {
@@ -103,7 +103,7 @@
     "45 23 * * 1-5",
     "30 13 * * 6"
    ],
-   "nextRun": "2026-12-23T23:45:00Z",
+   "nextRun": "2026-12-24T23:45:00Z",
    "files": [
     {
      "path": "data/ams"
@@ -1104,7 +1104,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-23T23:40:00Z",
+   "nextRun": "2026-12-24T23:40:00Z",
    "files": [
     {
      "path": "data/ca"
@@ -5983,7 +5983,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-23T23:25:46Z"
+     "lastChange": "2026-12-23T23:43:08Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8194,7 +8194,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2026-12-23T23:40:00Z",
+   "nextRun": "2026-12-24T23:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8604,7 +8604,7 @@
     "55 23 * * *",
     "40 6 * * 1"
    ],
-   "nextRun": "2026-12-23T23:55:00Z",
+   "nextRun": "2026-12-24T23:55:00Z",
    "files": [
     {
      "path": "data/news-archive"
