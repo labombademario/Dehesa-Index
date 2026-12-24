@@ -344,7 +344,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | update-land-pl.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-land-pl.py | poland-land/land.json | finish, validate-files |
 | update-legal-review.yml | generado | diaria | check-legal.py, detect-revisions.py, gen-workflows.py | legal-review.json | finish, validate-files |
 | update-mapa-gi.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-mapa-gi.py | gi/ES-mapa.json | finish, validate-files |
-| update-mars-us.yml | a mano | 2 veces/semana | update-ams-nfdm.mjs, update-mars-us.mjs | - | price-engine, publish |
+| update-mars-us.yml | a mano | 2 veces/semana | update-ams-nfdm.mjs, update-mars-us.mjs, update-us-urea.py | - | price-engine, publish |
 | update-mb-cattle.yml | generado | 2 veces/semana | detect-revisions.py, gen-workflows.py, update-mb-cattle.py | mb-markets/cattle.json | finish, validate-files |
 | update-mb-grains.yml | generado | 3 veces/semana | detect-revisions.py, gen-workflows.py, update-mb-grains.py | mb-markets/grains.json | finish, validate-files |
 | update-mb-smallstock.yml | generado | 3 veces/semana | detect-revisions.py, gen-workflows.py, update-mb-smallstock.py | mb-markets/hogs.json, mb-markets/sheep-goat.json | finish, validate-files |

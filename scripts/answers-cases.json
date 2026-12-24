@@ -87,7 +87,8 @@
    "kind": "price",
    "product": "urea",
    "cardRegions": [
-    "eu"
+    "eu",
+    "us"
    ],
    "mustMatchData": true
   }

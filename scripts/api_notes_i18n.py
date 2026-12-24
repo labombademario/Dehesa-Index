@@ -12,8 +12,9 @@ LANGS = ('en', 'fr', 'it')
 _EEUU = 'EE·UU·'
 
 def split_sentences(t):
-    t = t.replace('EE. UU.', _EEUU)
-    return [s.replace(_EEUU, 'EE. UU.') for s in re.split(r'(?<=\.)\s+(?=[A-ZÀÁÈÉÊÍÎÓÚ«])', t.strip())]
+    # «EE. UU.» no corta la frase, salvo cuando la cierra (le sigue una frase nueva en mayuscula)
+    t = re.sub(r'EE\. UU\.(?=\s+[A-ZÀÁÈÉÊÍÎÓÚ«])', 'EE· UU.', t).replace('EE. UU.', _EEUU)
+    return [s.replace(_EEUU, 'EE. UU.').replace('EE· UU.', 'EE. UU.') for s in re.split(r'(?<=\.)\s+(?=[A-ZÀÁÈÉÊÍÎÓÚ«])', t.strip())]
 
 # ---- frases repetidas
 S = {
@@ -194,6 +195,25 @@ S['Es un mercado regional, no un futuro ni la media nacional, y no es exactament
  'It is a regional market, not a future nor the national average, and it is not exactly the same product as the European reference (Spain, 40-50 % protein, ex-works, EUR/t).',
  "C'est un marché régional, ni un contrat à terme ni la moyenne nationale, et ce n'est pas exactement le même produit que la référence européenne (Espagne, 40-50 % de protéines, départ usine, EUR/t).",
  "È un mercato regionale, non un future né la media nazionale, e non è esattamente lo stesso prodotto del riferimento europeo (Spagna, 40-50 % di proteine, franco fabbrica, EUR/t).")
+
+
+# ---- urea de EE. UU. (USDA AMS, Illinois Production Cost Report)
+S['USDA AMS Market News, Illinois Production Cost Report (informe 3195, quincenal): precio medio de la urea 46-0-0 declarado por distribuidores de Illinois, FOB.'] = (
+ 'USDA AMS Market News, Illinois Production Cost Report (report 3195, every two weeks): average price of 46-0-0 urea reported by Illinois dealers, FOB.',
+ "USDA AMS Market News, Illinois Production Cost Report (rapport 3195, toutes les deux semaines) : prix moyen de l'urée 46-0-0 déclaré par les distributeurs de l'Illinois, FOB.",
+ "USDA AMS Market News, Illinois Production Cost Report (rapporto 3195, quindicinale): prezzo medio dell'urea 46-0-0 dichiarato dai distributori dell'Illinois, FOB.")
+S['Es el precio de Illinois, no la media de EE. UU.'] = (
+ 'It is the Illinois price, not the U.S. average.',
+ "C'est le prix de l'Illinois, pas la moyenne des États-Unis.",
+ "È il prezzo dell'Illinois, non la media degli Stati Uniti.")
+S['El informe solo indica «dolares por tonelada»; se trata como tonelada corta (2.000 lb), la habitual en EE. UU.'] = (
+ 'The report only says "dollars per ton"; it is treated as a short ton (2,000 lb), the usual one in the U.S.',
+ "Le rapport indique seulement « dollars par tonne » ; on le traite comme une tonne courte (2 000 lb), l'unité habituelle aux États-Unis.",
+ "Il rapporto indica solo «dollari per tonnellata»; lo si tratta come tonnellata corta (2.000 lb), quella abituale negli Stati Uniti.")
+S['La fecha de observacion y de publicacion es la del informe.'] = (
+ 'The observation and publication date is that of the report.',
+ "La date d'observation et de publication est celle du rapport.",
+ "La data di osservazione e di pubblicazione è quella del rapporto.")
 
 
 S['El portal no publica cebada pienso en Zaragoza.'] = (
