@@ -1259,6 +1259,19 @@ def consistency(errs, warns):
     consistency_freshness(errs, warns)
     consistency_prices(errs, warns)
     _consistency(errs, warns)
+def _daily_move_ok(o, h):
+    """Serie diaria: el punto del mes en history.json es el PRIMER dato diario del mes (build-data-index.mjs), no el ultimo. Una caida o
+    subida real de mas del 35 % dentro del mes (p. ej. jamon de cerdo de EE. UU., 63,97 -> 40,48 en diciembre de 2026, ajuste estacional
+    tras las compras de Navidad) no es una incoherencia si la serie diaria publicada (data/prices/history/<region>/<producto>.json) empieza
+    el mes con el valor de history y termina con el de latest. Si no se puede comprobar, se sigue tratando como error."""
+    if o.get("frequency") != "daily": return False
+    try: pts = json.loads((D / "prices" / "history" / o["region"] / (o["product"] + ".json")).read_text(encoding="utf-8"))["history"]
+    except Exception: return False
+    ym = o["observationDate"][:7]
+    month = [p for p in pts if "%s-%s" % (p.get("year"), str(p.get("period", ""))[:2]) == ym]
+    if not month: return False
+    return abs(month[0]["value"] - h["value"]) < 1e-6 and abs(month[-1]["value"] - o["value"]) < 1e-6
+
 def _consistency(errs, warns):
     def ld(n):
         try: return load(n)
@@ -1280,7 +1293,7 @@ def _consistency(errs, warns):
             if not h: continue
             tol = 1e-6 if o["frequency"] in ("monthly", "quarterly") else 0.35
             # diferencia relativa simetrica (sobre el mayor de los dos): una caida real brusca de la fuente (p. ej. arroz japonica de Espana, -26 % en una semana al llegar la cosecha nueva) no debe parecer mas grande que una subida igual
-            if abs(h["value"] - o["value"]) > tol * max(1, abs(o["value"]), abs(h["value"])): errs.append("%s: latest %s vs history del mes %s (%s)" % (o["id"], o["value"], h["value"], o["frequency"]))
+            if abs(h["value"] - o["value"]) > tol * max(1, abs(o["value"]), abs(h["value"])) and not _daily_move_ok(o, h): errs.append("%s: latest %s vs history del mes %s (%s)" % (o["id"], o["value"], h["value"], o["frequency"]))
     if cat and lat and len(cat["latest"]) != len(lat["observations"]): errs.append("catalog.latest %d != latest %d" % (len(cat["latest"]), len(lat["observations"])))
     if cat and lat and cat["observationCount"] < len(lat["observations"]): errs.append("catalog.observationCount (filas de snapshots) %d < latest %d" % (cat["observationCount"], len(lat["observations"])))
     wi, reg, man = ld("watch/P.json"), ld("series-registry.json"), ld("catalog/manifest.json")

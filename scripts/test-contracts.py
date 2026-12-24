@@ -919,4 +919,17 @@ for rel, name, fn in CASES:
 for rel in ("latest.json", "fx-history.json", "product-compare.json", "cap/es/amounts.json", "cap/es/watch.json", "cap/es/rules.json"):
     r = run(rel, lambda d: None)
     if r["status"] == "error": print("FALLA datos reales %s: %s" % (rel, r["errors"][:2])); bad += 1
+# coherencia latest/history en series diarias: el movimiento dentro del mes solo se acepta si la serie diaria publicada lo confirma
+_ct = importlib.util.spec_from_file_location("ct", ROOT / "scripts" / "contract_tests.py"); ct = importlib.util.module_from_spec(_ct); _ct.loader.exec_module(ct)
+_o = next((o for o in json.loads((D / "latest.json").read_text())["observations"] if o["frequency"] == "daily"), None)
+if _o:
+    for name, o, h, want in (("valor de latest que no esta en la serie diaria", dict(_o, value=_o["value"] * 3), None, False),
+                             ("punto mensual que no es el primero del mes", _o, {"value": _o["value"] * 3}, False),
+                             ("serie semanal (no aplica)", dict(_o, frequency="weekly"), {"value": _o["value"]}, False)):
+        if h is None:
+            pts = json.loads((D / "prices" / "history" / _o["region"] / (_o["product"] + ".json")).read_text())["history"]
+            ym = _o["observationDate"][:7]; h = {"value": next(p["value"] for p in pts if "%s-%s" % (p["year"], str(p["period"])[:2]) == ym)}
+        got = ct._daily_move_ok(o, h); ok = got == want
+        if not ok: bad += 1
+        print("%-6s %-24s %-26s %s" % ("OK" if ok else "FALLA", "latest.json (diaria)", name, "" if ok else "se acepto como movimiento real"))
 print("%d casos, %d fallos" % (len(CASES), bad)); sys.exit(1 if bad else 0)
