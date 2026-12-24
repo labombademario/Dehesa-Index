@@ -1,5 +1,4 @@
 ﻿product_key,product,market,date,value,unit,currency,frequency,source,license,attribution
-mantequilla,Mantequilla,US,2016-12-31,2.1629,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 mantequilla,Mantequilla,US,2017-01-07,2.2737,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 mantequilla,Mantequilla,US,2017-01-14,2.233,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 mantequilla,Mantequilla,US,2017-01-21,2.2711,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
@@ -518,4 +517,5 @@ mantequilla,Mantequilla,US,2026-11-14,1.3277,lb,USD,weekly,USDA AMS Market News 
 mantequilla,Mantequilla,US,2026-11-21,1.3275,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 mantequilla,Mantequilla,US,2026-11-28,1.3229,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 mantequilla,Mantequilla,US,2026-12-05,1.3398,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
-mantequilla,Mantequilla,US,2026-12-12,1.3009,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
+mantequilla,Mantequilla,US,2026-12-12,1.293,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
+mantequilla,Mantequilla,US,2026-12-19,1.2874,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
