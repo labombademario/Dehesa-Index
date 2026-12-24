@@ -931,6 +931,7 @@
     return {
       norm: norm, nf: nf, href: env.href, json: function (p) { return J(env, p); }, country: partnerName, pname: pname, open: function (l) { return tx(l).open; },
       age: function (d) { return ageDays(d, env); }, stateName: function (c) { return STATE_NAME[c] || c; },
+      today: function () { return env.today || new Date().toISOString().slice(0, 10); },
       state: function (n) { var m = takePhrases(n, STATES); return m.found.length === 1 ? { code: m.found[0], n: m.n } : null; },
       region: function (s) { var m = takePhrases(' ' + s + ' ', REGION_WORDS); return { regions: m.found, rest: m.n.trim() }; },
       product: function (s, strict) { var w = toks(s).filter(function (x) { return !FILL[x] || x === 'grano'; }), p = w.length ? bestProduct(w, env, []) : null; return p && strict && !(w.length === 1 && ALIAS[w[0]]) && !w.every(function (x) { return p._w.some(function (y) { return env.tokScore(x, y) >= 0.8; }); }) ? null : p; },   // strict: sin erratas dudosas («gasolina» no es gasóleo)
@@ -956,7 +957,12 @@
   }
   function answer(query, lang, env) {
     lang = LANGS.indexOf(lang) >= 0 ? lang : 'es';
-    var M = MORE || root.DehesaAnswersMore, a = null;
+    var M = MORE || root.DehesaAnswersMore, a = null, D = DATA || root.DehesaAnswersData;
+    if (M && D) { var x = null; try { x = D.answer(query, lang, helpers(lang, env)); } catch (e) { x = null; } if (x) return x.then(function (r) { return r || rest(query, lang, env, M); }); }
+    return rest(query, lang, env, M);
+  }
+  function rest(query, lang, env, M) {
+    var a = null;
     if (M) { var full = null; try { full = fullProduct(query, env); } catch (e) { full = null; } if (!full) { a = M.answer(query, lang, helpers(lang, env)); var W = WORLD || root.DehesaAnswersWorld; if (!a && W) a = W.answer(query, lang, helpers(lang, env)); a = a || twoCountries(query, lang, env); } }
     return a ? a.then(function (r) { return r || base(query, lang, env); }) : base(query, lang, env);
   }
@@ -1041,7 +1047,7 @@
     return h + '</div>';
   }
 
-  var MORE = typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./answers-more.js') : null, WORLD = MORE ? require('./answers-world.js') : null;
+  var MORE = typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./answers-more.js') : null, WORLD = MORE ? require('./answers-world.js') : null, DATA = MORE ? require('./answers-data.js') : null;
   var API = { answer: answer, parse: parse, render: render, productsFrom: productsFrom, _norm: norm, _yoy: yoy };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.DehesaAnswers = API;
 })(typeof window !== 'undefined' ? window : globalThis);

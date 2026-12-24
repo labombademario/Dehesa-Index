@@ -1,0 +1,588 @@
+[
+ {
+  "q": "compara vacas en Galicia y Asturias",
+  "lang": "es",
+  "expect": {
+   "data": "cmplive",
+   "sp": "bovino",
+   "places": [
+    "GA",
+    "AS"
+   ]
+  }
+ },
+ {
+  "q": "compare cows in Galicia and Asturias",
+  "lang": "en",
+  "expect": {
+   "data": "cmplive",
+   "sp": "bovino",
+   "places": [
+    "GA",
+    "AS"
+   ]
+  }
+ },
+ {
+  "q": "compare les vaches en Galice et aux Asturies",
+  "lang": "fr",
+  "expect": {
+   "data": "cmplive",
+   "sp": "bovino",
+   "places": [
+    "GA",
+    "AS"
+   ]
+  }
+ },
+ {
+  "q": "confronta le mucche in Galizia e Asturie",
+  "lang": "it",
+  "expect": {
+   "data": "cmplive",
+   "sp": "bovino",
+   "places": [
+    "GA",
+    "AS"
+   ]
+  }
+ },
+ {
+  "q": "qué región tiene más ovejas, Extremadura o Aragón",
+  "lang": "es",
+  "expect": {
+   "data": "cmplive",
+   "sp": "ovino",
+   "places": [
+    "EX",
+    "AR"
+   ]
+  }
+ },
+ {
+  "q": "quién produce más leche, Galicia o Asturias",
+  "lang": "es",
+  "expect": {
+   "data": "cmpmilk",
+   "places": [
+    "GA",
+    "AS"
+   ]
+  }
+ },
+ {
+  "q": "quién produce más trigo, Canadá o Australia",
+  "lang": "es",
+  "expect": {
+   "data": "cmpprod",
+   "product": "trigo",
+   "ccs": [
+    "CA",
+    "AU"
+   ]
+  }
+ },
+ {
+  "q": "quién produce más leche, Francia o Alemania",
+  "lang": "es",
+  "expect": {
+   "data": "cmpprod",
+   "noCards": true
+  }
+ },
+ {
+  "q": "cómo ha evolucionado el precio del aceite en 5 años",
+  "lang": "es",
+  "expect": {
+   "data": "evoprice",
+   "product": "oliva"
+  }
+ },
+ {
+  "q": "évolution du prix de l’huile d’olive sur 5 ans",
+  "lang": "fr",
+  "expect": {
+   "data": "evoprice",
+   "product": "oliva"
+  }
+ },
+ {
+  "q": "andamento del prezzo dell’olio d’oliva negli ultimi 5 anni",
+  "lang": "it",
+  "expect": {
+   "data": "evoprice",
+   "product": "oliva"
+  }
+ },
+ {
+  "q": "history of the price of wheat",
+  "lang": "en",
+  "expect": {
+   "data": "evoprice",
+   "product": "trigo"
+  }
+ },
+ {
+  "q": "gráfico del precio de la leche",
+  "lang": "es",
+  "expect": {
+   "data": "evoprice",
+   "product": "leche"
+  }
+ },
+ {
+  "q": "producción de trigo en la UE desde 2015",
+  "lang": "es",
+  "expect": {
+   "data": "evoprod",
+   "product": "trigo",
+   "cc": "European Union"
+  }
+ },
+ {
+  "q": "producción de trigo en España desde 2015",
+  "lang": "es",
+  "expect": {
+   "data": "evoprod",
+   "noCards": true
+  }
+ },
+ {
+  "q": "ha bajado el censo de ovejas en España",
+  "lang": "es",
+  "expect": {
+   "data": "evolive",
+   "sp": "ovino",
+   "places": [
+    null
+   ]
+  }
+ },
+ {
+  "q": "cuánto valen 30 toneladas de trigo",
+  "lang": "es",
+  "expect": {
+   "data": "calc",
+   "product": "trigo",
+   "kg": 30000
+  }
+ },
+ {
+  "q": "how much are 30 tonnes of wheat worth",
+  "lang": "en",
+  "expect": {
+   "data": "calc",
+   "product": "trigo",
+   "kg": 30000
+  }
+ },
+ {
+  "q": "convierte 1 bushel de soja a kilos",
+  "lang": "es",
+  "expect": {
+   "data": "bushel",
+   "kg": 27.2155
+  }
+ },
+ {
+  "q": "1 bushel of corn in kilos",
+  "lang": "en",
+  "expect": {
+   "data": "bushel",
+   "kg": 25.4012
+  }
+ },
+ {
+  "q": "cuánta cerveza",
+  "lang": "es",
+  "expect": {
+   "data": "retail",
+   "noCards": true
+  }
+ },
+ {
+  "q": "cuánto cuesta el pan",
+  "lang": "es",
+  "expect": {
+   "data": "retail",
+   "noCards": true
+  }
+ },
+ {
+  "q": "price of bread",
+  "lang": "en",
+  "expect": {
+   "data": "retail",
+   "noCards": true
+  }
+ },
+ {
+  "q": "prix du pain",
+  "lang": "fr",
+  "expect": {
+   "data": "retail",
+   "noCards": true
+  }
+ },
+ {
+  "q": "prezzo del pane",
+  "lang": "it",
+  "expect": {
+   "data": "retail",
+   "noCards": true
+  }
+ },
+ {
+  "q": "denominaciones de origen de queso en España",
+  "lang": "es",
+  "expect": {
+   "data": "gi",
+   "cc": "ES",
+   "cat": "cheese"
+  }
+ },
+ {
+  "q": "torta del casar",
+  "lang": "es",
+  "expect": {
+   "data": "giname"
+  }
+ },
+ {
+  "q": "cuánto cobra España de la PAC",
+  "lang": "es",
+  "expect": {
+   "data": "pac",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "how much does Spain get from the CAP",
+  "lang": "en",
+  "expect": {
+   "data": "pac",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "combien l’Espagne reçoit de la PAC",
+  "lang": "fr",
+  "expect": {
+   "data": "pac",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "quanto riceve la Spagna dalla PAC",
+  "lang": "it",
+  "expect": {
+   "data": "pac",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "embalses",
+  "lang": "es",
+  "expect": {
+   "data": "dam",
+   "basin": "ES"
+  }
+ },
+ {
+  "q": "embalses en la cuenca del Tajo",
+  "lang": "es",
+  "expect": {
+   "data": "dam",
+   "basin": "Tajo"
+  }
+ },
+ {
+  "q": "les barrages en Espagne",
+  "lang": "fr",
+  "expect": {
+   "data": "dam",
+   "basin": "ES"
+  }
+ },
+ {
+  "q": "estado de los cultivos de maíz en EEUU",
+  "lang": "es",
+  "expect": {
+   "data": "cond",
+   "crop": "corn"
+  }
+ },
+ {
+  "q": "estado del trigo en Kansas",
+  "lang": "es",
+  "expect": {
+   "data": "cond",
+   "crop": "wheat_winter",
+   "st": "KS"
+  }
+ },
+ {
+  "q": "corn condition in the US",
+  "lang": "en",
+  "expect": {
+   "data": "cond",
+   "crop": "corn"
+  }
+ },
+ {
+  "q": "cuánto se pesca en España",
+  "lang": "es",
+  "expect": {
+   "data": "fish",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "how much fish does Spain catch",
+  "lang": "en",
+  "expect": {
+   "data": "fish",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "combien pêche l’Espagne",
+  "lang": "fr",
+  "expect": {
+   "data": "fish",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "quanto pesca la Spagna",
+  "lang": "it",
+  "expect": {
+   "data": "fish",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "precio de la miel",
+  "lang": "es",
+  "expect": {
+   "data": "honey",
+   "price": true
+  }
+ },
+ {
+  "q": "producción de miel en España",
+  "lang": "es",
+  "expect": {
+   "data": "honey",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "producción ecológica en España",
+  "lang": "es",
+  "expect": {
+   "data": "org",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "agriculture biologique surface en France",
+  "lang": "fr",
+  "expect": {
+   "data": "org",
+   "cc": "FR"
+  }
+ },
+ {
+  "q": "edad de los agricultores en España",
+  "lang": "es",
+  "expect": {
+   "data": "age",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "número de explotaciones en Francia",
+  "lang": "es",
+  "expect": {
+   "data": "farms",
+   "cc": "FR"
+  }
+ },
+ {
+  "q": "cuántas explotaciones hay en Galicia",
+  "lang": "es",
+  "expect": {
+   "data": "natonly",
+   "noCards": true
+  }
+ },
+ {
+  "q": "balanza comercial de Francia",
+  "lang": "es",
+  "expect": {
+   "data": "trade",
+   "cc": "FR",
+   "flow": "bal"
+  }
+ },
+ {
+  "q": "trade balance of France",
+  "lang": "en",
+  "expect": {
+   "data": "trade",
+   "cc": "FR",
+   "flow": "bal"
+  }
+ },
+ {
+  "q": "balance commerciale de la France",
+  "lang": "fr",
+  "expect": {
+   "data": "trade",
+   "cc": "FR",
+   "flow": "bal"
+  }
+ },
+ {
+  "q": "bilancia commerciale della Francia",
+  "lang": "it",
+  "expect": {
+   "data": "trade",
+   "cc": "FR",
+   "flow": "bal"
+  }
+ },
+ {
+  "q": "cuánto exporta España en total",
+  "lang": "es",
+  "expect": {
+   "data": "trade",
+   "cc": "ES",
+   "flow": "exp"
+  }
+ },
+ {
+  "q": "balanza comercial de trigo de Francia",
+  "lang": "es",
+  "expect": {
+   "data": "tradep",
+   "cc": "FR",
+   "code": "1001"
+  }
+ },
+ {
+  "q": "déficit de soja de la UE",
+  "lang": "es",
+  "expect": {
+   "data": "tradep",
+   "cc": "EU"
+  }
+ },
+ {
+  "q": "qué porcentaje del aceite mundial produce la UE",
+  "lang": "es",
+  "expect": {
+   "data": "share",
+   "product": "oliva"
+  }
+ },
+ {
+  "q": "qué porcentaje del aceite mundial produce España",
+  "lang": "es",
+  "expect": {
+   "data": "share",
+   "noCards": true
+  }
+ },
+ {
+  "q": "resumen de Cáceres",
+  "lang": "es",
+  "expect": {
+   "data": "place",
+   "places": [
+    "10"
+   ]
+  }
+ },
+ {
+  "q": "qué se cultiva en Extremadura",
+  "lang": "es",
+  "expect": {
+   "data": "place",
+   "places": [
+    "EX"
+   ]
+  }
+ },
+ {
+  "q": "qué produce Iowa",
+  "lang": "es",
+  "expect": {
+   "data": "stcrops",
+   "st": "IA"
+  }
+ },
+ {
+  "q": "qué exporta Francia",
+  "lang": "es",
+  "expect": {
+   "data": "whatx",
+   "cc": "FR"
+  }
+ },
+ {
+  "q": "precio del vino en Francia",
+  "lang": "es",
+  "expect": {
+   "data": "wine",
+   "cc": "FR"
+  }
+ },
+ {
+  "q": "precio del vino en España",
+  "lang": "es",
+  "expect": {
+   "data": "wine",
+   "cc": "ES"
+  }
+ },
+ {
+  "q": "temperatura en Francia",
+  "lang": "es",
+  "expect": {
+   "data": "temp",
+   "cc": "FR"
+  }
+ },
+ {
+  "q": "temperature in Germany",
+  "lang": "en",
+  "expect": {
+   "data": "temp",
+   "cc": "DE"
+  }
+ },
+ {
+  "q": "novedades de hoy",
+  "lang": "es",
+  "expect": {
+   "data": "news"
+  }
+ },
+ {
+  "q": "latest news",
+  "lang": "en",
+  "expect": {
+   "data": "news"
+  }
+ },
+ {
+  "q": "cuándo se paga la PAC en Italia",
+  "lang": "es",
+  "expect": {
+   "data": "pacdates",
+   "cc": "IT"
+  }
+ }
+]

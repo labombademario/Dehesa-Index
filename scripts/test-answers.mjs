@@ -14,7 +14,7 @@ const idx = JSON.parse(fs.readFileSync(D('search-index.json'), 'utf8')).entries;
 const products = A.productsFrom(idx);
 const env = { today: '2026-10-01', products, tokScore: globalThis.DehesaSearch._tokScore, href: u => u,
   provider: { json: p => new Promise((res, rej) => { try { res(JSON.parse(fs.readFileSync(D(p), 'utf8'))); } catch (e) { rej(e); } }) } };
-const cases = ['answers-cases.json', 'answers-cases-extra.json', 'answers-cases-more.json'].flatMap(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', f), 'utf8')));   // extra: ~600 consultas generadas por plantillas (precio, variación, región, estado, comercio, balance, calendario, negativas)
+const cases = ['answers-cases.json', 'answers-cases-extra.json', 'answers-cases-more.json', 'answers-cases-data.json'].flatMap(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', f), 'utf8')));   // extra: ~600 consultas generadas por plantillas (precio, variación, región, estado, comercio, balance, calendario, negativas)
 const latest = r => JSON.parse(fs.readFileSync(D('prices/latest/' + r + '.json'), 'utf8')).observations;
 // Parte 2 (js/answers-more.js): cada cifra de «raw» se vuelve a calcular aquí leyendo el fichero original, sin usar el código de la web
 const J = p => JSON.parse(fs.readFileSync(D(p), 'utf8')), lastNN = a => { for (let i = a.length - 1; i >= 0; i--) if (a[i] != null) return i; return -1; };
@@ -22,6 +22,45 @@ const PV = {}; for (const [k, p] of Object.entries(J('spain-crops/crops-cereales
 const CC = { PV: '01 20 48', CM: '02 13 16 19 45', VC: '03 12 46', AN: '04 11 14 18 21 23 29 41', IB: '07', CL: '05 09 24 34 37 40 42 47 49', EX: '06 10', CT: '08 17 25 43', GA: '15 27 32 36', AR: '22 44 50', RI: '26', MD: '28', MC: '30', NC: '31', AS: '33', CN: '35 38', CB: '39' };
 const SL = { EX: 'extremadura', AR: 'aragon', GA: 'galicia', CL: 'cyl', CT: 'cataluna', AN: 'andalucia', AS: 'asturias', CB: 'cantabria', NC: 'navarra', PV: 'paisvasco', CM: 'clm' };
 const provs = p => !p ? ['ES'] : CC[p] ? CC[p].split(' ') : [p], cu = p => CC[p] ? p : Object.keys(CC).find(k => CC[k].split(' ').includes(p)), add = a => a.reduce((x, y) => x + y, 0), near = (a, b) => Math.abs(a - b) <= 1e-6 * Math.max(1, Math.abs(b));
+// Parte 4 (js/answers-data.js): igual que la parte 2, cada cifra se recalcula desde el fichero original
+const HT = x => { const p = String(x.period), M = { JAN: 1, FEB: 2, MAR: 3, APR: 4, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, OCT: 10, NOV: 11, DEC: 12 }; let m; return new Date(Date.UTC(x.year, M[p] ? M[p] - 1 : (m = /^(\d{1,2})(?:-(\d{1,2}))?$/.exec(p)) ? +m[1] - 1 : 0, m && m[2] ? +m[2] : 1)).toISOString().slice(0, 10); };
+function dataCheck(c, a) {
+  const e = c.expect, k = a.intent.data, out = [], raw = (a.cards[0] || {}).raw || [], eq = (n, got, want) => { if (typeof want !== 'number' || !near(got, want)) out.push(n + ': ' + got + ' != ' + want); };
+  if (k !== e.data) out.push('tipo ' + k + ' != ' + e.data);
+  if (e.noCards) { if (a.cards.length) out.push('no debía haber tarjetas'); if (!a.notes.length) out.push('sin explicación'); return out; }
+  if (!a.cards.length) out.push('sin tarjetas');
+  for (const x of a.cards) { if (!x.dateTxt) out.push('tarjeta sin fecha'); if (!x.source) out.push('tarjeta sin fuente'); if (!x.raw) out.push('tarjeta sin cifras comprobables'); }
+  const places = e.places || [], head = (sp, pl, j) => { const d = J('spain-livestock/livestock-' + sp + '.json'); return add(provs(pl).map(x => d.v[x]['01'][j ?? d.periods.length - 1])); };
+  if (k === 'cmplive') raw.forEach(r => eq(r.k, r.v, head(e.sp, r.k)));
+  if (k === 'cmpmilk') raw.forEach(r => { const s = J('spain-milk/infolac.json').ccaa[SL[r.k]].production; eq(r.k, r.v, s[lastNN(s)]); });
+  const psd = slug => J('supply-demand.json').commodities.find(x => x.id === slug);
+  if (k === 'cmpprod') { const d = psd(e.product), n = { CA: 'Canada', AU: 'Australia' }; raw.forEach(r => eq(r.k, r.v, d.countries[n[r.k]].years[d.latestMarketYear].production)); }
+  if (k === 'evoprod') { const d = psd(e.product); raw.forEach(r => eq(r.k, r.v, d.countries[e.cc].years[r.k].production)); }
+  if (k === 'evolive') { const d = J('spain-livestock/livestock-' + e.sp + '.json'); raw.forEach(r => eq(r.k, r.v, head(e.sp, places[0], d.periods.indexOf(r.k)))); }
+  if (k === 'evoprice') a.cards.forEach(x => x.raw.forEach(r => { const [reg, date] = r.k.split('|'), h = J('prices/history/' + reg + '/' + e.product + '.json').history.find(y => HT(y) === date); eq(r.k, r.v, h && h.value); }));
+  if (k === 'calc') a.cards.forEach(x => x.raw.forEach(r => { const o = latest(r.k).filter(y => y.product === e.product), u = { t: 1000, '100kg': 100, kg: 1, bushel: 27.2155 }; if (!o.some(y => near(r.v, y.value * e.kg / u[y.unit]))) out.push('cálculo ' + r.k); }));
+  if (k === 'bushel') eq('kg', raw[0].v, e.kg);
+  if (k === 'gi') eq('registro', raw[0].v, J('gi/' + e.cc + '.json')[e.cat].length);
+  if (k === 'giname') eq('año', raw[0].v, J('gi/ES.json').cheese.find(x => x.n[0] === 'Torta del Casar').y);
+  if (k === 'pac') { const d = J('app/v1/pac.json').pac, i = d.years.indexOf('2026'); eq('directos', raw[0].v, d.direct.find(x => x[0] === e.cc)[1][i]); eq('rural', raw[1].v, d.rural.find(x => x[0] === e.cc)[1][i]); }
+  if (k === 'dam') { const s = J('spain-reservoirs.json').series[e.basin]; eq('embalsada', raw[0].v, s.stored.at(-1)); eq('capacidad', raw[1].v, s.capacity.at(-1)); }
+  if (k === 'cond') { const d = J('crop-progress.json').crops.find(x => x.id === e.crop); if (e.st) { const r = d.states[e.st].at(-1); eq('buena', raw[0].v, r.g + r.e); } else { const r = d.seasons[Object.keys(d.seasons).sort().at(-1)].condition.at(-1); eq('buena', raw[0].v, r[4] + r[5]); } }
+  const ser = (file, cc, id) => J(file).countries[cc].series.find(x => x.id === id);
+  if (k === 'fish') a.cards.forEach(x => eq(x.raw[0].k, x.raw[0].v, ser('eurostat-fish-stats.json', e.cc, x.raw[0].k).latest));
+  if (k === 'honey') { if (e.price) a.cards.forEach(x => eq(x.raw[0].k, x.raw[0].v, J('miel-es.json').series[x.raw[0].k].points.at(-1)[1])); else { const p = J('miel-ue.json').countries[e.cc].prod; eq('miel', raw[0].v, p[Object.keys(p).sort().at(-1)]); } }
+  if (k === 'org' || k === 'farms' || k === 'age') { const f = J('eurostat-structure-stats.json').countries[e.cc] ? 'eurostat-structure-stats.json' : 'eurostat-structure2-stats.json'; raw.forEach(r => eq(r.k, r.v, ser(f, e.cc, r.k).latest)); }
+  if (k === 'trade') a.cards.forEach(x => eq(x.raw[0].k, x.raw[0].v, ser('eu-trade-stats.json', e.cc, x.raw[0].k).latest));
+  if (k === 'tradep') { if (e.cc === 'EU') { const d = psd('soja'), y = d.countries['European Union'].years[d.latestMarketYear]; eq('exp', raw[0].v, y.exports); eq('imp', raw[1].v, y.imports); } else { const x = J('views/trade-products/' + e.cc + '.json').reporters[e.cc][e.code]; eq('exp', raw[0].v, x.exp.world.at(-1)); eq('imp', raw[1].v, x.imp.world.at(-1)); } }
+  if (k === 'share') { const d = psd(e.product); eq('ue', raw[0].v, d.countries['European Union'].years[d.latestMarketYear].production); eq('mundo', raw[1].v, d.world[d.latestMarketYear].production); }
+  if (k === 'place') { const files = ['cereales', 'olivar', 'vinedo', 'frutales', 'industriales', 'leguminosas', 'tuberculos', 'citricos', 'otros_lenosos', 'hortalizas'].map(g => J('spain-crops/crops-' + g + '.json')); raw.forEach(r => { const q = files.map(f => f.campaigns[Object.keys(f.campaigns).sort().at(-1)].crops.find(y => y.c === r.k)).find(Boolean); eq(r.k, r.v, add(provs(places[0]).map(x => (q.v[x] || [])[0] || 0))); }); if (a.cards[1]) a.cards[1].raw.forEach(r => eq(r.k, r.v, head(r.k, places[0]))); }
+  if (k === 'stcrops') raw.forEach(r => eq(r.k, r.v, J('nass-crops.json').series[r.k + ' - ACRES HARVESTED'].s[e.st].at(-1)[1]));
+  if (k === 'whatx') { const d = J('views/trade-products/' + e.cc + '.json'), x = d.reporters[e.cc]; raw.forEach(r => eq(r.k, r.v, x[r.k].exp.world.at(-1))); }
+  if (k === 'wine') { const d = J('wine-prices.json'); a.cards.forEach(x => eq(x.raw[0].k, x.raw[0].v, e.cc === 'ES' ? d.es.weeks.at(-1)[x.raw[0].k] : d.fr.series[x.raw[0].k + '.aop'].at(-1)[1])); }
+  if (k === 'temp') { const d = J('eu-climate.json'); eq('temperatura', raw[0].v, d.countries[e.cc].t[d.months.indexOf(raw[0].k)]); }
+  if (k === 'news') { const ids = new Set(J('news.json').items.map(x => x.id)); a.cards.forEach(x => { if (!ids.has(x.raw[0].k)) out.push('noticia que no está'); }); }
+  if (k === 'pacdates') { const d = J('cap/index.json').watch.deadlines; a.cards.forEach(x => { if (!d.some(y => y.cc === e.cc && y.id === x.raw[0].k && y.date === x.period)) out.push('fecha que no está'); }); }
+  return out;
+}
 function moreCheck(c, a) {
   const k = a.intent.more, p = a.intent.place, raw = (a.cards[0] || {}).raw || [], out = [], eq = (n, got, want) => { if (typeof want !== 'number' || !near(got, want)) out.push(n + ': ' + got + ' != ' + want); };
   if (a.cards.length && k !== 'stat' && k !== 'natprice' && k !== 'wprice' && a.cards.some(x => !x.raw && k !== 'pacdate')) out.push('tarjeta sin cifras comprobables');
@@ -73,6 +112,7 @@ for (const c of cases) {
   if (c.expect === null) { if (a) bad(c, 'no debía responder y devolvió ' + a.intent.kind); continue; }
   if (!a) { bad(c, 'no respondió (esperaba ' + c.expect.kind + ')'); continue; }
   const e = c.expect, i = a.intent;
+  if (e.data) { dataCheck(c, a).forEach(m => bad(c, m)); if (!A.render(a, c.lang, String)) bad(c, 'no se pinta'); continue; }
   if (e.more) { if (i.more !== e.more) { bad(c, 'tipo ' + (i.more || i.kind) + ' != ' + e.more); continue; } if (e.place && i.place !== e.place) bad(c, 'lugar ' + i.place + ' != ' + e.place); if (!e.noCards && !a.cards.length) bad(c, 'sin tarjetas'); moreCheck(c, a).forEach(m => bad(c, m)); if (e.top && a.cards[0].raw[0].k !== e.top) bad(c, 'primero ' + a.cards[0].raw[0].k); if (e.noCards && a.cards.length) bad(c, 'no debía haber tarjetas'); if (!A.render(a, c.lang, String)) bad(c, 'no se pinta'); continue; }
   if (e.yearsAgo) { for (const k of a.cards) { const h = J('prices/history/' + k.region + '/' + k.product + '.json').history, l = h[h.length - 1]; if (!h.some(x => x.value === k.value && l.year - x.year === e.yearsAgo)) bad(c, 'la cifra no es de hace ' + e.yearsAgo + ' años'); } if (!a.cards.length) bad(c, 'sin tarjetas'); }
   if (e.kind && i.kind !== e.kind) bad(c, 'kind ' + i.kind + ' != ' + e.kind);
