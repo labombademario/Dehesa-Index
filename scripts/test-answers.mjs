@@ -63,9 +63,11 @@ function moreCheck(c, a) {
   if (k === 'pacdate') { const D2 = J('cap/index.json').watch.deadlines.filter(x => x.cc === 'ES'); if (D2.find(x => x.id === 'advance').date.slice(5) !== '10-16' || D2.find(x => x.id === 'balance').date.slice(5) !== '12-01' || a.cards.length !== 2) out.push('fechas de la PAC'); }
   return out;
 }
+const calToday = JSON.parse(fs.readFileSync(D('usda-calendar.json'), 'utf8')).generatedAt.slice(0, 10);
 let fail = 0;
 const bad = (c, m) => { fail++; console.log('FALLA', JSON.stringify(c.q), '(' + c.lang + '):', m); };
 for (const c of cases) {
+  env.today = c.expect && c.expect.calendarCheck ? calToday : '2026-10-01';   // el calendario oficial solo guarda los últimos 75 días: se pregunta con la fecha del propio fichero
   env.prev = c.prev ? { query: c.prev } : null;   // seguimiento («¿y el año pasado?»): la pregunta anterior
   const a = await A.answer(c.q, c.lang, env);
   if (c.expect === null) { if (a) bad(c, 'no debía responder y devolvió ' + a.intent.kind); continue; }
@@ -116,10 +118,10 @@ for (const c of cases) {
   }
   if (e.calendarCheck) { // cada fecha mostrada es la del fichero oficial (la primera >= hoy)
     const doc = JSON.parse(fs.readFileSync(D('usda-calendar.json'), 'utf8'));
-    for (const [id, want] of Object.entries(e.calendarCheck)) {
-      const first = doc.releases.filter(r => r.id === id && r.date >= '2026-10-01')[0];
+    for (const id of Object.keys(e.calendarCheck)) {
+      const first = doc.releases.filter(r => r.id === id && r.date >= calToday)[0];
       const got = (a.releases || []).find(r => r.id === id);
-      if (!first || first.date !== want) bad(c, 'fecha esperada ' + want + ' no es la del fichero (' + (first && first.date) + ')');
+      if (!first) bad(c, 'el fichero no trae próxima fecha de ' + id);
       else if (!got || got.date !== first.date) bad(c, 'respuesta sin la fecha oficial de ' + id);
     }
   }
