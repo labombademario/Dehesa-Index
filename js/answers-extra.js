@@ -143,6 +143,8 @@
 
     // focos de enfermedades (España)
     var disease = null, dn = n; DIS.forEach(function (d) { if (!disease && d[1].test(dn)) { disease = d[0]; dn = dn.replace(d[1], ' '); } });
+    var bare = disease && !has(ws, FOCOW) && MORE() && MORE().findPlace(dn);
+    if (bare && words(bare.n).every(function (w) { return /^(en|de|la|el|hay|in|the|there|is|a|au|y)$/.test(w); })) return { k: 'focos', disease: disease, place: bare, other: null };
     if (has(ws, FOCOW)) {
       p = MORE() && MORE().findPlace(dn); if (p) dn = p.n;
       co = D && D.countries ? D.countries(dn, H) : { list: [], n: dn };

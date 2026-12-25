@@ -647,6 +647,6 @@
     if (!I || !R[I.k]) return null;
     return R[I.k](I, lang, H).catch(function () { return null; });
   }
-  var API = { answer: answer, parse: parse, countries: countries };
+  var API = { answer: answer, parse: parse, countries: countries, R: R };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.DehesaAnswersData = API;
 })(typeof window !== 'undefined' ? window : globalThis);

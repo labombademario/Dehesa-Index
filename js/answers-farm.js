@@ -414,6 +414,7 @@
   // Precios que se preguntan y no publicamos (antes se contestaba con otro producto parecido)
   var NOPRICE = [['bellota', /^(bellota|bellotas|acorn|acorns|gland|glands|ghianda|ghiande)$/, ['bellota', 'acorns', 'glands', 'ghiande']],
     ['tomind', /^tomates? (de|para) industria$|^processing tomatoes$|^tomates? d industrie$|^pomodoro da industria$/, ['tomate de industria', 'processing tomatoes', 'tomates d’industrie', 'pomodoro da industria']],
+    ['lidia', /^toros? (de )?lidia$|^toros? bravos?$|^fighting bulls?$|^taureaux? de combat$|^tori da combattimento$/, ['toro de lidia', 'fighting bulls', 'taureaux de combat', 'tori da combattimento']],
     ['uvavino', /^uvas? (de|para) (vino|vinificacion)$|^wine grapes$|^raisin de cuve$|^uva da vino$/, ['uva de vino', 'wine grapes', 'raisin de cuve', 'uva da vino']]];
   function parseGap(n, H) {
     var M = MORE(); if (!M) return null;
@@ -499,10 +500,149 @@
     });
   };
 
+  /* ---------- precios del MAPA que no salían, renta agraria, comparar dos cultivos, PAC y seguro, jamón y lo que no publicamos (25-dic) ---------- */
+  // precio que se pide → series de spain-stats.json (MAPA). paid = precio que paga el ganadero, no el que cobra el agricultor.
+  var MPRICE = [
+    [/^paja( de cereales?)?$|^(wheat |barley )?straw$|^paille$|^paglia$/, ['es-pag-paja-cereales'], ['Paja', 'Straw', 'Paille', 'Paglia']],
+    [/^(heno de )?alfalfa( deshidratada)?$|^luzerne$|^erba medica$/, ['es-perc-heno-de-alfalfa', 'es-pag-alfalfa-deshidratada'], ['Alfalfa', 'Alfalfa', 'Luzerne', 'Erba medica']],
+    [/^aceitunas?( de (almazara|mesa|aderezo))?$/, ['es-perc-aceituna-de-almazara', 'es-perc-aceituna-para-aderezo'], ['Aceituna', 'Olives', 'Olives', 'Olive']],
+    [/^(cereza|cerezas|picota|picotas)( del? jerte)?$/, ['es-perc-cereza'], ['Cereza', 'Cherries', 'Cerises', 'Ciliegie'], /jerte|picota/],
+    [/^cabritos?( lechal(es)?)?$/, ['es-perc-cabrito-lechal'], ['Cabrito lechal', 'Suckling kid', 'Chevreau de lait', 'Capretto da latte']]
+  ];
+  var MSTOP = /^(de|del|la|el|los|las|en|the|of|is|what|hoy|y|ahora|actual|espana|spain|espagne|spagna|euros?|kilo|kg)$/;
+  function priceWords(n) { return words1(n.replace(/ (precio|precios|price|prices|prix|prezzo|a como|a cuanto) /g, ' ').replace(/ (cuanto|a cuanto) (cuesta|vale|esta|se paga) | (cuanto (cuesta|vale)) /g, ' ')); }
+  function trim1(x) { while (x.length && MSTOP.test(x[0])) x.shift(); while (x.length && MSTOP.test(x[x.length - 1])) x.pop(); return x.join(' '); }
+  var CMPP = { trigo: ['es-perc-trigo', 'trigo', 'wheat', 'blé', 'grano'], cebada: ['es-perc-cebada', 'cebada', 'barley', 'orge', 'orzo'], maiz: ['es-perc-maiz', 'maíz', 'maize', 'maïs', 'mais'], avena: ['es-perc-avena', 'avena', 'oats', 'avoine', 'avena'], centeno: ['es-perc-centeno', 'centeno', 'rye', 'seigle', 'segale'] };
+  var CMPW = [['trigo', 'trigo|wheat|ble|grano|frumento'], ['cebada', 'cebada|barley|orge|orzo'], ['maiz', 'maiz|maize|corn|mais'], ['avena', 'avena|oats|avoine'], ['centeno', 'centeno|rye|seigle|segale']];
+  var CMPX = set('que cual es esta mas caro cara barato barata o y entre el la de del precio comparar compara which what is more expensive cheaper or and between price of the plus cher chere moins qui est ou le lequel piu caro cara meno costa quale e tra il lo vale mejor paga se paga hoy espana en spain espagne spagna');
+  function parseMore(n, lang, H) {
+    var M = MORE(), ws = words1(n), pl = M.findPlace(n), rest = pl ? pl.n : n, x, t, i, es;
+    var foreign = / (francia|france|italia|italy|portugal|alemania|germany|polonia|reino unido|uk|eeuu|ee uu|estados unidos|usa|united states|canada|australia|europa|europe|ue|eu) /.test(rest);
+    // dos cultivos: cuál está más caro
+    if (!foreign && / (mas (caro|cara|barato|barata)|more expensive|cheaper|plus cher|moins cher|piu car[oa]|meno car[oa]) /.test(n)) {
+      var two = [], left2 = rest;
+      CMPW.forEach(function (c) { var re = new RegExp(' (' + c[1] + ') '); if (re.test(left2)) { two.push(c[0]); left2 = left2.replace(re, ' '); } });
+      if (two.length === 2 && words1(left2).every(function (w) { return CMPX[w]; })) return { k: 'twocrops', a: two[0], b: two[1], pl: pl };
+    }
+    if (PRICEQ.test(n) && !foreign) {
+      t = trim1(priceWords(rest));
+      es = / (espana|spain|espagne|spagna) /.test(n);
+      for (i = 0; i < MPRICE.length; i++) if (MPRICE[i][0].test(t)) {
+        if (MPRICE[i][3] && !MPRICE[i][3].test(t) && !es && !pl) break;   // «precio de la cereza» ya tiene su respuesta semanal por países
+        if (lang === 'en' && MPRICE[i][1][0] === 'es-perc-heno-de-alfalfa' && !es && !pl) break;   // en inglés, sin decir España, sigue el heno de Norteamérica
+        return { k: 'mapaprice', i: i, pl: pl };
+      }
+    }
+    if (/ (renta agraria|renta del campo|farm income|agricultural income|revenu agricole|reddito agricolo) /.test(n) && !foreign) {
+      x = words1(rest.replace(/ (renta agraria|renta del campo|farm income|agricultural income|revenu agricole|reddito agricolo) /, ' '));
+      if (x.every(function (w) { return /^(cuanto|cuanta|es|la|el|de|del|en|y|como|va|esta|the|of|in|what|is|le|il|in|dans|nel|ultimo|ultima|actual|hoy|espana|spain|espagne|spagna|sube|baja|ha|subido|bajado)$/.test(w); })) return { k: 'renta', pl: pl };
+    }
+    if (pl && / (pac|cap) /.test(n) && words1(rest).every(function (w) { return /^(pac|cap|ayudas?|subvenciones?|de|la|las|los|el|en|cuanto|cuanta|hay|dinero|fondos|aids?|payments?|in|the)$/.test(w); })) return { k: 'pacplace', pl: pl };
+    if (!foreign && / (seguro|seguros)( agrari[oa]s?| agricolas?)? (para|de|del) (el |la |los |las )?(?!cosecha )[a-z]+/.test(n) && ws.length <= 6 && !/ (social|coche|casa|hogar|vida|medico|salud|viaje|moto|paro|desempleo|animales de compania|perro|gato) /.test(n)) return { k: 'seguroes' };
+    if (!foreign && / (jamon|jamones) /.test(n) && / (exporta|exportan|exportacion|exportaciones|exportado) /.test(n)) return { k: 'ham' };
+    if (/ (jornal|salario|sueldo|cuanto (cobra|gana)) /.test(n) && / (campo|agrario|agricola|pastor|pastores|jornalero|jornaleros|tractorista|vendimia|aceituna) /.test(n)) return { k: 'nodata', what: 'wage' };
+    if (/ (poblacion|habitantes|paro) /.test(n) && !pl && H.town && words1(n).filter(function (w) { return !/^(cuanta|cuantos|que|hay|tiene|de|del|en|la|el|poblacion|habitantes|paro)$/.test(w); }).length) return { k: 'townpop', words: words1(n).filter(function (w) { return !/^(cuanta|cuantos|que|hay|tiene|de|en|la|el|poblacion|habitantes|paro)$/.test(w); }) };
+    return null;
+  }
+  function mapaSeries(d, id) { return d.countries.ES.series.filter(function (s) { return s.id === id; })[0]; }
+  function monthTxt(p, lang) { var a = String(p).split('-'); try { return new Date(Date.UTC(+a[0], +a[1] - 1, 15)).toLocaleDateString(lang, { month: 'long', year: 'numeric', timeZone: 'UTC' }); } catch (e) { return p; } }
+  function yearAgo(s, per) { var y = (+per.slice(0, 4) - 1) + per.slice(4); return s.points.filter(function (p) { return p[0] === y; })[0]; }
+  function pctTxt(a, b, H, lang) { var c = (a / b - 1) * 100; return (c > 0 ? '+' : '') + H.nf(c, lang, 1) + ' %'; }
+  R.mapaprice = function (I, lang, H) {
+    var m = MPRICE[I.i];
+    return H.json('spain-stats.json').then(function (d) {
+      if (!d) return null;
+      var cards = m[1].map(function (id) {
+        var s = mapaSeries(d, id); if (!s) return null;
+        var paid = /^es-pag-/.test(id), fy = yearAgo(s, s.latestPeriod);
+        var title = /aderezo/.test(id) ? LG(['Para aderezo (mesa)', 'Table olives', 'Olives de table', 'Olive da tavola'], lang) : /almazara/.test(id) ? LG(['De almazara (aceite)', 'For oil', 'Pour huile', 'Da olio'], lang) : /heno/.test(id) ? LG(['Heno de alfalfa', 'Alfalfa hay', 'Foin de luzerne', 'Fieno di erba medica'], lang) : /deshidratada/.test(id) ? LG(['Alfalfa deshidratada', 'Dehydrated alfalfa', 'Luzerne déshydratée', 'Erba medica disidratata'], lang) : LG(m[2], lang);
+        var sub = paid ? LG(['Precio que paga el ganadero, sin IVA', 'Price paid by farmers, excl. VAT', 'Prix payé par l’éleveur, hors TVA', 'Prezzo pagato dall’allevatore, IVA esclusa'], lang) : LG(['Precio que cobra el agricultor o ganadero', 'Price received by farmers', 'Prix perçu par le producteur', 'Prezzo percepito dal produttore'], lang);
+        var lines = [sub]; if (fy) lines.push(pctTxt(s.latest, fy[1], H, lang) + ' ' + LG(['en un año', 'over a year', 'sur un an', 'in un anno'], lang));
+        return gcard({ sid: 'mapa_es', title: title, big: H.nf(s.latest, lang, 2), bigUnit: s.unit.replace(' (sin IVA)', ''), lines: lines, period: s.latestPeriod, dateTxt: monthTxt(s.latestPeriod, lang), source: 'MAPA', href: H.href('paises.html?c=ES'), raw: [{ k: id, v: s.latest }] });
+      }).filter(Boolean);
+      if (!cards.length) return null;
+      var notes = [LG(['Media de España, mensual. No es la cotización de una lonja.', 'Monthly Spanish average, not a market quotation.', 'Moyenne mensuelle en Espagne, pas une cotation de marché.', 'Media mensile spagnola, non una quotazione di mercato.'], lang)];
+      if (I.pl && !(I.pl.t === 'c' && I.pl.id === 'ES')) notes.unshift(LG(['No tenemos este precio de {p}: es la media de España.', 'We do not have this price for {p}: this is the Spanish average.', 'Pas de prix pour {p} : voici la moyenne de l’Espagne.', 'Non abbiamo questo prezzo per {p}: è la media della Spagna.'], lang).replace('{p}', plName(I.pl, lang)));
+      return gans('mapaprice', LG(m[2], lang) + ' · ' + LG(['España', 'Spain', 'Espagne', 'Spagna'], lang), cards, notes, { href: H.href('paises.html?c=ES'), label: LG(['Ver los precios de España', 'See Spanish prices', 'Voir les prix en Espagne', 'Vedi i prezzi in Spagna'], lang) });
+    });
+  };
+  R.twocrops = function (I, lang, H) {
+    return H.json('spain-stats.json').then(function (d) {
+      var a = d && mapaSeries(d, CMPP[I.a][0]), b = d && mapaSeries(d, CMPP[I.b][0]); if (!a || !b) return null;
+      var bm = {}; b.points.forEach(function (p) { bm[p[0]] = p[1]; });
+      var i = a.points.length - 1; while (i >= 0 && !bm[a.points[i][0]]) i--; if (i < 0) return null;
+      var per = a.points[i][0], va = a.points[i][1], vb = bm[per], li = ({ es: 1, en: 2, fr: 3, it: 4 })[lang] || 1;
+      var hi = va >= vb ? [I.a, va, I.b, vb] : [I.b, vb, I.a, va], cap = function (w) { return w.charAt(0).toUpperCase() + w.slice(1); };
+      var cards = [[I.a, va, a], [I.b, vb, b]].map(function (c) { var fy = yearAgo(c[2], per); return gcard({ sid: 'mapa_es', title: cap(CMPP[c[0]][li]), big: H.nf(c[1], lang, 2), bigUnit: '€/100 kg', lines: fy ? [pctTxt(c[1], fy[1], H, lang) + ' ' + LG(['en un año', 'over a year', 'sur un an', 'in un anno'], lang)] : [], period: per, dateTxt: monthTxt(per, lang), source: 'MAPA', href: H.href('paises.html?c=ES'), raw: [{ k: c[2].id, v: c[1] }] }); });
+      var note = va === vb ? LG(['Están igual.', 'They are level.', 'Ils sont au même prix.', 'Sono allo stesso prezzo.'], lang) : LG(['Más caro: {a}, un {p} % por encima de {b}. Precio percibido por el agricultor, media de España.', 'Dearer: {a}, {p}% above {b}. Price received by farmers, Spanish average.', 'Le plus cher : {a}, {p} % au-dessus de {b}. Prix perçu, moyenne d’Espagne.', 'Più caro: {a}, {p}% sopra {b}. Prezzo percepito, media della Spagna.'], lang).replace('{a}', CMPP[hi[0]][li]).replace('{b}', CMPP[hi[2]][li]).replace('{p}', H.nf((hi[1] / hi[3] - 1) * 100, lang, 1));
+      var notes = [note]; if (I.pl) notes.push(LG(['No tenemos estos precios por comunidad ni provincia.', 'These prices are not available by region.', 'Pas de prix par région.', 'Prezzi non disponibili per regione.'], lang));
+      return gans('twocrops', cap(CMPP[I.a][li]) + ' / ' + CMPP[I.b][li], cards, notes, { href: H.href('paises.html?c=ES'), label: LG(['Ver los precios de España', 'See Spanish prices', 'Voir les prix en Espagne', 'Vedi i prezzi in Spagna'], lang) });
+    });
+  };
+  R.renta = function (I, lang, H) {
+    return H.json('spain-income/cea.json').then(function (d) {
+      if (!d) return null;
+      var M = MORE(), link = { href: H.href('paises.html?c=ES'), label: LG(['Ver las cuentas del campo', 'See farm accounts', 'Voir les comptes agricoles', 'Vedi i conti agricoli'], lang) };
+      var RE = /RENTA AGRARIA/, years = d.years, v, year, where = LG(['España', 'Spain', 'Espagne', 'Spagna'], lang), prev, prov = null, notes = [];
+      if (I.pl) {
+        var cc = I.pl.t === 'c' ? I.pl.id : M.PROV[I.pl.id][0], key = H.norm(M.CCAA[cc][0][0]);
+        var ys = Object.keys(d.regional).sort(), y = ys[ys.length - 1], t = d.regional[y], col = -1;
+        t.regions.forEach(function (r, i) { var x = H.norm(r); if (col < 0 && (x.indexOf(key) >= 0 || key.indexOf(x) >= 0 || (/balear/.test(x) && /balear/.test(key)))) col = i; });
+        var it = t.items.filter(function (z) { return RE.test(z.label); })[0]; if (col < 0 || !it) return null;
+        year = y; v = it.v[col]; where = M.CCAA[cc][0][{ es: 0, en: 1, fr: 2, it: 3 }[lang] || 0];
+        var t0 = d.regional[String(+y - 1)], it0 = t0 && t0.items.filter(function (z) { return RE.test(z.label); })[0], c0 = t0 ? t0.regions.indexOf(t.regions[col]) : -1; prev = it0 && c0 >= 0 ? it0.v[c0] : null;
+        prov = /\*/.test(it.label);
+        if (I.pl.t === 'p') notes.push(LG(['No se publica por provincia: es la comunidad.', 'Not published by province: this is the region.', 'Pas publié par province : voici la région.', 'Non pubblicato per provincia: è la regione.'], lang));
+      } else {
+        var row = d.national.filter(function (z) { return RE.test(z.label); })[0]; if (!row) return null;
+        var i = row.v.length - 1; year = String(years[i]); v = row.v[i]; prev = row.v[i - 1]; prov = /\*/.test(row.label);
+      }
+      var lines = [LG(['Valores corrientes', 'Current prices', 'Valeurs courantes', 'Valori correnti'], lang)];
+      if (prev) lines.push(pctTxt(v, prev, H, lang) + ' ' + LG(['sobre', 'vs', 'par rapport à', 'rispetto al'], lang) + ' ' + (year - 1));
+      notes.push(LG(['La última estimación del MAPA puede revisarse.', 'The latest MAPA estimate may be revised.', 'La dernière estimation du MAPA peut être révisée.', 'L’ultima stima del MAPA può essere rivista.'], lang));
+      return gans('renta', LG(['Renta agraria', 'Farm income', 'Revenu agricole', 'Reddito agricolo'], lang) + ' · ' + where, [gcard({ sid: 'mapa_es', title: where, big: H.nf(v, lang, 0), bigUnit: LG(['millones €', 'million €', 'millions €', 'milioni €'], lang), lines: lines, period: String(year), dateTxt: String(year), source: 'MAPA', href: link.href, raw: [{ k: 'renta', v: v }] })], notes, link);
+    });
+  };
+  R.pacplace = function (I, lang, H) {
+    var D = DATA();
+    return D.R.pac({ cc: 'ES' }, lang, H).then(function (a) {
+      if (!a) return null;
+      a.notes = [LG(['La PAC no se publica por comunidad ni provincia en Dehesa Index: esto es el total de España.', 'CAP figures are not broken down by region or province here: this is the total for Spain.', 'La PAC n’est pas détaillée par région ici : voici le total de l’Espagne.', 'La PAC qui non è suddivisa per regione: è il totale della Spagna.'], lang)].concat(a.notes || []);
+      a.intent = { kind: 'data', data: 'pacplace', product: null, regions: [], states: [], countries: [], full: false };
+      return a;
+    });
+  };
+  R.seguroes = function (I, lang, H) {
+    return H.json('enesa-contratacion.json').then(function (d) {
+      if (!d) return null;
+      var z = d.annual.filter(function (a) { return !a.provisional; }).pop(), link = { href: H.href('seguro.html'), label: LG(['Ver el seguro agrario', 'See farm insurance', 'Voir l’assurance agricole', 'Vedi l’assicurazione agricola'], lang) };
+      return gans('seguroes', LG(['Seguro agrario · España', 'Farm insurance · Spain', 'Assurance agricole · Espagne', 'Assicurazione agricola · Spagna'], lang), [gcard({ sid: 'mapa_es', title: LG(['Pólizas contratadas', 'Policies taken out', 'Polices souscrites', 'Polizze sottoscritte'], lang), big: H.nf(z.polizas, lang, 0), bigUnit: '', lines: [LG(['Capital asegurado', 'Sum insured', 'Capital assuré', 'Capitale assicurato'], lang) + ': ' + H.nf(z.capital_meur, lang, 0) + ' M€'], period: String(z.year), dateTxt: String(z.year), source: 'ENESA (MAPA)', href: link.href, raw: [{ k: 'polizas', v: z.polizas }] })],
+        [LG(['No publicamos primas ni condiciones por cultivo: consúltalo con Agroseguro o tu mediador. Esta serie es histórica y ENESA no la ha continuado.', 'We do not publish premiums or terms by crop: ask Agroseguro or your broker. This historical series has not been continued by ENESA.', 'Nous ne publions pas les primes par culture : voyez Agroseguro ou votre courtier. Cette série historique n’est plus actualisée.', 'Non pubblichiamo premi per coltura: chiedi ad Agroseguro o al tuo intermediario. Questa serie storica non è più aggiornata.'], lang)], link);
+    });
+  };
+  R.ham = function (I, lang, H) {
+    return H.json('eu-trade-products.json').then(function (d) {
+      var r = d && d.reporters.ES && d.reporters.ES['0203']; if (!r) return null;
+      var i = d.years.length - 1, v = r.exp.world[i], prev = r.exp.world[i - 1], year = d.years[i], link = { href: H.href('comercio-pais.html?c=ES'), label: LG(['Ver el comercio de España', 'See Spain’s trade', 'Voir le commerce de l’Espagne', 'Vedi il commercio della Spagna'], lang) };
+      return gans('ham', LG(['Exportación de jamón · España', 'Ham exports · Spain', 'Exportations de jambon · Espagne', 'Esportazioni di prosciutto · Spagna'], lang), [gcard({ sid: 'eurostat_comext', title: LG(['Carne de porcino fresca y congelada (HS 0203)', 'Fresh and frozen pig meat (HS 0203)', 'Viande porcine fraîche et congelée (SH 0203)', 'Carne suina fresca e congelata (SA 0203)'], lang), big: H.nf(v, lang, 0), bigUnit: 'M€', lines: prev ? [pctTxt(v, prev, H, lang) + ' ' + LG(['sobre', 'vs', 'par rapport à', 'rispetto al'], lang) + ' ' + d.years[i - 1]] : [], period: year, dateTxt: year, source: 'Eurostat (Comext)', href: link.href, raw: [{ k: '0203', v: v }] })],
+        [LG(['No publicamos el jamón por separado. Esta cifra es carne de cerdo sin curar y no incluye el jamón curado.', 'We do not publish ham separately. This figure is uncured pig meat and does not include cured ham.', 'Le jambon n’est pas publié à part. Ce chiffre est de la viande porcine non salée et n’inclut pas le jambon sec.', 'Il prosciutto non è pubblicato a parte. Questa cifra è carne suina non stagionata e non include il prosciutto crudo.'], lang)], link);
+    });
+  };
+  R.nodata = function (I, lang, H) {
+    return Promise.resolve(gans('nodata', LG(['Jornales y sueldos del campo', 'Farm wages', 'Salaires agricoles', 'Salari agricoli'], lang), [], [LG(['No publicamos jornales ni sueldos del campo. Los fija el convenio colectivo de cada provincia.', 'We do not publish farm wages. In Spain they are set by each province’s collective agreement.', 'Nous ne publions pas les salaires agricoles. En Espagne, ils sont fixés par la convention de chaque province.', 'Non pubblichiamo i salari agricoli. In Spagna li fissa il contratto collettivo di ogni provincia.'], lang)], null));
+  };
+  R.townpop = function (I, lang, H) {
+    return H.json('es-towns.json').then(function (d) {
+      var q = I.words.join(' '); if (!d || !d.towns.some(function (t) { return H.norm(t[1]) === q; })) return null;
+      var name = d.towns.filter(function (t) { return H.norm(t[1]) === q; })[0][1];
+      return gans('townpop', name, [], [LG(['No publicamos población ni paro por pueblo, solo por provincia y comunidad.', 'We do not publish population or unemployment by town, only by province and region.', 'Nous ne publions pas la population ni le chômage par commune, seulement par province et région.', 'Non pubblichiamo popolazione né disoccupazione per comune, solo per provincia e regione.'], lang)], null);
+    });
+  };
+
   function parse(q, lang, H) {
     if (!DATA()) return null;
     var n = ' ' + H.norm(q) + ' ';
-    return parseGap(n, H) || parseOut(n) || parseRatio(n, lang, H) || parseFert(n, H) || parseCal(n, lang, H) || parseCmp(n, H);
+    return parseMore(n, lang, H) || parseGap(n, H) || parseOut(n) || parseRatio(n, lang, H) || parseFert(n, H) || parseCal(n, lang, H) || parseCmp(n, H);
   }
   function answer(query, lang, H) {
     var I = parse(query, lang, H); if (!I || !R[I.k]) return null;

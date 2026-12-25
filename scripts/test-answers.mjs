@@ -42,7 +42,11 @@ function dataCheck(c, a) {
   if (k === 'damplace') a.cards.forEach(x => { const [b] = x.raw[0].k.split('|'), y = J('spain-reservoirs.json').series[b]; eq(x.raw[0].k, x.raw[0].v, y.stored.at(-1)); });
   if (k === 'coplace') { const d = J('companies/ES-' + (e.cc || 'AR') + '.json'); a.cards.forEach(x => { const t = x.raw[0].k, n = d.rows.filter(r => r[3].includes(t) && (!e.prov || r[2] === e.prov)).length; if (e.prov !== null) eq('empresas ' + t, x.raw[0].v, n); }); }
   if (k === 'cork') { const d = J('es-cork.json'), y = d.years[Object.keys(d.years).sort().at(-1)], z = J('es-cork-anuario2021.json').series.filter(x => x.production && x.value).at(-1); a.cards.forEach(x => eq(x.raw[0].k, x.raw[0].v, x.raw[0].k === 'price' ? z.value * 1000 / z.production : /Extremadura/.test(a.heading) ? y.ccaa.EX : y.total)); }
-  if (k === 'focos') eq('focos', raw[0].v, J('spain-health/focos.json').focos.filter(f => f.kind === e.disease && (!e.ccaa || f.ccaa === e.ccaa)).length);
+  if (k === 'mapaprice' || k === 'twocrops') a.cards.forEach(x => { const t = J('spain-stats.json').countries.ES.series.find(z => z.id === x.raw[0].k); eq(t.id, x.raw[0].v, new Map(t.points).get(x.period)); });
+  if (k === 'renta') { const d = J('spain-income/cea.json'), rx = /RENTA AGRARIA/; if (e.col) { const t = d.regional[Object.keys(d.regional).sort().at(-1)]; eq('renta', raw[0].v, t.items.find(z => rx.test(z.label)).v[t.regions.indexOf(e.col)]); } else eq('renta', raw[0].v, d.national.find(z => rx.test(z.label)).v.at(-1)); }
+  if (k === 'seguroes') eq('polizas', raw[0].v, J('enesa-contratacion.json').annual.filter(x => !x.provisional).at(-1).polizas);
+  if (k === 'ham') eq('0203', raw[0].v, J('eu-trade-products.json').reporters.ES['0203'].exp.world.at(-1));
+  if (k === 'focos' && !e.noCards) eq('focos', raw[0].v, J('spain-health/focos.json').focos.filter(f => f.kind === e.disease && (!e.ccaa || f.ccaa === e.ccaa)).length);
   if (k === 'topicnews') { const ids = new Set(J('news.json').items.map(x => x.id)); a.cards.forEach(x => { if (!ids.has(x.raw[0].k)) out.push('noticia que no está'); }); }
   if (k === 'giplace') { const d = J('gi/ES.json'); eq('denominaciones', raw[0].v, ['wine', 'cheese', 'food', 'spirit'].reduce((s, g) => s + d[g].filter(x => (x.r || []).includes(e.ccaa)).length, 0)); }
   if (k === 'diesel') eq('gasóleo', raw[0].v, J('diesel-eu-countries.json').countries[e.cc].price);
