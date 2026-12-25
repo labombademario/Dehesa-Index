@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T16:45:15.616Z",
-  "observationCount": 804,
+  "generatedAt": "2026-12-25T19:11:04.714Z",
+  "observationCount": 805,
   "products": [
     "aceite_cacahuete",
     "aceite_coco",
@@ -3159,7 +3159,7 @@
       "currency": "USD",
       "frequency": "monthly",
       "status": "verified",
-      "verifiedAt": "2026-12-24T19:22:17Z",
+      "verifiedAt": "2026-12-25T19:11:03Z",
       "comparability": "not_comparable",
       "points": 563,
       "coverageStart": "1980-01-01",
