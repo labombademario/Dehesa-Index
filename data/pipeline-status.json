@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T02:01:00Z",
+ "generatedAt": "2026-12-25T02:18:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 333,
   "late": 2,
-  "error": 21,
+  "error": 20,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-25T01:24:39.560394+00:00",
   "repoGeneratedAt": "2026-12-25T01:24:39.560394+00:00",
-  "checkedAt": "2026-12-25T02:01:00Z"
+  "checkedAt": "2026-12-25T02:18:00Z"
  },
  "pipelines": [
   {
@@ -5986,7 +5986,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-25T01:43:27Z"
+     "lastChange": "2026-12-25T02:04:50Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6526,21 +6526,20 @@
    "nextRun": "2026-12-25T05:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-25T01:49:08Z",
-    "durationSec": 784,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51704520573",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · pl Odra Głogów: 263.0 cm, 148.0 m3/s, estado normal, 60 dias"
+    "startedAt": "2026-12-24T19:39:44Z",
+    "durationSec": 697,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51654592928"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 9,
-    "failed": 1
+    "failed": 0
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 8.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-seo-pages.yml",
