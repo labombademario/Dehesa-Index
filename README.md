@@ -39,7 +39,7 @@ Countries with profiles: Spain, France, Germany, Belgium, Austria, Portugal, Den
 - `scripts/update-*.py|js` fetch and normalise one source each and write to `data/`; most workflows are generated from `sources.yml`. Figures:
 <!-- status:start (generado por scripts/build-readme-status.py; no editar) -->
 - 358 data pipelines (`update-*.yml`, 326 source scripts `scripts/update-*`) plus 372 workflows in total in `.github/workflows/`; the pipeline-status report tracks 358 of them.
-- 397 JSON schemas in `schemas/`; licence registry: 253 sources, 455 data files.
+- 398 JSON schemas in `schemas/`; licence registry: 254 sources, 456 data files.
 - Catalogue: 45 entities (35 countries, 7 aggregates, 3 regions) and more than 42500 series.
 - Live pipeline state (OK, late, error, not run) and coverage gaps are not copied here: see [`status.html`](https://dehesaindex.com/status.html), built from `data/pipeline-status.json` and `data/coverage-gaps.json`.
 <!-- status:end -->
