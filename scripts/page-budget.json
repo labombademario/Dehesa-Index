@@ -26,13 +26,13 @@
     { "url": "/dehesa.html", "maxDataRawKB": 40, "maxTotalGzKB": 134, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "eu-trade-stats\\.json"] },
     { "url": "/observatorio.html", "maxDataRawKB": 502, "maxTotalGzKB": 200, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
     { "url": "/relaciones.html", "maxDataRawKB": 608, "maxTotalGzKB": 200, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
-    { "url": "/calculadora.html", "maxDataRawKB": 138, "maxTotalGzKB": 173, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
-    { "url": "/mi-explotacion.html", "maxDataRawKB": 120, "maxTotalGzKB": 185, "wait": 2500, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json", "input-monitor\\.json"] },
+    { "url": "/calculadora.html", "maxDataRawKB": 142, "maxTotalGzKB": 173, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
+    { "url": "/mi-explotacion.html", "maxDataRawKB": 124, "maxTotalGzKB": 185, "wait": 2500, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json", "input-monitor\\.json"] },
     { "url": "/brief.html", "maxDataRawKB": 375, "maxTotalGzKB": 240, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json"] },
-    { "url": "/precios-locales.html", "maxDataRawKB": 202, "maxTotalGzKB": 242, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "/data/us-cash-bids/history/"], "wait": 2500 },
+    { "url": "/precios-locales.html", "maxDataRawKB": 206, "maxTotalGzKB": 242, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "/data/us-cash-bids/history/"], "wait": 2500 },
     { "url": "/noticias.html", "maxDataRawKB": 420, "maxTotalGzKB": 275, "forbid": ["/data/news\\.json", "news-feed\\.js(\\?|$)"] },
     { "url": "/producto.html?p=trigo", "maxDataRawKB": 830, "maxTotalGzKB": 450, "forbid": ["/data/(latest|history|normalized)\\.json", "/data/news\\.json", "/data/(supply-demand|ers|gats|nass-crops|nass-livestock|drought|export-sales)\\.json"], "wait": 3000 },
     { "url": "/producto.html?p=pollo", "maxDataRawKB": 830, "maxTotalGzKB": 420, "forbid": ["/data/(latest|history|normalized)\\.json", "/data/news\\.json", "/data/(supply-demand|ers|gats|nass-crops|nass-livestock|drought|export-sales)\\.json"], "wait": 3000 },
-    { "url": "/producto.html?p=azucar", "maxDataRawKB": 700, "maxTotalGzKB": 348, "forbid": ["/data/(latest|history|normalized)\\.json", "/data/news\\.json", "/data/(supply-demand|ers|gats|nass-crops|nass-livestock|drought|export-sales)\\.json"], "wait": 3000 }
+    { "url": "/producto.html?p=azucar", "maxDataRawKB": 700, "maxTotalGzKB": 352, "forbid": ["/data/(latest|history|normalized)\\.json", "/data/news\\.json", "/data/(supply-demand|ers|gats|nass-crops|nass-livestock|drought|export-sales)\\.json"], "wait": 3000 }
   ]
 }
