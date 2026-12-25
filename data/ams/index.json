@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0",
- "generatedAt": "2026-12-24T03:49:41.102Z",
+ "generatedAt": "2026-12-25T03:29:39.578Z",
  "source": "USDA AMS Market News (MARS API)",
  "reports": [
   {
@@ -523,7 +523,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 661,
-   "kb": 317
+   "kb": 315
   },
   {
    "id": 1781,
@@ -559,7 +559,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 883,
-   "kb": 505
+   "kb": 504
   },
   {
    "id": 1785,
@@ -757,7 +757,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 757,
-   "kb": 468
+   "kb": 465
   },
   {
    "id": 1823,
@@ -838,7 +838,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 439,
-   "kb": 337
+   "kb": 336
   },
   {
    "id": 1832,
@@ -865,7 +865,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 210,
-   "kb": 89
+   "kb": 88
   },
   {
    "id": 1838,
@@ -874,16 +874,16 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 258,
-   "kb": 148
+   "kb": 147
   },
   {
    "id": 1841,
    "title": "Missouri (South Central) Weekly Cattle Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-19",
-   "series": 263,
-   "kb": 178
+   "lastDate": "2026-12-26",
+   "series": 266,
+   "kb": 179
   },
   {
    "id": 1842,
@@ -910,7 +910,7 @@
    "freq": "w",
    "lastDate": "2026-12-26",
    "series": 451,
-   "kb": 252
+   "kb": 251
   },
   {
    "id": 1847,
@@ -1180,7 +1180,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 283,
-   "kb": 143
+   "kb": 142
   },
   {
    "id": 1908,
@@ -1234,7 +1234,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 134,
-   "kb": 159
+   "kb": 158
   },
   {
    "id": 1927,
@@ -1711,7 +1711,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 130,
-   "kb": 133
+   "kb": 132
   },
   {
    "id": 2014,
@@ -1882,7 +1882,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 316,
-   "kb": 180
+   "kb": 179
   },
   {
    "id": 2046,
@@ -2206,7 +2206,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 409,
-   "kb": 210
+   "kb": 209
   },
   {
    "id": 2092,
@@ -2647,7 +2647,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 172,
-   "kb": 141
+   "kb": 140
   },
   {
    "id": 2169,
@@ -2809,7 +2809,7 @@
    "freq": "w",
    "lastDate": "2026-12-19",
    "series": 756,
-   "kb": 481
+   "kb": 479
   },
   {
    "id": 2194,
@@ -3114,8 +3114,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 354,
-   "kb": 259
+   "series": 352,
+   "kb": 258
   },
   {
    "id": 2278,
@@ -3123,8 +3123,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 485,
-   "kb": 377
+   "series": 484,
+   "kb": 376
   },
   {
    "id": 2279,
@@ -3132,8 +3132,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 144,
-   "kb": 120
+   "series": 143,
+   "kb": 119
   },
   {
    "id": 2280,
@@ -3150,8 +3150,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 163,
-   "kb": 124
+   "series": 162,
+   "kb": 123
   },
   {
    "id": 2282,
@@ -3186,8 +3186,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 246,
-   "kb": 161
+   "series": 243,
+   "kb": 159
   },
   {
    "id": 2286,
@@ -3222,8 +3222,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 387,
-   "kb": 234
+   "series": 339,
+   "kb": 202
   },
   {
    "id": 2291,
@@ -3231,8 +3231,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 513,
-   "kb": 375
+   "series": 512,
+   "kb": 374
   },
   {
    "id": 2292,
@@ -3258,8 +3258,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 173,
-   "kb": 95
+   "series": 159,
+   "kb": 88
   },
   {
    "id": 2295,
@@ -3267,8 +3267,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 215,
-   "kb": 138
+   "series": 210,
+   "kb": 136
   },
   {
    "id": 2296,
@@ -3276,8 +3276,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 52,
-   "kb": 36
+   "series": 48,
+   "kb": 34
   },
   {
    "id": 2297,
@@ -3294,8 +3294,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-21",
-   "series": 269,
-   "kb": 191
+   "series": 263,
+   "kb": 189
   },
   {
    "id": 2303,
@@ -3303,8 +3303,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-21",
-   "series": 443,
-   "kb": 317
+   "series": 433,
+   "kb": 309
   },
   {
    "id": 2304,
@@ -3330,8 +3330,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 285,
-   "kb": 203
+   "series": 283,
+   "kb": 202
   },
   {
    "id": 2307,
@@ -3366,8 +3366,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 122,
-   "kb": 59
+   "series": 112,
+   "kb": 52
   },
   {
    "id": 2311,
@@ -3375,8 +3375,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 235,
-   "kb": 143
+   "series": 231,
+   "kb": 140
   },
   {
    "id": 2312,
@@ -3402,8 +3402,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 658,
-   "kb": 391
+   "series": 634,
+   "kb": 379
   },
   {
    "id": 2315,
@@ -3411,8 +3411,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 422,
-   "kb": 269
+   "series": 412,
+   "kb": 264
   },
   {
    "id": 2316,
@@ -3420,8 +3420,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 93,
-   "kb": 63
+   "series": 92,
+   "kb": 62
   },
   {
    "id": 2317,
@@ -3438,8 +3438,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 396,
-   "kb": 246
+   "series": 392,
+   "kb": 244
   },
   {
    "id": 2319,
@@ -3447,8 +3447,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 387,
-   "kb": 241
+   "series": 377,
+   "kb": 234
   },
   {
    "id": 2320,
@@ -3546,8 +3546,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 103,
-   "kb": 77
+   "series": 102,
+   "kb": 76
   },
   {
    "id": 2394,
@@ -3591,8 +3591,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 30,
-   "kb": 20
+   "series": 28,
+   "kb": 19
   },
   {
    "id": 2401,
@@ -3618,8 +3618,8 @@
    "fam": "fv",
    "freq": "d",
    "lastDate": "2026-12-23",
-   "series": 252,
-   "kb": 145
+   "series": 232,
+   "kb": 136
   },
   {
    "id": 2405,
@@ -3815,7 +3815,7 @@
    "title": "National Direct Feeder Pig Report",
    "fam": "pig",
    "freq": "w",
-   "lastDate": "2026-12-18",
+   "lastDate": "2026-12-25",
    "series": 12,
    "kb": 32
   },
@@ -3824,9 +3824,9 @@
    "title": "By-Product Drop Value (Steers) (Cattle) (NW_LS441 / 447)",
    "fam": "meat",
    "freq": "d",
-   "lastDate": "2026-12-23",
+   "lastDate": "2026-12-24",
    "series": 32,
-   "kb": 88
+   "kb": 89
   },
   {
    "id": 2830,
@@ -3842,7 +3842,7 @@
    "title": "USDA Beef & Pork Variety Meats Report (NW_LS440)",
    "fam": "meat",
    "freq": "d",
-   "lastDate": "2026-12-22",
+   "lastDate": "2026-12-24",
    "series": 44,
    "kb": 13
   },
@@ -3851,18 +3851,18 @@
    "title": "USDA By-Product Drop Value Report-Cow (NW_LS444)",
    "fam": "meat",
    "freq": "d",
-   "lastDate": "2026-12-18",
+   "lastDate": "2026-12-25",
    "series": 15,
-   "kb": 9
+   "kb": 10
   },
   {
    "id": 2835,
    "title": "USDA By-Product Drop Value Report-Hogs (NW_LS446)",
    "fam": "meat",
    "freq": "w",
-   "lastDate": "2026-12-18",
+   "lastDate": "2026-12-25",
    "series": 17,
-   "kb": 54
+   "kb": 55
   },
   {
    "id": 2837,
@@ -4445,16 +4445,16 @@
    "title": "Illinois Grain Bids",
    "fam": "grain",
    "freq": "d",
-   "lastDate": "2026-12-23",
+   "lastDate": "2026-12-24",
    "series": 90,
-   "kb": 166
+   "kb": 168
   },
   {
    "id": 3195,
    "title": "Illinois Production Cost Report (Bi-weekly)",
    "fam": "costs",
    "freq": "w",
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-25",
    "series": 10,
    "kb": 15
   },
@@ -4563,7 +4563,7 @@
    "fam": "hay",
    "freq": "w",
    "lastDate": "2026-12-23",
-   "series": 56,
+   "series": 55,
    "kb": 34
   },
   {
@@ -4680,7 +4680,7 @@
    "fam": "hay",
    "freq": "w",
    "lastDate": "2026-12-02",
-   "series": 45,
+   "series": 44,
    "kb": 6
   },
   {
