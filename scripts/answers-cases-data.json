@@ -647,5 +647,19 @@
 {"q": "el tiempo en Trujillo, Cáceres", "lang": "es", "expect": {"data": "forecast", "town": "Trujillo (Cáceres)"}},
 {"q": "weather in Miajadas", "lang": "en", "expect": {"data": "forecast", "town": "Miajadas"}},
 {"q": "météo à Miajadas", "lang": "fr", "expect": {"data": "forecast", "town": "Miajadas"}},
-{"q": "che tempo fa a Miajadas", "lang": "it", "expect": {"data": "forecast", "town": "Miajadas"}}
+{"q": "che tempo fa a Miajadas", "lang": "it", "expect": {"data": "forecast", "town": "Miajadas"}},
+{"q": "va a helar en Miajadas", "lang": "es", "expect": {"data": "forecast", "town": "Miajadas"}},
+{"q": "llovera en Plasencia esta semana", "lang": "es", "expect": {"data": "forecast", "town": "Plasencia (Cáceres)"}},
+{"q": "que temperatura hará en Don Benito mañana", "lang": "es", "expect": {"data": "forecast", "town": "Don Benito"}},
+{"q": "heladas en Extremadura", "lang": "es", "expect": {"data": "forecast", "cc": "ES", "r": "EX"}},
+{"q": "precio de la bellota", "lang": "es", "expect": {"data": "noprice", "noCards": true}},
+{"q": "precio del tomate de industria", "lang": "es", "expect": {"data": "noprice", "noCards": true}},
+{"q": "precio de la uva de vino", "lang": "es", "expect": {"data": "noprice", "noCards": true}},
+{"q": "cuanta agua hay en los embalses de Extremadura", "lang": "es", "expect": {"data": "damplace"}},
+{"q": "embalses de Aragón", "lang": "es", "expect": {"data": "damplace"}},
+{"q": "mataderos en Cáceres", "lang": "es", "expect": {"data": "coplace", "cc": "EX", "prov": 2}},
+{"q": "lecherías en Extremadura", "lang": "es", "expect": {"data": "coplace", "cc": "EX"}},
+{"q": "slaughterhouses in Toledo", "lang": "en", "expect": {"data": "coplace", "cc": "CM", "prov": null}},
+{"q": "precio del corcho", "lang": "es", "expect": {"data": "cork"}},
+{"q": "producción de corcho en Extremadura", "lang": "es", "expect": {"data": "cork"}}
 ]

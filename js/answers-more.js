@@ -185,6 +185,11 @@
     ws = W();
     var rank = has(ws, RANK) || / (donde se|where is|where are|ou est|dove si) /.test(n), price = has(ws, PRICE), prod = has(ws, PROD), area = has(ws, AREA), c;
 
+    // cerdo ibérico preguntado en otro sitio («en Extremadura») o por arrobas: solo publica precio Castilla y León, y se dice
+    if ((price || / (a cuanto|a como) /.test(n)) && !(pl && placeCc(pl) === 'CL')) {
+      c = cut(n, JCYL[0][1]); if (c && (pl || / arrobas? /.test(n)) && !left(c.trim().split(' '), [PRICE, set('cebo vivo esta va sale anda se como ibericos arroba arrobas')]).length) return { k: 'jcyl', p: { row: JCYL[0] }, pl: { t: 'c', id: 'CL' }, only: true };
+    }
+
     // precio nacional de lo que no tiene ficha (lechón, garbanzos…) y del cerdo ibérico
     if (price && !pl) {
       c = pick(n, PMN, 2); if (c && !left(c.n.trim().split(' '), [PRICE]).length) return { k: 'pmn', p: c };

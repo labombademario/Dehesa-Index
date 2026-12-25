@@ -39,6 +39,9 @@ function dataCheck(c, a) {
   if (k === 'macro') { const s = J('eu-regions-macro.json').regions[e.cc][e.r][e.want]; eq(e.want, raw[0].v, s.at(-1)[1]); }
   if (k === 'forecast' && e.town) { if (!a.heading.includes(e.town)) out.push('pueblo: ' + a.heading); eq('lluvia', raw[0].v, 10); }
   else if (k === 'forecast') { const d = J('weather-forecast.json'), pt = e.prov ? d.provinces.ES[e.prov] : d.points[e.cc][e.r]; eq('lluvia', raw[0].v, pt.days.filter(x => x[0] >= env.today).slice(0, 5).reduce((s, x) => s + x[3], 0)); }
+  if (k === 'damplace') a.cards.forEach(x => { const [b] = x.raw[0].k.split('|'), y = J('spain-reservoirs.json').series[b]; eq(x.raw[0].k, x.raw[0].v, y.stored.at(-1)); });
+  if (k === 'coplace') { const d = J('companies/ES-' + (e.cc || 'AR') + '.json'); a.cards.forEach(x => { const t = x.raw[0].k, n = d.rows.filter(r => r[3].includes(t) && (!e.prov || r[2] === e.prov)).length; if (e.prov !== null) eq('empresas ' + t, x.raw[0].v, n); }); }
+  if (k === 'cork') { const d = J('es-cork.json'), y = d.years[Object.keys(d.years).sort().at(-1)], z = J('es-cork-anuario2021.json').series.filter(x => x.production && x.value).at(-1); a.cards.forEach(x => eq(x.raw[0].k, x.raw[0].v, x.raw[0].k === 'price' ? z.value * 1000 / z.production : /Extremadura/.test(a.heading) ? y.ccaa.EX : y.total)); }
   if (k === 'focos') eq('focos', raw[0].v, J('spain-health/focos.json').focos.filter(f => f.kind === e.disease && (!e.ccaa || f.ccaa === e.ccaa)).length);
   if (k === 'topicnews') { const ids = new Set(J('news.json').items.map(x => x.id)); a.cards.forEach(x => { if (!ids.has(x.raw[0].k)) out.push('noticia que no está'); }); }
   if (k === 'giplace') { const d = J('gi/ES.json'); eq('denominaciones', raw[0].v, ['wine', 'cheese', 'food', 'spirit'].reduce((s, g) => s + d[g].filter(x => (x.r || []).includes(e.ccaa)).length, 0)); }

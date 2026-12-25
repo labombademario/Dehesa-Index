@@ -8,6 +8,7 @@
   function L(a, lang) { return a[LI[lang] || 0]; }
   function node() { return typeof module !== 'undefined' && !!module.exports && typeof require === 'function'; }
   function DATA() { return root.DehesaAnswersData || (node() ? require('./answers-data.js') : null); }
+  function MORE() { return root.DehesaAnswersMore || (node() ? require('./answers-more.js') : null); }
   function set(s) { var o = {}; s.split(' ').forEach(function (w) { if (w) o[w] = 1; }); return o; }
   function words(n) { var t = n.trim(); return t ? t.split(/ +/) : []; }
   function fmt(s, o) { return s.replace(/\{(\w+)\}/g, function (m, k) { return o[k] !== undefined ? o[k] : m; }); }
@@ -400,10 +401,108 @@
     });
   };
 
+  /* ---------- huecos (25-dic): embalses de una comunidad, mataderos de un lugar de España, corcho y precios que no publicamos ---------- */
+  var GW = {
+    price: set('precio precios cuanto cuesta vale a como esta price prices prix prezzo cost costs coute costa the of is what how much de del la el los las en hoy'),
+    dam: set('embalse embalses pantano pantanos reservoir reservoirs barrage barrages invaso invasi agua hay cuanta cuanto queda quedan nivel llenos estan como estado water how much in the of eau dans les acqua negli de del la el los las en y'),
+    co: set('matadero mataderos abattoir abattoirs slaughterhouse slaughterhouses macelli lecheria lecherias dairies dairy laiteries caseifici fabrica fabricas pienso piensos feed mills mill hay cuantos cuantas donde lista directorio empresas de del la el los las en y in the of how many are there'),
+    cork: set('corcho cork liege sughero produccion producido production produzione cuanto cuanta se saca hay precio precios price prices prix prezzo vale cuesta a como esta de del la el los las en the of in how much is espana spain')
+  };
+  function only(ws, s) { return ws.every(function (w) { return s[w]; }); }
+  function words1(n) { var t = n.trim(); return t ? t.split(/ +/) : []; }
+  var PRICEQ = / (precio|precios|price|prices|prix|prezzo|cuanto (cuesta|vale)|a como|a cuanto) /;
+  // Precios que se preguntan y no publicamos (antes se contestaba con otro producto parecido)
+  var NOPRICE = [['bellota', /^(bellota|bellotas|acorn|acorns|gland|glands|ghianda|ghiande)$/, ['bellota', 'acorns', 'glands', 'ghiande']],
+    ['tomind', /^tomates? (de|para) industria$|^processing tomatoes$|^tomates? d industrie$|^pomodoro da industria$/, ['tomate de industria', 'processing tomatoes', 'tomates d’industrie', 'pomodoro da industria']],
+    ['uvavino', /^uvas? (de|para) (vino|vinificacion)$|^wine grapes$|^raisin de cuve$|^uva da vino$/, ['uva de vino', 'wine grapes', 'raisin de cuve', 'uva da vino']]];
+  function parseGap(n, H) {
+    var M = MORE(); if (!M) return null;
+    var ws = words1(n), pl, rest;
+    // precio de algo que no publicamos, o la uva de mesa (se aclara cuál es)
+    if (PRICEQ.test(n)) {
+      var x = words1(n.replace(PRICEQ, ' ')).filter(function (w) { return !/^(del|la|el|los|las|the|of|is|what|hoy|de la)$/.test(w); });
+      while (x[0] === 'de') x.shift();
+      var t = x.join(' ');
+      for (var i = 0; i < NOPRICE.length; i++) if (NOPRICE[i][1].test(t)) return { k: 'noprice', what: i };
+      if (/^(uva|uvas)$/.test(t)) return { k: 'uvamesa' };
+    }
+    pl = M.findPlace(n); rest = words1(pl ? pl.n : n);
+    if (/ (embalse|embalses|pantano|pantanos|reservoir|reservoirs|barrages?|invas[oi]) /.test(n) && pl && only(rest, GW.dam)) return { k: 'damplace', pl: pl };
+    var kinds = []; if (/ (matadero|mataderos|abattoirs?|slaughterhouses?|macelli) /.test(n)) kinds.push('m'); if (/ (lecherias?|dairies|laiteries|caseifici) /.test(n)) kinds.push('l'); if (/ (fabricas? de piensos?|feed mills?) /.test(n)) kinds.push('p');
+    if (kinds.length && pl && only(rest, GW.co)) return { k: 'coplace', pl: pl, kinds: kinds };
+    if (/ (corcho|cork|liege|sughero) /.test(n) && only(rest, GW.cork)) return { k: 'cork', pl: pl, price: PRICEQ.test(n) };
+    return null;
+  }
+  var LG = function (a, lang) { return a[{ es: 0, en: 1, fr: 2, it: 3 }[lang] || 0]; };
+  function gcard(o) { o.kv = true; o.lines = o.lines || []; return o; }
+  function gans(k, heading, cards, notes, link) { return { kind: 'more', heading: heading, cards: cards || [], notes: notes || [], link: link || null, intent: { kind: 'data', data: k, product: null, regions: [], states: [], countries: [], full: false } }; }
+  function gdate(s, lang) { var p = String(s).split('-'); try { return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).toLocaleDateString(lang, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' }); } catch (e) { return String(s); } }
+  function plName(pl, lang) { var M = MORE(); return pl.t === 'c' ? LG(M.CCAA[pl.id][0], lang) : M.PROV[pl.id][1]; }
+
+  R.noprice = function (I, lang, H) {
+    var nm = LG(NOPRICE[I.what][2], lang);
+    return Promise.resolve(gans('noprice', nm.charAt(0).toUpperCase() + nm.slice(1), [], [LG(['No publicamos precio de {p}. No damos el de otro producto parecido.', 'We do not publish a price for {p}, and we will not give you a similar product instead.', 'Nous ne publions pas de prix pour : {p}. Nous n’en donnons pas un autre à la place.', 'Non pubblichiamo il prezzo di: {p}. Non ne diamo un altro al suo posto.'], lang).replace('{p}', nm)], { href: H.href('precios.html'), label: LG(['Ver los precios que sí hay', 'See the prices we have', 'Voir les prix disponibles', 'Vedi i prezzi disponibili'], lang) }));
+  };
+  R.uvamesa = function (I, lang, H) {
+    return H.price(LG(['precio de la uva de mesa', 'table grape price', 'prix du raisin de table', 'prezzo uva da tavola'], lang), lang).then(function (a) {
+      if (a) (a.notes = a.notes || []).unshift(LG(['Es uva de mesa. No publicamos precio de la uva de vino.', 'This is table grapes. We do not publish a wine grape price.', 'Il s’agit du raisin de table. Nous ne publions pas de prix du raisin de cuve.', 'È uva da tavola. Non pubblichiamo il prezzo dell’uva da vino.'], lang));
+      return a;
+    });
+  };
+  R.damplace = function (I, lang, H) {
+    return H.json('spain-reservoirs.json').then(function (d) {
+      if (!d) return null;
+      var ex = I.pl.t === 'c' ? I.pl.id === 'EX' : MORE().PROV[I.pl.id][0] === 'EX';
+      var cards = (ex ? ['Guadiana', 'Tajo'] : ['ES']).map(function (b) {
+        var x = d.series[b], i = x.stored.length - 1, nm = b === 'ES' ? LG(['España', 'Spain', 'Espagne', 'Spagna'], lang) : LG(['Cuenca del {b}', '{b} basin', 'Bassin du {b}', 'Bacino del {b}'], lang).replace('{b}', b);
+        return gcard({ sid: 'miteco_embalses', title: nm, big: H.nf(x.stored[i] / x.capacity[i] * 100, lang, 1), bigUnit: '%', lines: [H.nf(x.stored[i], lang, 0) + ' / ' + H.nf(x.capacity[i], lang, 0) + ' hm³'], period: x.dates[i], dateTxt: gdate(x.dates[i], lang), source: 'MITECO', href: H.href('sequia.html'), raw: [{ k: b + '|stored', v: x.stored[i] }] });
+      });
+      var note = ex ? LG(['Los embalses se publican por cuenca, no por comunidad. Extremadura está sobre todo en las del Tajo y el Guadiana, que también incluyen embalses de fuera.', 'Reservoirs are published by river basin, not by region. Extremadura lies mostly in the Tagus and Guadiana basins, which also include reservoirs outside it.', 'Les réservoirs sont publiés par bassin, pas par région. L’Estrémadure relève surtout du Tage et du Guadiana, qui couvrent aussi d’autres régions.', 'Gli invasi sono pubblicati per bacino, non per regione. L’Estremadura rientra soprattutto nei bacini di Tago e Guadiana, che comprendono anche altre zone.'], lang)
+        : LG(['Los embalses se publican por cuenca, no por comunidad ni provincia: aquí va el total de España. Pregunta por una cuenca (Ebro, Duero, Guadalquivir…).', 'Reservoirs are published by river basin, not by region or province: this is Spain’s total. Ask for a basin (Ebro, Duero, Guadalquivir…).', 'Les réservoirs sont publiés par bassin, pas par région : voici le total de l’Espagne. Demandez un bassin (Èbre, Duero, Guadalquivir…).', 'Gli invasi sono pubblicati per bacino, non per regione: questo è il totale della Spagna. Chiedi un bacino (Ebro, Duero, Guadalquivir…).'], lang);
+      return gans('damplace', LG(['Embalses', 'Reservoirs', 'Réservoirs', 'Invasi'], lang) + ' · ' + plName(I.pl, lang), cards, [note], { href: H.href('sequia.html'), label: LG(['Ver los embalses', 'See reservoirs', 'Voir les réservoirs', 'Vedi gli invasi'], lang) });
+    });
+  };
+  var CONAME = { m: ['mataderos', 'slaughterhouses', 'abattoirs', 'macelli'], l: ['lecherías', 'dairies', 'laiteries', 'caseifici'], p: ['fábricas de pienso', 'feed mills', 'usines d’aliments', 'mangimifici'] };
+  R.coplace = function (I, lang, H) {
+    var M = MORE(), cc = I.pl.t === 'c' ? I.pl.id : M.PROV[I.pl.id][0];
+    return H.json('companies/ES-' + cc + '.json').then(function (d) {
+      if (!d) return null;
+      var idx = -1; if (I.pl.t === 'p') d.provinces.forEach(function (nm, i) { if (H.norm(nm) === H.norm(M.PROV[I.pl.id][1])) idx = i + 1; });
+      if (I.pl.t === 'p' && idx < 0 && d.provinces.length > 1) return null;
+      var rows = d.rows.filter(function (r) { return idx < 0 || r[2] === idx; });
+      var cards = I.kinds.map(function (k) {
+        var list = rows.filter(function (r) { return r[3].indexOf(k) >= 0; }), towns = {};
+        list.forEach(function (r) { towns[r[1]] = (towns[r[1]] || 0) + 1; });
+        var top = Object.keys(towns).sort(function (a, b) { return towns[b] - towns[a] || (a < b ? -1 : 1); }).slice(0, 5);
+        return gcard({ sid: d.source, title: LG(CONAME[k], lang), big: H.nf(list.length, lang, 0), bigUnit: LG(CONAME[k], lang), lines: top.length ? [top.map(function (t) { return t + ' (' + towns[t] + ')'; }).join(' · ')] : [], period: d.asOf, dateTxt: gdate(d.asOf, lang), source: 'AESAN (RGSEAA) · MAPA (SILUM)', href: H.href('region.html?c=ES&r=' + cc), raw: [{ k: k, v: list.length }] });
+      });
+      return gans('coplace', I.kinds.map(function (k) { var c = LG(CONAME[k], lang); return c.charAt(0).toUpperCase() + c.slice(1); }).join(' · ') + ' · ' + plName(I.pl, lang), cards, [LG(['Recuento de las sociedades del registro oficial. Los autónomos y las personas físicas no se muestran ni se cuentan aquí.', 'Count of companies in the official register. Sole traders and individuals are neither shown nor counted here.', 'Décompte des sociétés du registre officiel. Les entrepreneurs individuels ne sont ni affichés ni comptés ici.', 'Conteggio delle società del registro ufficiale. Le ditte individuali non sono mostrate né contate qui.'], lang)], { href: H.href('region.html?c=ES&r=' + cc), label: LG(['Ver la lista y el mapa', 'See the list and map', 'Voir la liste et la carte', 'Vedi elenco e mappa'], lang) });
+    });
+  };
+  R.cork = function (I, lang, H) {
+    return Promise.all([H.json('es-cork.json'), H.json('es-cork-anuario2021.json')]).then(function (r) {
+      var d = r[0], a = r[1]; if (!d || !a) return null; var M = MORE();
+      var year = Object.keys(d.years).sort().pop(), y = d.years[year], cc = I.pl ? (I.pl.t === 'c' ? I.pl.id : M.PROV[I.pl.id][0]) : null;
+      var code = cc === 'VC' ? 'CV' : cc, link = { href: H.href('bosque.html'), label: LG(['Ver el bosque', 'See forestry', 'Voir la forêt', 'Vedi il bosco'], lang) };
+      var head = LG(['Corcho', 'Cork', 'Liège', 'Sughero'], lang) + (I.pl ? ' · ' + plName(I.pl, lang) : ' · ' + LG(['España', 'Spain', 'Espagne', 'Spagna'], lang));
+      var cards = [], notes = [];
+      if (I.price) {
+        var z = a.series.filter(function (x) { return x.production && x.value; }).pop(), v = z.value * 1000 / z.production;
+        cards.push(gcard({ sid: 'miteco_forestal', title: LG(['Valor medio del corcho en España', 'Average value of cork in Spain', 'Valeur moyenne du liège en Espagne', 'Valore medio del sughero in Spagna'], lang), big: H.nf(v, lang, 0), bigUnit: '€/t', period: String(z.year), dateTxt: String(z.year), source: 'MITECO', href: link.href, raw: [{ k: 'price', v: v }] }));
+        notes.push(LG(['No hay cotización al día. Es el valor total dividido por las toneladas de {y} (cálculo de Dehesa Index), el último año con las dos cifras.', 'There is no current quotation. This is total value divided by tonnes for {y} (Dehesa Index calculation), the latest year with both figures.', 'Pas de cotation à jour. Valeur totale divisée par les tonnes de {y} (calcul de Dehesa Index).', 'Non esiste una quotazione aggiornata. È il valore totale diviso per le tonnellate del {y} (calcolo di Dehesa Index).'], lang).replace('{y}', z.year));
+      }
+      var t = code ? y.ccaa[code] : y.total;
+      if (t != null) cards.push(gcard({ sid: 'miteco_forestal', title: LG(['Producción de corcho', 'Cork production', 'Production de liège', 'Produzione di sughero'], lang), big: H.nf(t, lang, 0), bigUnit: 't', period: year, dateTxt: year, source: 'MITECO', href: link.href, raw: [{ k: 'prod', v: t }] }));
+      else notes.push(LG(['MITECO no publica corcho para esa comunidad en {y}.', 'MITECO publishes no cork figure for that region in {y}.', 'Le MITECO ne publie pas de liège pour cette région en {y}.', 'Il MITECO non pubblica sughero per quella regione nel {y}.'], lang).replace('{y}', year));
+      if (I.pl && I.pl.t === 'p') notes.push(LG(['Por provincia no lo tenemos: es el dato de la comunidad.', 'Not available by province: this is the region’s figure.', 'Pas disponible par province : chiffre de la région.', 'Non disponibile per provincia: è il dato della regione.'], lang));
+      return gans('cork', head, cards, notes, link);
+    });
+  };
+
   function parse(q, lang, H) {
     if (!DATA()) return null;
     var n = ' ' + H.norm(q) + ' ';
-    return parseOut(n) || parseRatio(n, lang, H) || parseFert(n, H) || parseCal(n, lang, H) || parseCmp(n, H);
+    return parseGap(n, H) || parseOut(n) || parseRatio(n, lang, H) || parseFert(n, H) || parseCal(n, lang, H) || parseCmp(n, H);
   }
   function answer(query, lang, H) {
     var I = parse(query, lang, H); if (!I || !R[I.k]) return null;

@@ -107,7 +107,7 @@
   var GDP = set('pib gdp pil'), UNEMP = set('paro desempleo unemployment chomage disoccupazione'), POP = set('poblacion habitantes population inhabitants popolazione abitanti');
   var FARMECO = / (peso del campo|peso de la agricultura|peso agrario|pesa el campo|pesa la agricultura|importancia de la agricultura|importancia del campo|weight of farming|weight of agriculture|share of agriculture|agriculture share|how much does (farming|agriculture) weigh|poids de l agriculture|poids agricole|pese l agriculture|peso dell agricoltura|pesa l agricoltura) /;
   var ECOX = set('economia economy economie regional region economique economica per capita habitante tasa rate taux tasso total');
-  var FC = set('rain pluie pleuvoir piovera tiempo llover llovera weather forecast meteo pronostico prevision previsions previsioni'), FCX = set('va vaya lluvia rain pluie pioggia pleuvoir piovera piovere will it going semana week semaine settimana dias days jours giorni proximos proximo next manana tomorrow demain domani hara fait fara fa temps che tempo il del frio calor heladas');
+  var FC = set('helar helara helada heladas temperatura temperaturas nevar nevara frio calor frost freeze temperature temperatures gel geler gelee gelata rain pluie pleuvoir piovera tiempo llover llovera weather forecast meteo pronostico prevision previsions previsioni'), FCX = set('va vaya lluvia rain pluie pioggia pleuvoir piovera piovere will it going semana week semaine settimana dias days jours giorni proximos proximo next manana tomorrow demain domani hara fait fara fa temps che tempo il del frio calor heladas este esta fin finde weekend end noche tarde mediodia hace habra there be');
   var FOCOW = set('foco focos brote brotes outbreak outbreaks foyer foyers focolaio focolai casos cases cas casi');
   var DIS = [['bluetongue', /( lengua azul | bluetongue | blue tongue | fievre catarrhale | lingua blu )/, ['lengua azul', 'bluetongue', 'fievre catarrhale', 'lingua blu', 'blue tongue']],
     ['asf', /( peste porcina( africana)? | (african )?swine fever | peste porcine( africaine)? | peste suina( africana)? | asf | ppa )/, ['peste porcina', 'swine fever', 'peste porcine', 'peste suina']],
@@ -151,13 +151,15 @@
     }
 
     // previsión del tiempo
-    var future = / che tempo (fa|fara) /.test(n) || has(ws, FC) && (has(ws, set('tiempo weather forecast meteo pronostico prevision previsions previsioni llover llovera pleuvoir piovera')) || / (va a|will|going to) /.test(n));
-    if (future && !has(ws, PRICEW)) {
+    var future = / che tempo (fa|fara) /.test(n) || has(ws, FC) && (has(ws, set('tiempo weather forecast meteo pronostico prevision previsions previsioni llover llovera pleuvoir piovera helar helara heladas nevar nevara')) || / (va a|will|going to) /.test(n) || has(ws, set('hara manana semana finde weekend tomorrow demain domani')) || / fin de semana /.test(n));
+    var when = / (fin de semana|finde|weekend|week end|fine settimana) /.test(n) ? 'weekend' : null;
+    var ask = / (helar|helara|helada|heladas|frost|freeze|geler|gelee|gelata) /.test(n) ? 'frost' : null;
+    if (future && !ws.some(function (w) { return PRICEW[w] && w !== 'esta'; })) {
       p = place(n, H);
-      if (p && !left(words(p.n), [FC, FCX]).length) return { k: 'forecast', p: p };
+      if (p && !left(words(p.n), [FC, FCX]).length) return { k: 'forecast', p: p, when: when, ask: ask };
       // no es una región ni una provincia: puede ser un pueblo de España (lista de GeoNames, se mira al responder)
       var tw = words(n).filter(function (w) { return !FC[w] && !FCX[w]; });
-      return tw.length && tw.length <= 9 ? { k: 'towncast', words: tw } : null;
+      return tw.length && tw.length <= 9 ? { k: 'towncast', words: tw, when: when, ask: ask } : null;
     }
 
     // denominaciones de un lugar de España
@@ -208,17 +210,29 @@
     });
   };
 
+  // Los días que se enseñan (el fin de semana si se pide) y, si preguntan por heladas, la respuesta delante.
+  function pickDays(all, I, today) {
+    var days = all.filter(function (x) { return x[0] >= today; });
+    if (I.when === 'weekend') { var w = [], k; for (k = 0; k < days.length && w.length < 2; k++) { var dw = new Date(days[k][0] + 'T00:00:00Z').getUTCDay(); if (dw === 6 || dw === 0) { w.push(days[k]); if (dw === 0) break; } } if (w.length) return w; }
+    return days.slice(0, 5);
+  }
+  function frostNote(days, I, lang, H) {
+    if (I.ask !== 'frost' || !days.length) return null;
+    var min = days.reduce(function (a, x) { return x[2] < a[2] ? x : a; }, days[0]);
+    return (min[2] <= 0 ? L(['Sí, se prevé helada: {t} °C el {d}.', 'Yes, frost expected: {t} °C on {d}.', 'Oui, gel prévu : {t} °C le {d}.', 'Sì, prevista gelata: {t} °C il {d}.'], lang) : L(['No se prevé helada: la mínima más baja son {t} °C, el {d}.', 'No frost expected: the lowest is {t} °C, on {d}.', 'Pas de gel prévu : minimale de {t} °C le {d}.', 'Nessuna gelata prevista: minima di {t} °C il {d}.'], lang)).replace('{t}', H.nf(min[2], lang, 1)).replace('{d}', dt(min[0], lang));
+  }
   R.forecast = function (I, lang, H) {
     return H.json('weather-forecast.json').then(function (d) {
       if (!d) return null; var p = I.p;
       var pt = p.prov ? d.provinces.ES[p.prov] : d.points[p.cc] && d.points[p.cc][p.r], h = L(['Previsión del tiempo', 'Weather forecast', 'Prévisions météo', 'Previsioni del tempo'], lang) + ' · ' + placeLabel(p, lang);
       var link = { href: H.href('region.html?c=' + p.cc + '&r=' + p.r), label: L(['Ver la región', 'Open the region', 'Voir la région', 'Apri la regione'], lang) };
-      var today = H.today(), days = pt ? pt.days.filter(function (x) { return x[0] >= today; }).slice(0, 5) : [];
+      var today = H.today(), days = pt ? pickDays(pt.days, I, today) : [];
       if (!days.length) return ans('forecast', h, [], [L(['No tenemos previsión al día para ese lugar.', 'No current forecast for that place.', 'Pas de prévision à jour pour ce lieu.', 'Nessuna previsione aggiornata per quel luogo.'], lang)], link);
       var line = function (x) { return dt(x[0], lang) + ': ' + H.nf(x[2], lang, 0) + ' / ' + H.nf(x[1], lang, 0) + ' °C · ' + H.nf(x[3], lang, 1) + ' mm'; };
       var rain = days.reduce(function (a, x) { return a + x[3]; }, 0);
       var c = card({ sid: 'met_norway', title: L(['Lluvia prevista en {n} días', 'Rain expected over {n} days', 'Pluie prévue sur {n} jours', 'Pioggia prevista in {n} giorni'], lang).replace('{n}', days.length), big: H.nf(rain, lang, 1), bigUnit: 'mm', lines: days.map(line), date: days[0][0], dateTxt: dt(days[0][0], lang), source: 'MET Norway', href: link.href, raw: [{ k: 'rain', v: rain }] });
-      return ans('forecast', h, [c], [(pt.place ? L(['Un solo punto: {p}.', 'A single point: {p}.', 'Un seul point : {p}.', 'Un solo punto: {p}.'], lang).replace('{p}', pt.place) : L(['Un punto representativo, no la media de la región.', 'One representative point, not a regional average.', 'Un point représentatif, pas une moyenne régionale.', 'Un punto rappresentativo, non la media regionale.'], lang)) + ' ' + L(['Temperaturas mínima / máxima.', 'Low / high temperatures.', 'Températures mini / maxi.', 'Temperature minima / massima.'], lang)], link);
+      var fr = frostNote(days, I, lang, H);
+      return ans('forecast', h, [c], (fr ? [fr] : []).concat([(pt.place ? L(['Un solo punto: {p}.', 'A single point: {p}.', 'Un seul point : {p}.', 'Un solo punto: {p}.'], lang).replace('{p}', pt.place) : L(['Un punto representativo, no la media de la región.', 'One representative point, not a regional average.', 'Un point représentatif, pas une moyenne régionale.', 'Un punto rappresentativo, non la media regionale.'], lang)) + ' ' + L(['Temperaturas mínima / máxima.', 'Low / high temperatures.', 'Températures mini / maxi.', 'Temperature minima / massima.'], lang)]), link);
     });
   };
 
@@ -248,7 +262,7 @@
       var link = M.PROV[t[2]] ? { href: H.href('region.html?c=ES&r=' + M.PROV[t[2]][0]), label: L(['Ver la región', 'Open the region', 'Voir la région', 'Apri la regione'], lang) } : null;
       var no = function () { return ans('forecast', h, [], [L(['Ahora mismo no hemos podido pedir la previsión de ese pueblo. Prueba en unos minutos, o mira la de su provincia en la ficha de la región.', 'We could not fetch the forecast for that town right now. Try again in a few minutes, or see its province on the region page.', 'Impossible d’obtenir la prévision de cette commune pour l’instant. Réessayez dans quelques minutes, ou voyez la province sur la page de la région.', 'Al momento non siamo riusciti a ottenere la previsione di quel paese. Riprova tra qualche minuto, o guarda la provincia nella scheda della regione.'], lang)], link); };
       return H.town(t[0]).then(function (x) {
-        var today = H.today(), days = x && x.days ? x.days.filter(function (r) { return r[0] >= today; }).slice(0, 5) : [];
+        var today = H.today(), days = x && x.days ? pickDays(x.days, I, today) : [];
         if (!days.length) return no();
         var rain = days.reduce(function (a, r) { return a + r[3]; }, 0);
         var line = function (r) { return dt(r[0], lang) + ': ' + H.nf(r[2], lang, 0) + ' / ' + H.nf(r[1], lang, 0) + ' °C · ' + H.nf(r[3], lang, 1) + ' mm'; };
@@ -256,6 +270,7 @@
         var notes = [L(['Temperaturas mínima / máxima. Previsión de MET Norway para el punto del pueblo (posición de GeoNames), resumida por Dehesa Index.', 'Low / high temperatures. MET Norway forecast for the town’s location (position from GeoNames), summarised by Dehesa Index.', 'Températures mini / maxi. Prévision MET Norway pour la commune (position GeoNames), résumée par Dehesa Index.', 'Temperature minima / massima. Previsione MET Norway per il paese (posizione GeoNames), riassunta da Dehesa Index.'], lang)];
         var more = f.others.map(function (o) { return M.PROV[o[2]] ? M.PROV[o[2]][1] : ''; }).filter(function (p, i, a) { return p && p !== prov && a.indexOf(p) === i; });
         if (more.length) notes.push(L(['Hay otro {t} en {l}: añade la provincia a la pregunta.', 'There is another {t} in {l}: add the province to your question.', 'Il existe un autre {t} ({l}) : ajoutez la province à la question.', 'C’è un altro {t} in {l}: aggiungi la provincia alla domanda.'], lang).replace('{t}', t[1]).replace('{l}', more.join(', ')));
+        var fr = frostNote(days, I, lang, H); if (fr) notes.unshift(fr);
         return ans('forecast', h, [c], notes, link);
       }, no);
     });
