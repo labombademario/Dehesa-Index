@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T13:21:00Z",
+ "generatedAt": "2026-12-25T13:49:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 333,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-25T10:31:04.940762+00:00",
   "repoGeneratedAt": "2026-12-25T10:31:04.940762+00:00",
-  "checkedAt": "2026-12-25T13:21:00Z"
+  "checkedAt": "2026-12-25T13:49:00Z"
  },
  "pipelines": [
   {
@@ -2035,7 +2035,7 @@
    "crons": [
     "25 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-25T13:25:00Z",
+   "nextRun": "2026-12-25T21:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4473,9 +4473,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-23T13:39:40Z",
-    "durationSec": 39,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51346180184"
+    "startedAt": "2026-12-25T13:38:19Z",
+    "durationSec": 34,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51793614846"
    },
    "recent": {
     "runs": 10,
@@ -4671,9 +4671,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T13:53:34Z",
-    "durationSec": 32,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51598907054"
+    "startedAt": "2026-12-25T13:47:07Z",
+    "durationSec": 30,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51794682237"
    },
    "recent": {
     "runs": 10,
@@ -5380,9 +5380,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T13:41:39Z",
-    "durationSec": 39,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51596980732"
+    "startedAt": "2026-12-25T13:34:06Z",
+    "durationSec": 32,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51793104326"
    },
    "recent": {
     "runs": 10,
@@ -5999,11 +5999,11 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-25T13:15:43Z"
+     "lastChange": "2026-12-25T13:25:41Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-25T13:15:43Z"
+     "lastChange": "2026-12-25T13:43:09Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -6536,7 +6536,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-25T13:40:00Z",
+   "nextRun": "2026-12-25T21:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -7281,7 +7281,7 @@
    "crons": [
     "25 13 * * 2,5"
    ],
-   "nextRun": "2026-12-25T13:25:00Z",
+   "nextRun": "2026-12-29T13:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
