@@ -1,13 +1,13 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T09:21:01Z",
+ "generatedAt": "2026-12-25T13:54:54Z",
  "summary": {
-  "sources": 223,
-  "sourcesApto": 202,
+  "sources": 225,
+  "sourcesApto": 204,
   "sourcesCondiciones": 14,
   "sourcesNoApto": 7,
-  "datasets": 453,
-  "datasets_apto": 305,
+  "datasets": 456,
+  "datasets_apto": 308,
   "datasets_condiciones": 136,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
@@ -295,6 +295,10 @@
    "name": "France — API Découpage administratif (Etalab, DINUM; COG INSEE y DGCL)",
    "verdict": "apto"
   },
+  "eu_adis": {
+   "name": "European Commission — ADIS (Animal Disease Information System)",
+   "verdict": "apto"
+  },
   "eu_agrifood": {
    "name": "European Commission — Agri-food Data Portal (DG AGRI)",
    "verdict": "condiciones"
@@ -369,6 +373,10 @@
   },
   "fsa_approved_establishments": {
    "name": "Food Standards Agency (UK) — Approved Establishments (England and Wales)",
+   "verdict": "apto"
+  },
+  "geonames_es": {
+   "name": "GeoNames — España, localidades (volcado ES.zip)",
    "verdict": "apto"
   },
   "geonames_postal": {

@@ -1,17 +1,17 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18T09:21:01Z",
+ "generatedAt": "2026-12-25T13:54:54Z",
  "policy": {
   "es": "Lectura mecánica de data/license-registry.json. Apto: fuente VERIFIED con uso comercial, derivados y redistribución permitidos. Condiciones: VERIFIED con alguna condición concreta (se citan). No apto: licencia pendiente, restringida, bloqueada o con algún permiso negado o sin confirmar. No es asesoramiento jurídico.",
   "en": "Mechanical reading of data/license-registry.json. Fit: VERIFIED source with commercial use, derivatives and redistribution allowed. Conditions: VERIFIED with specific conditions (quoted). Not fit: licence pending, restricted, blocked, or with a denied or unconfirmed permission. Not legal advice."
  },
  "summary": {
-  "sources": 223,
-  "sourcesApto": 202,
+  "sources": 225,
+  "sourcesApto": 204,
   "sourcesCondiciones": 14,
   "sourcesNoApto": 7,
-  "datasets": 453,
-  "datasets_apto": 305,
+  "datasets": 456,
+  "datasets_apto": 308,
   "datasets_condiciones": 136,
   "datasets_parcial": 5,
   "datasets_no-apto": 3,
@@ -1214,6 +1214,23 @@
    "conditions": "Citar la fuente; no alterar el sentido de la información."
   },
   {
+   "id": "eu_adis",
+   "name": "European Commission — ADIS (Animal Disease Information System)",
+   "url": "https://webgate.ec.europa.eu/tracesnt/adis/public/notification",
+   "country": "EU",
+   "licenseId": "CC-BY-4.0",
+   "licenseName": "Commission legal notice: CC BY 4.0 unless otherwise indicated",
+   "licenseUrl": "https://commission.europa.eu/legal-notice_en",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "OWNER_ACCEPTED",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "Comisión Europea, ADIS",
+   "conditions": "Say that changes were made; own sums labelled as Dehesa Index calculations."
+  },
+  {
    "id": "eu_agrifood",
    "name": "European Commission — Agri-food Data Portal (DG AGRI)",
    "url": "https://agridata.ec.europa.eu/",
@@ -1539,6 +1556,23 @@
    "redistribution": "yes",
    "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: Food Standards Agency, Approved Establishments",
    "conditions": "No sugerir respaldo de la FSA. Solo Inglaterra y Gales (Escocia e Irlanda del Norte tienen otros registros). No se muestran nombres que parezcan personas físicas."
+  },
+  {
+   "id": "geonames_es",
+   "name": "GeoNames — España, localidades (volcado ES.zip)",
+   "url": "https://download.geonames.org/export/dump/",
+   "country": "INT",
+   "licenseId": "CC-BY-4.0",
+   "licenseName": "Creative Commons Attribution 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "verdict": "apto",
+   "status": "VERIFIED",
+   "legalConfidence": "HIGH",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attribution": "GeoNames, geonames.org, CC BY 4.0",
+   "conditions": "Atribución obligatoria; sin garantías. Solo centros de municipio o código postal."
   },
   {
    "id": "geonames_postal",
@@ -5025,6 +5059,14 @@
    ]
   },
   {
+   "path": "data/es-crop-calendar.json",
+   "scope": "fichero",
+   "verdict": "apto",
+   "sources": [
+    "mapa_es"
+   ]
+  },
+  {
    "path": "data/es-drought-ute.json",
    "scope": "fichero",
    "verdict": "apto",
@@ -5070,6 +5112,14 @@
    "verdict": "apto",
    "sources": [
     "ine_es"
+   ]
+  },
+  {
+   "path": "data/es-towns.json",
+   "scope": "fichero",
+   "verdict": "apto",
+   "sources": [
+    "geonames_es"
    ]
   },
   {
@@ -5372,6 +5422,14 @@
      "sourceId": "eu_agrifood",
      "verdict": "condiciones"
     }
+   ]
+  },
+  {
+   "path": "data/eu-outbreaks.json",
+   "scope": "fichero",
+   "verdict": "apto",
+   "sources": [
+    "eu_adis"
    ]
   },
   {

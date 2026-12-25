@@ -2,7 +2,7 @@
 
 Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estado, la duracion y la proxima ejecucion de cada uno estan en `data/pipeline-status.json`.
 
-371 workflows (319 generados desde `sources.yml`, 52 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
+372 workflows (320 generados desde `sources.yml`, 52 escritos a mano). Acciones compuestas: finish, price-engine, publish, validate-files.
 
 ## Hallazgos a revisar (no son fallos: un script o una salida compartida puede ser intencionado)
 
@@ -286,6 +286,7 @@ Generado por `scripts/workflow-inventory.py` (no editar a mano). El ultimo estad
 | send-digest.yml | a mano | semanal (1) | build-digest.py, send-digest.py | - | - |
 | sync-readme.yml | a mano | manual / por evento | build-docs.py, build-readme-status.py | - | - |
 | update-actions-watch.yml | generado | semanal (1) | check-actions-updates.mjs, detect-revisions.py, gen-workflows.py | actions-watch.json | finish, validate-files |
+| update-adis-outbreaks.yml | generado | semanal (2) | detect-revisions.py, gen-workflows.py, update-adis-outbreaks.py | eu-outbreaks.json | finish, validate-files |
 | update-baltics-national.yml | generado | mensual | detect-revisions.py, gen-workflows.py, update-np-baltic.py | baltics-national-stats.json | finish, validate-files |
 | update-belgium.yml | generado | semanal (2,5) | detect-revisions.py, gen-workflows.py, update-belgium.py | belgium-stats.json | finish, validate-files |
 | update-climate.yml | a mano | semanal (2) | update-climate.mjs | climate-history.json, climate.json | finish, validate-files |
