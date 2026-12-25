@@ -619,5 +619,14 @@
 {"q": "will it rain in Cáceres", "lang": "en", "expect": {"data": "forecast", "prov": "10"}},
 {"q": "¿y el PIB?", "lang": "es", "prev": "paro en Extremadura", "expect": {"data": "follow", "has": ["PIB · Extremadura"]}},
 {"q": "¿y gripe aviar?", "lang": "es", "prev": "noticias sobre peste porcina", "expect": {"data": "follow", "has": ["gripe aviar"]}},
-{"q": "prezzo del gasolio in Italia", "lang": "it", "expect": {"data": "diesel", "cc": "IT"}}
+{"q": "prezzo del gasolio in Italia", "lang": "it", "expect": {"data": "diesel", "cc": "IT"}},
+ {"q": "dónde está más caro el trigo", "lang": "es", "expect": {"data": "eucmp"}},
+ {"q": "país más barato del cerdo", "lang": "es", "expect": {"data": "eucmp"}},
+ {"q": "where is milk most expensive", "lang": "en", "expect": {"data": "eucmp"}},
+ {"q": "prix du blé le plus cher", "lang": "fr", "expect": {"data": "eucmp"}},
+ {"q": "dove è più caro l'olio di oliva", "lang": "it", "expect": {"data": "eucmp"}},
+ {"q": "cuántas toneladas de trigo cuesta una de urea", "lang": "es", "expect": {"data": "ratio"}},
+ {"q": "precio de la urea en España", "lang": "es", "expect": {"data": "fertes"}},
+ {"q": "quien gana la liga", "lang": "es", "expect": null},
+ {"q": "precio del carbon", "lang": "es", "expect": null}
 ]

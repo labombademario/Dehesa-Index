@@ -277,7 +277,7 @@
 
   R.calc = function (I, lang, H) {
     return H.obs(I.p.slug, I.regions && I.regions.length ? I.regions : null).then(function (list) {
-      var per = { t: 1000, '100kg': 100, kg: 1, bushel: BUSHEL[I.p.slug] }, cards = [];
+      var per = { t: 1000, tonelada: 1000, ton_corta: 907.18474, cwt: 45.359237, '100kg': 100, kg: 1, bushel: BUSHEL[I.p.slug] }, cards = [];
       (list || []).forEach(function (x) {
         var o = x.o, u = per[o.unit]; if (!u) return;
         var total = o.value * I.kg / u, rn = { eu: ['Europa', 'Europe', 'Europe', 'Europa'], us: ['Estados Unidos', 'United States', 'États-Unis', 'Stati Uniti'], ca: ['Canadá', 'Canada', 'Canada', 'Canada'], uk: ['Reino Unido', 'United Kingdom', 'Royaume-Uni', 'Regno Unito'] }[o.region];

@@ -1,0 +1,279 @@
+/* Dehesa Index — respuestas directas, sexta parte (25-dic-2026). ES5; navegador (window.DehesaAnswersFarm) y Node (module.exports).
+   Comparar un precio entre países de la UE, cuentas del agricultor (trigo que cuesta una tonelada de urea) y fertilizantes en España.
+   Reglas: solo se responde cuando se entiende la pregunta ENTERA; se comparan precios de la MISMA fuente, serie, unidad y fecha;
+   las cuentas propias se marcan como tales; si no hay dato se dice, nunca se pone el de otro sitio. */
+(function (root) {
+  'use strict';
+  var LI = { es: 0, en: 1, fr: 2, it: 3 };
+  function L(a, lang) { return a[LI[lang] || 0]; }
+  function node() { return typeof module !== 'undefined' && !!module.exports && typeof require === 'function'; }
+  function DATA() { return root.DehesaAnswersData || (node() ? require('./answers-data.js') : null); }
+  function set(s) { var o = {}; s.split(' ').forEach(function (w) { if (w) o[w] = 1; }); return o; }
+  function words(n) { var t = n.trim(); return t ? t.split(/ +/) : []; }
+  function fmt(s, o) { return s.replace(/\{(\w+)\}/g, function (m, k) { return o[k] !== undefined ? o[k] : m; }); }
+  var FILL = set('de del la el los las lo en y e a al un una unos unas que se por para con es son hay ha han esta estan como cual cuales cuanto cuanta cuantos cuantas donde quien hoy ahora actual actualmente dime ' +
+    'the of in on an is are do does it what which who where how much many today now show me tell for to and ' +
+    'le les des du au aux dans et est sont il elle ou quel quelle quels quelles combien ' +
+    'l d s qu lo gli i nel nella in di da che qual quale quali quanto quanta quanti quante dove si e');
+  function leftOver(n, allowed) { return words(n).filter(function (w) { return !FILL[w] && !/^\d+$/.test(w) && !allowed[w]; }); }
+  function cname(c, lang) {
+    try { var k = c === 'EL' ? 'GR' : c === 'UK' ? 'GB' : c, r = new Intl.DisplayNames([lang], { type: 'region' }).of(k); return r && r !== k ? r : c; } catch (e) { return c; }
+  }
+  function dt(s, lang) {
+    var p = String(s || '').split('-'); if (p.length < 2) return String(s || '');
+    try { return new Date(Date.UTC(+p[0], +p[1] - 1, +(p[2] || 1))).toLocaleDateString(lang, p[2] ? { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' } : { month: 'long', year: 'numeric', timeZone: 'UTC' }); } catch (e) { return String(s); }
+  }
+  function ans(k, heading, cards, notes, link) { return { kind: 'more', heading: heading, cards: cards, notes: notes || [], link: link || null, intent: { kind: 'farm', data: k, product: null, regions: [], states: [], countries: [] } }; }
+  function card(o) { o.kv = true; o.lines = o.lines || []; return o; }
+  var MED = ['🥇', '🥈', '🥉'];
+
+  /* ---------- comparar países de la UE: una serie por producto, la misma para todos ---------- */
+  // [palabras, familia, serie, nombre es/en/fr/it, fase]
+  var SILO = ['salida de silo', 'ex-silo', 'départ silo', 'uscita silo'];
+  var EUP = [
+    [['trigo pienso', 'trigo de pienso', 'trigo forrajero', 'feed wheat', 'ble fourrager', 'grano foraggero'], 'cereales', 'feed-wheat-departure-from-silo-after-some-storage-on-truck-or-other-tr', ['Trigo pienso', 'Feed wheat', 'Blé fourrager', 'Frumento foraggero'], SILO],
+    [['trigo blando', 'trigo panificable', 'trigo', 'milling wheat', 'wheat', 'ble tendre', 'ble', 'frumento', 'grano tenero', 'grano'], 'cereales', 'milling-wheat-departure-from-silo-after-some-storage-on-truck-or-other', ['Trigo panificable', 'Milling wheat', 'Blé meunier', 'Frumento panificabile'], SILO],
+    [['cebada', 'barley', 'orge', 'orzo'], 'cereales', 'feed-barley-departure-from-silo-after-some-storage-on-truck-or-other-t', ['Cebada pienso', 'Feed barley', 'Orge fourragère', 'Orzo foraggero'], SILO],
+    [['maiz', 'maize', 'corn', 'mais'], 'cereales', 'feed-maize-departure-from-silo-after-some-storage-on-truck-or-other-tr', ['Maíz pienso', 'Feed maize', 'Maïs fourrager', 'Mais foraggero'], SILO],
+    [['girasol', 'pipas de girasol', 'sunflower', 'sunflower seed', 'tournesol', 'girasole'], 'oleaginosas', 'sunflower-seed-standard-depsilo', ['Girasol', 'Sunflower seed', 'Tournesol', 'Girasole'], SILO],
+    [['leche ecologica', 'organic milk', 'lait bio', 'latte biologico'], 'leche', 'organic-raw-milk', ['Leche cruda ecológica', 'Organic raw milk', 'Lait cru bio', 'Latte crudo biologico'], ['en la explotación', 'farm-gate', 'à la ferme', 'alla stalla']],
+    [['leche de vaca', 'leche', 'cow milk', 'milk', 'lait de vache', 'lait', 'latte vaccino', 'latte'], 'leche', 'raw-milk', ['Leche cruda de vaca', 'Raw cow’s milk', 'Lait cru de vache', 'Latte crudo vaccino'], ['en la explotación', 'farm-gate', 'à la ferme', 'alla stalla']],
+    [['lechon', 'lechones', 'piglet', 'piglets', 'porcelet', 'porcelets', 'suinetto', 'suinetti'], 'cerdo', 'piglet', ['Lechón', 'Piglet', 'Porcelet', 'Suinetto'], ['en granja', 'farm', 'en élevage', 'in allevamento']],
+    [['cerdo', 'cerdos', 'carne de cerdo', 'pig', 'pigs', 'pork', 'porc', 'porcs', 'suino', 'suini', 'maiale', 'maiali'], 'cerdo', 's', ['Canal de cerdo (clase S)', 'Pig carcass (class S)', 'Carcasse de porc (classe S)', 'Carcassa suina (classe S)'], ['en matadero', 'at slaughterhouse', 'à l’abattoir', 'al macello']],
+    [['vaca', 'vacas', 'cow', 'cows', 'vache', 'vaches', 'vacca', 'vacche'], 'vacuno', 'cows-do3', ['Canal de vaca (O3)', 'Cow carcass (O3)', 'Carcasse de vache (O3)', 'Carcassa di vacca (O3)'], ['en matadero', 'at slaughterhouse', 'à l’abattoir', 'al macello']],
+    [['carne de vacuno', 'vacuno', 'anojo', 'beef', 'bovin', 'bovins', 'viande bovine', 'bovino', 'bovini', 'carne bovina'], 'vacuno', 'young-bulls-ar3', ['Canal de añojo (R3)', 'Young bull carcass (R3)', 'Carcasse de jeune bovin (R3)', 'Carcassa di vitellone (R3)'], ['en matadero', 'at slaughterhouse', 'à l’abattoir', 'al macello']],
+    [['cordero lechal', 'lechal', 'light lamb', 'agneau leger', 'agnello leggero'], 'ovino', 'light-lamb', ['Canal de cordero ligero', 'Light lamb carcass', 'Carcasse d’agneau léger', 'Carcassa di agnello leggero'], ['en matadero', 'at slaughterhouse', 'à l’abattoir', 'al macello']],
+    [['cordero', 'corderos', 'lamb', 'agneau', 'agneaux', 'agnello', 'agnelli'], 'ovino', 'heavy-lamb', ['Canal de cordero pesado', 'Heavy lamb carcass', 'Carcasse d’agneau lourd', 'Carcassa di agnello pesante'], ['en matadero', 'at slaughterhouse', 'à l’abattoir', 'al macello']],
+    [['aceite de oliva', 'aceite', 'olive oil', 'huile d olive', 'olio d oliva', 'olio di oliva'], 'aceite', 'extra-virgin-olive-oil-up-to-0-8', ['Aceite de oliva virgen extra', 'Extra virgin olive oil', 'Huile d’olive vierge extra', 'Olio extravergine'], ['a granel', 'bulk', 'en vrac', 'sfuso']],
+    [['huevos', 'huevo', 'eggs', 'egg', 'oeufs', 'oeuf', 'uova', 'uovo'], 'huevos', 'barn', ['Huevos de gallinas en suelo', 'Barn eggs', 'Œufs au sol', 'Uova a terra'], ['en centro de embalaje', 'packing station', 'centre d’emballage', 'centro di imballaggio']],
+    [['pollo', 'chicken', 'poulet'], 'pollo', 'whole-broiler-65-selling-price', ['Pollo entero (65 %)', 'Whole chicken (65%)', 'Poulet entier (65 %)', 'Pollo intero (65 %)'], ['precio de venta', 'selling price', 'prix de vente', 'prezzo di vendita']],
+    [['mantequilla', 'butter', 'beurre', 'burro'], 'lacteos', 'butter', ['Mantequilla', 'Butter', 'Beurre', 'Burro'], ['en fábrica', 'ex-factory', 'sortie usine', 'franco fabbrica']]
+  ];
+  var STAGE = {
+    'Departure from silo': SILO,
+    'Departure from farm or from production area': ['salida de explotación', 'ex-farm', 'départ exploitation', 'uscita azienda'],
+    'Deliver to first customer': ['entregado al primer comprador', 'delivered to first buyer', 'livré au premier acheteur', 'consegnato al primo acquirente'],
+    'Price at farm gate': ['en la explotación', 'farm-gate', 'à la ferme', 'in azienda'],
+    'Rendu Port': ['entregado en puerto', 'delivered to port', 'rendu port', 'reso porto'],
+    'Free On Board': ['FOB puerto', 'FOB', 'FOB', 'FOB']
+  };
+  var DEAR = / (mas caro|mas cara|mas caros|mas caras|pagan mas|paga mas|mas pagan|mas paga|mas alto|most expensive|dearest|highest|pays the most|pays most|pay the most|pay most|plus cher|plus chere|plus chers|plus cheres|paie le plus|paye le plus|plus eleve|piu caro|piu cara|piu cari|piu care|paga di piu|pagano di piu|piu alto) /;
+  var CHEAP = / (mas barato|mas barata|mas baratos|pagan menos|paga menos|mas bajo|cheapest|least expensive|lowest|pays the least|pays least|moins cher|moins chere|moins chers|moins cheres|plus bas|meno caro|meno cara|meno cari|meno care|costa meno|piu basso|piu economico) /;
+  var RANKW = / (ranking|clasificacion|classement|classifica|comparar precios|compara precios|comparacion de precios|compare prices|price comparison|comparer les prix|confronta i prezzi|confronto prezzi) /;
+  var CMPOK = set('o or ou oppure y e and et mas menos caro cara caros caras barato barata baratos pagan paga pagado pais paises precio precios vale valen cuesta cuestan ranking clasificacion comparar compara comparacion comparativa frente vs versus entre contra europa ue union europea ' +
+    'most least expensive cheapest dearest highest lowest pays pay paid price prices country countries compare comparison between europe eu european ' +
+    'plus moins cher chere chers cheres paie ils les sont paye pays prix le la classement comparer comparaison eleve bas europe ue ' +
+    'piu meno caro cara cari care paga pagano paese paesi prezzo prezzi costa costano classifica confronta confronto tra fra alto basso economico europa');
+
+  function eup(n) {   // el producto: la frase más larga que aparezca
+    var best = null, len = 0;
+    EUP.forEach(function (p) { p[0].forEach(function (w) { if (w.length > len && n.indexOf(' ' + w + ' ') >= 0) { best = [p, w]; len = w.length; } }); });
+    return best;
+  }
+  function parseCmp(n, H) {
+    var D = DATA(), co = D.countries(n, H), list = co.list.filter(function (c) { return c !== 'EU'; }), dear = DEAR.test(n), cheap = CHEAP.test(n), rank = RANKW.test(n);
+    // dos países sin «más caro», «más barato» o «ranking» los sigue comparando el buscador como siempre
+    var many = list.length >= 2 && (dear || cheap || rank);
+    if (!many && !((dear || cheap || rank) && !list.length)) return null;
+    if (list.some(function (c) { return c === 'US' || c === 'CA' || c === 'AU' || c === 'AR' || c === 'CL' || c === 'UY' || c === 'UK'; })) return null;
+    var p = eup(co.n); if (!p) return null;
+    var rest = co.n.replace(' ' + p[1] + ' ', ' ');
+    if (leftOver(rest, CMPOK).length) return null;
+    return { k: 'eucmp', p: p[0], ccs: list, cheap: cheap && !dear };
+  }
+
+  var R = {};
+  R.eucmp = function (I, lang, H) {
+    return H.json('eu/' + I.p[1] + '.json').then(function (d) {
+      var s = d && d.series.filter(function (x) { return x.id === I.p[2]; })[0]; if (!s) return null;
+      var stage = I.p[4];
+      // cereales: la Comisión publica una serie por fase; se usa la que más países tiene al día (y los que se piden)
+      if (I.p[1] === 'cereales') {
+        var score = function (x) {
+          var m = x.regions.reduce(function (a, r) { return r.last && r.last[0] > a ? r.last[0] : a; }, ''), seen = {}, n = 0, asked = 0;
+          x.regions.forEach(function (r) { if (r.c.length === 2 && r.c !== 'EU' && r.c !== 'UK' && r.last && Date.parse(m) - Date.parse(r.last[0]) <= 14 * 864e5 && !seen[r.c]) { seen[r.c] = 1; n++; if (I.ccs.indexOf(r.c) >= 0) asked++; } });
+          return (Date.parse(H.today()) - Date.parse(m)) / 864e5 > 45 ? -1 : asked * 1000 + n;
+        };
+        d.series.filter(function (x) { return x.parts[0] === s.parts[0] && STAGE[x.parts[1].split(' - ')[0]]; }).forEach(function (x) { if (score(x) > score(s)) s = x; });
+        stage = STAGE[s.parts[1].split(' - ')[0]] || stage;
+      }
+      var regs = s.regions.filter(function (r) { return r.c.length === 2 && r.c !== 'EU' && r.c !== 'UK' && r.last; });
+      var max = regs.reduce(function (a, r) { return r.last[0] > a ? r.last[0] : a; }, ''), t = Date.parse(max), span = (s.freq === 'monthly' ? 35 : 14) * 864e5;
+      var age = (Date.parse(H.today()) - t) / 864e5;
+      var name = L(I.p[3], lang), head = name + ' · ' + L(['precio por país', 'price by country', 'prix par pays', 'prezzo per paese'], lang), link = { href: H.href('europa.html'), label: L(['Ver los precios de la UE', 'See EU prices', 'Voir les prix de l’UE', 'Vedi i prezzi UE'], lang) };
+      if (!max || age > 90) return ans('eucmp', head, [], [L(['No hay un dato reciente por país para comparar.', 'There is no recent country data to compare.', 'Pas de données récentes par pays.', 'Non ci sono dati recenti per paese.'], lang)], link);
+      // varios mercados por país (cereales, aceite): media simple de los mercados con dato reciente, marcada como cuenta propia
+      var by = {}, order = [], multi = false;
+      regs.forEach(function (r) { if (t - Date.parse(r.last[0]) > span) return; var b = by[r.c]; if (!b) { b = by[r.c] = { c: r.c, sum: 0, n: 0, last: ['', 0] }; order.push(b); } b.sum += r.last[1]; b.n++; if (r.last[0] > b.last[0]) b.last[0] = r.last[0]; });
+      var fresh = order.map(function (b) { if (b.n > 1) multi = true; return { c: b.c, n: b.n, last: [b.last[0], b.sum / b.n] }; });
+      var unit = s.unit, dec = unit === '€/t' ? 0 : 2;
+      var rows = fresh.slice().sort(function (a, b) { return I.cheap ? a.last[1] - b.last[1] : b.last[1] - a.last[1]; });
+      var line = function (r, i) { return (MED[i] || (i + 1) + '.') + ' ' + cname(r.c, lang) + ': ' + H.nf(r.last[1], lang, dec) + ' ' + unit + (r.n > 1 ? ' (' + r.n + ' ' + L(['mercados', 'markets', 'marchés', 'mercati'], lang) + ')' : ''); };
+      var lines, missing = [], shown = rows;
+      if (I.ccs.length) {
+        shown = rows.filter(function (r) { return I.ccs.indexOf(r.c) >= 0; });
+        missing = I.ccs.filter(function (c) { return !shown.some(function (r) { return r.c === c; }); });
+      }
+      if (!shown.length || (I.ccs.length && shown.length < 2)) return ans('eucmp', head, [], [fmt(L(['No hay dato reciente de {c} en esta serie, así que no puedo comparar.', 'No recent data for {c} in this series, so I cannot compare.', 'Pas de donnée récente pour {c} dans cette série.', 'Nessun dato recente per {c} in questa serie.'], lang), { c: missing.map(function (c) { return cname(c, lang); }).join(', ') })], link);
+      lines = shown.map(line);
+      var eu = s.regions.filter(function (r) { return r.c === 'EU' && r.last && t - Date.parse(r.last[0]) <= span; })[0];
+      if (eu) lines.push('— ' + L(['Media UE', 'EU average', 'Moyenne UE', 'Media UE'], lang) + ': ' + H.nf(eu.last[1], lang, dec) + ' ' + unit);
+      var top = shown[0];
+      var title = I.ccs.length ? L(['Comparación', 'Comparison', 'Comparaison', 'Confronto'], lang) : I.cheap ? L(['Donde está más barato', 'Where it is cheapest', 'Où c’est le moins cher', 'Dove costa meno'], lang) : L(['Donde está más caro', 'Where it is highest', 'Où c’est le plus cher', 'Dove costa di più'], lang);
+      var notes = [fmt(L(['Misma fuente, unidad y fase ({f}). Fecha del último dato de cada país, entre el {a} y el {b}.', 'Same source, unit and stage ({f}). Each country’s latest figure, dated {a} to {b}.', 'Même source, unité et stade ({f}). Dernière donnée de chaque pays, du {a} au {b}.', 'Stessa fonte, unità e fase ({f}). Ultimo dato di ogni paese, dal {a} al {b}.'], lang), { f: L(stage, lang), a: dt(shown.reduce(function (a, r) { return r.last[0] < a ? r.last[0] : a; }, max), lang), b: dt(max, lang) })];
+      if (shown.reduce(function (a, r) { return r.last[0] < a ? r.last[0] : a; }, max) === max) notes[0] = fmt(L(['Misma fuente, unidad y fase ({f}). Datos del {b}.', 'Same source, unit and stage ({f}). Figures dated {b}.', 'Même source, unité et stade ({f}). Données du {b}.', 'Stessa fonte, unità e fase ({f}). Dati del {b}.'], lang), { f: L(stage, lang), b: dt(max, lang) });
+      if (!I.ccs.length && fresh.length < 10) notes.push(fmt(L(['Solo {n} países han publicado hace poco en esta fase.', 'Only {n} countries have recently reported at this stage.', 'Seuls {n} pays ont publié récemment à ce stade.', 'Solo {n} paesi hanno pubblicato di recente in questa fase.'], lang), { n: fresh.length }));
+      if (multi) notes.push(L(['Donde un país tiene varios mercados, se da la media simple de los que han publicado (cálculo de Dehesa Index).', 'Where a country has several markets, the figure is the simple average of those that reported (our calculation).', 'Quand un pays a plusieurs marchés, c’est la moyenne simple de ceux qui ont publié (notre calcul).', 'Se un paese ha più mercati, è la media semplice di quelli che hanno pubblicato (calcolo nostro).'], lang));
+      if (missing.length) notes.push(L(['Sin dato reciente', 'No recent data', 'Sans donnée récente', 'Senza dato recente'], lang) + ': ' + missing.map(function (c) { return cname(c, lang); }).join(', ') + '.');
+      else if (!I.ccs.length) notes.push(L(['Solo salen los países de la UE con dato reciente; los que faltan no han publicado.', 'Only EU countries with a recent figure are listed.', 'Seuls les pays de l’UE avec une donnée récente sont listés.', 'Sono elencati solo i paesi UE con un dato recente.'], lang));
+      return ans('eucmp', head, [card({ sid: 'eu_agrifood', title: title, big: cname(top.c, lang), bigUnit: H.nf(top.last[1], lang, dec) + ' ' + unit, lines: lines, period: max, dateTxt: dt(max, lang), source: L(['Comisión Europea', 'European Commission', 'Commission européenne', 'Commissione europea'], lang), href: link.href, raw: shown.map(function (r) { return { k: r.c, v: r.last[1] }; }) })], notes, link);
+    });
+  };
+
+  /* ---------- fertilizante frente a grano: cuántas toneladas cuesta una ---------- */
+  var FERT = [
+    { id: 'urea', w: ['urea 46', 'urea'], es: 'es-pag-urea-46', us: 'urea', name: ['urea 46 %', 'urea 46%', 'urée 46 %', 'urea 46%'] },
+    { id: 'nitrato', w: ['nitrato amonico 33 5', 'nitrato amonico', 'ammonium nitrate', 'ammonitrate', 'nitrate d ammonium', 'nitrato di ammonio', 'nitrato ammonico'], es: 'es-pag-nitrato-amonico-33-5', us: null, name: ['nitrato amónico 33,5 %', 'ammonium nitrate 33.5%', 'ammonitrate 33,5 %', 'nitrato ammonico 33,5%'] }
+  ];
+  var GRAIN = [
+    { id: 'trigo', w: ['trigo', 'wheat', 'ble', 'frumento', 'grano'], es: 'es-perc-trigo', name: ['trigo', 'wheat', 'blé', 'frumento'] },
+    { id: 'cebada', w: ['cebada', 'barley', 'orge', 'orzo'], es: 'es-perc-cebada', name: ['cebada', 'barley', 'orge', 'orzo'] },
+    { id: 'maiz', w: ['maiz', 'maize', 'corn', 'mais'], es: 'es-perc-maiz', name: ['maíz', 'maize', 'maïs', 'mais'] }
+  ];
+  var RATIOW = set('cuantas cuantos toneladas tonelada t kilos kilo kg comprar compra compran cuesta cuestan vale valen equivale equivalen relacion ratio precio entre hace falta hacen faltan necesito necesitan pagar ' +
+    'tonnes tonne tons ton buy buys cost costs need needed takes take price worth ' +
+    'acheter faut il coute rapport prix pour ' +
+    'servono serve comprare costa rapporto prezzo tonnellate tonnellata chili per');
+  function pickw(list, n) { var best = null, len = 0; list.forEach(function (e) { e.w.forEach(function (w) { if (w.length > len && n.indexOf(' ' + w + ' ') >= 0) { best = [e, w]; len = w.length; } }); }); return best; }
+  function parseRatio(n, lang, H) {
+    var f = pickw(FERT, n); if (!f) return null;
+    var rest = n.replace(' ' + f[1] + ' ', ' '), g = pickw(GRAIN, rest); if (!g) return null;
+    rest = rest.replace(' ' + g[1] + ' ', ' ');
+    if (!/ (cuantas|cuantos|how many|how much|combien|quante|quanti|quanto|relacion|ratio|rapport|rapporto|comprar|cuesta|toneladas|kilos) /.test(n)) return null;
+    var co = DATA().countries(rest, H); if (co.list.length > 1) return null;
+    if (leftOver(co.n, RATIOW).length) return null;
+    var m = new RegExp(' (\\d+) (?:t |toneladas |tonelada |tonnes |tonne |tons |ton |tonnellate )?(?:de |of |d |di )?' + f[1] + ' ').exec(n);
+    return { k: 'ratio', f: f[0], g: g[0], cc: co.list[0] || null, q: m ? +m[1] : 1 };
+  }
+  function findSeries(d, id) {
+    var found = null;
+    (function walk(o) {
+      if (found || !o || typeof o !== 'object') return;
+      if (o.id === id && o.points) { found = o; return; }
+      Object.keys(o).forEach(function (k) { walk(o[k]); });
+    })(d);
+    return found;
+  }
+  function esRatio(I, lang, H) {
+    return H.json('spain-stats.json').then(function (d) {
+      var f = d && findSeries(d, I.f.es), g = d && findSeries(d, I.g.es); if (!f || !g) return null;
+      var gm = {}; g.points.forEach(function (p) { gm[p[0]] = p[1]; });
+      var i = f.points.length - 1; while (i >= 0 && !gm[f.points[i][0]]) i--; if (i < 0) return null;
+      var per = f.points[i][0], fv = f.points[i][1], gv = gm[per], x = I.q * fv / gv, gn = L(I.g.name, lang), fn = L(I.f.name, lang);
+      var y = (+per.slice(0, 4) - 1) + per.slice(4), fy = f.points.filter(function (p) { return p[0] === y; })[0], lines = [
+        fn + ': ' + H.nf(fv, lang, 2) + ' €/100 kg (' + L(['pagado, sin IVA', 'paid, excl. VAT', 'payé, hors TVA', 'pagato, IVA esclusa'], lang) + ')',
+        gn.charAt(0).toUpperCase() + gn.slice(1) + ': ' + H.nf(gv, lang, 2) + ' €/100 kg (' + L(['cobrado por el agricultor', 'received by farmers', 'perçu par l’agriculteur', 'percepito dall’agricoltore'], lang) + ')'
+      ];
+      if (fy && gm[y]) lines.push(L(['Hace un año', 'A year earlier', 'Un an avant', 'Un anno prima'], lang) + ': ' + H.nf(I.q * fy[1] / gm[y], lang, 2) + ' t');
+      return card({ sid: 'mapa_es', title: L(['España', 'Spain', 'Espagne', 'Spagna'], lang) + ' · ' + H.nf(I.q, lang, 0) + ' t ' + fn, big: H.nf(x, lang, 2), bigUnit: 't ' + L(['de', 'of', 'de', 'di'], lang) + ' ' + gn, lines: lines, period: per, dateTxt: dt(per, lang), source: 'MAPA', href: H.href('paises.html?c=ES&g=inputs_f'), raw: [{ k: 'es', v: x }] });
+    });
+  }
+  var KG = { bushel: { trigo: 27.2155, maiz: 25.4012, cebada: 21.7724 }, tonelada: 1000, ton_corta: 907.18474 };
+  function usRatio(I, lang, H) {
+    if (!I.f.us) return Promise.resolve(null);
+    return H.json('prices/latest/us.json').then(function (d) {
+      var obs = d && d.observations || [], pick = function (p) { return obs.filter(function (o) { return o.product === p && o.currency === 'USD'; })[0]; }, f = pick(I.f.us), g = pick(I.g.id); if (!f || !g) return null;
+      var kg = function (o) { return o.unit === 'bushel' ? KG.bushel[I.g.id] : KG[o.unit]; }; if (!kg(f) || !kg(g)) return null;
+      var ft = f.value / kg(f) * 1000, gt = g.value / kg(g) * 1000, x = I.q * ft / gt, gn = L(I.g.name, lang), fn = L(I.f.name, lang);
+      var un = function (o) { return o.unit === 'bushel' ? 'USD/bu' : o.unit === 'ton_corta' ? L(['USD/tonelada corta', 'USD/short ton', 'USD/tonne courte', 'USD/tonnellata corta'], lang) : 'USD/t'; };
+      return card({ sid: 'usda_ams_mars', title: L(['EE. UU.', 'United States', 'États-Unis', 'Stati Uniti'], lang) + ' · ' + H.nf(I.q, lang, 0) + ' t ' + fn, big: H.nf(x, lang, 2), bigUnit: 't ' + L(['de', 'of', 'de', 'di'], lang) + ' ' + gn,
+        lines: [fn + ' (Illinois): ' + H.nf(f.value, lang, 0) + ' ' + un(f) + ' · ' + dt(f.observationDate, lang), gn + ' (' + L(['media del país', 'national average', 'moyenne nationale', 'media nazionale'], lang) + '): ' + H.nf(g.value, lang, 2) + ' ' + un(g) + ' · ' + dt(g.observationDate, lang)],
+        period: f.observationDate, dateTxt: dt(f.observationDate, lang), source: 'USDA AMS / NASS', href: H.href('insumos.html'), raw: [{ k: 'us', v: x }] });
+    });
+  }
+  R.ratio = function (I, lang, H) {
+    var want = I.cc ? [I.cc] : lang === 'en' ? ['US', 'ES'] : ['ES', 'US'];
+    var head = L(['{f} medida en {g}', '{f} measured in {g}', '{f} mesurée en {g}', '{f} misurata in {g}'], lang);
+    head = fmt(head, { g: L(I.g.name, lang), f: L(I.f.name, lang) }); head = head.charAt(0).toUpperCase() + head.slice(1);
+    return Promise.all(want.map(function (c) { return c === 'ES' ? esRatio(I, lang, H) : c === 'US' ? usRatio(I, lang, H) : null; })).then(function (cards) {
+      cards = cards.filter(Boolean);
+      var link = { href: H.href('insumos.html'), label: L(['Ver los insumos', 'See farm inputs', 'Voir les intrants', 'Vedi i mezzi tecnici'], lang) };
+      if (!cards.length) return ans('ratio', head, [], [L(['No tengo los dos precios, en la misma moneda, para ese país. Los tengo para España (MAPA) y EE. UU. (USDA).', 'I do not have both prices for that country. I have them for Spain (MAPA) and the US (USDA).', 'Je n’ai pas les deux prix pour ce pays. Je les ai pour l’Espagne et les États-Unis.', 'Non ho entrambi i prezzi per quel paese. Li ho per Spagna e Stati Uniti.'], lang)], link);
+      return ans('ratio', head, cards, [L(['Cuenta propia: precio del fertilizante dividido por el del grano. Es orientativa; tu precio puede ser otro.', 'Our own calculation: fertiliser price divided by grain price. Indicative only.', 'Calcul propre : prix de l’engrais divisé par celui du grain. Indicatif.', 'Calcolo nostro: prezzo del concime diviso quello del cereale. Indicativo.'], lang)], link);
+    });
+  };
+
+  /* ---------- precio de un fertilizante en España ---------- */
+  function parseFert(n, H) {
+    var f = pickw(FERT, n); if (!f) return null;
+    var rest = n.replace(' ' + f[1] + ' ', ' '); if (!/ (espana|spain|espagne|spagna) /.test(rest)) return null;
+    if (!/ (precio|price|prix|prezzo|cuanto|cuesta|vale|cost|costs|coute|costa) /.test(n)) return null;
+    if (leftOver(rest.replace(/ (espana|spain|espagne|spagna) /, ' '), set('precio price prix prezzo cuesta vale cost costs coute costa abono fertilizante fertilizer engrais concime')).length) return null;
+    return { k: 'fertes', f: f[0] };
+  }
+  R.fertes = function (I, lang, H) {
+    return H.json('spain-stats.json').then(function (d) {
+      var f = d && findSeries(d, I.f.es); if (!f) return null;
+      var i = f.points.length - 1, per = f.points[i][0], v = f.points[i][1], y = (+per.slice(0, 4) - 1) + per.slice(4), fy = f.points.filter(function (p) { return p[0] === y; })[0];
+      var name = L(I.f.name, lang), head = name.charAt(0).toUpperCase() + name.slice(1) + ' · ' + L(['España', 'Spain', 'Espagne', 'Spagna'], lang), link = { href: H.href('paises.html?c=ES&g=inputs_f'), label: L(['Ver los fertilizantes', 'See fertilisers', 'Voir les engrais', 'Vedi i concimi'], lang) };
+      var c = card({ sid: 'mapa_es', title: L(['Precio pagado por el agricultor, sin IVA', 'Price paid by farmers, excl. VAT', 'Prix payé par l’agriculteur, hors TVA', 'Prezzo pagato, IVA esclusa'], lang), big: H.nf(v, lang, 2), bigUnit: '€/100 kg', lines: fy ? [L(['Hace un año', 'A year earlier', 'Un an avant', 'Un anno prima'], lang) + ': ' + H.nf(fy[1], lang, 2)] : [], period: per, dateTxt: dt(per, lang), source: 'MAPA', href: link.href, raw: [{ k: 'es', v: v }] }); c.cc = 'ES';
+      return ans('fertes', head, [c], [], link);
+    });
+  };
+
+  function parse(q, lang, H) {
+    if (!DATA()) return null;
+    var n = ' ' + H.norm(q) + ' ';
+    return parseRatio(n, lang, H) || parseFert(n, H) || parseCmp(n, H);
+  }
+  function answer(query, lang, H) {
+    var I = parse(query, lang, H); if (!I || !R[I.k]) return null;
+    return R[I.k](I, lang, H).catch(function () { return null; });
+  }
+
+  /* ---------- erratas: «presio de la zebada» ---------- */
+  // Solo se usa cuando la pregunta escrita no tiene respuesta. Se corrige una palabra si hay UNA sola candidata clara,
+  // y la respuesta dice siempre cómo se ha entendido.
+  var VOCAB = ('precio precios cuanto cuantos cuantas cuesta cuestan vale valen toneladas tonelada comprar donde paises pais barato barata caro cara pagan leche cerdo cordero ternero ternera vacuno ' +
+    'trigo cebada maiz girasol colza avena centeno arroz aceite oliva aceituna vino huevos pollo lechon mantequilla queso miel patata tomate cebolla naranja limon manzana pera fresa sandia melon ' +
+    'urea nitrato abono fertilizante pienso gasoil gasoleo diesel tierra arrendamiento alquiler embalses embalse sequia lluvia temperatura tiempo prevision noticias focos gripe aviar peste porcina lengua azul ' +
+    'produccion exporta importa exportaciones importaciones censo ganado vacas ovejas cabras cerdos explotaciones agricultores ecologica denominacion origen siembra cosecha recoleccion siembran cosechan ' +
+    'europa espana iberico cebo lonja mercado subvenciones ayudas ' +
+    'price prices wheat barley maize sunflower rapeseed milk beef lamb chicken butter cheese cheapest expensive fertiliser fertilizer weather forecast drought rainfall harvest sowing ' +
+    'prix lait orge tournesol mais porc agneau engrais secheresse recolte semis cher ' +
+    'prezzo prezzi latte frumento orzo girasole maiale agnello concime siccita raccolto semina caro').split(' ');
+  function phon(w) {
+    return w.replace(/h/g, '').replace(/v/g, 'b').replace(/z/g, 's').replace(/c(?=[ei])/g, 's').replace(/qu(?=[ei])/g, 'k').replace(/c(?![h])/g, 'k').replace(/g(?=[ei])/g, 'j').replace(/ll/g, 'y').replace(/(.)\1+/g, '$1');
+  }
+  function dist1(a, b) {   // una letra cambiada, de más, de menos o dos traspuestas
+    if (a === b) return true;
+    var la = a.length, lb = b.length, i = 0; if (Math.abs(la - lb) > 1) return false;
+    while (i < la && i < lb && a.charAt(i) === b.charAt(i)) i++;
+    if (la === lb) return a.slice(i + 1) === b.slice(i + 1) || (a.charAt(i) === b.charAt(i + 1) && a.charAt(i + 1) === b.charAt(i) && a.slice(i + 2) === b.slice(i + 2));
+    return la > lb ? a.slice(i + 1) === b.slice(i) : a.slice(i) === b.slice(i + 1);
+  }
+  var SKIP = set('becas cuando como esta este estos estas sobre entre desde hasta para porque quien cual cuales ayer hoy manana semana what when where which will with from this that than then there quel quand comment pour avec quale quando come dove questo');
+  function fix(query, H, extraWords) {
+    var ws = words(H.norm(query)); if (!ws.length || ws.length > 14) return null;
+    var vocab = {}, list = [], own = set(VOCAB.join(' '));
+    VOCAB.concat(extraWords || []).forEach(function (w) { if (w && w.length >= 4 && !vocab[w]) { vocab[w] = 1; list.push(w); } });
+    var changed = false, out = ws.map(function (w) {
+      if (w.length < 4 || vocab[w] || FILL[w] || SKIP[w] || /\d/.test(w)) return w;
+      if (vocab[w.replace(/(es|s)$/, '')]) return w;
+      var p = phon(w), same = list.filter(function (v) { return phon(v) === p; });
+      // una letra mal: solo contra la lista propia (con los nombres de productos saldrían cosas como «carbón» → «cartón»)
+      if (!same.length && w.length >= 5) same = list.filter(function (v) { return own[v] && dist1(w, v); });
+      if (!same.length && w.length >= 5) same = list.filter(function (v) { return own[v] && v.length >= 5 && dist1(p, phon(v)); });
+      if (!same.length && w.length === 4) same = list.filter(function (v) { return own[v] && v.length === 5 && v.charAt(0) === w.charAt(0) && dist1(w, v); });
+      // singular y plural de la misma palabra cuentan como una
+      var uniq = same.filter(function (v) { return !same.some(function (u) { return u !== v && (v === u + 's' || v === u + 'es'); }); });
+      if (uniq.length !== 1) return w;
+      changed = true; return uniq[0];
+    });
+    return changed ? out.join(' ') : null;
+  }
+  function understood(q, lang) { return fmt(L(['Entendido como: «{q}».', 'Understood as: “{q}”.', 'Compris comme : « {q} ».', 'Interpretato come: «{q}».'], lang), { q: q }); }
+
+  var API = { answer: answer, parse: parse, fix: fix, understood: understood };
+  if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.DehesaAnswersFarm = API;
+})(typeof window !== 'undefined' ? window : globalThis);

@@ -31,6 +31,7 @@ function dataCheck(c, a) {
   if (e.noCards) { if (a.cards.length) out.push('no debía haber tarjetas'); if (!a.notes.length) out.push('sin explicación'); return out; }
   if (!a.cards.length) out.push('sin tarjetas');
   for (const x of a.cards) { if (!x.dateTxt) out.push('tarjeta sin fecha'); if (!x.source) out.push('tarjeta sin fuente'); if (!x.raw) out.push('tarjeta sin cifras comprobables'); }
+  if (k === 'eucmp') { const all = fs.readdirSync(D('eu')).filter(f => f.endsWith('.json')).flatMap(f => J('eu/' + f).series || []); if (a.cards.length && !all.some(s => a.cards.every(x => x.raw.every(r => { const v = s.regions.filter(g => g.c === r.k && g.last).map(g => g.last[1]); return v.some(y => near(r.v, y)) || (v.length > 1 && r.v >= Math.min(...v) && r.v <= Math.max(...v)); })))) out.push('las cifras no salen de una sola serie'); }
   const places = e.places || [], head = (sp, pl, j) => { const d = J('spain-livestock/livestock-' + sp + '.json'); return add(provs(pl).map(x => d.v[x]['01'][j ?? d.periods.length - 1])); };
   if (k === 'macro') { const s = J('eu-regions-macro.json').regions[e.cc][e.r][e.want]; eq(e.want, raw[0].v, s.at(-1)[1]); }
   if (k === 'forecast') { const d = J('weather-forecast.json'), pt = e.prov ? d.provinces.ES[e.prov] : d.points[e.cc][e.r]; eq('lluvia', raw[0].v, pt.days.filter(x => x[0] >= env.today).slice(0, 5).reduce((s, x) => s + x[3], 0)); }
@@ -45,7 +46,7 @@ function dataCheck(c, a) {
   if (k === 'evoprod') { const d = psd(e.product); raw.forEach(r => eq(r.k, r.v, d.countries[e.cc].years[r.k].production)); }
   if (k === 'evolive') { const d = J('spain-livestock/livestock-' + e.sp + '.json'); raw.forEach(r => eq(r.k, r.v, head(e.sp, places[0], d.periods.indexOf(r.k)))); }
   if (k === 'evoprice') a.cards.forEach(x => x.raw.forEach(r => { const [reg, date] = r.k.split('|'), h = J('prices/history/' + reg + '/' + e.product + '.json').history.find(y => HT(y) === date); eq(r.k, r.v, h && h.value); }));
-  if (k === 'calc') a.cards.forEach(x => x.raw.forEach(r => { const o = latest(r.k).filter(y => y.product === e.product), u = { t: 1000, '100kg': 100, kg: 1, bushel: 27.2155 }; if (!o.some(y => near(r.v, y.value * e.kg / u[y.unit]))) out.push('cálculo ' + r.k); }));
+  if (k === 'calc') a.cards.forEach(x => x.raw.forEach(r => { const o = latest(r.k).filter(y => y.product === e.product), u = { t: 1000, tonelada: 1000, ton_corta: 907.18474, cwt: 45.359237, '100kg': 100, kg: 1, bushel: 27.2155 }; if (!o.some(y => near(r.v, y.value * e.kg / u[y.unit]))) out.push('cálculo ' + r.k); }));
   if (k === 'bushel') eq('kg', raw[0].v, e.kg);
   if (k === 'gi') eq('registro', raw[0].v, J('gi/' + e.cc + '.json')[e.cat].length);
   if (k === 'giname') eq('año', raw[0].v, J('gi/ES.json').cheese.find(x => x.n[0] === 'Torta del Casar').y);
@@ -109,6 +110,8 @@ function moreCheck(c, a) {
   if (k === 'pacdate') { const D2 = J('cap/index.json').watch.deadlines.filter(x => x.cc === 'ES'); if (D2.find(x => x.id === 'advance').date.slice(5) !== '10-16' || D2.find(x => x.id === 'balance').date.slice(5) !== '12-01' || a.cards.length !== 2) out.push('fechas de la PAC'); }
   return out;
 }
+// erratas: se corrige la palabra y la respuesta dice cómo se ha entendido
+const TYPOS = [['presio de la zebada', 'precio de la cebada'], ['precio del trgo', 'precio del trigo'], ['donde pagan mas la lche', 'donde pagan mas la leche'], ['tienpo en caceres', 'tiempo en caceres']];
 const calToday = JSON.parse(fs.readFileSync(D('usda-calendar.json'), 'utf8')).generatedAt.slice(0, 10);
 let fail = 0;
 const bad = (c, m) => { fail++; console.log('FALLA', JSON.stringify(c.q), '(' + c.lang + '):', m); };
@@ -226,5 +229,6 @@ for (const c of cases) {
   }
   for (const k of a.cites || []) if (!html.includes('data-src="' + k.sid + '"')) bad(c, 'cita ' + k.sid + ' ausente');
 }
-console.log(cases.length + ' preguntas, ' + fail + ' fallos');
+for (const [q, want] of TYPOS) { env.today = '2026-10-01'; env.prev = null; const a = await A.answer(q, 'es', env); if (!a) bad({ q, lang: 'es' }, 'errata sin respuesta'); else if (!(a.notes || []).some(n => n.includes('«' + want + '»'))) bad({ q, lang: 'es' }, 'no dice que ha entendido «' + want + '»'); }
+console.log(cases.length + TYPOS.length + ' preguntas, ' + fail + ' fallos');
 process.exit(fail ? 1 : 0);
