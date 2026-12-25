@@ -6846,6 +6846,19 @@ def companies_index(doc, errs, warns, stats):
     stats["regiones"] = n
 
 
+def eu_regions_macro(doc, errs, warns, stats):
+    """Peso del campo por region: porcentaje del VAB entre 0 y 50, anios ordenados."""
+    n = 0
+    for cc, regs in doc["regions"].items():
+        for r, o in regs.items():
+            ser = o.get("agri")
+            if not ser: continue
+            n += 1
+            if [y for y, _ in ser] != sorted({y for y, _ in ser}): errs.append("eu-regions-macro %s %s: anios desordenados en agri" % (cc, r))
+            if any(not 0 <= v <= 50 for _, v in ser): errs.append("eu-regions-macro %s %s: peso del campo imposible" % (cc, r))
+    stats["regiones_con_agri"] = n
+
+
 def cm_cc(cc): return {"UK": "GB"}.get(cc, cc)
 
 

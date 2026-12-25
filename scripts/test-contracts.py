@@ -422,6 +422,7 @@ CASES = [
  ("eu-farm-economics.json", "suma de los 27 distinta del agregado", lambda d: d["geos"]["EU27_2020"]["output"].__setitem__(-1, 1.0)),
  ("eu-farm-economics.json", "anos desordenados", lambda d: d["years"].reverse()),
  ("eu-farm-economics.json", "falta un indicador", lambda d: d["geos"]["DE"].pop("indA")),
+ ("eu-regions-macro.json", "peso del campo imposible", lambda d: d["regions"]["ES"]["EX"]["agri"].__setitem__(-1, [d["regions"]["ES"]["EX"]["agri"][-1][0], 140.0])),
  ("eu-regions-es.json", "regiones que no suman el total nacional", lambda d: d["regions"]["AN"]["eaa"]["AM200000"].__setitem__(-1, [d["regions"]["AN"]["eaa"]["AM200000"][-1][0], 99999.0])),
  ("eu-regions-fr.json", "falta una region", lambda d: d["regions"].pop("BRE")),
  ("eu-regions-nl.json", "falta una provincia", lambda d: d["regions"].pop("UT")),

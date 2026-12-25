@@ -614,7 +614,9 @@
   ],
   "eu-regions-macro.json": [
    "eu-regions-macro",
-   []
+   [
+    "eu_regions_macro"
+   ]
   ],
   "source-status.json": [
    "source-status",

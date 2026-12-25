@@ -1,190 +1,190 @@
-fr NOR {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr HDF {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr GES {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr PDL {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr BRE {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr NAQ {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr OCC {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr ARA {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr PAC {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fr COR {'gdp': 25, 'pop': 26, 'unemp': 20, 'gdppc': 25}
-it PIE {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it VDA {'gdp': 25, 'pop': 26, 'unemp': 21, 'gdppc': 25}
-it LIG {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it LOM {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it ABR {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it MOL {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it CAM {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it PUG {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it BAS {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it CAL {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it SIC {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it SAR {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it TAA {'gdp': 25, 'pop': 26, 'gdppc': 25}
-it VEN {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it FVG {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it EMR {'gdp': 25, 'pop': 25, 'unemp': 21, 'gdppc': 24}
-it TOS {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it UMB {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-it MAR {'gdp': 25, 'pop': 25, 'unemp': 21, 'gdppc': 24}
-it LAZ {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-de BW {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de BY {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de BE {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de BB {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de HB {'gdp': 25, 'pop': 25, 'unemp': 25, 'gdppc': 24}
-de HH {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de HE {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de MV {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de NI {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de NW {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de RP {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de SL {'gdp': 25, 'pop': 25, 'unemp': 25, 'gdppc': 24}
-de SN {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de ST {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de SH {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-de TH {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-nl GR {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-nl FR {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-nl DR {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-nl OV {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-nl GE {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-nl FL {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
+fr NOR {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr HDF {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr GES {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr PDL {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr BRE {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr NAQ {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr OCC {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr ARA {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr PAC {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fr COR {'gdp': 25, 'pop': 26, 'unemp': 20, 'agri': 25, 'gdppc': 25}
+it PIE {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it VDA {'gdp': 25, 'pop': 26, 'unemp': 21, 'agri': 25, 'gdppc': 25}
+it LIG {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it LOM {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it ABR {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it MOL {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it CAM {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it PUG {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it BAS {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it CAL {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it SIC {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it SAR {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it TAA {'gdp': 25, 'pop': 26, 'agri': 25, 'gdppc': 25}
+it VEN {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it FVG {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it EMR {'gdp': 25, 'pop': 25, 'unemp': 21, 'agri': 25, 'gdppc': 24}
+it TOS {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it UMB {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+it MAR {'gdp': 25, 'pop': 25, 'unemp': 21, 'agri': 25, 'gdppc': 24}
+it LAZ {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+de BW {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de BY {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de BE {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de BB {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de HB {'gdp': 25, 'pop': 25, 'unemp': 25, 'agri': 24, 'gdppc': 24}
+de HH {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de HE {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de MV {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de NI {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de NW {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de RP {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de SL {'gdp': 25, 'pop': 25, 'unemp': 25, 'agri': 24, 'gdppc': 24}
+de SN {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de ST {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de SH {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+de TH {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 24, 'gdppc': 24}
+nl GR {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+nl FR {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+nl DR {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+nl OV {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+nl GE {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+nl FL {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
 nl UT {'pop': 24, 'unemp': 19}
-nl NH {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
+nl NH {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
 nl ZH {'pop': 24, 'unemp': 19}
-nl ZE {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-nl NB {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-nl LI {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at B {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at NO {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at W {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at K {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at ST {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at OO {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at S {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at T {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-at V {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-be BRU {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be VAN {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be VLI {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be VOV {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be VBR {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be VWV {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be WBR {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be WHT {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be WLG {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be WLX {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-be WNA {'gdp': 22, 'pop': 26, 'unemp': 26, 'gdppc': 22}
-dk HOV {'gdp': 25, 'pop': 19, 'unemp': 19, 'gdppc': 18}
-dk SJA {'gdp': 25, 'pop': 19, 'unemp': 19, 'gdppc': 18}
-dk SYD {'gdp': 25, 'pop': 19, 'unemp': 19, 'gdppc': 18}
-dk MID {'gdp': 25, 'pop': 19, 'unemp': 19, 'gdppc': 18}
-dk NJY {'gdp': 25, 'pop': 19, 'unemp': 19, 'gdppc': 18}
-pl MA {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl SL {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl WP {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl ZP {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl LB {'gdp': 25, 'pop': 26, 'unemp': 20, 'gdppc': 25}
-pl DS {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl OP {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl KP {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl WN {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl PM {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pl LD {'gdp': 25, 'pop': 12, 'unemp': 26, 'gdppc': 11}
-pl SK {'gdp': 25, 'pop': 12, 'unemp': 26, 'gdppc': 11}
-pl LU {'gdp': 25, 'pop': 12, 'unemp': 26, 'gdppc': 11}
-pl PK {'gdp': 25, 'pop': 12, 'unemp': 26, 'gdppc': 11}
-pl PD {'gdp': 25, 'pop': 12, 'unemp': 26, 'gdppc': 11}
-pl MZ {'gdp': 25, 'pop': 12, 'unemp': 26, 'gdppc': 11}
+nl ZE {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+nl NB {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+nl LI {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+at B {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+at NO {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+at W {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+at K {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+at ST {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+at OO {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+at S {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+at T {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+at V {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+be BRU {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be VAN {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be VLI {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be VOV {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be VBR {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be VWV {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be WBR {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be WHT {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be WLG {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be WLX {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+be WNA {'gdp': 22, 'pop': 26, 'unemp': 26, 'agri': 22, 'gdppc': 22}
+dk HOV {'gdp': 25, 'pop': 19, 'unemp': 19, 'agri': 25, 'gdppc': 18}
+dk SJA {'gdp': 25, 'pop': 19, 'unemp': 19, 'agri': 25, 'gdppc': 18}
+dk SYD {'gdp': 25, 'pop': 19, 'unemp': 19, 'agri': 25, 'gdppc': 18}
+dk MID {'gdp': 25, 'pop': 19, 'unemp': 19, 'agri': 25, 'gdppc': 18}
+dk NJY {'gdp': 25, 'pop': 19, 'unemp': 19, 'agri': 25, 'gdppc': 18}
+pl MA {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl SL {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl WP {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl ZP {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl LB {'gdp': 25, 'pop': 26, 'unemp': 20, 'agri': 24, 'gdppc': 25}
+pl DS {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl OP {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl KP {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl WN {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl PM {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 24, 'gdppc': 25}
+pl LD {'gdp': 25, 'pop': 12, 'unemp': 26, 'agri': 24, 'gdppc': 11}
+pl SK {'gdp': 25, 'pop': 12, 'unemp': 26, 'agri': 24, 'gdppc': 11}
+pl LU {'gdp': 25, 'pop': 12, 'unemp': 26, 'agri': 24, 'gdppc': 11}
+pl PK {'gdp': 25, 'pop': 12, 'unemp': 26, 'agri': 24, 'gdppc': 11}
+pl PD {'gdp': 25, 'pop': 12, 'unemp': 26, 'agri': 24, 'gdppc': 11}
+pl MZ {'gdp': 25, 'pop': 12, 'unemp': 26, 'agri': 24, 'gdppc': 11}
 pt CEN pop la suma NUTS 3 no coincide con el dato oficial en [2023] -> no se usa
 pt LIS pop la suma NUTS 3 no coincide con el dato oficial en [2022, 2023] -> no se usa
 pt ALE pop la suma NUTS 3 no coincide con el dato oficial en [2022, 2023] -> no se usa
-pt NOR {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-pt ALG {'gdp': 25, 'pop': 26, 'unemp': 24, 'gdppc': 25}
-pt CEN {'pop': 24, 'unemp': 19, 'gdp': 25, 'via': 1, 'gdppc': 24}
-pt LIS {'pop': 24, 'unemp': 19, 'gdp': 25, 'via': 1, 'gdppc': 24}
-pt ALE {'pop': 24, 'unemp': 19, 'gdp': 25, 'via': 1, 'gdppc': 24}
-pt AZO {'gdp': 25, 'pop': 26, 'unemp': 19, 'gdppc': 25}
-pt MAD {'gdp': 25, 'pop': 26, 'unemp': 21, 'gdppc': 25}
-ie NW {'gdp': 25, 'pop': 14, 'unemp': 14, 'gdppc': 13}
-ie SO {'gdp': 25, 'pop': 14, 'unemp': 14, 'gdppc': 13}
-ie EM {'gdp': 25, 'pop': 14, 'unemp': 14, 'gdppc': 13}
-ch LEM {'gdp': 15, 'pop': 26, 'unemp': 25, 'gdppc': 15}
-ch MIT {'gdp': 15, 'pop': 26, 'unemp': 25, 'gdppc': 15}
-ch NWS {'gdp': 15, 'pop': 26, 'unemp': 25, 'gdppc': 15}
-ch ZUR {'gdp': 15, 'pop': 26, 'unemp': 25, 'gdppc': 15}
-ch OST {'gdp': 15, 'pop': 26, 'unemp': 25, 'gdppc': 15}
-ch ZEN {'gdp': 15, 'pop': 26, 'unemp': 25, 'gdppc': 15}
-ch TIC {'gdp': 15, 'pop': 26, 'unemp': 25, 'gdppc': 15}
-el ATT {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-el NAE {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-el SAE {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-el KRI {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-el EMT {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-el KMA {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-el DMA {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-el IPE {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-el THS {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-el ION {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-el WGR {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-el CGR {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-el PEL {'gdp': 25, 'pop': 25, 'unemp': 26, 'gdppc': 24}
-fi FI19 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-fi FI1B {'gdp': 25, 'pop': 26, 'unemp': 21, 'gdppc': 25}
-fi FI1C {'gdp': 25, 'pop': 26, 'unemp': 21, 'gdppc': 25}
-fi FI1D {'gdp': 25, 'pop': 26, 'unemp': 21, 'gdppc': 25}
-fi FI20 {'gdp': 25, 'pop': 26, 'gdppc': 25}
-bg BG31 {'gdp': 25, 'pop': 26, 'unemp': 23, 'gdppc': 25}
-bg BG32 {'gdp': 25, 'pop': 26, 'unemp': 23, 'gdppc': 25}
-bg BG33 {'gdp': 25, 'pop': 26, 'unemp': 23, 'gdppc': 25}
-bg BG34 {'gdp': 25, 'pop': 26, 'unemp': 23, 'gdppc': 25}
-bg BG41 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-bg BG42 {'gdp': 25, 'pop': 26, 'unemp': 23, 'gdppc': 25}
-hr HR02 {'gdp': 25, 'pop': 13, 'unemp': 10, 'gdppc': 12}
-hr HR03 {'gdp': 25, 'pop': 25, 'unemp': 19, 'gdppc': 24}
-hr HR05 {'gdp': 25, 'pop': 13, 'unemp': 10, 'gdppc': 12}
-hr HR06 {'gdp': 25, 'pop': 13, 'unemp': 10, 'gdppc': 12}
-lt LT01 {'gdp': 25, 'pop': 25, 'unemp': 13, 'gdppc': 24}
-lt LT02 {'gdp': 25, 'pop': 25, 'unemp': 13, 'gdppc': 24}
-sk SK01 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-sk SK02 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-sk SK03 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-sk SK04 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-cz CZ01 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-cz CZ02 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-cz CZ03 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-cz CZ04 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-cz CZ05 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-cz CZ06 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-cz CZ07 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-cz CZ08 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-hu HU11 {'gdp': 25, 'pop': 25, 'unemp': 13, 'gdppc': 24}
-hu HU12 {'gdp': 25, 'pop': 25, 'unemp': 13, 'gdppc': 24}
-hu HU21 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-hu HU22 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-hu HU23 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-hu HU31 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-hu HU32 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-hu HU33 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-ro RO11 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-ro RO12 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-ro RO21 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-ro RO22 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-ro RO31 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-ro RO32 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-ro RO41 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-ro RO42 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-se SE11 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-se SE12 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-se SE21 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-se SE22 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-se SE23 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-se SE31 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-se SE32 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-se SE33 {'gdp': 25, 'pop': 26, 'unemp': 26, 'gdppc': 25}
-si SI03 {'gdp': 25, 'pop': 18, 'unemp': 16, 'gdppc': 17}
-si SI04 {'gdp': 25, 'pop': 18, 'unemp': 16, 'gdppc': 17}
+pt NOR {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+pt ALG {'gdp': 25, 'pop': 26, 'unemp': 24, 'agri': 25, 'gdppc': 25}
+pt CEN {'pop': 24, 'unemp': 19, 'gdp': 25, 'via': 1, 'agri': 24, 'gdppc': 24}
+pt LIS {'pop': 24, 'unemp': 19, 'gdp': 25, 'via': 1, 'agri': 25, 'gdppc': 24}
+pt ALE {'pop': 24, 'unemp': 19, 'gdp': 25, 'via': 1, 'agri': 24, 'gdppc': 24}
+pt AZO {'gdp': 25, 'pop': 26, 'unemp': 19, 'agri': 25, 'gdppc': 25}
+pt MAD {'gdp': 25, 'pop': 26, 'unemp': 21, 'agri': 25, 'gdppc': 25}
+ie NW {'gdp': 25, 'pop': 14, 'unemp': 14, 'agri': 25, 'gdppc': 13}
+ie SO {'gdp': 25, 'pop': 14, 'unemp': 14, 'agri': 25, 'gdppc': 13}
+ie EM {'gdp': 25, 'pop': 14, 'unemp': 14, 'agri': 25, 'gdppc': 13}
+ch LEM {'gdp': 15, 'pop': 26, 'unemp': 25, 'agri': 14, 'gdppc': 15}
+ch MIT {'gdp': 15, 'pop': 26, 'unemp': 25, 'agri': 14, 'gdppc': 15}
+ch NWS {'gdp': 15, 'pop': 26, 'unemp': 25, 'agri': 14, 'gdppc': 15}
+ch ZUR {'gdp': 15, 'pop': 26, 'unemp': 25, 'agri': 14, 'gdppc': 15}
+ch OST {'gdp': 15, 'pop': 26, 'unemp': 25, 'agri': 14, 'gdppc': 15}
+ch ZEN {'gdp': 15, 'pop': 26, 'unemp': 25, 'agri': 14, 'gdppc': 15}
+ch TIC {'gdp': 15, 'pop': 26, 'unemp': 25, 'agri': 14, 'gdppc': 15}
+el ATT {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+el NAE {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+el SAE {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+el KRI {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+el EMT {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+el KMA {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+el DMA {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+el IPE {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+el THS {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+el ION {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+el WGR {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+el CGR {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+el PEL {'gdp': 25, 'pop': 25, 'unemp': 26, 'agri': 25, 'gdppc': 24}
+fi FI19 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+fi FI1B {'gdp': 25, 'pop': 26, 'unemp': 21, 'agri': 25, 'gdppc': 25}
+fi FI1C {'gdp': 25, 'pop': 26, 'unemp': 21, 'agri': 25, 'gdppc': 25}
+fi FI1D {'gdp': 25, 'pop': 26, 'unemp': 21, 'agri': 25, 'gdppc': 25}
+fi FI20 {'gdp': 25, 'pop': 26, 'agri': 25, 'gdppc': 25}
+bg BG31 {'gdp': 25, 'pop': 26, 'unemp': 23, 'agri': 25, 'gdppc': 25}
+bg BG32 {'gdp': 25, 'pop': 26, 'unemp': 23, 'agri': 25, 'gdppc': 25}
+bg BG33 {'gdp': 25, 'pop': 26, 'unemp': 23, 'agri': 25, 'gdppc': 25}
+bg BG34 {'gdp': 25, 'pop': 26, 'unemp': 23, 'agri': 25, 'gdppc': 25}
+bg BG41 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+bg BG42 {'gdp': 25, 'pop': 26, 'unemp': 23, 'agri': 25, 'gdppc': 25}
+hr HR02 {'gdp': 25, 'pop': 13, 'unemp': 10, 'agri': 25, 'gdppc': 12}
+hr HR03 {'gdp': 25, 'pop': 25, 'unemp': 19, 'agri': 25, 'gdppc': 24}
+hr HR05 {'gdp': 25, 'pop': 13, 'unemp': 10, 'agri': 25, 'gdppc': 12}
+hr HR06 {'gdp': 25, 'pop': 13, 'unemp': 10, 'agri': 25, 'gdppc': 12}
+lt LT01 {'gdp': 25, 'pop': 25, 'unemp': 13, 'agri': 25, 'gdppc': 24}
+lt LT02 {'gdp': 25, 'pop': 25, 'unemp': 13, 'agri': 25, 'gdppc': 24}
+sk SK01 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+sk SK02 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+sk SK03 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+sk SK04 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+cz CZ01 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+cz CZ02 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+cz CZ03 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+cz CZ04 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+cz CZ05 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+cz CZ06 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+cz CZ07 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+cz CZ08 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+hu HU11 {'gdp': 25, 'pop': 25, 'unemp': 13, 'agri': 25, 'gdppc': 24}
+hu HU12 {'gdp': 25, 'pop': 25, 'unemp': 13, 'agri': 25, 'gdppc': 24}
+hu HU21 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+hu HU22 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+hu HU23 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+hu HU31 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+hu HU32 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+hu HU33 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+ro RO11 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+ro RO12 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+ro RO21 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+ro RO22 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+ro RO31 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+ro RO32 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+ro RO41 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+ro RO42 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+se SE11 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+se SE12 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+se SE21 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+se SE22 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+se SE23 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+se SE31 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+se SE32 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+se SE33 {'gdp': 25, 'pop': 26, 'unemp': 26, 'agri': 25, 'gdppc': 25}
+si SI03 {'gdp': 25, 'pop': 18, 'unemp': 16, 'agri': 25, 'gdppc': 17}
+si SI04 {'gdp': 25, 'pop': 18, 'unemp': 16, 'agri': 25, 'gdppc': 17}
 uk UKC {'pop': 20, 'unemp': 20}
 uk UKD {'pop': 20, 'unemp': 20}
 uk UKE {'pop': 20, 'unemp': 20}
@@ -197,4 +197,4 @@ uk UKK {'pop': 20, 'unemp': 20}
 uk UKL {'pop': 20, 'unemp': 20}
 uk UKM {'pop': 20, 'unemp': 20}
 uk UKN {'pop': 19, 'unemp': 20}
-escrito eu-regions-macro.json 282 KB
+escrito eu-regions-macro.json 341 KB
