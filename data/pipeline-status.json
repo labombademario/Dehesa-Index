@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T19:02:00Z",
+ "generatedAt": "2026-12-25T19:20:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 333,
@@ -11,13 +11,13 @@
  },
  "global": "error",
  "deploy": {
-  "status": "error",
+  "status": "ok",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 8.3,
-  "prodGeneratedAt": "2026-12-25T10:31:04.940762+00:00",
+  "lagHours": 0.0,
+  "prodGeneratedAt": "2026-12-25T18:48:40.965392+00:00",
   "repoGeneratedAt": "2026-12-25T18:48:40.965392+00:00",
-  "checkedAt": "2026-12-25T19:02:00Z"
+  "checkedAt": "2026-12-25T19:20:00Z"
  },
  "pipelines": [
   {
@@ -5983,11 +5983,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-25T18:46:40Z"
+     "lastChange": "2026-12-25T19:11:24Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-25T18:46:40Z"
+     "lastChange": "2026-12-25T19:11:24Z"
     },
     {
      "path": "data/products"
@@ -5998,7 +5998,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-25T18:46:40Z"
+     "lastChange": "2026-12-25T19:06:45Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6221,7 +6221,7 @@
    "crons": [
     "15 7,10,13,16,19 * * 4,5"
    ],
-   "nextRun": "2026-12-25T19:15:00Z",
+   "nextRun": "2026-12-31T07:15:00Z",
    "files": [],
    "last": {
     "conclusion": "failure",
@@ -6237,7 +6237,7 @@
     "failed": 3
    },
    "status": "error",
-   "expectedEveryHours": 132.0,
+   "expectedEveryHours": 3.0,
    "consecutiveFailures": 3
   },
   {
@@ -8848,9 +8848,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T19:21:47Z",
-    "durationSec": 55,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51651966495"
+    "startedAt": "2026-12-25T19:10:33Z",
+    "durationSec": 58,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51834364242"
    },
    "recent": {
     "runs": 10,
