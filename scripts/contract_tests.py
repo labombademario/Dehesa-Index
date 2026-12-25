@@ -4304,6 +4304,19 @@ def gi_country(doc, errs, warns, stats):
             if any(f in e for f in ("email", "phone", "producerGroupEmail", "producerGroupPhone")): errs.append("%s %s: datos de contacto publicados" % (doc["country"], e["id"]))
     stats["wine"] = len(doc["wine"]); stats["cheese"] = len(doc["cheese"])
 # Precio del vino a granel: el script de actualizacion del vino
+def es_crop_calendar(doc, errs, warns, stats):
+    import re
+    for c in doc["crops"]:
+        for code, p in c["places"].items():
+            if not re.match(r"^([0-5][0-9]|[A-Z]{2})$", code): errs.append("calendario %s: lugar desconocido %s" % (c["id"], code)); return
+            for k in ("s", "f", "h"):
+                m = p.get(k)
+                if m is None: continue
+                if any(not x.isdigit() or not 1 <= int(x) <= 12 for x in m): errs.append("calendario %s %s: mes que no existe" % (c["id"], code)); return
+                if sum(m.values()) > 101.5: errs.append("calendario %s %s: los porcentajes suman %s" % (c["id"], code, sum(m.values()))); return
+    stats["crops"] = len(doc["crops"])
+
+
 def wine_prices(doc, errs, warns, stats):
     import datetime as _dt
     ws = doc["es"]["weeks"]; prev = None

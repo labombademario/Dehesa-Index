@@ -907,6 +907,9 @@ CASES = [
  ("uk-timber-prices.json", "periodo que no es semestre", lambda d: d["series"][1]["periods"].__setitem__(-1, "2025-07")),
  ("uk-timber-prices.json", "pie mayor que aserrio", lambda d: d["series"][0]["values"].__setitem__(-1, 150)),
  ("uk-timber-prices.json", "valores descuadrados", lambda d: d["series"][2]["values"].pop()),
+ ("es-crop-calendar.json", "porcentaje imposible", lambda d: d["crops"][0]["places"]["ES"]["h"].__setitem__("1", 140)),
+ ("es-crop-calendar.json", "mes que no existe", lambda d: d["crops"][0]["places"]["ES"]["h"].__setitem__("13", 10)),
+ ("es-crop-calendar.json", "faltan cultivos", lambda d: d.__setitem__("crops", d["crops"][:20])),
  ("forest-timber-prices.json", "unidad inesperada", lambda d: d["countries"]["LV"].__setitem__("unit", "USD/ft3")),
 ]
 bad = 0

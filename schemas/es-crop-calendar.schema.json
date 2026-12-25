@@ -1,0 +1,93 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Espana: calendario de siembra y recoleccion del MAPA",
+ "type": "object",
+ "required": [
+  "source",
+  "url",
+  "campaign",
+  "crops"
+ ],
+ "properties": {
+  "source": {
+   "type": "string",
+   "enum": [
+    "mapa_es"
+   ]
+  },
+  "url": {
+   "type": "string",
+   "pattern": "^https://www\\.mapa\\.gob\\.es/"
+  },
+  "campaign": {
+   "type": "string"
+  },
+  "crops": {
+   "type": "array",
+   "minItems": 100,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "name",
+     "group",
+     "places"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+     },
+     "name": {
+      "type": "string"
+     },
+     "group": {
+      "type": "string"
+     },
+     "places": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalSchema": {
+       "type": "object",
+       "properties": {
+        "s": {
+         "type": "object",
+         "additionalSchema": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+         }
+        },
+        "f": {
+         "type": "object",
+         "additionalSchema": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+         }
+        },
+        "h": {
+         "type": "object",
+         "additionalSchema": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+         }
+        },
+        "a": {
+         "type": "array",
+         "minItems": 2,
+         "maxItems": 2
+        },
+        "t": {
+         "type": "integer",
+         "minimum": 1
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

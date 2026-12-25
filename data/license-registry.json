@@ -7919,6 +7919,12 @@
     "eu_pdo_candiago"
    ]
   },
+  "data/es-crop-calendar.json": {
+   "sources": [
+    "mapa_es"
+   ],
+   "notes": "Calendarios de siembra, recoleccion y comercializacion 2014-2016 (MAPA, Excel por grupo de cultivo): porcentajes mensuales de siembra, floracion y recoleccion por provincia, comunidad y total nacional, sin cambiar valores; la comercializacion no se publica aqui. scripts/build-crop-calendar.py."
+  },
   "data/wine-prices.json": {
    "sources": [
     "mapa_es",

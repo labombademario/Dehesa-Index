@@ -221,10 +221,103 @@
     });
   };
 
+  /* ---------- ¿cuándo se siembra y se cosecha? Calendario oficial del MAPA (2014-2016) ---------- */
+  var CROPS = [
+    ['trigo duro|durum|ble dur|grano duro|frumento duro', 'trigo-duro'],
+    ['trigo blando|trigo|wheat|ble|frumento|grano tenero', 'trigo-semiduro-y-blando trigo-duro'],
+    ['cebada cervecera|malting barley', 'cebada-cervecera-dos-carreras'],
+    ['cebada|barley|orge|orzo', 'cebada-cervecera-dos-carreras cebada-caballar-seis-carreras'],
+    ['avena|oats|oat|avoine', 'avena'], ['centeno|rye|seigle|segale', 'centeno'], ['triticale', 'triticale'],
+    ['arroz|rice|riz|riso', 'arroz-japonica arroz-indica'], ['maiz|maize|corn|mais', 'maiz-hibrido otro-maiz'], ['sorgo|sorghum|sorgho', 'sorgo'], ['quinoa', 'quinoa'],
+    ['judias secas|alubias|dry beans|haricots secs|fagioli secchi', 'judias-secas'], ['habas|broad beans|feves|fave', 'habas-secas habas-verdes'], ['lentejas|lenteja|lentils|lentilles|lenticchie', 'lentejas'],
+    ['garbanzos|garbanzo|chickpeas|pois chiches|ceci', 'garbanzos'], ['guisantes|peas|pois|piselli', 'guisantes-secos guisantes-verdes'], ['veza|vetch', 'veza'],
+    ['remolacha|sugar beet|betterave|barbabietola', 'remolacha-azucarera-recoleccion-invierno remolacha-azucarera-recoleccion-verano'], ['algodon|cotton|coton|cotone', 'algodon-bruto'],
+    ['girasol|sunflower|tournesol|girasole', 'girasol'], ['soja|soybean|soybeans|soya|soia', 'soja'], ['colza|rapeseed|canola', 'colza'], ['cacahuete|cacahuetes|peanuts|arachide', 'cacahuete'],
+    ['tabaco|tobacco|tabac|tabacco', 'tabaco-seco-no-fermentado'], ['azafran|saffron|safran|zafferano', 'azafran-estigmas-tostados'], ['pimiento para pimenton|pimenton|paprika', 'pimiento-para-pimenton-desecado'],
+    ['patata|patatas|papa|papas|potato|potatoes|pomme de terre|pommes de terre|patate', 'patata-temprana-15-abr-15-jun patata-media-estacion-15-jun-30-sep patata-tardia-30-sep-15-ene patata-extratemprana-15-ene-15-abr'],
+    ['boniato|batata|sweet potato|patate douce|patata dolce', 'boniato batata'],
+    ['aceituna de mesa|table olives', 'olivar-de-aceituna-de-mesa'], ['aceituna|aceitunas|olivo|olivos|olivar|olive|olives|olivier|ulivo', 'olivar-de-aceituna-de-almazara olivar-de-aceituna-de-mesa'],
+    ['uva de mesa|table grapes', 'vinedo-de-uva-de-mesa'], ['uva|uvas|vina|vinedo|vid|grape|grapes|raisin|raisins|vigne|uve|vite', 'vinedo-de-uva-de-vinificacion vinedo-de-uva-de-mesa'],
+    ['tomate de industria|tomate para conserva|tomate conserva|processing tomatoes|tomate d industrie|pomodoro da industria', 'tomate-para-conserva'],
+    ['tomate|tomates|tomato|tomatoes|pomodoro|pomodori', 'tomate-para-conserva tomate-recoleccion-1-vi-al-30-ix tomate-recoleccion-1-i-al-31-v tomate-recoleccion-1-x-al-31-xii'],
+    ['pimiento|pimientos|pepper|peppers|poivron|peperone|peperoni', 'pimiento-consumo-fresco pimiento-para-conserva'], ['ajo|ajos|garlic|ail|aglio', 'ajo'],
+    ['cebolla|cebollas|onion|onions|oignon|oignons|cipolla|cipolle', 'cebolla-grano-o-valenciana cebolla-medio-grano-o-liria cebolla-babosa'], ['puerro|puerros|leek', 'puerro'], ['zanahoria|zanahorias|carrot|carrots|carotte|carota', 'zanahoria'],
+    ['lechuga|lettuce|laitue|lattuga', 'lechuga-romana lechuga-acogollada'], ['espinaca|espinacas|spinach|epinard|spinaci', 'espinaca'], ['acelga|acelgas', 'acelga'], ['esparrago|esparragos|asparagus|asperge|asparagi', 'esparrago'],
+    ['coliflor|cauliflower', 'coliflor'], ['brocoli|broccoli', 'brocoli'], ['alcachofa|alcachofas|artichoke|artichaut|carciofi', 'alcachofa'],
+    ['sandia|sandias|watermelon|pasteque|anguria', 'sandia'], ['melon|melones|melone', 'melon-piel-lisa melon-tendral melon-cantalupo otros-melones'],
+    ['calabaza|pumpkin|citrouille|zucca', 'calabaza'], ['calabacin|zucchini|courgette|zucchine', 'calabacin'], ['pepino|cucumber|concombre|cetriolo', 'pepino'], ['berenjena|aubergine|eggplant|melanzana', 'berenjena'],
+    ['fresa|fresas|freson|strawberry|strawberries|fraise|fraises|fragola|fragole', 'fresa-y-freson'],
+    ['cereza|cerezas|cerezo|cerezos|picota|cherry|cherries|cerise|cerises|ciliegia|ciliegie', 'cerezo-y-guindo'],
+    ['melocoton|melocotones|peach|peaches|peche|peches|pesca|pesche', 'melocotonero'], ['nectarina|nectarinas|nectarine', 'nectarina'], ['ciruela|ciruelas|plum|plums|prune|susine', 'ciruelo'],
+    ['albaricoque|albaricoques|apricot|abricot|albicocche', 'albaricoquero'], ['higo|higos|higuera|fig|figs|figue|fichi', 'higuera'], ['almendra|almendras|almendro|almond|almonds|amande|mandorle', 'almendro'],
+    ['nuez|nueces|nogal|walnut|walnuts|noix|noci', 'nogal'], ['castana|castanas|castano|chestnut|chataigne|castagne', 'castano'], ['granado|pomegranate', 'granado'], ['kiwi|kiwis', 'kiwi'], ['aguacate|aguacates|avocado|avocat', 'aguacate'],
+    ['caqui|caquis|persimmon', 'caqui'], ['platano|platanos|banana|bananas', 'platanera'],
+    ['manzana|manzanas|manzano|apple|apples|pomme|pommes|mela|mele', 'manzano-golden-delicius manzano-gala manzano-fuji manzano-starking'],
+    ['pera|peras|peral|pear|pears|poire|poires|pere', 'peral-conferencia peral-blanquilla peral-ercolini peral-limonera'],
+    ['naranja|naranjas|naranjo|orange|oranges|arancia|arance', 'naranjo-dulce-navel-navelina naranjo-dulce-blancas-valencia-late naranjo-dulce-navel-navelate naranjo-dulce-blancas-salustiana'],
+    ['mandarina|mandarinas|clementina|clementinas|mandarin|clementine|mandarino|mandarini', 'mandarino-clementinas mandarino-satsuma mandarino-otras-mandarinas'],
+    ['limon|limones|limonero|lemon|lemons|citron|citrons|limone|limoni', 'limonero-berna limonero-mesero'], ['pomelo|grapefruit', 'pomelo']
+  ];
+  var SOW = / (siembra|siembran|siembro|sembrar|plantar|plantan|planta|plantacion|sow|sowing|sown|planting|semer|semis|seme|semina|seminare|seminano|piantare) /;
+  var HARV = / (cosecha|cosechan|cosechar|cosecho|recoleccion|recolecta|recolectan|recolectar|recoge|recogen|recoger|vendimia|vendimian|harvest|harvested|harvesting|picking|picked|recolte|recolter|recoltes|vendange|vendanges|raccolta|raccoglie|raccolgono|raccogliere|vendemmia) /;
+  var FLOW = / (florece|florecen|floracion|flower|flowering|bloom|blossom|floraison|fleurit|fleurissent|fioritura|fiorisce|fioriscono) /;
+  var WHENW = / (cuando|fecha|fechas|epoca|mes|meses|calendario|when|date|dates|month|months|time|calendar|quand|periode|mois|calendrier|quando|periodo|mese|mesi) /;
+  var VINT = / (vendimia|vendimian|vendange|vendanges|vendemmia) /;
+  var CALOK = set('se es s are is the o or e y and ou oppure tiempo suele suelen normalmente usually habitual best mejor momento on si il lo la i gli to should can you do we they a au en in de del d l para of for son va c est');
+  function more() { return root.DehesaAnswersMore || (node() ? require('./answers-more.js') : null); }
+  function parseCal(n, lang, H) {
+    var sow = SOW.test(n), harv = HARV.test(n), flo = FLOW.test(n);
+    if (!(sow || harv || flo) || !WHENW.test(n)) return null;
+    var co = DATA().countries(n, H);
+    if (co.list.some(function (c) { return c !== 'ES'; })) return null;
+    var M = more(), rest = co.n, pl = M && M.findPlace(rest); if (pl) rest = pl.n;
+    var best = null, word = '';
+    CROPS.forEach(function (c) { c[0].split('|').forEach(function (w) { if (w.length > word.length && rest.indexOf(' ' + w + ' ') >= 0) { best = c[1]; word = w; } }); });
+    if (!best && VINT.test(n)) best = 'vinedo-de-uva-de-vinificacion';
+    if (!best) return null;
+    if (word) rest = rest.replace(' ' + word + ' ', ' ');
+    [SOW, HARV, FLOW, WHENW].forEach(function (re) { var g = new RegExp(re.source, 'g'); rest = rest.replace(g, ' ').replace(g, ' '); });
+    if (leftOver(rest, CALOK).length) return null;
+    return { k: 'cal', ids: best.split(' '), place: pl ? { t: pl.t, id: pl.id } : null, want: sow ? 's' : flo ? 'f' : 'h' };
+  }
+  function monthName(m, lang) { return new Date(Date.UTC(2001, m - 1, 1)).toLocaleDateString(lang, { month: 'long', timeZone: 'UTC' }); }
+  // meses en el orden de la campaña: se empieza tras el hueco más largo («octubre 40 % · noviembre 50 % · diciembre 10 %»)
+  function season(o) {
+    var on = Object.keys(o).map(Number).sort(function (a, b) { return a - b; }), start = 0, gap = -1;
+    on.forEach(function (m, i) { var prev = on[(i + on.length - 1) % on.length], g = (m - prev + 12) % 12 || 12; if (g > gap) { gap = g; start = i; } });
+    return on.slice(start).concat(on.slice(0, start));
+  }
+  R.cal = function (I, lang, H) {
+    return H.json('es-crop-calendar.json').then(function (d) {
+      if (!d) return null;
+      var M = more(), code = I.place ? I.place.id : 'ES';
+      var where = !I.place ? L(['España', 'Spain', 'Espagne', 'Spagna'], lang) : I.place.t === 'c' ? L(M.CCAA[code][0], lang) : M.PROV[code][1];
+      var kind = { s: ['Siembra', 'Sowing', 'Semis', 'Semina'], f: ['Floración', 'Flowering', 'Floraison', 'Fioritura'], h: ['Recolección', 'Harvest', 'Récolte', 'Raccolta'] };
+      var head = L(['Calendario de siembra y recolección', 'Sowing and harvest calendar', 'Calendrier des semis et récoltes', 'Calendario di semina e raccolta'], lang) + ' · ' + where;
+      var by = {}; d.crops.forEach(function (c) { by[c.id] = c; });
+      var size = function (c) { var p = c.places[code]; return p.t || (p.a ? p.a[0] : 0); };
+      // primero las variedades con más producción en ese sitio; como mucho tres
+      var found = I.ids.map(function (id) { return by[id]; }).filter(function (c) { return c && c.places[code]; }).sort(function (a, b) { return size(b) - size(a); }).slice(0, 3);
+      var link = { href: d.url, label: L(['Ver el calendario del MAPA', 'Open the MAPA calendar', 'Voir le calendrier du MAPA', 'Vedi il calendario del MAPA'], lang) };
+      if (!found.length) return ans('cal', head, [], [fmt(L(['El calendario del MAPA no recoge ese cultivo en {p}.', 'The MAPA calendar does not list that crop in {p}.', 'Le calendrier du MAPA ne recense pas cette culture : {p}.', 'Il calendario del MAPA non riporta quella coltura: {p}.'], lang), { p: where })], link);
+      var cards = found.map(function (c) {
+        var p = c.places[code], want = p[I.want] ? I.want : p.h ? 'h' : p.s ? 's' : 'f', lines = [];
+        ['s', 'f', 'h'].forEach(function (k) { if (p[k]) lines.push(L(kind[k], lang) + ': ' + season(p[k]).map(function (m) { return monthName(m, lang) + ' ' + H.nf(p[k][m], lang, 0) + ' %'; }).join(' · ')); });
+        if (p.a && p.a[1] === 'ha') lines.push(L(['Superficie', 'Area', 'Superficie', 'Superficie'], lang) + ': ' + H.nf(p.a[0], lang, 0) + ' ha');
+        var peak = season(p[want]).reduce(function (a, m) { return p[want][m] > p[want][a] ? m : a; });
+        return card({ sid: 'mapa_es', title: c.name, big: monthName(peak, lang), bigUnit: L(kind[want], lang) + ' · ' + L(['mes principal', 'peak month', 'mois principal', 'mese principale'], lang), lines: lines, period: d.campaign, dateTxt: d.campaign, source: 'MAPA', href: d.url, raw: [{ k: c.id + '|' + code + '|' + want + '|' + peak, v: p[want][peak] }] });
+      });
+      var notes = [L(['Porcentaje de la superficie sembrada o en flor y de la producción recogida cada mes. Son las fechas habituales de 2014-2016, no las de esta campaña.', 'Share of area sown or in flower and of production harvested each month. These are usual dates from 2014-2016, not this season’s.', 'Part de la surface semée ou en fleur et de la production récoltée chaque mois. Dates habituelles de 2014-2016, pas celles de cette campagne.', 'Quota di superficie seminata o in fiore e di produzione raccolta ogni mese. Date abituali del 2014-2016, non di questa campagna.'], lang)];
+      if (I.want === 's' && !found.some(function (c) { return c.places[code].s; })) notes.unshift(L(['De los árboles el calendario da la floración y la recolección, no la plantación.', 'For trees the calendar gives flowering and harvest, not planting.', 'Pour les arbres, le calendrier donne la floraison et la récolte, pas la plantation.', 'Per gli alberi il calendario dà fioritura e raccolta, non l’impianto.'], lang));
+      if (!I.place) notes.push(L(['Total de España. Añade tu provincia para verlo en tu zona.', 'Spain total. Add your province to see your area.', 'Total Espagne. Ajoutez votre province pour voir votre zone.', 'Totale Spagna. Aggiungi la provincia per la tua zona.'], lang));
+      return ans('cal', head, cards, notes, link);
+    });
+  };
+
   function parse(q, lang, H) {
     if (!DATA()) return null;
     var n = ' ' + H.norm(q) + ' ';
-    return parseRatio(n, lang, H) || parseFert(n, H) || parseCmp(n, H);
+    return parseRatio(n, lang, H) || parseFert(n, H) || parseCal(n, lang, H) || parseCmp(n, H);
   }
   function answer(query, lang, H) {
     var I = parse(query, lang, H); if (!I || !R[I.k]) return null;

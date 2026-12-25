@@ -601,7 +601,7 @@
 {"q": "precio gasoleo b", "lang": "es", "expect": {"data": "diesel", "cc": "ES"}},
 {"q": "precio gasoil agricola en España", "lang": "es", "expect": {"data": "diesel", "cc": "ES"}},
 {"q": "precio del gasóleo en Francia", "lang": "es", "expect": {"data": "diesel", "cc": "FR"}},
-{"q": "cuándo se siembra el maíz en España", "lang": "es", "expect": {"data": "sowdates", "noCards": true}},
+{"q": "cuándo se siembra el maíz en España", "lang": "es", "expect": {"data": "cal"}},
 {"q": "cuándo se cosecha el trigo en Francia", "lang": "es", "expect": {"data": "sowdates", "noCards": true}},
 {"q": "va a subir el trigo", "lang": "es", "expect": null},
 {"q": "previsión del precio del maíz", "lang": "es", "expect": null},
@@ -628,5 +628,11 @@
  {"q": "cuántas toneladas de trigo cuesta una de urea", "lang": "es", "expect": {"data": "ratio"}},
  {"q": "precio de la urea en España", "lang": "es", "expect": {"data": "fertes"}},
  {"q": "quien gana la liga", "lang": "es", "expect": null},
- {"q": "precio del carbon", "lang": "es", "expect": null}
+ {"q": "precio del carbon", "lang": "es", "expect": null},
+ {"q": "cuándo se siembra el trigo en Cáceres", "lang": "es", "expect": {"data": "cal"}},
+ {"q": "cuándo se recoge la cereza en Extremadura", "lang": "es", "expect": {"data": "cal"}},
+ {"q": "cuándo es la vendimia en Badajoz", "lang": "es", "expect": {"data": "cal"}},
+ {"q": "when to harvest olives in Jaén", "lang": "en", "expect": {"data": "cal"}},
+ {"q": "quand semer le tournesol en Espagne", "lang": "fr", "expect": {"data": "cal"}},
+ {"q": "quando si semina l'orzo in Spagna", "lang": "it", "expect": {"data": "cal"}}
 ]

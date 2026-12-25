@@ -994,6 +994,12 @@
     "gi_fr_inao"
    ]
   ],
+  "es-crop-calendar.json": [
+   "es-crop-calendar",
+   [
+    "es_crop_calendar"
+   ]
+  ],
   "wine-prices.json": [
    "wine-prices",
    [
