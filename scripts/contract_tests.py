@@ -4317,6 +4317,19 @@ def es_crop_calendar(doc, errs, warns, stats):
     stats["crops"] = len(doc["crops"])
 
 
+def eu_outbreaks(doc, errs, warns, stats):
+    import datetime as _dt
+    a, b = doc["from"], doc["to"]
+    today = _dt.date.today().isoformat()
+    if not a <= b <= today: errs.append("focos ADIS: periodo imposible %s - %s" % (a, b)); return
+    for d in doc["diseases"]:
+        for cc, v in d["c"].items():
+            if cc not in doc["countries"]: errs.append("focos ADIS %s: pais fuera de la tabla %s" % (d["id"], cc)); return
+            if not isinstance(v[0], int) or v[0] < 1: errs.append("focos ADIS %s %s: numero imposible %s" % (d["id"], cc, v[0])); return
+            if not a <= str(v[1]) <= today: errs.append("focos ADIS %s %s: fecha fuera del periodo %s" % (d["id"], cc, v[1])); return
+    stats["diseases"] = len(doc["diseases"])
+
+
 def wine_prices(doc, errs, warns, stats):
     import datetime as _dt
     ws = doc["es"]["weeks"]; prev = None

@@ -338,6 +338,32 @@
     "text": "Mario lo da por valido para el uso comercial; se mantienen las condiciones de atribucion y la exclusion de comercio de declarantes EFTA y de Austria a 8 digitos (si no se puede, no se puede)."
    }
   },
+  "eu_adis": {
+   "name": "European Commission — ADIS (Animal Disease Information System)",
+   "url": "https://webgate.ec.europa.eu/tracesnt/adis/public/notification",
+   "country": "EU",
+   "licenseId": "CC-BY-4.0",
+   "licenseName": "Commission legal notice: CC BY 4.0 unless otherwise indicated",
+   "licenseUrl": "https://commission.europa.eu/legal-notice_en",
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attributionRequired": true,
+   "attributionText": "Comisión Europea, ADIS",
+   "additionalRestrictions": "Say that changes were made; own sums labelled as Dehesa Index calculations.",
+   "thirdPartyExceptions": true,
+   "thirdPartyNote": "Outbreaks are notified to the system by each country.",
+   "verifiedAt": "2026-12-25",
+   "status": "VERIFIED",
+   "confidence": "medium",
+   "evidence": "The public ADIS pages link to the Commission legal notice (CC BY 4.0 unless otherwise indicated; third-party content excluded). The current-year report states no other terms. The data are notified by member states and other countries: residual doubt explained to Mario, who approved publishing with 'Comisión Europea, ADIS' on 2026-12-25.",
+   "used": true,
+   "aliases": [],
+   "notes": null,
+   "short": "Comisión Europea · ADIS",
+   "legalConfidence": "OWNER_ACCEPTED",
+   "legalConfidenceReason": "Aviso legal de la Comisión enlazado desde ADIS; los focos los notifica cada país. Aprobado por Mario el 2026-12-25."
+  },
   "eu_agrifood": {
    "name": "European Commission — Agri-food Data Portal (DG AGRI)",
    "url": "https://agridata.ec.europa.eu/",
@@ -7924,6 +7950,12 @@
     "mapa_es"
    ],
    "notes": "Calendarios de siembra, recoleccion y comercializacion 2014-2016 (MAPA, Excel por grupo de cultivo): porcentajes mensuales de siembra, floracion y recoleccion por provincia, comunidad y total nacional, sin cambiar valores; la comercializacion no se publica aqui. scripts/build-crop-calendar.py."
+  },
+  "data/eu-outbreaks.json": {
+   "sources": [
+    "eu_adis"
+   ],
+   "notes": "Numero de focos y fecha del ultimo por enfermedad y pais, de la tabla resumen del informe anual en curso de ADIS. scripts/update-adis-outbreaks.py."
   },
   "data/wine-prices.json": {
    "sources": [

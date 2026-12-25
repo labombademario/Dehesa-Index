@@ -910,6 +910,9 @@ CASES = [
  ("es-crop-calendar.json", "porcentaje imposible", lambda d: d["crops"][0]["places"]["ES"]["h"].__setitem__("1", 140)),
  ("es-crop-calendar.json", "mes que no existe", lambda d: d["crops"][0]["places"]["ES"]["h"].__setitem__("13", 10)),
  ("es-crop-calendar.json", "faltan cultivos", lambda d: d.__setitem__("crops", d["crops"][:20])),
+ ("eu-outbreaks.json", "numero de focos imposible", lambda d: d["diseases"][1]["c"]["BG"].__setitem__(0, 0)),
+ ("eu-outbreaks.json", "fecha fuera del periodo", lambda d: d["diseases"][1]["c"]["BG"].__setitem__(1, "2031-01-01")),
+ ("eu-outbreaks.json", "pais fuera de la tabla", lambda d: d["diseases"][1]["c"].__setitem__("ZZ", [1, d["to"]])),
  ("forest-timber-prices.json", "unidad inesperada", lambda d: d["countries"]["LV"].__setitem__("unit", "USD/ft3")),
 ]
 bad = 0

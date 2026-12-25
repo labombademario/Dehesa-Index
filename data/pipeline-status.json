@@ -7,7 +7,7 @@
   "late": 2,
   "error": 20,
   "not_run": 2,
-  "unknown": 0
+  "unknown": 1
  },
  "global": "error",
  "deploy": {
@@ -43,6 +43,19 @@
    "status": "ok",
    "expectedEveryHours": 168.0,
    "consecutiveFailures": 0
+  },
+  {
+   "workflow": "update-adis-outbreaks.yml",
+   "name": "Update animal disease outbreaks by country (European Commission ADIS)",
+   "crons": [
+    "37 6 * * 2"
+   ],
+   "nextRun": "2026-12-29T06:37:00Z",
+   "files": [],
+   "last": null,
+   "recent": null,
+   "status": "unknown",
+   "expectedEveryHours": 168.0
   },
   {
    "workflow": "update-alberta-weekly.yml",

@@ -222,7 +222,7 @@
   R.focos = function (I, lang, H) {
     var link = { href: H.href('ganaderia.html'), label: L(['Ver la sanidad animal', 'Open animal health', 'Voir la santé animale', 'Apri la sanità animale'], lang) };
     var head = L(['Focos de enfermedades animales', 'Animal disease outbreaks', 'Foyers de maladies animales', 'Focolai di malattie animali'], lang);
-    if (I.other) return Promise.resolve(ans('focos', head + ' · ' + cname(I.other, lang), [], [L(['Solo publicamos los focos de España (MAPA).', 'We only publish outbreaks in Spain (MAPA).', 'Nous ne publions que les foyers d’Espagne (MAPA).', 'Pubblichiamo solo i focolai della Spagna (MAPA).'], lang)], link));
+    if (I.other) return Promise.resolve(ans('focos', head + ' · ' + cname(I.other, lang), [], [L(['Publicamos los focos de España (MAPA) y los de los países que notifican en el sistema europeo ADIS. De ese país no tenemos datos.', 'We publish outbreaks for Spain (MAPA) and for countries reporting to the EU system ADIS. We have no data for that country.', 'Nous publions les foyers d’Espagne (MAPA) et des pays qui notifient dans le système européen ADIS. Pas de données pour ce pays.', 'Pubblichiamo i focolai della Spagna (MAPA) e dei paesi che notificano nel sistema europeo ADIS. Per quel paese non abbiamo dati.'], lang)], link));
     return H.json('spain-health/focos.json').then(function (d) {
       if (!d) return null; var M = MORE(), p = I.place;
       var rows = d.focos.filter(function (f) {

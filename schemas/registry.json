@@ -1000,6 +1000,12 @@
     "es_crop_calendar"
    ]
   ],
+  "eu-outbreaks.json": [
+   "eu-outbreaks",
+   [
+    "eu_outbreaks"
+   ]
+  ],
   "wine-prices.json": [
    "wine-prices",
    [

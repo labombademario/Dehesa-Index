@@ -2683,6 +2683,17 @@ sources:
     data: [spain-esyrce/extra-index.json, spain-esyrce-extra-log.txt]
     extra: ['!data/spain-esyrce']
     message: Rendimientos, riego, plantaciones leñosas y suelo de ESYRCE por provincia (MAPA)
+  - id: adis-outbreaks
+    name: Update animal disease outbreaks by country (European Commission ADIS)
+    cron: ['37 6 * * 2']
+    pre: ['pip install pdfplumber']
+    script: scripts/update-adis-outbreaks.py
+    timeout: 15
+    script_timeout: 10
+    continue: true
+    check: python3 scripts/validate-data.py --no-report --files data/eu-outbreaks.json
+    data: [eu-outbreaks.json]
+    message: Focos de enfermedades animales por país (Comisión Europea, ADIS)
   - id: es-cork
     name: Update Spain cork production by region (MITECO)
     cron: ['25 8 12 * *']

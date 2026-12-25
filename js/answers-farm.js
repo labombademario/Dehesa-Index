@@ -314,10 +314,96 @@
     });
   };
 
+  /* ---------- focos de enfermedades fuera de España (Comisión Europea, ADIS) ---------- */
+  var ADIS_URL = 'https://webgate.ec.europa.eu/tracesnt/adis/public/notification';
+  // [clave, palabras, prefijos del nombre en ADIS, nombre es/en/fr/it]
+  var ADIS_DIS = [
+    ['asf', 'peste porcina africana|peste porcina|african swine fever|swine fever|peste porcine africaine|peste porcine|peste suina africana|peste suina|asf|ppa', ['A.S.F.'], ['Peste porcina africana', 'African swine fever', 'Peste porcine africaine', 'Peste suina africana']],
+    ['hpai', 'gripe aviar|influenza aviar|bird flu|avian influenza|avian flu|grippe aviaire|influenza aviaria|aviaria', ['HPAI', 'High pathogenicity avian'], ['Gripe aviar de alta patogenicidad', 'Highly pathogenic avian influenza', 'Influenza aviaire hautement pathogène', 'Influenza aviaria ad alta patogenicità']],
+    ['bluetongue', 'lengua azul|bluetongue|blue tongue|fievre catarrhale|lingua blu', ['Bluetongue'], ['Lengua azul', 'Bluetongue', 'Fièvre catarrhale ovine', 'Lingua blu']],
+    ['fmd', 'fiebre aftosa|glosopeda|foot and mouth disease|foot and mouth|fievre aphteuse|afta epizootica', ['Foot and mouth'], ['Fiebre aftosa', 'Foot and mouth disease', 'Fièvre aphteuse', 'Afta epizootica']],
+    ['lsd', 'dermatosis nodular contagiosa|dermatosis nodular|lumpy skin disease|lumpy skin|dermatose nodulaire|dermatite nodulare', ['Lumpy skin'], ['Dermatosis nodular', 'Lumpy skin disease', 'Dermatose nodulaire', 'Dermatite nodulare']],
+    ['newcastle', 'newcastle|enfermedad de newcastle', ['Newcastle disease virus (Inf'], ['Enfermedad de Newcastle (aves de corral)', 'Newcastle disease (poultry)', 'Maladie de Newcastle (volailles)', 'Malattia di Newcastle (pollame)']],
+    ['sgp', 'viruela ovina|viruela caprina|sheep pox|clavelee|vaiolo ovino', ['Sheep pox'], ['Viruela ovina y caprina', 'Sheep and goat pox', 'Clavelée et variole caprine', 'Vaiolo ovicaprino']],
+    ['ppr', 'peste de los pequenos rumiantes|peste des petits ruminants|peste dei piccoli ruminanti', ['Peste des petits'], ['Peste de los pequeños rumiantes', 'Peste des petits ruminants', 'Peste des petits ruminants', 'Peste dei piccoli ruminanti']],
+    ['rabies', 'rabia|rabies|la rage|rabbia', ['Rabies'], ['Rabia', 'Rabies', 'Rage', 'Rabbia']],
+    ['wnf', 'fiebre del nilo|virus del nilo|nilo occidental|west nile|fievre du nil|febbre del nilo', ['West Nile'], ['Fiebre del Nilo Occidental', 'West Nile fever', 'Fièvre du Nil occidental', 'Febbre del Nilo occidentale']],
+    ['ehd', 'enfermedad hemorragica epizootica|enfermedad hemorragica|ehe|epizootic hemorrhagic disease|maladie hemorragique epizootique|malattia emorragica epizootica', ['Epizootic hemorrhagic'], ['Enfermedad hemorrágica epizoótica', 'Epizootic haemorrhagic disease', 'Maladie hémorragique épizootique', 'Malattia emorragica epizootica']],
+    ['anthrax', 'carbunco|antrax|anthrax|carbonchio', ['Anthrax'], ['Carbunco', 'Anthrax', 'Charbon bactéridien', 'Carbonchio']],
+    ['tb', 'tuberculosis bovina|tuberculosis|bovine tuberculosis|tuberculose bovine|tubercolosi bovina', ['Mycobacterium tuberculosis'], ['Tuberculosis', 'Tuberculosis', 'Tuberculose', 'Tubercolosi']]
+  ];
+  var ADIS_CC = 'AT:austria|autriche BE:belgica|belgium|belgique|belgio BG:bulgaria|bulgarie CY:chipre|cyprus|chypre|cipro CZ:chequia|republica checa|czechia|czech republic|tchequie|repubblica ceca|cechia DE:alemania|germany|allemagne|germania DK:dinamarca|denmark|danemark|danimarca ES:espana|spain|espagne|spagna EE:estonia|estonie FI:finlandia|finland|finlande FR:francia|france GR:grecia|greece|grece HR:croacia|croatia|croatie|croazia HU:hungria|hungary|hongrie|ungheria IE:irlanda|ireland|irlande IT:italia|italy|italie LT:lituania|lithuania|lituanie LU:luxemburgo|luxembourg|lussemburgo LV:letonia|latvia|lettonie|lettonia MT:malta|malte XI:irlanda del norte|northern ireland|irlande du nord|irlanda del nord NL:paises bajos|holanda|netherlands|pays bas|paesi bassi|olanda PL:polonia|poland|pologne PT:portugal|portogallo RO:rumania|romania|roumanie SK:eslovaquia|slovakia|slovaquie|slovacchia SI:eslovenia|slovenia|slovenie SE:suecia|sweden|suede|svezia AL:albania|albanie AD:andorra|andorre BA:bosnia y herzegovina|bosnia|bosnie CH:suiza|switzerland|suisse|svizzera IS:islandia|iceland|islande|islanda LI:liechtenstein MD:moldavia|moldova|moldavie MK:macedonia del norte|north macedonia|macedonia ME:montenegro NO:noruega|norway|norvege|norvegia RS:serbia|serbie TR:turquia|turkey|turkiye|turquie|turchia UA:ucrania|ukraine|ucraina XK:kosovo'.split(/ (?=[A-Z]{2}:)/).map(function (x) { return [x.slice(0, 2), x.slice(3).split('|')]; });
+  var EUW = / (europa|europe|union europea|european union|union europeenne|unione europea|la ue|the eu|otros paises|fuera de espana|por paises|por pais|outside spain|by country|par pays|per paese) /;
+  var FOCW = / (foco|focos|brote|brotes|outbreak|outbreaks|foyer|foyers|focolaio|focolai|casos|cases|cas|casi) /;
+  var OUTOK = set('donde hay enfermedad enfermedades disease diseases maladie maladies malattia malattie animal animales animali animaux sanidad activos recientes ultimos ultimas este ano year this there where any are ou quels actuellement dove ci sono quest anno foco focos brote brotes outbreak outbreaks foyer foyers focolaio focolai casos cases cas casi en in de la el las los les le il del della avec con');
+  function parseOut(n) {
+    var rest = n, dis = null, cc = null, len = 0;
+    ADIS_DIS.forEach(function (d) { d[1].split('|').forEach(function (w) { if (w.length > len && n.indexOf(' ' + w + ' ') >= 0) { dis = d[0]; len = w.length; rest = n.replace(' ' + w + ' ', ' '); } }); });
+    var word = '';
+    ADIS_CC.forEach(function (c) { c[1].forEach(function (w) { if (w.length > word.length && rest.indexOf(' ' + w + ' ') >= 0) { cc = c[0]; word = w; } }); });
+    if (word) rest = rest.replace(' ' + word + ' ', ' ');
+    var eu = EUW.test(rest); if (eu) rest = rest.replace(EUW, ' ');
+    var foc = FOCW.test(n), where = / (donde hay|where is there|where are|ou y a t il|dove c e|dove ci sono) /.test(n);
+    if (!dis && !foc) return null;
+    if (!foc && !where && !cc && !eu) return null;
+    // España con las tres enfermedades del MAPA (o sin país) la sigue contestando el MAPA
+    var mapa = !dis || dis === 'asf' || dis === 'hpai' || dis === 'bluetongue';
+    if (!eu && !where && (!cc || cc === 'ES') && mapa) return null;
+    if (leftOver(rest, OUTOK).length) return null;
+    return { k: 'adis', dis: dis, cc: eu ? null : cc };
+  }
+  var CAT = [['A.S.F. in domestic pigs', ['cerdos domésticos', 'domestic pigs', 'porcs domestiques', 'suini domestici']], ['A.S.F. in wild boar', ['jabalíes', 'wild boar', 'sangliers', 'cinghiali']], ['HPAI(NON-P) in Captive', ['aves cautivas', 'captive birds', 'oiseaux captifs', 'volatili in cattività']], ['HPAI(NON-P) in Wild', ['aves silvestres', 'wild birds', 'oiseaux sauvages', 'uccelli selvatici']], ['High pathogenicity avian', ['aves de corral', 'poultry', 'volailles', 'pollame']]];
+  function catName(name, lang) {
+    var base = null; CAT.forEach(function (c) { if (name.indexOf(c[0]) === 0) base = L(c[1], lang); });
+    var sero = / \/ (.+)$/.exec(name), s = sero ? sero[1].replace('Untyped or partially typed', L(['sin tipar', 'untyped', 'non typé', 'non tipizzato'], lang)).replace('(N untyped)', L(['(N sin tipar)', '(N untyped)', '(N non typé)', '(N non tipizzato)'], lang)) : '';
+    if (base) return base + (s ? ' · ' + s : '');
+    if (s) return (/^Bluetongue/.test(name) ? L(['serotipo ', 'serotype ', 'sérotype ', 'sierotipo '], lang) : L(['tipo ', 'type ', 'type ', 'tipo '], lang)) + s;
+    return '';
+  }
+  R.adis = function (I, lang, H) {
+    return H.json('eu-outbreaks.json').then(function (d) {
+      if (!d) return null;
+      var dis = I.dis && ADIS_DIS.filter(function (x) { return x[0] === I.dis; })[0];
+      var mine = function (x) { return !dis || dis[2].some(function (p) { return x.name.indexOf(p) === 0; }); };
+      var rows = d.diseases.filter(mine), where = I.cc ? cname(I.cc, lang) : L(['Europa', 'Europe', 'Europe', 'Europa'], lang);
+      var head = (dis ? L(dis[3], lang) : L(['Focos de enfermedades animales', 'Animal disease outbreaks', 'Foyers de maladies animales', 'Focolai di malattie animali'], lang)) + ' · ' + where;
+      var link = { href: d.url, label: L(['Ver ADIS', 'Open ADIS', 'Voir ADIS', 'Vedi ADIS'], lang) }, range = dt(d.from, lang) + ' – ' + dt(d.to, lang);
+      var notes = [fmt(L(['Focos notificados por cada país a la UE del {r}. No son necesariamente focos activos.', 'Outbreaks each country notified to the EU, {r}. They are not necessarily still active.', 'Foyers notifiés par chaque pays à l’UE, {r}. Ils ne sont pas forcément encore actifs.', 'Focolai notificati da ogni paese all’UE, {r}. Non sono necessariamente ancora attivi.'], lang), { r: range })];
+      var src = L(['Comisión Europea, ADIS', 'European Commission, ADIS', 'Commission européenne, ADIS', 'Commissione europea, ADIS'], lang);
+      var make = function (title, big, unit, lines, date, raw) { return card({ sid: 'eu_adis', title: title, big: big, bigUnit: unit, lines: lines, date: date, dateTxt: dt(date, lang), source: src, href: d.url, raw: raw }); };
+      var latest = function (a) { return a.reduce(function (m, x) { return x > m ? x : m; }, ''); };
+      var unitN = L(['focos', 'outbreaks', 'foyers', 'focolai'], lang), lastW = L(['último', 'latest', 'dernier', 'ultimo'], lang);
+      if (I.cc && d.countries.indexOf(I.cc) < 0) return null;
+      if (I.cc) {
+        var hit = rows.filter(function (x) { return x.c[I.cc]; }).sort(function (a, b) { return a.c[I.cc][1] < b.c[I.cc][1] ? 1 : -1; });
+        if (!hit.length) return ans('adis', head, [], [fmt(L(['ADIS no recoge ninguno notificado por ese país entre el {r}.', 'ADIS lists none notified by that country, {r}.', 'ADIS ne recense aucun foyer notifié par ce pays, {r}.', 'ADIS non riporta focolai notificati da quel paese, {r}.'], lang), { r: range })], link);
+        if (dis) {
+          var total = hit.reduce(function (a, x) { return a + x.c[I.cc][0]; }, 0), last = latest(hit.map(function (x) { return x.c[I.cc][1]; }));
+          var lines = hit.map(function (x) { var c = catName(x.name, lang); return (c ? c.charAt(0).toUpperCase() + c.slice(1) + ': ' : '') + H.nf(x.c[I.cc][0], lang, 0) + ' · ' + lastW + ' ' + dt(x.c[I.cc][1], lang); });
+          if (hit.length > 1) notes.push(L(['El total es la suma de las categorías (cálculo de Dehesa Index); un foco con dos serotipos puede contar dos veces.', 'The total adds up the categories (Dehesa Index calculation); an outbreak with two serotypes may count twice.', 'Le total additionne les catégories (calcul de Dehesa Index) ; un foyer à deux sérotypes peut compter deux fois.', 'Il totale somma le categorie (calcolo di Dehesa Index); un focolaio con due sierotipi può contare due volte.'], lang));
+          return ans('adis', head, [make(where, H.nf(total, lang, 0), unitN, lines, last, hit.map(function (x) { return { k: x.id + '|' + I.cc, v: x.c[I.cc][0] }; }))], notes, link);
+        }
+        var shown = hit.slice(0, 8), ls = shown.map(function (x) { return x.name + ': ' + H.nf(x.c[I.cc][0], lang, 0) + ' · ' + dt(x.c[I.cc][1], lang); });
+        notes.push(L(['Los nombres de las enfermedades van como los publica ADIS, en inglés.', 'Disease names are as published by ADIS.', 'Noms des maladies tels que publiés par ADIS, en anglais.', 'Nomi delle malattie come pubblicati da ADIS, in inglese.'], lang));
+        if (hit.length > 8) notes.push(fmt(L(['Se muestran las 8 con focos más recientes, de {n}.', 'Showing the 8 most recent of {n}.', 'Les 8 plus récentes sur {n}.', 'Le 8 più recenti su {n}.'], lang), { n: hit.length }));
+        return ans('adis', head, [make(where, String(hit.length), L(['enfermedades con focos', 'diseases with outbreaks', 'maladies avec foyers', 'malattie con focolai'], lang), ls, latest(hit.map(function (x) { return x.c[I.cc][1]; })), shown.map(function (x) { return { k: x.id + '|' + I.cc, v: x.c[I.cc][0] }; }))], notes, link);
+      }
+      if (!dis) return ans('adis', head, [], [L(['Dime de qué enfermedad o de qué país, por ejemplo «focos de peste porcina en Europa» o «focos en Francia».', 'Name a disease or a country, e.g. “swine fever outbreaks in Europe”.', 'Indiquez une maladie ou un pays, par exemple « foyers de peste porcine en Europe ».', 'Indica una malattia o un paese, ad esempio «focolai di peste suina in Europa».'], lang)], link);
+      var by = {};
+      rows.forEach(function (x) { Object.keys(x.c).forEach(function (cc) { var b = by[cc] || (by[cc] = { cc: cc, n: 0, d: '', raw: [] }); b.n += x.c[cc][0]; if (x.c[cc][1] > b.d) b.d = x.c[cc][1]; b.raw.push({ k: x.id + '|' + cc, v: x.c[cc][0] }); }); });
+      var list = Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) { return b.n - a.n; });
+      if (!list.length) return ans('adis', head, [], [fmt(L(['ADIS no recoge ninguno entre el {r}.', 'ADIS lists none, {r}.', 'ADIS n’en recense aucun, {r}.', 'ADIS non ne riporta, {r}.'], lang), { r: range })], link);
+      var top = list.slice(0, 10), rank = top.map(function (b, i) { return (MED[i] || (i + 1) + '.') + ' ' + cname(b.cc, lang) + ': ' + H.nf(b.n, lang, 0) + ' · ' + lastW + ' ' + dt(b.d, lang); });
+      if (rows.length > 1) notes.push(L(['Cada país suma las categorías de la enfermedad (cálculo de Dehesa Index).', 'Each country adds up the disease’s categories (Dehesa Index calculation).', 'Chaque pays additionne les catégories de la maladie (calcul de Dehesa Index).', 'Per ogni paese si sommano le categorie della malattia (calcolo di Dehesa Index).'], lang));
+      if (list.length > 10) notes.push(fmt(L(['Los 10 países con más focos, de {n}.', 'Top 10 of {n} countries.', 'Les 10 premiers sur {n} pays.', 'I primi 10 di {n} paesi.'], lang), { n: list.length }));
+      return ans('adis', head, [make(L(['Países con más focos', 'Countries with most outbreaks', 'Pays avec le plus de foyers', 'Paesi con più focolai'], lang), String(list.length), L(['países con focos', 'countries with outbreaks', 'pays touchés', 'paesi con focolai'], lang), rank, latest(list.map(function (b) { return b.d; })), [].concat.apply([], top.map(function (b) { return b.raw; })))], notes, link);
+    });
+  };
+
   function parse(q, lang, H) {
     if (!DATA()) return null;
     var n = ' ' + H.norm(q) + ' ';
-    return parseRatio(n, lang, H) || parseFert(n, H) || parseCal(n, lang, H) || parseCmp(n, H);
+    return parseOut(n) || parseRatio(n, lang, H) || parseFert(n, H) || parseCal(n, lang, H) || parseCmp(n, H);
   }
   function answer(query, lang, H) {
     var I = parse(query, lang, H); if (!I || !R[I.k]) return null;

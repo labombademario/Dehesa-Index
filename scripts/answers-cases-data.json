@@ -592,7 +592,7 @@
 {"q": "va a llover en Cáceres", "lang": "es", "expect": {"data": "forecast", "prov": "10"}},
 {"q": "previsión del tiempo en Baviera", "lang": "es", "expect": {"data": "forecast", "cc": "DE", "r": "BY"}},
 {"q": "focos de lengua azul en España", "lang": "es", "expect": {"data": "focos", "disease": "bluetongue"}},
-{"q": "hay focos de gripe aviar en Francia", "lang": "es", "expect": {"data": "focos", "noCards": true}},
+{"q": "hay focos de gripe aviar en Francia", "lang": "es", "expect": {"data": "adis", "cc": "FR"}},
 {"q": "focos de peste porcina en Cataluña", "lang": "es", "expect": {"data": "focos", "disease": "asf", "ccaa": "CATALUÑA"}},
 {"q": "noticias del aceite de oliva", "lang": "es", "expect": {"data": "topicnews"}},
 {"q": "noticias sobre peste porcina", "lang": "es", "expect": {"data": "topicnews"}},
@@ -634,5 +634,12 @@
  {"q": "cuándo es la vendimia en Badajoz", "lang": "es", "expect": {"data": "cal"}},
  {"q": "when to harvest olives in Jaén", "lang": "en", "expect": {"data": "cal"}},
  {"q": "quand semer le tournesol en Espagne", "lang": "fr", "expect": {"data": "cal"}},
- {"q": "quando si semina l'orzo in Spagna", "lang": "it", "expect": {"data": "cal"}}
+ {"q": "quando si semina l'orzo in Spagna", "lang": "it", "expect": {"data": "cal"}},
+ {"q": "focos de peste porcina en Europa", "lang": "es", "expect": {"data": "adis"}},
+ {"q": "dónde hay gripe aviar en Europa", "lang": "es", "expect": {"data": "adis"}},
+ {"q": "focos en Polonia", "lang": "es", "expect": {"data": "adis"}},
+ {"q": "lumpy skin disease outbreaks in Italy", "lang": "en", "expect": {"data": "adis"}},
+ {"q": "foyers de fièvre aphteuse en Allemagne", "lang": "fr", "expect": {"data": "adis", "noCards": true}},
+ {"q": "focolai di lingua blu in Francia", "lang": "it", "expect": {"data": "adis"}},
+ {"q": "focos de dermatosis nodular en España", "lang": "es", "expect": {"data": "adis"}}
 ]
