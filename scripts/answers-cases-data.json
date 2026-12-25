@@ -661,5 +661,8 @@
 {"q": "lecherías en Extremadura", "lang": "es", "expect": {"data": "coplace", "cc": "EX"}},
 {"q": "slaughterhouses in Toledo", "lang": "en", "expect": {"data": "coplace", "cc": "CM", "prov": null}},
 {"q": "precio del corcho", "lang": "es", "expect": {"data": "cork"}},
-{"q": "producción de corcho en Extremadura", "lang": "es", "expect": {"data": "cork"}}
+{"q": "producción de corcho en Extremadura", "lang": "es", "expect": {"data": "cork"}},
+{"q": "weather in Miajadas this weekend", "lang": "en", "expect": {"data": "forecast", "town": "Miajadas", "weekend": true}},
+{"q": "météo à Miajadas ce week-end", "lang": "fr", "expect": {"data": "forecast", "town": "Miajadas", "weekend": true}},
+{"q": "meteo a Miajadas questo fine settimana", "lang": "it", "expect": {"data": "forecast", "town": "Miajadas", "weekend": true}}
 ]

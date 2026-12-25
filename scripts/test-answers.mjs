@@ -37,7 +37,7 @@ function dataCheck(c, a) {
   if (k === 'adis') { const d = J('eu-outbreaks.json'); a.cards.forEach(x => x.raw.forEach(r => { const [id, cc] = r.k.split('|'), y = d.diseases.find(z => z.id === id); eq(r.k, r.v, y && y.c[cc] && y.c[cc][0]); if (e.cc && cc !== e.cc) out.push('otro país ' + cc); })); }
   const places = e.places || [], head = (sp, pl, j) => { const d = J('spain-livestock/livestock-' + sp + '.json'); return add(provs(pl).map(x => d.v[x]['01'][j ?? d.periods.length - 1])); };
   if (k === 'macro') { const s = J('eu-regions-macro.json').regions[e.cc][e.r][e.want]; eq(e.want, raw[0].v, s.at(-1)[1]); }
-  if (k === 'forecast' && e.town) { if (!a.heading.includes(e.town)) out.push('pueblo: ' + a.heading); eq('lluvia', raw[0].v, 10); }
+  if (k === 'forecast' && e.town) { if (!a.heading.includes(e.town)) out.push('pueblo: ' + a.heading); eq('lluvia', raw[0].v, e.weekend ? 5 : 10); }
   else if (k === 'forecast') { const d = J('weather-forecast.json'), pt = e.prov ? d.provinces.ES[e.prov] : d.points[e.cc][e.r]; eq('lluvia', raw[0].v, pt.days.filter(x => x[0] >= env.today).slice(0, 5).reduce((s, x) => s + x[3], 0)); }
   if (k === 'damplace') a.cards.forEach(x => { const [b] = x.raw[0].k.split('|'), y = J('spain-reservoirs.json').series[b]; eq(x.raw[0].k, x.raw[0].v, y.stored.at(-1)); });
   if (k === 'coplace') { const d = J('companies/ES-' + (e.cc || 'AR') + '.json'); a.cards.forEach(x => { const t = x.raw[0].k, n = d.rows.filter(r => r[3].includes(t) && (!e.prov || r[2] === e.prov)).length; if (e.prov !== null) eq('empresas ' + t, x.raw[0].v, n); }); }
