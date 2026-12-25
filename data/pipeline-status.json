@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T02:40:00Z",
+ "generatedAt": "2026-12-25T03:15:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 333,
   "late": 2,
-  "error": 21,
+  "error": 20,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-25T01:24:39.560394+00:00",
   "repoGeneratedAt": "2026-12-25T01:24:39.560394+00:00",
-  "checkedAt": "2026-12-25T02:40:00Z"
+  "checkedAt": "2026-12-25T03:15:00Z"
  },
  "pipelines": [
   {
@@ -5935,7 +5935,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-25T03:10:00Z",
+   "nextRun": "2026-12-25T06:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5986,7 +5986,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-25T02:22:14Z"
+     "lastChange": "2026-12-25T02:44:15Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6526,21 +6526,20 @@
    "nextRun": "2026-12-25T05:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-25T02:13:01Z",
-    "durationSec": 1272,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51704520573",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · no se pudo publicar tras 10 intentos · pl Odra Głogów: 263.0 cm, 150.0 m3/s, estado normal, 60 dias"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-25T02:49:01Z",
+    "durationSec": 967,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51712144421"
    },
    "recent": {
     "runs": 10,
     "success": 9,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 8.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-seo-pages.yml",
@@ -7575,9 +7574,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T19:58:05Z",
-    "durationSec": 50,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51657231232"
+    "startedAt": "2026-12-25T03:16:36Z",
+    "durationSec": 45,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51715652677"
    },
    "recent": {
     "runs": 10,
