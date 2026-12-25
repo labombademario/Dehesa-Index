@@ -65,7 +65,7 @@ Grilla anr 2017_120: celdas sin dato, mes omitido
 Grilla anr 2018_120: celdas sin dato, mes omitido
 Grilla anr 2019_120: celdas sin dato, mes omitido
 Grilla anr 2020_120: celdas sin dato, mes omitido
-BOSQUE 2018: fallo descarga forestal cortada en 658505728 bytes: The read operation timed out
+BOSQUE 2018: fallo descarga forestal cortada en 297795584 bytes: The read operation timed out
 BOSQUE 2021: 166425 poligonos, 845031 ha en total; especies: Eucalyptus grandis (inc. híbridos y clon=250964; Eucalyptus dunnii=216581; Pinus elliottii y Pinus taeda=150908; Eucalyptus globulus, E. maidenii y E. bi=103639; Montes de abrigo y Cortinas=81956; Otros Eucalyptus=23356; Mezcla de especies=10699; Pinus pinaster=3790; Salix sp. y Populus sp.=3137
 BOSQUE 2021 publicado: 19 departamentos, 845028 ha
 CATALOGO [org:ine] ine-presupuesto_ine | Presupuesto | org=ine | lic=odc-uy | CSV,JSON | mod=2018-07-06
