@@ -1,2 +1,2 @@
-CSV: https://www.ers.usda.gov/media/6497/output-forecast-csv-file.csv?v=93434
+CSV: https://www.ers.usda.gov/media/6497/output-forecast-csv-file.csv?v=65867
 OK: 4 productos, ultima prevision 2026-12-03
