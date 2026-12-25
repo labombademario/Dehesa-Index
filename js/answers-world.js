@@ -287,6 +287,6 @@
     var I = null; try { I = parse(query, lang, H); } catch (e) { I = null; } if (!I) return null;
     return R[I.k](I, lang, H).then(function (a) { if (a) a.intent = { kind: a.kind, more: I.k, product: I.p && I.p.slug || null, place: I.r || null, cc: I.c || I.s || null, partner: I.d || null, dir: I.dir, regions: [], states: [], countries: [], full: false }; return a; }, function () { return null; });
   }
-  var API = { answer: answer, parse: parse };
+  var API = { answer: answer, parse: parse, findRegion: findRegion, mentions: mentions };
   if (typeof module !== 'undefined' && module.exports) { P2 = require('./answers-more.js'); require('./region-names.js'); module.exports = API; } else root.DehesaAnswersWorld = API;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -957,6 +957,19 @@
   }
   function answer(query, lang, env) {
     lang = LANGS.indexOf(lang) >= 0 ? lang : 'es';
+    var X = EXTRA || root.DehesaAnswersExtra;
+    if (X && env.prev && env.prev.query) {   // «¿y en Aragón?»: se completa con la pregunta anterior y se responde esa
+      var f = null; try { f = X.follow(query, env.prev.query, lang, helpers(lang, env)); } catch (e) { f = null; }
+      if (f && f.stop) return Promise.resolve(null);
+      if (f && f.q) {
+        var e2 = {}; Object.keys(env).forEach(function (k) { e2[k] = env[k]; }); e2.prev = null;
+        return answer(f.q, lang, e2).then(function (a) { if (a) { (a.notes = a.notes || []).unshift(X.understood(f.q, lang)); a.intent.follow = f.q; if (!a.intent.q) a.intent.q = f.q; } return a; });
+      }
+    }
+    if (X) { var y = null; try { y = X.answer(query, lang, helpers(lang, env)); } catch (e) { y = null; } if (y) return y.then(function (r) { if (r) { r.intent.q = query; return r; } return direct(query, lang, env); }); }
+    return direct(query, lang, env);
+  }
+  function direct(query, lang, env) {
     var M = MORE || root.DehesaAnswersMore, a = null, D = DATA || root.DehesaAnswersData;
     if (M && D) { var x = null; try { x = D.answer(query, lang, helpers(lang, env)); } catch (e) { x = null; } if (x) return x.then(function (r) { return r || rest(query, lang, env, M); }); }
     return rest(query, lang, env, M);
@@ -1047,7 +1060,7 @@
     return h + '</div>';
   }
 
-  var MORE = typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./answers-more.js') : null, WORLD = MORE ? require('./answers-world.js') : null, DATA = MORE ? require('./answers-data.js') : null;
+  var MORE = typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./answers-more.js') : null, WORLD = MORE ? require('./answers-world.js') : null, DATA = MORE ? require('./answers-data.js') : null, EXTRA = MORE ? require('./answers-extra.js') : null;
   var API = { answer: answer, parse: parse, render: render, productsFrom: productsFrom, _norm: norm, _yoy: yoy };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.DehesaAnswers = API;
 })(typeof window !== 'undefined' ? window : globalThis);

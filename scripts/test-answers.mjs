@@ -26,11 +26,18 @@ const provs = p => !p ? ['ES'] : CC[p] ? CC[p].split(' ') : [p], cu = p => CC[p]
 const HT = x => { const p = String(x.period), M = { JAN: 1, FEB: 2, MAR: 3, APR: 4, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, OCT: 10, NOV: 11, DEC: 12 }; let m; return new Date(Date.UTC(x.year, M[p] ? M[p] - 1 : (m = /^(\d{1,2})(?:-(\d{1,2}))?$/.exec(p)) ? +m[1] - 1 : 0, m && m[2] ? +m[2] : 1)).toISOString().slice(0, 10); };
 function dataCheck(c, a) {
   const e = c.expect, k = a.intent.data, out = [], raw = (a.cards[0] || {}).raw || [], eq = (n, got, want) => { if (typeof want !== 'number' || !near(got, want)) out.push(n + ': ' + got + ' != ' + want); };
+  if (e.data === 'follow') { const t = A.render(a, c.lang, String); e.has.forEach(h => { if (!t.includes(h)) out.push('seguimiento sin «' + h + '»'); }); if (!a.intent.follow) out.push('no dice cómo lo ha entendido'); return out; }
   if (k !== e.data) out.push('tipo ' + k + ' != ' + e.data);
   if (e.noCards) { if (a.cards.length) out.push('no debía haber tarjetas'); if (!a.notes.length) out.push('sin explicación'); return out; }
   if (!a.cards.length) out.push('sin tarjetas');
   for (const x of a.cards) { if (!x.dateTxt) out.push('tarjeta sin fecha'); if (!x.source) out.push('tarjeta sin fuente'); if (!x.raw) out.push('tarjeta sin cifras comprobables'); }
   const places = e.places || [], head = (sp, pl, j) => { const d = J('spain-livestock/livestock-' + sp + '.json'); return add(provs(pl).map(x => d.v[x]['01'][j ?? d.periods.length - 1])); };
+  if (k === 'macro') { const s = J('eu-regions-macro.json').regions[e.cc][e.r][e.want]; eq(e.want, raw[0].v, s.at(-1)[1]); }
+  if (k === 'forecast') { const d = J('weather-forecast.json'), pt = e.prov ? d.provinces.ES[e.prov] : d.points[e.cc][e.r]; eq('lluvia', raw[0].v, pt.days.filter(x => x[0] >= env.today).slice(0, 5).reduce((s, x) => s + x[3], 0)); }
+  if (k === 'focos') eq('focos', raw[0].v, J('spain-health/focos.json').focos.filter(f => f.kind === e.disease && (!e.ccaa || f.ccaa === e.ccaa)).length);
+  if (k === 'topicnews') { const ids = new Set(J('news.json').items.map(x => x.id)); a.cards.forEach(x => { if (!ids.has(x.raw[0].k)) out.push('noticia que no está'); }); }
+  if (k === 'giplace') { const d = J('gi/ES.json'); eq('denominaciones', raw[0].v, ['wine', 'cheese', 'food', 'spirit'].reduce((s, g) => s + d[g].filter(x => (x.r || []).includes(e.ccaa)).length, 0)); }
+  if (k === 'diesel') eq('gasóleo', raw[0].v, J('diesel-eu-countries.json').countries[e.cc].price);
   if (k === 'cmplive') raw.forEach(r => eq(r.k, r.v, head(e.sp, r.k)));
   if (k === 'cmpmilk') raw.forEach(r => { const s = J('spain-milk/infolac.json').ccaa[SL[r.k]].production; eq(r.k, r.v, s[lastNN(s)]); });
   const psd = slug => J('supply-demand.json').commodities.find(x => x.id === slug);
