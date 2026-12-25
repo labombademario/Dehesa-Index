@@ -605,7 +605,6 @@
 {"q": "cuándo se cosecha el trigo en Francia", "lang": "es", "expect": {"data": "sowdates", "noCards": true}},
 {"q": "va a subir el trigo", "lang": "es", "expect": null},
 {"q": "previsión del precio del maíz", "lang": "es", "expect": null},
-{"q": "tiempo en Miajadas", "lang": "es", "expect": null},
 {"q": "denominación de origen rioja", "lang": "es", "expect": null},
 {"q": "¿y en Aragón?", "lang": "es", "expect": {"data": "follow", "has": ["Ovino · Aragón"]}, "prev": "cuántas ovejas hay en Extremadura"},
 {"q": "¿y vacas?", "lang": "es", "expect": {"data": "follow", "has": ["Bovino · Extremadura"]}, "prev": "cuántas ovejas hay en Extremadura"},
@@ -641,5 +640,12 @@
  {"q": "lumpy skin disease outbreaks in Italy", "lang": "en", "expect": {"data": "adis"}},
  {"q": "foyers de fièvre aphteuse en Allemagne", "lang": "fr", "expect": {"data": "adis", "noCards": true}},
  {"q": "focolai di lingua blu in Francia", "lang": "it", "expect": {"data": "adis"}},
- {"q": "focos de dermatosis nodular en España", "lang": "es", "expect": {"data": "adis"}}
+ {"q": "focos de dermatosis nodular en España", "lang": "es", "expect": {"data": "adis"}},
+{"q": "tiempo en Miajadas", "lang": "es", "expect": {"data": "forecast", "town": "Miajadas (Cáceres)"}},
+{"q": "va a llover en Miajadas mañana", "lang": "es", "expect": {"data": "forecast", "town": "Miajadas"}},
+{"q": "previsión del tiempo en Navalmoral de la Mata", "lang": "es", "expect": {"data": "forecast", "town": "Navalmoral de la Mata"}},
+{"q": "el tiempo en Trujillo, Cáceres", "lang": "es", "expect": {"data": "forecast", "town": "Trujillo (Cáceres)"}},
+{"q": "weather in Miajadas", "lang": "en", "expect": {"data": "forecast", "town": "Miajadas"}},
+{"q": "météo à Miajadas", "lang": "fr", "expect": {"data": "forecast", "town": "Miajadas"}},
+{"q": "che tempo fa a Miajadas", "lang": "it", "expect": {"data": "forecast", "town": "Miajadas"}}
 ]

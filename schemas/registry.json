@@ -994,6 +994,12 @@
     "gi_fr_inao"
    ]
   ],
+  "es-towns.json": [
+   "es-towns",
+   [
+    "es_towns"
+   ]
+  ],
   "es-crop-calendar.json": [
    "es-crop-calendar",
    [

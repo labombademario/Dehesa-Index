@@ -216,6 +216,8 @@ jobs:
         run: python3 scripts/test-be-weather.py
       - name: Previsión del tiempo por región (MET Norway) - días locales, avisos con umbrales y fallo cerrado (scripts/test-weather-forecast.py)
         run: python3 scripts/test-weather-forecast.py
+      - name: Tiempo por pueblo - el worker resume igual que el guion de regiones, respeta la caducidad de MET Norway y no es un intermediario abierto (scripts/test-worker-tiempo.mjs)
+        run: node scripts/test-worker-tiempo.mjs
       - name: Gasóleo de Croacia - el parser de las notas de la Vlada ignora las primas y la trosarina citadas antes de los precios (scripts/test-hr-diesel.py)
         run: python3 scripts/test-hr-diesel.py
       - name: Directorio de empresas - nombres, privacidad (ES solo personas jurídicas, FR sin títulos civiles), RGSEAA y empaquetado por región (scripts/test-companies.py)

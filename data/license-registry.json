@@ -6282,7 +6282,7 @@
    "evidence": "Página de licencia de api.met.no leída el 13 dic 2026: «all data and products are licensed under the NLOD 2.0 and Creative Commons 4.0 BY International licences»; pide citar a MET Norway («Data from MET Norway»).",
    "used": true,
    "aliases": [],
-   "notes": "data/weather-forecast.json (scripts/update-weather-forecast.py): previsión a 7 días de un punto por región para region.html.",
+   "notes": "data/weather-forecast.json (scripts/update-weather-forecast.py): previsión a 7 días de un punto por región para region.html. worker/index.js: previsión por pueblo en /api/tiempo, pedida a la API al momento y guardada en la caché de Cloudflare hasta que caduca.",
    "short": "MET Norway",
    "legalConfidence": "HIGH",
    "legalConfidenceReason": "VERIFIED: licencia explícita CC BY 4.0 / NLOD 2.0 en la documentación oficial de la API."
@@ -6650,6 +6650,32 @@
    "short": "Registro Finlandia",
    "legalConfidence": "MEDIUM",
    "legalConfidenceReason": "Registro público oficial; la autoridad promueve la reutilización con atribución; sin licencia explícita en estas listas."
+  },
+  "geonames_es": {
+   "commercialUse": "yes",
+   "derivatives": "yes",
+   "redistribution": "yes",
+   "attributionRequired": true,
+   "thirdPartyExceptions": false,
+   "thirdPartyNote": null,
+   "verifiedAt": "2026-12-25",
+   "status": "VERIFIED",
+   "used": true,
+   "aliases": [],
+   "name": "GeoNames — España, localidades (volcado ES.zip)",
+   "url": "https://download.geonames.org/export/dump/",
+   "country": "INT",
+   "licenseId": "CC-BY-4.0",
+   "licenseName": "Creative Commons Attribution 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "attributionText": "GeoNames, geonames.org, CC BY 4.0",
+   "additionalRestrictions": "Atribución obligatoria; sin garantías. Solo centros de municipio o código postal.",
+   "confidence": "high",
+   "legalConfidence": "HIGH",
+   "legalConfidenceReason": "Licencia CC BY 4.0 declarada por GeoNames.",
+   "evidence": "https://download.geonames.org/export/dump/readme.txt declara licencia CC BY 4.0; ES.zip descargado el 25 dic 2026.",
+   "notes": "data/es-towns.json (scripts/build-es-towns.py): nombre, provincia, posición y altitud de los pueblos para la previsión por pueblo.",
+   "short": "GeoNames"
   }
  },
  "files": {
@@ -9644,6 +9670,12 @@
     "ruokavirasto_hyvaksytyt_laitokset"
    ],
    "notes": "Directorio de empresas del sector por región (scripts/update-companies.py): mataderos, lácteas y fábricas de pienso de registros oficiales de EE. UU., España, Francia, Reino Unido, Italia, Polonia, Irlanda y Austria, con posición aproximada en el mapa. Sin teléfonos ni correos; solo empresas (las personas físicas se cuentan, no se muestran)."
+  },
+  "data/es-towns.json": {
+   "sources": [
+    "geonames_es"
+   ],
+   "notes": "Pueblos de España (GeoNames, CC BY 4.0) para la previsión por pueblo."
   }
  },
  "derived": [

@@ -3,7 +3,7 @@
    - JS/CSS: red primero con revalidacion (cache:'no-cache'), cache como respaldo: asi un cambio publicado se ve en la siguiente carga, no en la segunda.
    - imagenes: stale-while-revalidate.
    - data/*.json: red primero (los datos deben ser frescos), cache como respaldo; solo se guardan respuestas < 1.5 MB. */
-var BUILD = 'afee1c6c31'; // lo escribe scripts/stamp-sw.mjs (hash del codigo estructural)
+var BUILD = '8957f601b7'; // lo escribe scripts/stamp-sw.mjs (hash del codigo estructural)
 var V = 'di-' + BUILD, SHELL = ['/offline.html', '/css/style.css', '/js/shared.js', '/assets/favicon-32.png', '/assets/logo-nav.webp'];
 var MAXDATA = 1500000, MAXENTRIES = 120;
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(V).then(function (c) { return c.addAll(SHELL); }).then(function () { return self.skipWaiting(); })); });
@@ -17,6 +17,7 @@ function nav(req, res) { if (res && res.redirected && res.url) return Response.r
 self.addEventListener('fetch', function (e) {
   var r = e.request; if (r.method !== 'GET') return;
   var u = new URL(r.url); if (u.origin !== location.origin) return;
+  if (u.pathname.indexOf('/api/') === 0) return;   // worker (tiempo por pueblo): siempre a la red
   var isData = /\/data\/.+\.json$/.test(u.pathname), isHtml = r.mode === 'navigate' || (r.headers.get('accept') || '').indexOf('text/html') >= 0;
   if (isHtml || isData) {
     e.respondWith(fetch(r.url, { cache: 'no-cache' }).then(function (res) { return isHtml ? nav(r, res) : put(r, res); }).catch(function () { return caches.match(r).then(function (m) { if (m && m.redirected) return Response.redirect(m.url, 302); return m || (isHtml ? caches.match('/offline.html') : new Response('{}', { status: 503, headers: { 'Content-Type': 'application/json' } })); }); }));

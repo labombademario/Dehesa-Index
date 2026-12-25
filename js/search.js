@@ -374,6 +374,7 @@
       ANS.env = {
         products: global.DehesaAnswers.productsFrom ? global.DehesaAnswers.productsFrom(IDX || []) : (IDX || []).filter(function (e) { return e.t === 'product'; }).map(function (e) { var m = /product=([^&]+)/.exec(e.u); return m ? { slug: decodeURIComponent(m[1]).split(':')[1], names: e.n, kw: e.k, u: e.u } : null; }).filter(Boolean),   // answers.js antiguo en caché
         tokScore: tokScore, href: href,
+        town: function (id) { return fetch(href('api/tiempo?id=' + id)).then(function (r) { if (!r.ok) throw Error('tiempo ' + r.status); return r.json(); }); },
         provider: { json: function (p) { if (!ANS.cache[p]) ANS.cache[p] = fetch(href('data/' + p), /^(prices\/latest|us-cash-bids)\//.test(p) ? { cache: 'no-cache' } : undefined).then(function (r) { if (!r.ok) throw Error(p); return r.json(); }).catch(function (e) { delete ANS.cache[p]; throw e; }); return ANS.cache[p]; } }
       };
       ANS.mod = global.DehesaAnswers; return ANS.mod;

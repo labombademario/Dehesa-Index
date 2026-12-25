@@ -13,3 +13,4 @@ manual-sources
 sources.yml
 sitemap-lastmod.json
 .gitignore
+worker

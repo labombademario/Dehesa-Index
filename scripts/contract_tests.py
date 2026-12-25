@@ -4330,6 +4330,18 @@ def eu_outbreaks(doc, errs, warns, stats):
     stats["diseases"] = len(doc["diseases"])
 
 
+def es_towns(doc, errs, warns, stats):
+    ids, provs = set(), set()
+    for r in doc["towns"]:
+        i, name, prov, lat, lon = r[:5]
+        if i in ids: errs.append("pueblos: id repetido %s" % i); return
+        ids.add(i); provs.add(prov)
+        if not str(name).strip(): errs.append("pueblos %s: sin nombre" % i); return
+        if not (27.5 <= lat <= 44.0 and -18.3 <= lon <= 4.5): errs.append("pueblos %s: coordenadas fuera de Espana %s %s" % (name, lat, lon)); return
+    if provs != set("%02d" % n for n in range(1, 53)): errs.append("pueblos: faltan o sobran provincias (%d)" % len(provs)); return
+    stats["towns"] = len(ids)
+
+
 def wine_prices(doc, errs, warns, stats):
     import datetime as _dt
     ws = doc["es"]["weeks"]; prev = None

@@ -1,0 +1,42 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "es-towns",
+ "type": "object",
+ "required": [
+  "schemaVersion",
+  "source",
+  "attribution",
+  "url",
+  "columns",
+  "towns"
+ ],
+ "properties": {
+  "schemaVersion": {
+   "type": "integer"
+  },
+  "source": {
+   "enum": [
+    "geonames"
+   ]
+  },
+  "attribution": {
+   "type": "string",
+   "minLength": 5
+  },
+  "url": {
+   "type": "string"
+  },
+  "columns": {
+   "type": "array"
+  },
+  "towns": {
+   "type": "array",
+   "minItems": 7000,
+   "items": {
+    "type": "array",
+    "minItems": 7,
+    "maxItems": 7
+   }
+  }
+ }
+}

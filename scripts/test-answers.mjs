@@ -13,6 +13,7 @@ const A = require(path.join(ROOT, 'js/answers.js'));
 const idx = JSON.parse(fs.readFileSync(D('search-index.json'), 'utf8')).entries;
 const products = A.productsFrom(idx);
 const env = { today: '2026-10-01', products, tokScore: globalThis.DehesaSearch._tokScore, href: u => u,
+  town: id => Promise.resolve({ id, days: [0, 1, 2, 3, 4, 5].map(i => ['2026-10-0' + (i + 1), 25, 12, i, '']) }),
   provider: { json: p => new Promise((res, rej) => { try { res(JSON.parse(fs.readFileSync(D(p), 'utf8'))); } catch (e) { rej(e); } }) } };
 const cases = ['answers-cases.json', 'answers-cases-extra.json', 'answers-cases-more.json', 'answers-cases-data.json'].flatMap(f => JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', f), 'utf8')));   // extra: ~600 consultas generadas por plantillas (precio, variación, región, estado, comercio, balance, calendario, negativas)
 const latest = r => JSON.parse(fs.readFileSync(D('prices/latest/' + r + '.json'), 'utf8')).observations;
@@ -36,7 +37,8 @@ function dataCheck(c, a) {
   if (k === 'adis') { const d = J('eu-outbreaks.json'); a.cards.forEach(x => x.raw.forEach(r => { const [id, cc] = r.k.split('|'), y = d.diseases.find(z => z.id === id); eq(r.k, r.v, y && y.c[cc] && y.c[cc][0]); if (e.cc && cc !== e.cc) out.push('otro país ' + cc); })); }
   const places = e.places || [], head = (sp, pl, j) => { const d = J('spain-livestock/livestock-' + sp + '.json'); return add(provs(pl).map(x => d.v[x]['01'][j ?? d.periods.length - 1])); };
   if (k === 'macro') { const s = J('eu-regions-macro.json').regions[e.cc][e.r][e.want]; eq(e.want, raw[0].v, s.at(-1)[1]); }
-  if (k === 'forecast') { const d = J('weather-forecast.json'), pt = e.prov ? d.provinces.ES[e.prov] : d.points[e.cc][e.r]; eq('lluvia', raw[0].v, pt.days.filter(x => x[0] >= env.today).slice(0, 5).reduce((s, x) => s + x[3], 0)); }
+  if (k === 'forecast' && e.town) { if (!a.heading.includes(e.town)) out.push('pueblo: ' + a.heading); eq('lluvia', raw[0].v, 10); }
+  else if (k === 'forecast') { const d = J('weather-forecast.json'), pt = e.prov ? d.provinces.ES[e.prov] : d.points[e.cc][e.r]; eq('lluvia', raw[0].v, pt.days.filter(x => x[0] >= env.today).slice(0, 5).reduce((s, x) => s + x[3], 0)); }
   if (k === 'focos') eq('focos', raw[0].v, J('spain-health/focos.json').focos.filter(f => f.kind === e.disease && (!e.ccaa || f.ccaa === e.ccaa)).length);
   if (k === 'topicnews') { const ids = new Set(J('news.json').items.map(x => x.id)); a.cards.forEach(x => { if (!ids.has(x.raw[0].k)) out.push('noticia que no está'); }); }
   if (k === 'giplace') { const d = J('gi/ES.json'); eq('denominaciones', raw[0].v, ['wine', 'cheese', 'food', 'spirit'].reduce((s, g) => s + d[g].filter(x => (x.r || []).includes(e.ccaa)).length, 0)); }

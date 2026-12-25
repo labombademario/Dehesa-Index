@@ -929,7 +929,7 @@
   function helpers(lang, env) {
     curLang = lang;
     return {
-      norm: norm, nf: nf, href: env.href, json: function (p) { return J(env, p); }, country: partnerName, pname: pname, open: function (l) { return tx(l).open; },
+      norm: norm, nf: nf, href: env.href, json: function (p) { return J(env, p); }, town: function (id) { return env.town ? env.town(id) : Promise.reject(new Error('sin worker')); }, country: partnerName, pname: pname, open: function (l) { return tx(l).open; },
       age: function (d) { return ageDays(d, env); }, stateName: function (c) { return STATE_NAME[c] || c; },
       today: function () { return env.today || new Date().toISOString().slice(0, 10); },
       state: function (n) { var m = takePhrases(n, STATES); return m.found.length === 1 ? { code: m.found[0], n: m.n } : null; },

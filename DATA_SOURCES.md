@@ -4,9 +4,9 @@
 
 Regla: **no se asume ninguna licencia**. `PENDING` significa que la licencia es poco clara o no verificable: la fuente solo se sigue usando si ya estaba, y se muestra como pendiente. `RESTRICTED` y `BLOCKED` no se usan. El gate de CI (`scripts/check-licenses.py`) lo hace cumplir.
 
-Resumen: 221 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 42568 series en el catalogo unificado.
+Resumen: 222 VERIFIED, 19 PENDING, 7 RESTRICTED, 6 BLOCKED; 42568 series en el catalogo unificado.
 
-## VERIFIED (221)
+## VERIFIED (222)
 
 una pagina oficial concede explicitamente la reutilizacion (uso comercial y derivados) con o sin atribucion.
 
@@ -101,6 +101,7 @@ una pagina oficial concede explicitamente la reutilizacion (uso comercial y deri
 | `forest_research` | Forest Research (UK), Timber Price Indices (official statistics) | GB | OGL-UK-3.0 | si/si | si | 0 |  |
 | `franceagrimer` | FranceAgriMer (VISIONet) | FR | LO-2.0 | si/si | si | 214 | Citar siempre la fuente (FranceAgriMer) y la fecha; mantener la integridad de los datos; no implica respaldo oficial. La licencia no cubre d… |
 | `fsa_approved_establishments` | Food Standards Agency (UK) — Approved Establishments (England and Wales) | UK | OGL-UK-3.0 | si/si | si | 0 | No sugerir respaldo de la FSA. Solo Inglaterra y Gales (Escocia e Irlanda del Norte tienen otros registros). No se muestran nombres que pare… |
+| `geonames_es` | GeoNames — España, localidades (volcado ES.zip) | INT | CC-BY-4.0 | si/si | si | 0 | Atribución obligatoria; sin garantías. Solo centros de municipio o código postal. |
 | `geonames_postal` | GeoNames — postal codes | INT | CC-BY-4.0 | si/si | si | 0 | Atribución obligatoria; sin garantías. Solo centros de municipio o código postal. |
 | `geosphere_austria` | GeoSphere Austria — Data Hub (WINFORE v2, SPEI) | AT | CC-BY-4.0 | si/si | si | 0 | Citar la fuente e indicar los cambios. |
 | `gesetze_im_internet` | Gesetze im Internet (BMJ / Bundesamt für Justiz) — GAPDZG and GAPDZV | DE | CUSTOM | si/si | si | 0 | The site's Impressum (read 2026-10-08) states no licence or reuse terms and disclaims liability for completeness and correctness; the basis … |
