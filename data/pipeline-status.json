@@ -1,23 +1,23 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T01:18:00Z",
+ "generatedAt": "2026-12-25T01:39:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
+  "ok": 334,
   "late": 2,
-  "error": 20,
+  "error": 19,
   "not_run": 2,
   "unknown": 0
  },
  "global": "error",
  "deploy": {
-  "status": "ok",
+  "status": "error",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 0.0,
+  "lagHours": 6.6,
   "prodGeneratedAt": "2026-12-24T18:48:39.018716+00:00",
-  "repoGeneratedAt": "2026-12-24T18:48:39.018716+00:00",
-  "checkedAt": "2026-12-25T01:18:00Z"
+  "repoGeneratedAt": "2026-12-25T01:24:39.560394+00:00",
+  "checkedAt": "2026-12-25T01:39:00Z"
  },
  "pipelines": [
   {
@@ -170,21 +170,20 @@
    "nextRun": "2026-12-31T18:10:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T22:46:44Z",
-    "durationSec": 1246,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51680857374",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-argentina.py' has timed out after 20 minutes."
+    "startedAt": "2026-12-17T21:58:35Z",
+    "durationSec": 978,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50167570855"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 3,
-    "failed": 7
+    "failed": 6
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-at-ama.yml",
@@ -2027,9 +2026,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T19:35:07Z",
-    "durationSec": 86,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51653932723"
+    "startedAt": "2026-12-25T01:27:51Z",
+    "durationSec": 65,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51701812519"
    },
    "recent": {
     "runs": 10,
@@ -5601,35 +5600,35 @@
    "files": [
     {
      "path": "data/news.json",
-     "lastChange": "2026-12-24T18:48:40Z"
+     "lastChange": "2026-12-25T01:24:42Z"
     },
     {
      "path": "data/news-status.json",
-     "lastChange": "2026-12-24T18:48:40Z"
+     "lastChange": "2026-12-25T01:24:42Z"
     },
     {
      "path": "data/views/news-index.json",
-     "lastChange": "2026-12-24T18:48:40Z"
+     "lastChange": "2026-12-25T01:24:42Z"
     },
     {
      "path": "data/views/news-feed.json",
-     "lastChange": "2026-12-24T18:48:40Z"
+     "lastChange": "2026-12-25T01:24:42Z"
     },
     {
      "path": "data/views/news-product.json",
-     "lastChange": "2026-12-24T18:48:40Z"
+     "lastChange": "2026-12-25T01:24:42Z"
     }
    ],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T18:41:27Z",
-    "durationSec": 438,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51645919031"
+    "startedAt": "2026-12-25T01:16:32Z",
+    "durationSec": 494,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51700347157"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -5943,22 +5942,22 @@
      "series": 35,
      "points": 4789,
      "lines": 0,
-     "lastChange": "2026-12-24T08:50:18Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/series-registry.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/watch"
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/product-compare.json",
-     "lastChange": "2026-12-24T01:29:34Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/catalog"
@@ -5971,26 +5970,26 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-24T19:52:53Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-24T19:52:53Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/products"
     },
     {
      "path": "data/relationships.json",
-     "lastChange": "2026-12-24T01:29:34Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-25T01:05:24Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -6014,30 +6013,30 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -6045,15 +6044,15 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-24T18:47:22Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/home-explore.json",
-     "lastChange": "2026-12-19T01:58:31Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/cap/index.json",
-     "lastChange": "2026-12-24T01:29:34Z"
+     "lastChange": "2026-12-25T01:23:23Z"
     },
     {
      "path": "data/blog/posts.json",
@@ -6069,13 +6068,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T18:41:16Z",
-    "durationSec": 373,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51645890159"
+    "startedAt": "2026-12-25T01:16:12Z",
+    "durationSec": 439,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51700302863"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -6214,8 +6213,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-24T21:15:32Z",
-    "durationSec": 953,
+    "startedAt": "2026-12-25T01:23:02Z",
+    "durationSec": 955,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51668310065",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-pl-zsrir.py' has timed out after 15 minutes."
    },
