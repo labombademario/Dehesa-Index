@@ -219,7 +219,8 @@ def hubeau_pages(url):
 
 def adapt_fr(now, old=None):
     tz = ZoneInfo("Europe/Paris"); res = []
-    start = (now - datetime.timedelta(days=30)).strftime("%Y-%m-%dT00:00:00Z")
+    # Hub'Eau rechaza date_debut_obs anterior a 30 dias exactos desde ahora (ValidateDateMin, 400): hora exacta con 10 min de margen
+    start = (now.astimezone(datetime.timezone.utc) - datetime.timedelta(days=30) + datetime.timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M:%SZ")
     for river, code, name in oldest_first(FR_STATIONS, old):
         try:
             st = http("%s/referentiel/stations?code_station=%s&format=json&fields=code_station,longitude_station,latitude_station" % (FR_API, code))["data"][0]
