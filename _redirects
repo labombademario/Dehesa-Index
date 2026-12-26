@@ -1,6 +1,9 @@
 # security.txt (RFC 9116): se sirve tambien en /.well-known/ aunque el despliegue no publique las carpetas que empiezan por punto
 /.well-known/security.txt /security.txt 200
 
+# Direccion antigua que Google tiene en la lista de 404
+/comercio /comercio-pais 301
+
 # Enlaces relativos antiguos (menu y pie) que Google rastreo bajo carpetas de region, datos y precios: se llevan a la pagina correcta (301).
 # Origen corregido en js/shared.js el 27-oct. Cloudflare admite 100 reglas dinamicas: un comodin por carpeta y pagina cubre todas las profundidades.
 /regiones/*/legal.html /legal 301
