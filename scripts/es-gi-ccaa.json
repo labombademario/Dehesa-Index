@@ -1,5 +1,5 @@
 {
-"_doc": "Comunidad autonoma de cada denominacion espanola, por numero de expediente UE, segun los tres listados del MAPA (agroalimentarios, vinos, espirituosas) actualizados a 2-jul-2026. Las supraautonomicas no llevan comunidad en el listado y no se asignan. Tharsys, Rosee des Pyrenees Catalanes y Ternera de los Pirineos Catalanes figuran en el listado por nombre, con el expediente truncado o distinto.",
+"_doc": "Comunidad autonoma de cada denominacion espanola, por numero de expediente UE, segun los tres listados del MAPA (agroalimentarios, vinos, espirituosas) actualizados a 2-jul-2026. Las supraautonomicas no llevan comunidad en el listado y no se asignan. Aceite de las Sierras Espadan y Calderona (Castellon y Valencia) y Aceite Valle del Tietar (sur de Avila) son posteriores al listado: comunidad segun las notas de prensa del MAPA del 31-jul y 29-sep de 2026. Tharsys, Rosee des Pyrenees Catalanes y Ternera de los Pirineos Catalanes figuran en el listado por nombre, con el expediente truncado o distinto.",
 "source": [
 "https://www.mapa.gob.es/es/dam/jcr:cbf59404-a3e7-4077-ae12-8659611b3ead/01_agro.2026-07-03-12-59-50.pdf",
 "https://www.mapa.gob.es/es/dam/jcr:f9643333-ef75-4a2f-8864-afd1ade63fd1/02_vinos.2026-07-03-13-01-22.pdf",
@@ -11,6 +11,8 @@
 "license": "reutilización citando la fuente"
 },
 "items": {
+"PDO-ES-3036": ["VC"],
+"PDO-ES-3368": ["CL"],
 "PDO-ES-103": [
 "AR"
 ],
