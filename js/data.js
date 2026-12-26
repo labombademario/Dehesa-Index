@@ -415,7 +415,7 @@
           eu: { price: 381.7, changePct: -1.8539, history: [412.54, 414.03, 398.53, 406, 395.69, 405.49, 407.14, 407.68, 400.79, 383.78, 388.91, 381.7], currency: 'EUR', kgPerUnit: 100 },
           quoteTypes: { eu: { type: 'referencia', market: 'Comisión Europea (mantequilla, agregado UE)' } } },
         { nameKey: 'leche_polvo', imperialUnitKey: 'lb', imperialKgPerUnit: 0.453592, metricUnitKey: '100kg', metricKgPerUnit: 100,
-          us: { price: 2.085, changePct: 1.46, history: [2.12, 2.17, 2.185, 2.165, 2.105, 2.155, 2.205, 2.13, 2.065, 2.065, 2.055, 2.085], currency: 'USD', kgPerUnit: 0.453592 },
+          us: { price: 2.045, changePct: -1.92, history: [2.17, 2.185, 2.165, 2.105, 2.155, 2.205, 2.13, 2.065, 2.065, 2.055, 2.085, 2.045], currency: 'USD', kgPerUnit: 0.453592 },
           eu: { price: 365.38, changePct: 1.1209, history: [320.59, 325.33, 330.57, 340.04, 341.57, 351.99, 352.52, 358.05, 364.6, 365.23, 361.33, 365.38], currency: 'EUR', kgPerUnit: 100 },
           quoteTypes: { us: { type: 'referencia', market: 'USDA AMS (leche desnatada en polvo, Este y Centro, calor bajo/medio, punto medio del rango)' }, eu: { type: 'referencia', market: 'Comisión Europea (leche desnatada en polvo, agregado UE)' } } }
       ]
@@ -507,7 +507,7 @@
       id: 'fertilizantes', nameKey: 'fertilizantes',
       products: [
         { nameKey: 'urea', imperialUnitKey: 'ton_corta', imperialKgPerUnit: 907.185, metricUnitKey: 'tonelada', metricKgPerUnit: 1000,
-          us: { price: 770, changePct: 0, history: [752.5,752.5,752.5,722,722,722,770,770,770,770,770,770], currency: 'USD', kgPerUnit: 907.185 },
+          us: { price: 770, changePct: 0, history: [752.5,752.5,722,722,722,770,770,770,770,770,770,770], currency: 'USD', kgPerUnit: 907.185 },
           eu: { price: 414.4, changePct: -1.3333, history: [392.5,415.4,472.0,725.6,856.9,770.5,453.1,400.0,390.0,407.5,420.0,414.4], currency: 'USD', kgPerUnit: 1000},
           uk: { price: 476.00, changePct: 0.5, history: [465, 468, 470, 472, 474, 475, 476], currency: 'GBP', kgPerUnit: 1000 },
           quoteTypes: { us: { type: 'referencia', market: 'USDA AMS (urea 46-0-0, Illinois, distribuidor)' }, eu: { type: 'referencia', market: 'Banco Mundial' }, uk: { type: 'indice', market: 'AHDB (urea granulada 46% N, cotización media GB)' } } },
@@ -814,8 +814,8 @@
     'fertilizantes-urea-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
       methodology: 'USDA AMS Market News, Illinois Production Cost Report (informe 3195, quincenal): precio medio de la urea 46-0-0 declarado por distribuidores de Illinois, FOB. Es el precio de Illinois, no la media de EE. UU. El informe solo indica «dolares por tonelada»; se trata como tonelada corta (2.000 lb), la habitual en EE. UU. La fecha de observacion y de publicacion es la del informe.',
-      comparability: 'directional', observationDate: '2026-12-11', publicationDate: '2026-12-11',
-      status: 'verified', verifiedAt: '2026-12-23T15:00:24Z'
+      comparability: 'directional', observationDate: '2026-12-25', publicationDate: '2026-12-25',
+      status: 'verified', verifiedAt: '2026-12-26T02:28:37Z'
     },
     'fertilizantes-urea-eu': {
       sourceId: 'world_bank', frequency: 'monthly',
@@ -1086,7 +1086,7 @@
     'pienso-harina_soja-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
       methodology: 'USDA AMS Market News (API MARS, informe 3511 «National Grain and Oilseed Processor Feedstuff Report», semanal): precio medio semanal de la harina de soja de 46,5-48 % de proteína en Iowa, FOB, cotización de venta (ask), en USD por tonelada. El informe solo indica «$ Per Ton»; se trata como tonelada corta (2.000 lb) porque el precio se expresa como base sobre el futuro de harina de soja de CBOT, que cotiza en toneladas cortas. Es un mercado regional, no un futuro ni la media nacional, y no es exactamente el mismo producto que la referencia europea (España, 40-50 % de proteína, salida de fábrica, EUR/t).',
-      comparability: 'directional', observationDate: '2026-12-18', publicationDate: '2026-12-18', status: 'verified', verifiedAt: '2026-12-21T21:13:54.717Z'
+      comparability: 'directional', observationDate: '2026-12-18', publicationDate: '2026-12-18', status: 'verified', verifiedAt: '2026-12-26T02:28:37.021Z'
     },
     'pienso-harina_soja-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
@@ -1121,7 +1121,7 @@
     'lacteos-leche_polvo-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
       methodology: 'USDA AMS Market News (API MARS, informe 1049 «Nonfat Dry Milk - East and Central U.S.», semanal): leche desnatada en polvo de calor bajo y medio, en USD por libra. El informe publica un rango semanal (mínimo y máximo) y el valor mostrado es el punto medio de ese rango, calculado por Dehesa Index. Es un mercado regional (Este y Centro de EE. UU.), no un futuro; el producto es equivalente en tipo al SMP europeo, pero no es idéntico.',
-      comparability: 'directional', observationDate: '2026-12-18', publicationDate: '2026-12-18', status: 'verified', verifiedAt: '2026-12-21T21:13:54.776Z'
+      comparability: 'directional', observationDate: '2026-12-25', publicationDate: '2026-12-25', status: 'verified', verifiedAt: '2026-12-26T02:28:37.093Z'
     },
     'lacteos-leche_polvo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
