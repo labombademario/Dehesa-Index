@@ -1,37 +1,37 @@
 ALMONDS 505 filas 53 utiles
-PECANS 1092 filas 102 utiles
+PECANS 1094 filas 102 utiles
 WALNUTS 463 filas 47 utiles
 PISTACHIOS 460 filas 50 utiles
-ORANGES 5189 filas 1008 utiles
+ORANGES 5190 filas 1008 utiles
 GRAPEFRUIT 3400 filas 724 utiles
 LEMONS 3321 filas 735 utiles
-STRAWBERRIES 2594 filas 182 utiles
-BLUEBERRIES 891 filas 178 utiles
+STRAWBERRIES 2599 filas 182 utiles
+BLUEBERRIES 892 filas 178 utiles
 CRANBERRIES 585 filas 99 utiles
-PEACHES 1651 filas 104 utiles
-APPLES 1990 filas 104 utiles
+PEACHES 1652 filas 104 utiles
+APPLES 1991 filas 104 utiles
 TOMATOES 1110 filas 367 utiles
   rechazadas por dominio/practica []
-ONIONS 2414 filas 204 utiles
+ONIONS 2416 filas 204 utiles
 LETTUCE 1388 filas 383 utiles
-BEANS 5932 filas 138 utiles
+BEANS 5935 filas 138 utiles
 LENTILS 1276 filas 509 utiles
-PEAS 2912 filas 489 utiles
+PEAS 2914 filas 489 utiles
 HONEY 1731 filas 144 utiles
 WOOL 671 filas 137 utiles
 MOHAIR 664 filas 130 utiles
-GOATS 3627 filas 291 utiles
+GOATS 3634 filas 292 utiles
   rechazadas por dominio/practica []
 TOBACCO 6586 filas 2057 utiles
 MUSHROOMS 1083 filas 201 utiles
 HEMP 633 filas 10 utiles
   rechazadas por dominio/practica []
-TURKEYS 25092 filas 436 utiles
+TURKEYS 25163 filas 436 utiles
 AG LAND 98 filas 81 utiles
 RENT 2696 filas 54 utiles
 FARM OPERATIONS 989 filas 78 utiles
-CHICKENS 47753 filas 596 utiles
-EGGS 6321 filas 780 utiles
+CHICKENS 47898 filas 597 utiles
+EGGS 6336 filas 782 utiles
 descartada ('APPLES',) production value sin dato desde 2003
 descartada ('BLUEBERRIES',) price received sin dato desde 2016
 descartada ('BLUEBERRIES',) production value sin dato desde 2003
