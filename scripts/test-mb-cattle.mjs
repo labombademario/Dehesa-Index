@@ -28,10 +28,13 @@ for (const lang of ['es', 'en', 'fr', 'it']) for (const w of [1280, 390]) {
   await page.click('#ps-mb details > summary'); await page.waitForSelector('#ps-mb [data-mb="cls"]', { state: 'attached', timeout: 8000 });
   const txt = async () => await page.evaluate(() => document.querySelector('#ps-mb .es-body').innerText);
   let t = await txt();
-  ok(tag + ': media de novillos 701-800 en C$/cwt', nrm(t).includes(nrm(f2(sum[2]))));
-  ok(tag + ': minimo y maximo', nrm(t).includes(nrm(f2(sum[0]))) && nrm(t).includes(nrm(f2(sum[1]))));
-  ok(tag + ': conversion a C$/kg', nrm(t).includes(nrm(f2(sum[2] / 45.359237))));
-  ok(tag + ': cambio semanal', nrm(t).includes(nrm((Math.abs((sum[2] / psum[2] - 1) * 100)).toFixed(1))));
+  // semanas festivas (pocas subastas): la clase puede quedar sin precio (null) y se muestra como ausente («–»)
+  if (sum) {
+    ok(tag + ': media de novillos 701-800 en C$/cwt', nrm(t).includes(nrm(f2(sum[2]))));
+    ok(tag + ': minimo y maximo', nrm(t).includes(nrm(f2(sum[0]))) && nrm(t).includes(nrm(f2(sum[1]))));
+    ok(tag + ': conversion a C$/kg', nrm(t).includes(nrm(f2(sum[2] / 45.359237))));
+    if (psum) ok(tag + ': cambio semanal', nrm(t).includes(nrm((Math.abs((sum[2] / psum[2] - 1) * 100)).toFixed(1))));
+  } else ok(tag + ': novillos 701-800 sin precio esta semana, mostrado como ausente', /–/.test(t));
   ok(tag + ': cabezas de la semana', nrm(t).includes(String(W.weekTotal)));
   ok(tag + ': fecha de la semana', t.includes(wk[wk.length - 1]));
   ok(tag + ': atribucion OpenMB', /OpenMB/.test(t));

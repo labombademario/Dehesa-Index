@@ -229,7 +229,7 @@ CASES = [
  ("spain-crops/index.json", "campana sin libro que la respalde", lambda d: next(iter(d["groups"].values()))["campaigns"].append(2031)),
  ("mb-markets/cattle.json", "cabezas que no suman el total", lambda d: _lw(d)["head"].__setitem__("Ashern", _lw(d)["head"]["Ashern"] + 7)),
  ("mb-markets/cattle.json", "media por encima del maximo", lambda d: _lw(d)["summary"][0].__setitem__(2, _lw(d)["summary"][0][1] + 20)),
- ("mb-markets/cattle.json", "precio absurdo", lambda d: _lw(d)["summary"][3].__setitem__(2, 9.5)),
+ ("mb-markets/cattle.json", "precio absurdo", lambda d: next(r for r in _lw(d)["summary"][3:] if r).__setitem__(2, 9.5)),  # semanas festivas: clases sin venta (null)
  ("mb-markets/cattle.json", "subasta inexistente", lambda d: _lw(d)["marts"].__setitem__("Atlantis", _lw(d)["marts"].pop("Ashern"))),
  ("mb-markets/cattle.json", "venta fuera de la semana del informe", lambda d: next(m for m in _lw(d)["marts"].values() if m["date"]).__setitem__("date", "2020-01-01")),
  ("mb-markets/cattle.json", "sin venta pero con precios", lambda d: next(m for m in _lw(d)["marts"].values() if m["date"]).__setitem__("date", None)),
