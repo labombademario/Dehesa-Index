@@ -18,7 +18,7 @@
  "summary": {
   "files": 210,
   "excluded": 0,
-  "rows": 77028
+  "rows": 77039
  },
  "files": [
   {
@@ -2628,13 +2628,13 @@
    "unit": "tonelada",
    "currency": "EUR",
    "frequency": "weekly",
-   "rows": 182,
+   "rows": 183,
    "first": "2021-05-02",
-   "last": "2026-12-06",
+   "last": "2026-12-20",
    "csv": "data/pack/eu/colza_fr.csv",
    "xlsx": "data/pack/eu/colza_fr.xlsx",
-   "csvBytes": 36169,
-   "xlsxBytes": 15333
+   "csvBytes": 36369,
+   "xlsxBytes": 15376
   },
   {
    "product": "colza_de",
@@ -2659,13 +2659,13 @@
    "unit": "tonelada",
    "currency": "EUR",
    "frequency": "weekly",
-   "rows": 277,
+   "rows": 278,
    "first": "2021-06-06",
-   "last": "2026-12-13",
+   "last": "2026-12-20",
    "csv": "data/pack/eu/colza_de.csv",
    "xlsx": "data/pack/eu/colza_de.xlsx",
-   "csvBytes": 58483,
-   "xlsxBytes": 20101
+   "csvBytes": 58694,
+   "xlsxBytes": 20144
   },
   {
    "product": "colza_hu",
@@ -3662,13 +3662,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 196,
+   "rows": 197,
    "first": "2022-04-09",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/corderos_ni.csv",
    "xlsx": "data/pack/uk/corderos_ni.xlsx",
-   "csvBytes": 49853,
-   "xlsxBytes": 16172
+   "csvBytes": 50107,
+   "xlsxBytes": 16215
   },
   {
    "product": "gasolina_uk",
@@ -3879,13 +3879,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 258,
+   "rows": 259,
    "first": "2022-01-08",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/novillas_r3_ni.csv",
    "xlsx": "data/pack/uk/novillas_r3_ni.xlsx",
-   "csvBytes": 66879,
-   "xlsxBytes": 18610
+   "csvBytes": 67138,
+   "xlsxBytes": 18657
   },
   {
    "product": "novillas_ni",
@@ -3910,13 +3910,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 258,
+   "rows": 259,
    "first": "2022-01-08",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/novillas_ni.csv",
    "xlsx": "data/pack/uk/novillas_ni.xlsx",
-   "csvBytes": 65494,
-   "xlsxBytes": 18731
+   "csvBytes": 65747,
+   "xlsxBytes": 18779
   },
   {
    "product": "novillos_r3_ni",
@@ -3941,13 +3941,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 258,
+   "rows": 259,
    "first": "2022-01-08",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/novillos_r3_ni.csv",
    "xlsx": "data/pack/uk/novillos_r3_ni.xlsx",
-   "csvBytes": 66884,
-   "xlsxBytes": 18597
+   "csvBytes": 67143,
+   "xlsxBytes": 18645
   },
   {
    "product": "novillos_ni",
@@ -3972,13 +3972,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 258,
+   "rows": 259,
    "first": "2022-01-08",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/novillos_ni.csv",
    "xlsx": "data/pack/uk/novillos_ni.xlsx",
-   "csvBytes": 65491,
-   "xlsxBytes": 18722
+   "csvBytes": 65744,
+   "xlsxBytes": 18771
   },
   {
    "product": "toros_r3_ni",
@@ -4003,13 +4003,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 258,
+   "rows": 259,
    "first": "2022-01-08",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/toros_r3_ni.csv",
    "xlsx": "data/pack/uk/toros_r3_ni.xlsx",
-   "csvBytes": 67662,
-   "xlsxBytes": 18626
+   "csvBytes": 67924,
+   "xlsxBytes": 18675
   },
   {
    "product": "toros_ni",
@@ -4034,13 +4034,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 258,
+   "rows": 259,
    "first": "2022-01-08",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/toros_ni.csv",
    "xlsx": "data/pack/uk/toros_ni.xlsx",
-   "csvBytes": 66265,
-   "xlsxBytes": 18769
+   "csvBytes": 66521,
+   "xlsxBytes": 18820
   },
   {
    "product": "vacas_r3_ni",
@@ -4065,13 +4065,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 258,
+   "rows": 259,
    "first": "2022-01-08",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/vacas_r3_ni.csv",
    "xlsx": "data/pack/uk/vacas_r3_ni.xlsx",
-   "csvBytes": 65347,
-   "xlsxBytes": 18636
+   "csvBytes": 65600,
+   "xlsxBytes": 18684
   },
   {
    "product": "vacas_ni",
@@ -4096,13 +4096,13 @@
    "unit": "kg",
    "currency": "GBP",
    "frequency": "weekly",
-   "rows": 258,
+   "rows": 259,
    "first": "2022-01-08",
-   "last": "2026-12-12",
+   "last": "2026-12-19",
    "csv": "data/pack/uk/vacas_ni.csv",
    "xlsx": "data/pack/uk/vacas_ni.xlsx",
-   "csvBytes": 63937,
-   "xlsxBytes": 18661
+   "csvBytes": 64184,
+   "xlsxBytes": 18710
   },
   {
    "product": "defra_energy_input_index",
