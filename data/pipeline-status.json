@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-26T18:06:00Z",
+ "generatedAt": "2026-12-26T18:24:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -11,13 +11,13 @@
  },
  "global": "error",
  "deploy": {
-  "status": "error",
+  "status": "ok",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 7.8,
-  "prodGeneratedAt": "2026-12-26T09:56:11.070285+00:00",
+  "lagHours": 0.0,
+  "prodGeneratedAt": "2026-12-26T17:45:40.206532+00:00",
   "repoGeneratedAt": "2026-12-26T17:45:40.206532+00:00",
-  "checkedAt": "2026-12-26T18:06:00Z"
+  "checkedAt": "2026-12-26T18:24:00Z"
  },
  "pipelines": [
   {
@@ -127,19 +127,19 @@
     },
     {
      "path": "data/ams-grain-daily.json",
-     "lastChange": "2026-12-26T03:27:52Z"
+     "lastChange": "2026-12-26T18:22:56Z"
     },
     {
      "path": "data/us-fertilizers.json",
-     "lastChange": "2026-12-26T03:27:52Z"
+     "lastChange": "2026-12-26T18:22:56Z"
     }
    ],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-26T03:21:08Z",
-    "durationSec": 411,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51889682739"
+    "startedAt": "2026-12-26T18:14:37Z",
+    "durationSec": 506,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51988212732"
    },
    "recent": {
     "runs": 10,
@@ -2040,9 +2040,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-26T11:47:14Z",
-    "durationSec": 61,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51943222513"
+    "startedAt": "2026-12-26T18:12:58Z",
+    "durationSec": 76,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51988008185"
    },
    "recent": {
     "runs": 10,
@@ -5609,7 +5609,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-26T18:17:00Z",
+   "nextRun": "2026-12-26T21:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5947,7 +5947,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-26T18:10:00Z",
+   "nextRun": "2026-12-26T21:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5998,7 +5998,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-26T17:43:40Z"
+     "lastChange": "2026-12-26T18:09:34Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6545,8 +6545,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51944126009"
    },
    "recent": {
-    "runs": 10,
-    "success": 9,
+    "runs": 9,
+    "success": 8,
     "failed": 1
    },
    "status": "ok",
