@@ -111,6 +111,14 @@
     svg.addEventListener('mousemove', at); svg.addEventListener('touchstart', at, { passive: true }); svg.addEventListener('touchmove', at, { passive: true });
     svg.addEventListener('mouseleave', function () { cr.style.display = 'none'; ro.textContent = t.hover; });
   }
+  /* productos con código propio en el comercio de la UE (scripts/update-eu-trade.py, HS6) */
+  var HSP = { higo: '080420' };
+  var TXT = {
+    es: { h: 'Comercio exterior de higos · {c}', how: 'Higos frescos y secos juntos (código 080420), en valor. Incluye el comercio dentro de la UE y la reexportación.', exp: 'Exportaciones', imp: 'Importaciones', tot: 'Total {y}', more: 'Ver el mapa y la evolución', src: 'Fuente' },
+    en: { h: 'Fig foreign trade · {c}', how: 'Fresh and dried figs together (code 080420), by value. Includes intra-EU trade and re-exports.', exp: 'Exports', imp: 'Imports', tot: 'Total {y}', more: 'See the map and the trend', src: 'Source' },
+    fr: { h: 'Commerce extérieur des figues · {c}', how: 'Figues fraîches et sèches ensemble (code 080420), en valeur. Inclut le commerce intra-UE et les réexportations.', exp: 'Exportations', imp: 'Importations', tot: 'Total {y}', more: 'Voir la carte et l’évolution', src: 'Source' },
+    it: { h: 'Commercio estero dei fichi · {c}', how: 'Fichi freschi e secchi insieme (codice 080420), in valore. Include il commercio intra-UE e le riesportazioni.', exp: 'Esportazioni', imp: 'Importazioni', tot: 'Totale {y}', more: 'Vedi la mappa e l’andamento', src: 'Fonte' }
+  };
   var DOC = null, FILES = {};
   function load() { return DOC || (DOC = get('data/fv-products.json')); }
   function file(f) { return FILES[f] || (FILES[f] = get(f)); }
@@ -147,9 +155,9 @@
       var ref = cc && lat[cc], want = [];
       if (ref) { want.push(ref.series); EU.series.forEach(function (s) { if (s.stage === ref.stage && s.id !== ref.series && want.length < 6) want.push(s.id); }); }
       var isES = cc === 'ES', cropsF = isES && P.crops ? 'data/spain-crops/crops-' + P.crops.group + '.json' : null;
-      return Promise.all(want.map(function (id) { return file('data/eu/fruta/' + id + '.json'); }).concat([isES && P.perc ? file(P.perc.file) : null, cropsF ? file(cropsF) : null, isES ? null : file('data/fv-farm.json'), P.uk ? file('data/uk-fv-stats.json') : null])).then(function (a) {
+      return Promise.all(want.map(function (id) { return file('data/eu/fruta/' + id + '.json'); }).concat([isES && P.perc ? file(P.perc.file) : null, cropsF ? file(cropsF) : null, isES ? null : file('data/fv-farm.json'), P.uk ? file('data/uk-fv-stats.json') : null, HSP[P.id] && cc ? file('data/views/trade-products/' + cc + '.json') : null])).then(function (a) {
         var t = T[lg], F = mk(lg), nm = P.name[lg] || P.name.es, h = '', binds = [], cN = cc ? cname(cc, lg) : '';
-        var docs = a.slice(0, want.length), pf = a[want.length], CR = a[want.length + 1], FM = a[want.length + 2]; var UKD = a[want.length + 3];
+        var docs = a.slice(0, want.length), pf = a[want.length], CR = a[want.length + 1], FM = a[want.length + 2]; var UKD = a[want.length + 3], TRD = a[want.length + 4];
         // 1) precio semanal y comparación entre países
         if (ref) {
           var series = docs.map(function (d, i) { return { d: d, meta: EU.series.filter(function (s) { return s.id === want[i]; })[0] }; }).filter(function (x) { return x.d && x.meta; })
@@ -215,6 +223,20 @@
           }
           var fsrc = fm ? [fm.idx && fm.idx.src === 'insee' ? '<a href="https://www.insee.fr/fr/statistiques/serie/liste-series/IPAGRI-BASE-2020" target="_blank" rel="noopener noreferrer">' + esc(t.sINSEE) + '</a>' : '', (fm.idx && fm.idx.src === 'eurostat') || fm.abs ? '<a href="https://ec.europa.eu/eurostat/databrowser/view/apri_ap_crpouta/default/table" target="_blank" rel="noopener noreferrer">' + esc(t.sEST) + '</a>' : ''].filter(Boolean).join('; ') : '';
           h += '<section class="di-card ps-rm wp-card gb-card vg-card"><h2 class="ps-rm-h">' + esc(t.farm.replace('{c}', cN)) + '</h2>' + (fh || '<p class="di-movers-hint" style="margin:0">' + esc(t.fNone.replace('{c}', cN)) + '</p>') + (fsrc ? '<p class="di-field-hint" style="margin:10px 0 0">' + esc(t.src) + ' ' + fsrc + '</p>' : '') + '</section>';
+        }
+        // 2c) comercio exterior del país elegido (Comext, solo países de la UE y productos con código propio)
+        if (TRD && TRD.reporters && TRD.reporters[cc] && TRD.reporters[cc][HSP[P.id]]) {
+          var TK = TRD.reporters[cc][HSP[P.id]], ty = TRD.years, ti = ty.length - 1, tx2 = TXT[lg] || TXT.es;
+          var pn = function (c) { var i2 = c === 'EL' ? 'GR' : c === 'UK' ? 'GB' : c, n = cname(i2, lg); if (n !== i2) return n; try { return new Intl.DisplayNames([LOC[lg]], { type: 'region' }).of(i2) || n; } catch (e) { return n; } };
+          var me = function (v) { return F.n(v, v >= 100 ? 0 : v >= 1 ? 1 : 2) + ' M€'; };
+          var side = function (dir) {
+            var x = TK[dir]; if (!x || !x.world || x.world[ti] == null) return '';
+            var v = x.world[ti], pv = x.world[ti - 1], ps = (x.partners || []).filter(function (p3) { return p3.v && p3.v[ti] > 0; }).slice(0, 5);
+            return '<div class="di-info-card-title gb-sub">' + esc(tx2[dir]) + '</div><div class="di-info-stat-list" style="max-width:640px">' + row(tx2.tot.replace('{y}', ty[ti]), '<b>' + me(v) + '</b>' + (pv ? ' · ' + ty[ti - 1] + ': ' + me(pv) + pct(v, pv, F) : '')) +
+              ps.map(function (p3, j) { return row((['🥇', '🥈', '🥉'][j] || (j + 1) + '.') + ' ' + esc(pn(p3.c)), me(p3.v[ti])); }).join('') + '</div>';
+          };
+          h += '<section class="di-card ps-rm wp-card gb-card vg-card"><details class="vg-trade"><summary><h2 class="ps-rm-h" style="display:inline">' + esc(tx2.h.replace('{c}', cN)) + '</h2></summary><p class="di-field-hint" style="margin:8px 0 0">' + esc(tx2.how) + '</p>' + side('exp') + side('imp') +
+            '<p style="margin:10px 0 0"><a href="comercio-pais.html?c=' + cc + '&p=' + HSP[P.id] + '">' + esc(tx2.more) + '</a></p><p class="di-movers-hint" style="margin:8px 0 0">' + esc(tx2.src) + ': <a href="https://ec.europa.eu/eurostat/web/international-trade-in-goods" target="_blank" rel="noopener noreferrer">Eurostat, Comext</a></p></details></section>';
         }
         // 3) dónde se cultiva (MAPA, por provincia)
         if (isES && CR && CR.campaigns && P.crops) {
