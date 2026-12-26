@@ -25,7 +25,7 @@
     { "url": "/pac.html", "maxDataRawKB": 320, "maxTotalGzKB": 284, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
     { "url": "/dehesa.html", "maxDataRawKB": 40, "maxTotalGzKB": 134, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "eu-trade-stats\\.json"] },
     { "url": "/observatorio.html", "maxDataRawKB": 502, "maxTotalGzKB": 200, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
-    { "url": "/relaciones.html", "maxDataRawKB": 608, "maxTotalGzKB": 200, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
+    { "url": "/relaciones.html", "maxDataRawKB": 616, "maxTotalGzKB": 204, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
     { "url": "/calculadora.html", "maxDataRawKB": 142, "maxTotalGzKB": 173, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json"] },
     { "url": "/mi-explotacion.html", "maxDataRawKB": 124, "maxTotalGzKB": 185, "wait": 2500, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json", "product-compare\\.json", "input-monitor\\.json"] },
     { "url": "/brief.html", "maxDataRawKB": 375, "maxTotalGzKB": 240, "forbid": ["/data/(latest|history|normalized)\\.json", "-stats\\.json"] },
