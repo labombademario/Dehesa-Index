@@ -1,0 +1,27 @@
+# Estado del proyecto (al 26-dic-2026)
+
+Resumen técnico para retomar el trabajo. Este repositorio es público: aquí no van datos personales, cuentas, claves ni planes comerciales.
+
+## Qué es
+dehesaindex.com: precios y estadísticas agrarias de Europa, EE. UU. y otros países. Sitio estático (ES5, sin build), datos en `data/` actualizados por GitHub Actions, en es/en/fr/it. App iOS/Android en `dehesa-index-app` (Expo).
+
+## Reglas
+Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página ni más páginas en masa por ahora (desde el 22-dic).
+
+## Hecho recientemente
+- Páginas de región: resumen, cuatro cifras y peso del campo en Europa (22 y 25-dic).
+- Fichas de datos flojas y denominaciones sin grupo de productores: `noindex` y fuera del sitemap (22-dic).
+- Buscador: lugares y cifras, más tipos de pregunta, seguimiento de conversación, erratas, comparar países, cuentas del agricultor, calendario de siembra, focos de enfermedades (ADIS) y tiempo por pueblo (24 y 25-dic).
+- Buscador en inglés, francés e italiano: `js/answers-lang.js` (26-dic).
+- Buscador: preguntas libres en inglés y datos de país desde Eurostat y `country-macro.json` (PIB, paro, inflación, deuda, peso del campo, sequía), cultivos por provincia y más productos: `js/answers-eu.js` (26-dic). Banco de prueba en inglés de 15.192 preguntas generadas: 8.141 con datos (antes 7.007 en la misma batería, antes de este cambio). Pruebas fijas: `scripts/answers-cases*.json`.
+- App: buscador al día con la web (26-dic). Sin probar en un dispositivo.
+
+## Pendiente
+- Nueva compilación de la app (Xcode y TestFlight) y prueba en iPhone.
+- App: `npx expo lint` no tiene configuración en el repo; al generarla salen más de 1.400 avisos sin revisar.
+- Fallo conocido: «precio del cerdo en Francia» y después «¿y hace un año?» responde con carne picada de vacuno.
+- Sin respuesta todavía en el buscador: inflación de alimentos por país, ranking de patata en la UE, gasóleo más barato de Europa; la carne de ave mensual solo llega a dic-2023.
+- Cattle on Feed, rendimientos por condado y calendario oficial: faltan las direcciones de NASS y WASDE.
+
+## Propuesto, sin aprobar
+- Atajos de Siri en la app (`expo-app-intents`; requiere actualizar de Expo 57 a 58). En Gemini, AppFunctions sigue en vista previa (consultado el 26-dic).
