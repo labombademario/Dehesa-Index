@@ -40,6 +40,44 @@
       return '<p class="di-field-hint" style="margin:8px 0">' + esc(t.prodHow) + ' ' + esc(t.code.replace('{k}', c.code)) + (NOTE[pid] ? esc(t.also) : '') + '.</p><div class="di-info-stat-list" style="max-width:640px">' + h.join('') + '</div>' + src(t, d.source.url, d.source.name);
     });
   }
+  /* vista simple: solo siembra y cosecha, en los meses principales (al menos el 10 % del total, o la mitad del mes punta si va muy repartido) */
+  var CS = {
+    es: { s: 'siembra', h: 'cosecha', S: 'Se siembra', H: 'Se cosecha', now: 'Ahora, en {m}:', none: 'no es mes principal de siembra ni de cosecha.', how: 'Meses principales de cada labor. El reparto completo, con la floración, está debajo.' },
+    en: { s: 'sowing', h: 'harvest', S: 'Sowing', H: 'Harvest', now: 'Now, in {m}:', none: 'not a main month for sowing or harvest.', how: 'Main months for each task. The full breakdown, including flowering, is below.' },
+    fr: { s: 'semis', h: 'récolte', S: 'On sème', H: 'On récolte', now: 'En ce moment, en {m} :', none: 'ce n’est pas un mois principal de semis ni de récolte.', how: 'Mois principaux de chaque travail. La répartition complète, avec la floraison, est ci-dessous.' },
+    it: { s: 'semina', h: 'raccolta', S: 'Si semina', H: 'Si raccoglie', now: 'Ora, a {m}:', none: 'non è un mese principale di semina né di raccolta.', how: 'Mesi principali di ogni lavoro. La ripartizione completa, con la fioritura, è sotto.' }
+  };
+  function mainMonths(o) {
+    var mx = 0, i, out = []; if (!o) return out;
+    for (i = 1; i <= 12; i++) if ((o[i] || 0) > mx) mx = o[i];
+    for (i = 1; i <= 12; i++) out[i] = mx > 0 && (o[i] || 0) >= Math.min(10, mx / 2);
+    return out;
+  }
+  function calSimple(list, lg) {
+    var c = CS[lg], cur = new Date().getMonth() + 1, now = { s: [], h: [] }, any = false;
+    var bars = list.map(function (crop) {
+      var p = crop.places.ES, m = { s: mainMonths(p.s), h: mainMonths(p.h) }, i, over = false;
+      if (!m.s.length && !m.h.length) return '';
+      any = true;
+      for (i = 1; i <= 12; i++) if (m.s[i] && m.h[i]) over = true;
+      var segs = ['s', 'h'].map(function (k) {
+        if (m[k][cur]) now[k].push(crop.name);
+        var h = '', a = 0, j;
+        for (j = 1; j <= 13; j++) {
+          if (j < 13 && m[k][j]) { if (!a) a = j; }
+          else if (a) { h += '<span class="cs-' + k + '" style="grid-row:' + (over && k === 'h' ? 2 : 1) + ';grid-column:' + a + '/' + j + '" title="' + esc(c[k]) + '">' + (j - a > 1 ? esc(c[k]) : '<span class="visually-hidden">' + esc(c[k]) + '</span>') + '</span>'; a = 0; }
+        }
+        return h;
+      }).join('');
+      return (list.length > 1 ? '<div style="font-weight:700;font-size:13.5px;margin-bottom:3px">' + esc(crop.name) + '</div>' : '') + '<div class="cs-bar">' + segs + '</div>';
+    }).join('');
+    if (!any) return '';
+    var mName = new Date(Date.UTC(2000, cur - 1, 1)).toLocaleDateString(LOC[lg], { month: 'long', timeZone: 'UTC' });
+    var line = function (k) { return now[k].length ? '<div><span class="cs-chip cs-' + k + '">' + esc(c[k.toUpperCase()]) + '</span> ' + (list.length > 1 ? esc(now[k].join(', ')) : '') + '</div>' : ''; };
+    var months = ''; for (var n = 1; n <= 12; n++) months += '<span' + (n === cur ? ' class="cs-cur"' : '') + '>' + esc(new Date(Date.UTC(2000, n - 1, 1)).toLocaleDateString(LOC[lg], { month: 'narrow', timeZone: 'UTC' }).toUpperCase()) + '</span>';
+    return '<div class="cs-now"><b>' + esc(c.now.replace('{m}', mName)) + '</b>' + (line('s') + line('h') || '<span>' + esc(c.none) + '</span>') + '</div>' +
+      '<div class="cs-months" aria-hidden="true">' + months + '</div>' + bars + '<p class="di-field-hint" style="margin:4px 0 12px">' + esc(c.how) + '</p>';
+  }
   function cal(pid, cc, lg) {
     var t = T[lg];
     return get('data/es-crop-calendar.json').then(function (d) {
@@ -54,7 +92,7 @@
         return rows ? (list.length > 1 ? '<div style="font-weight:700;font-size:13.5px;margin:10px 0 4px">' + esc(c.name) + '</div>' : '') + '<div style="overflow-x:auto" tabindex="0"><table style="border-collapse:collapse;width:100%;table-layout:auto"><tr><td></td>' + mon.map(function (x) { return '<th scope="col" style="font-size:10px;font-weight:600">' + esc(x.charAt(0).toUpperCase()) + '</th>'; }).join('') + '</tr>' + rows + '</table></div>' : '';
       }).join('');
       if (!h) return '<p class="di-movers-hint">' + esc(t.none) + '</p>';
-      return '<p class="di-field-hint" style="margin:8px 0">' + esc(t.calHow.replace('{c}', d.campaign)) + ' (%).</p>' + h + src(t, d.url, 'MAPA');
+      return '<p class="di-field-hint" style="margin:8px 0">' + esc(t.calHow.replace('{c}', d.campaign)) + ' (%).</p>' + calSimple(list, lg) + h + src(t, d.url, 'MAPA');
     });
   }
   function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }

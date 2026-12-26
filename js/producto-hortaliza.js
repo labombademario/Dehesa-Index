@@ -165,7 +165,8 @@
           if (x) {
             h += '<div class="di-info-stat-list" style="max-width:680px">' + row(t.nowWk.replace('{p}', nm).replace('{c}', cN).replace('{v}', vname(ref.variant, lg)).replace('{s}', sname(ref.stage, lg)).replace('{d}', F.day(x[0])), '<b>' + F.n(x[1], 2) + ' ' + t.perKg + '</b>') +
               (w ? row(t.w1, F.n(w[1], 2) + ' ' + t.perKg + pct(x[1], w[1], F)) : '') + (y ? row(t.y1, F.n(y[1], 2) + ' ' + t.perKg + pct(x[1], y[1], F)) : '') + '</div>' +
-              (stale ? '<p class="sw-warn" style="margin:8px 0 0">' + esc(t.last.replace('{d}', F.day(x[0]))) + '</p>' : '');
+              (stale ? '<p class="sw-warn" style="margin:8px 0 0">' + esc(t.last.replace('{d}', F.day(x[0]))) + '</p>' : '') +
+              (window.DIPriceView ? window.DIPriceView.html(R.map(function (q3) { return { ts: Date.parse(q3[0]), v: q3[1] }; }), lg, function (v) { return F.n(v, 2); }) : '');
           }
           h += '<p class="di-movers-hint" style="margin:8px 0 0">' + esc(t.nowHow) + '</p>';
           var ec = chart(series.map(function (s, i) { return { P: s.P, cls: ['t', 'r', 'w'][i], lab: s.lab }; }), ST.from, t, F, 'vg-ech', t.chE.replace('{c}', cN), '€/kg', [[2005, t.all], [2021, '2021'], [2024, '2024']]);

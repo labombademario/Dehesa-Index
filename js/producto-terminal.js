@@ -314,6 +314,7 @@
     return '<div class="di-card pt-card"><div class="pt-k">' + esc(mk || reg(o.region)) + (isIndex && !mk ? ' · ' + esc(UL.index_2020_100) : '') + '</div>' + (mk && !isIndex ? '<div class="pt-sub" style="margin:0 0 4px">' + esc(({ es: 'Conjunto de datos: ', en: 'Dataset: ', fr: 'Jeu de données : ', it: 'Insieme di dati: ' })[LANGS[li()]] + reg(o.region)) + '</div>' : '') + idHtml(o) +
       '<div class="pt-v">' + (isIndex ? esc(nf(o.value, 1)) + ' <small>2020 = 100</small>' : esc(nf(o.value, Math.abs(o.value) >= 100 ? 0 : 2, o.unit === 'litro' ? 3 : 2)) + ' <small>' + esc(o.currency + '/' + (UL[o.unit] || o.unit)) + '</small>') + '</div>' +
       '<div class="pt-sub">' + freshBadge(o) + ' ' + esc(t('asOf')) + ' ' + esc(dstr(o.observationDate)) + (typeof o.changePct === 'number' ? ' · ' + chg(o.changePct) + ' ' + esc(t('vsPrev')) : '') + '</div>' + (isIndex ? '' : dueLine(o)) +
+      (isIndex ? '' : '<div data-pv="' + esc(obsKey(o)) + '"></div>') +
       (ci(o.sourceId, { period: o.observationDate, pub: o.publicationDate }) || '<div class="pt-sub">' + esc(t('source')) + ': ' + esc(srcName(o.sourceId)) + '</div>') +
       (extra ? '<button type="button" class="pt-exp" data-exp="1" aria-expanded="false">' + esc(t('moreD')) + '</button><div class="pt-extra">' + extra + '</div>' : '') + '</div>';
   }
@@ -351,6 +352,18 @@
         CTX.hist[obsKey(o)] = (d.history || []).map(function (h) { var ts = window.DehesaChart.histTs(h); return { ts: ts, v: h.value }; }).filter(function (x) { return isFinite(x.ts) && typeof x.v === 'number'; }).sort(function (a, b) { return a.ts - b.ts; });
       }, function () { CTX.hist[obsKey(o)] = []; });
     }));
+  }
+  // donde esta cada precio y sus ultimos 12 meses (js/price-view.js), con el historico propio de cada mercado
+  function fillPv() {
+    if (!window.DIPriceView) return;
+    var ctx = CTX, lg = LANGS[li()];
+    loadHist().then(function () {
+      if (ctx !== CTX) return;
+      Array.prototype.forEach.call(document.querySelectorAll('[data-pv]'), function (el) {
+        var k = el.getAttribute('data-pv'), o = ctx.inst.filter(function (x) { return obsKey(x) === k; })[0]; if (!o) return;
+        el.innerHTML = window.DIPriceView.html(ctx.hist[k], lg, function (v) { return nf(v, Math.abs(v) >= 100 ? 0 : 2, o.unit === 'litro' ? 3 : 2); });
+      });
+    });
   }
   var RANGE_M = { '6m': 6, '1y': 12, '3y': 36, '5y': 60, max: 0 };
   function ymOf(ts) { return new Date(ts).toISOString().slice(0, 7); }
@@ -772,6 +785,7 @@
       '<section class="pt-sec" id="pt-alerts"><div class="di-movers-head-row"><h2>' + esc(t('alerts')) + '</h2><span class="di-movers-hint">' + esc(t('alertsHint')) + '</span></div><div id="pt-follow">' + followHtml() + '</div></section>' +
       CUR.map(secHtml).join('') + (window.DIProductExtra ? window.DIProductExtra.html(CTX.pid, ctCountry(), LANGS[li()]) : '') + legacy + '<section class="pt-sec" id="pt-sources"><div class="di-movers-head-row"><h2>' + esc(t('sources')) + '</h2></div>' + htmlSources() + '</section></div>';
     if (window.DIProductExtra) window.DIProductExtra.bind(el);
+    fillPv();
     CUR.forEach(function (b) { if (BLK[b.id] && BLK[b.id].done) paint(b); else if (BLK[b.id] && BLK[b.id].err) { BLK[b.id] = null; } });
     observe(); ctxSpy();
     var lb = document.getElementById('pt-legacy-btn');
