@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25",
+ "generatedAt": "2026-12-26",
  "policy": "Solo fuentes con veredicto comercial apto o con condiciones (data/commercial-summary.json). Sin estimaciones ni relleno.",
  "columns": [
   "product_key",
@@ -18,7 +18,7 @@
  "summary": {
   "files": 210,
   "excluded": 0,
-  "rows": 77039
+  "rows": 77040
  },
  "files": [
   {
@@ -789,12 +789,12 @@
    "currency": "USD",
    "frequency": "weekly",
    "rows": 104,
-   "first": "2024-12-27",
-   "last": "2026-12-18",
+   "first": "2025-01-03",
+   "last": "2026-12-25",
    "csv": "data/pack/us/leche_polvo.csv",
    "xlsx": "data/pack/us/leche_polvo.xlsx",
    "csvBytes": 18031,
-   "xlsxBytes": 11705
+   "xlsxBytes": 11699
   },
   {
    "product": "lenteja",
@@ -1377,13 +1377,13 @@
    "unit": "ton_corta",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 54,
+   "rows": 55,
    "first": "2024-11-29",
-   "last": "2026-12-11",
+   "last": "2026-12-25",
    "csv": "data/pack/us/urea.csv",
    "xlsx": "data/pack/us/urea.xlsx",
-   "csvBytes": 8319,
-   "xlsxBytes": 9299
+   "csvBytes": 8470,
+   "xlsxBytes": 9342
   },
   {
    "product": "vaca",

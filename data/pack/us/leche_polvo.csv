@@ -1,5 +1,4 @@
 ﻿product_key,product,market,date,value,unit,currency,frequency,source,license,attribution
-leche_polvo,Leche desnatada en polvo,US,2024-12-27,1.405,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 leche_polvo,Leche desnatada en polvo,US,2025-01-03,1.405,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 leche_polvo,Leche desnatada en polvo,US,2025-01-10,1.405,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 leche_polvo,Leche desnatada en polvo,US,2025-01-17,1.395,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
@@ -103,3 +102,4 @@ leche_polvo,Leche desnatada en polvo,US,2026-11-27,2.065,lb,USD,weekly,USDA AMS 
 leche_polvo,Leche desnatada en polvo,US,2026-12-04,2.065,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 leche_polvo,Leche desnatada en polvo,US,2026-12-11,2.055,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
 leche_polvo,Leche desnatada en polvo,US,2026-12-18,2.085,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
+leche_polvo,Leche desnatada en polvo,US,2026-12-25,2.045,lb,USD,weekly,USDA AMS Market News (MARS API),US-PD,Source: U.S. Department of Agriculture (AMS Market News (MARS))
