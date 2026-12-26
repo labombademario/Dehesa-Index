@@ -75,7 +75,7 @@
     ['ternera', 'veal', 'veau,veaux', 'vitello,vitelli'],
     ['vacuno', 'beef,cattle,beef cattle,beef meat', 'boeuf,bovins,viande bovine', 'manzo,bovini,carne bovina'],
     ['pollo', 'chicken,chickens,broilers,broiler,poultry', 'poulet,poulets,volaille', 'pollo,polli'],
-    ['pavo', 'turkey meat,turkeys', 'dinde,dindes', 'tacchino,tacchini'],
+    ['pavo', 'turkeymeat,turkeys', 'dinde,dindes', 'tacchino,tacchini'],
     ['conejo', 'rabbit,rabbits', 'lapin,lapins', 'coniglio,conigli'],
     ['cabrito', 'kid goat,kid goats,goat kid,goat kids', 'chevreau,chevreaux', 'capretto,capretti'],
     ['huevos', 'eggs,egg', 'oeufs,oeuf', 'uova,uovo'],
@@ -96,18 +96,18 @@
   ];
   /* país en español | inglés | francés | italiano */
   var C = [
-    ['España', 'spain', 'espagne', 'spagna'], ['Francia', 'france', 'france', 'francia'], ['Italia', 'italy', 'italie', 'italia'],
-    ['Alemania', 'germany', 'allemagne', 'germania'], ['Estados Unidos', 'united states of america,united states,usa,us,u s,america', 'etats unis', 'stati uniti,usa'],
-    ['Polonia', 'poland', 'pologne', 'polonia'], ['Portugal', 'portugal', 'portugal', 'portogallo'], ['Reino Unido', 'united kingdom,great britain,britain,uk', 'royaume uni', 'regno unito'],
-    ['Canadá', 'canada', 'canada', 'canada'], ['Australia', 'australia', 'australie', 'australia'], ['Países Bajos', 'netherlands,holland', 'pays bas', 'paesi bassi,olanda'],
-    ['Bélgica', 'belgium', 'belgique', 'belgio'], ['Irlanda', 'ireland', 'irlande', 'irlanda'], ['Austria', 'austria', 'autriche', 'austria'], ['Dinamarca', 'denmark', 'danemark', 'danimarca'],
-    ['Suecia', 'sweden', 'suede', 'svezia'], ['Finlandia', 'finland', 'finlande', 'finlandia'], ['Grecia', 'greece', 'grece', 'grecia'], ['Hungría', 'hungary', 'hongrie', 'ungheria'],
-    ['Rumanía', 'romania', 'roumanie', 'romania'], ['Bulgaria', 'bulgaria', 'bulgarie', 'bulgaria'], ['Chequia', 'czechia,czech republic', 'tchequie', 'cechia,repubblica ceca'],
-    ['Eslovaquia', 'slovakia', 'slovaquie', 'slovacchia'], ['Eslovenia', 'slovenia', 'slovenie', 'slovenia'], ['Croacia', 'croatia', 'croatie', 'croazia'], ['Lituania', 'lithuania', 'lituanie', 'lituania'],
-    ['Letonia', 'latvia', 'lettonie', 'lettonia'], ['Estonia', 'estonia', 'estonie', 'estonia'], ['China', 'china', 'chine', 'cina'], ['Brasil', 'brazil', 'bresil', 'brasile'],
-    ['Argentina', 'argentina', 'argentine', 'argentina'], ['México', 'mexico', 'mexique', 'messico'], ['Marruecos', 'morocco', 'maroc', 'marocco'], ['Japón', 'japan', 'japon', 'giappone'],
-    ['Ucrania', 'ukraine', 'ukraine', 'ucraina'], ['Rusia', 'russia', 'russie', 'russia'], ['India', 'india', 'inde', 'india'], ['Turquía', 'turkey,turkiye', 'turquie', 'turchia'],
-    ['Nueva Zelanda', 'new zealand', 'nouvelle zelande', 'nuova zelanda'], ['Unión Europea', 'european union,europe,eu', 'union europeenne,europe,ue', 'unione europea,europa,ue']
+    ['España', 'spain,spanish', 'espagne', 'spagna'], ['Francia', 'france,french', 'france', 'francia'], ['Italia', 'italy,italian', 'italie', 'italia'],
+    ['Alemania', 'germany,german', 'allemagne', 'germania'], ['Estados Unidos', 'united states of america,united states,usa,us,u s,america,stateside', 'etats unis', 'stati uniti,usa'],
+    ['Polonia', 'poland,polish', 'pologne', 'polonia'], ['Portugal', 'portugal,portuguese', 'portugal', 'portogallo'], ['Reino Unido', 'united kingdom,great britain,britain,uk,british', 'royaume uni', 'regno unito'],
+    ['Canadá', 'canada,canadian', 'canada', 'canada'], ['Australia', 'australia,australian', 'australie', 'australia'], ['Países Bajos', 'netherlands,holland,dutch', 'pays bas', 'paesi bassi,olanda'],
+    ['Bélgica', 'belgium,belgian', 'belgique', 'belgio'], ['Irlanda', 'ireland,irish', 'irlande', 'irlanda'], ['Austria', 'austria,austrian', 'autriche', 'austria'], ['Dinamarca', 'denmark,danish', 'danemark', 'danimarca'],
+    ['Suecia', 'sweden,swedish', 'suede', 'svezia'], ['Finlandia', 'finland,finnish', 'finlande', 'finlandia'], ['Grecia', 'greece,greek', 'grece', 'grecia'], ['Hungría', 'hungary,hungarian', 'hongrie', 'ungheria'],
+    ['Rumanía', 'romania,romanian', 'roumanie', 'romania'], ['Bulgaria', 'bulgaria,bulgarian', 'bulgarie', 'bulgaria'], ['Chequia', 'czechia,czech republic,czech', 'tchequie', 'cechia,repubblica ceca'],
+    ['Eslovaquia', 'slovakia,slovak', 'slovaquie', 'slovacchia'], ['Eslovenia', 'slovenia,slovenian', 'slovenie', 'slovenia'], ['Croacia', 'croatia,croatian', 'croatie', 'croazia'], ['Lituania', 'lithuania,lithuanian', 'lituanie', 'lituania'],
+    ['Letonia', 'latvia,latvian', 'lettonie', 'lettonia'], ['Estonia', 'estonia,estonian', 'estonie', 'estonia'], ['China', 'china,chinese', 'chine', 'cina'], ['Brasil', 'brazil,brazilian', 'bresil', 'brasile'],
+    ['Argentina', 'argentina,argentinian,argentine', 'argentine', 'argentina'], ['México', 'mexico,mexican', 'mexique', 'messico'], ['Marruecos', 'morocco,moroccan', 'maroc', 'marocco'], ['Japón', 'japan', 'japon', 'giappone'],
+    ['Ucrania', 'ukraine,ukrainian', 'ukraine', 'ucraina'], ['Rusia', 'russia', 'russie', 'russia'], ['India', 'india', 'inde', 'india'], ['Turquía', 'turkey,turkiye,turkish', 'turquie', 'turchia'],
+    ['Nueva Zelanda', 'new zealand', 'nouvelle zelande', 'nuova zelanda'], ['Unión Europea', 'european union,europe,eu,european', 'union europeenne,europe,ue', 'unione europea,europa,ue']
   ];
   var IX = { en: 1, fr: 2, it: 3 };
 
@@ -210,11 +210,11 @@
   add(EN, 'dónde se produce más {P}', 'P', ['where (?:is|are) (?:the )?most ' + p + ' (?:produced|grown)', 'who (?:produces|grows) (?:the )?most ' + p, 'where (?:is|are) ' + P_ + ' (?:produced|grown)', '(?:top|biggest|largest|main|leading) ' + p + ' (?:producers?|producing (?:countries|regions|areas))', '(?:which|what) (?:country|region|countries|regions) (?:produces?|grows?) (?:the )?most ' + p, 'which are the (?:biggest|largest|main|top) ' + p + ' producers']);
   add(EN, 'superficie de {P} en {L}', 'PL', ['(?:' + W + ' )?(?:the )?(?:area|acreage|hectares|hectarage) (?:of|under|planted (?:to|with)|sown (?:to|with)) ' + P_ + ' ' + L, '(?:' + W + ' )?(?:the )?' + p + ' (?:area|acreage|hectares|planted area|growing area|grove area) ' + L,
     'how many (?:hectares|acres) of ' + p + ' (?:are there |are planted |are grown )?' + L, 'how many (?:hectares|acres) of ' + p + ' (?:does|did) zzl(\\d) (?:grow|plant|have)']);
+  add(EN, 'rendimiento de {P} en {L}', 'PL', ['(?:' + W + ' )?(?:the )?' + p + ' (?:yields?|yield per hectare|productivity) ' + L, '(?:' + W + ' )?(?:the )?(?:average )?yields? (?:of|for) ' + P_ + ' ' + L, L + ' ' + p + ' yields?', 'how much ' + p + ' (?:does|do) (?:a|one) hectare (?:produce|give|yield) ' + L]);
+  add(EN, 'producción de carne de {P} en {L}', 'PL', ['(?:' + W + ' )?(?:the )?' + p + ' meat (?:production|output) ' + L, 'how much ' + p + ' meat (?:does|did) (?:the )?zzl(\\d) produce', 'how much ' + p + ' meat (?:is|was) produced ' + L]);
   add(EN, 'cuántas {A} hay en {L}', 'AL', [
     'how many ' + a + ' (?:are there|are|live|are kept|are raised) ' + L, 'how many ' + a + ' (?:does|did) zzl(\\d) (?:have|keep|raise)', 'how many ' + a + ' ' + L,
     '(?:' + W + ' )?(?:the )?number of ' + a + ' ' + L, '(?:' + W + ' )?(?:the )?' + a + ' (?:population|herd|census|numbers|inventory|headcount|count|flock) ' + L, L + ' ' + a + ' (?:population|herd|census|numbers)']);
-  add(EN, 'exportaciones de pollo de {L}', 'PL', ['turkey meat exports (?:from |of |by )?(?:the )?zzl(\\d)']);
-  add(EN, 'importaciones de pollo de {L}', 'PL', ['turkey meat imports (?:into |to |of |by )?(?:the )?zzl(\\d)']);
   add(EN, 'exportaciones de {P} de {L}', 'PL', [
     '(?:' + W + ' )?(?:the )?' + p + ' exports (?:from |of |by )?(?:the )?zzl(\\d)', '(?:' + W + ' )?(?:the )?exports of ' + P_ + ' (?:from |by )(?:the )?zzl(\\d)', L + ' ' + p + ' exports',
     'how much ' + p + ' (?:does|did) (?:the )?zzl(\\d) export', 'how much ' + p + ' (?:is|was) exported (?:from|by) (?:the )?zzl(\\d)', '(?:who|where) does (?:the )?zzl(\\d) (?:export|sell) (?:its )?' + p + ' to', '(?:where|who) (?:does|do) (?:the )?zzl(\\d) export (?:its )?' + p + '(?: to)?']);
@@ -268,7 +268,7 @@
   add(FR, 'dónde se produce más {P}', 'P', ['ou (?:produit on|est produit) le plus ' + P_, 'ou produit on le plus de ' + p]);
   add(FR, 'superficie de {P} en {L}', 'PL', ['(?:la )?surface (?:de |d |des )?' + P_ + ' ' + L]);
   add(FR, 'cuántas {A} hay en {L}', 'AL', ['combien (?:de |d )' + a + ' (?:y a t il |il y a )?' + L, '(?:le )?nombre (?:de |d )' + a + ' ' + L, '(?:le )?cheptel (?:de |d )?' + a + ' ' + L]);
-  add(FR, 'exportaciones de {P} de {L}', 'PL', ['(?:les )?exportations ' + P_ + ' (?:de |d |des |du )?zzl(\\d)']);
+  add(FR, 'exportaciones de {P} de {L}', 'PL', ['(?:les )?exportations ' + P_ + ' (?:de la |de l |de |d |des |du |en |au |aux )?zzl(\\d)']);
   add(FR, 'importaciones de {P} de {L}', 'PL', ['(?:les )?importations ' + P_ + ' (?:de |d |des |du |en |au |aux )?zzl(\\d)']);
   add(FR, 'cuánto son {n} toneladas de {P}', 'nP', ['combien font (\\d+) tonnes ' + P_]);
   add(FR, 'cuánto cuestan {n} toneladas de {P}', 'nP', ['combien coutent (\\d+) tonnes ' + P_]);
@@ -278,13 +278,13 @@
   add(FR, 'aranceles del {P}', 'P', ['(?:droits de douane|tarifs douaniers) (?:sur )?' + P_]);
   add(FR, 'quién compra {P}', 'P', ['qui achete ' + P_]);
   [['embalses', '(?:barrages|reservoirs|retenues)'], ['sequía', 'secheresse'], ['ayudas PAC', '(?:aides pac|aides de la pac)'], ['renta agraria', 'revenu agricole'], ['seguro agrario', '(?:assurance recolte|assurance agricole)'], ['mataderos', 'abattoirs'], ['lecherías', 'laiteries'], ['cooperativas', 'cooperatives'], ['denominaciones de origen', 'appellations d origine'],
-    ['población', 'population'], ['paro', 'chomage'], ['PIB', 'pib'], ['peso del campo', 'poids de l agriculture'], ['inflación de alimentos', 'inflation alimentaire'], ['tipo de interés agrario', 'taux d interet agricole'], ['alquiler de tierras', '(?:fermage|loyer des terres)']].forEach(function (x) {
-    add(FR, x[0] === 'denominaciones de origen' || x[0] === 'PIB' ? x[0] + ' de {L}' : x[0] + ' en {L}', 'L', ['(?:les |la |le |l )?' + x[1] + ' (?:de |d |des |du )?' + L, '(?:les |la |le |l )?' + x[1] + ' (?:de |d |des |du )?zzl(\\d)']);
+    ['población', 'population'], ['paro', 'chomage'], ['PIB', 'pib'], ['peso del campo', 'poids de l agriculture'], ['inflación de alimentos', 'inflation alimentaire'], ['tipo de interés agrario', 'taux d interet agricole'], ['alquiler de tierras', '(?:fermage|loyer des terres)'], ['inflación', 'inflation'], ['deuda pública', 'dette(?: publique)?'], ['sequía', '(?:secheresse|y a t il une secheresse)']].forEach(function (x) {
+    add(FR, x[0] === 'denominaciones de origen' || x[0] === 'PIB' ? x[0] + ' de {L}' : x[0] + ' en {L}', 'L', ['(?:les |la |le |l )?' + x[1] + ' (?:de la |de l |de |d |des |du |en |au |aux )?' + L, '(?:les |la |le |l )?' + x[1] + ' (?:de la |de l |de |d |des |du |en |au |aux )?zzl(\\d)']);
   });
   add(FR, 'cuánto ha llovido en {L}', 'L', ['combien (?:a t il )?plu ' + L, '(?:pluie|pluviometrie|precipitations) ' + L]);
   add(FR, 'cuánto vale una hectárea en {L}', 'L', ['(?:combien vaut|prix d) (?:un )?hectare ' + L]);
   add(FR, 'cuándo se paga la PAC en {L}', 'L', ['quand la pac est elle payee ' + L]);
-  add(FR, 'noticias de {L}', 'L', ['(?:actualites|nouvelles) (?:de |d |des |du )?zzl(\\d)']);
+  add(FR, 'noticias de {L}', 'L', ['(?:actualites|nouvelles) (?:de la |de l |de |d |des |du |en |au |aux )?zzl(\\d)']);
   [['lengua azul', 'fievre catarrhale(?: ovine)?'], ['gripe aviar', '(?:grippe|influenza) aviaire'], ['peste porcina', 'peste porcine(?: africaine)?']].forEach(function (d) { add(FR, 'focos de ' + d[0] + ' en {L}', 'L', ['(?:les )?(?:foyers|cas) de (?:la )?' + d[1] + ' ' + L, d[1] + ' ' + L]); });
   add(FR, 'tiempo en {T}', 'T', ['(?:quelle est la )?meteo (?:a |de |pour )?(.+)', 'quel temps (?:fait il|fera t il) (?:a |en )(.+)']);
   add(FR, 'va a llover en {T}', 'T', ['(?:va t il pleuvoir|il va pleuvoir|pleuvra t il) (?:a |en )(.+)']);
@@ -320,7 +320,7 @@
   add(IT, 'aranceles del {P}', 'P', ['(?:dazi|dazio) (?:su |sul )?' + P_]);
   add(IT, 'quién compra {P}', 'P', ['chi compra ' + P_]);
   [['embalses', '(?:invasi|dighe|bacini)'], ['sequía', 'siccita'], ['ayudas PAC', '(?:aiuti pac|contributi pac)'], ['renta agraria', 'reddito agricolo'], ['seguro agrario', 'assicurazione agricola'], ['mataderos', 'macelli'], ['lecherías', 'caseifici'], ['cooperativas', 'cooperative'], ['denominaciones de origen', '(?:denominazioni di origine|dop)'],
-    ['población', 'popolazione'], ['paro', 'disoccupazione'], ['PIB', 'pil'], ['peso del campo', 'peso dell agricoltura'], ['inflación de alimentos', 'inflazione alimentare'], ['tipo de interés agrario', 'tasso d interesse agricolo'], ['alquiler de tierras', 'affitto dei terreni']].forEach(function (x) {
+    ['población', 'popolazione'], ['paro', 'disoccupazione'], ['PIB', 'pil'], ['peso del campo', 'peso dell agricoltura'], ['inflación de alimentos', 'inflazione alimentare'], ['tipo de interés agrario', 'tasso d interesse agricolo'], ['alquiler de tierras', 'affitto dei terreni'], ['inflación', 'inflazione'], ['deuda pública', 'debito(?: pubblico)?'], ['sequía', '(?:siccita|c e siccita)']].forEach(function (x) {
     add(IT, x[0] === 'denominaciones de origen' || x[0] === 'PIB' ? x[0] + ' de {L}' : x[0] + ' en {L}', 'L', ['(?:gli |le |la |il |l )?' + x[1] + ' (?:di |d |del |della |dell |degli )?' + L, '(?:gli |le |la |il |l )?' + x[1] + ' (?:di |d |del |della |dell |degli )?zzl(\\d)']);
   });
   add(IT, 'cuánto ha llovido en {L}', 'L', ['quanto ha piovuto ' + L, '(?:pioggia|piogge|precipitazioni) ' + L]);
@@ -349,6 +349,7 @@
     n = n.replace(TYPO[lang][0], TYPO[lang][1]).replace(TYPO[lang][2], TYPO[lang][3]);
     var when = '';
     WHEN[lang].forEach(function (w) { var re = new RegExp('(?:^| )(?:' + w[0] + ')$'); if (re.test(n) && w[1]) { when = w[1]; n = n.replace(re, ''); } });
+    if (lang === 'en') n = n.replace(/\bturkey meat\b/g, 'turkeymeat');
     var places = [], s = markPlaces(' ' + n + ' ', lang, M, places), d = dict(lang), prods = [], anim = [];
     var sa = mark(s, d.a, 'zza', anim).trim(), sp = mark(s, d.p, 'zzp', prods).trim();
     for (var i = 0; i < rules.length; i++) {
@@ -365,7 +366,83 @@
       }
       // sobra un producto o un lugar que la plantilla no usa: no es esta frase
       if (!ok || (g !== 'T' && (places.length > li || (g.indexOf('P') >= 0 && prods.length > 1)))) continue;
+      // el comercio se publica para la carne de ave en conjunto (pollo y pavo), no para el pavo solo
+      out = out.replace(/^(exportaciones|importaciones) de pavo /, '$1 de pollo ');
       return out + (/ (mañana|esta semana|este fin de semana)$/.test(out) ? '' : when);
+    }
+    return lang === 'en' ? free(n + (when === ' mañana' ? ' tomorrow' : when === ' esta semana' ? ' this week' : when ? ' this weekend' : ''), M) : null;
+  }
+
+  /* Inglés escrito con libertad: se reconoce por palabras clave. Para no adivinar, TODAS las palabras tienen que ser
+     producto, lugar, clave de la intención o relleno conocido; si sobra una sola, no se responde. */
+  function set(str) { var o = {}; str.split(' ').forEach(function (w) { if (w) o[w] = 1; }); return o; }
+  var FILLER = set('a an the is are was were be been being do does did have has had i im id ive we you they it its this that these those of in on for at to from by with and my our your their what whats how much many any some there here me us tell show give get got find know like would want wanted need looking please hi now today currently right lately recently just about going days day each every annually s t d ll re ve m numbers number data figures figure info information see check can could should will latest current overall total whole country nationwide level levels so ok hey idea whats hows looking per one as also else out up more most than');
+  /* [clave, necesita, palabras de la intención, plantilla] — se prueban en orden */
+  var FREE = [
+    ['bluetongue', /\b(bluetongue|blue tongue)\b/, 'bluetongue blue tongue outbreaks outbreak cases case disease situation reported', 'focos de lengua azul en {L}', 'L'],
+    ['birdflu', /\b(bird flu|avian flu|avian influenza|hpai)\b/, 'bird flu avian influenza hpai outbreaks outbreak cases case disease situation reported', 'focos de gripe aviar en {L}', 'L'],
+    ['swine', /\b(swine fever|asf)\b/, 'african swine fever asf outbreaks outbreak cases case disease situation reported', 'focos de peste porcina en {L}', 'L'],
+    ['reservoirs', /\b(reservoirs?|dams?)\b/, 'reservoir reservoirs dam dams water left full empty stored storage levels capacity', 'embalses en {L}', 'L'],
+    ['drought', /\bdrought\b/, 'drought situation status bad severe dry conditions', 'sequía en {L}', 'L'],
+    ['rain', /\b(rain|raining|rainy|rainfall)\b.*\b(tomorrow|week|weekend|going|will|forecast|expected)\b|\b(tomorrow|weekend|going|will|forecast|expected)\b.*\b(rain|raining|rainy|rainfall)\b/, 'rain raining rainy rainfall tomorrow week weekend forecast expected', 'va a llover en {L}', 'L'],
+    ['rained', /\b(rained|rainfall|precipitation)\b/, 'rain rained rainfall precipitation fallen fell has month year', 'cuánto ha llovido en {L}', 'L'],
+    ['frost', /\b(frost|frosts|freeze|freezing)\b/, 'frost frosts freeze freezing risk forecast tonight tomorrow week expected', 'va a helar en {L}', 'L'],
+    ['weather', /\b(weather|temperature|temperatures)\b/, 'weather temperature temperatures forecast hot cold warm week tomorrow weekend conditions', 'tiempo en {L}', 'L'],
+    ['sow', /\b(when|time|date|dates|season|month)\b.*\b(sow|sowing|sown|plant|planting|planted|seed|seeding|seeded)\b|\b(sowing|planting|seeding)\b.*\b(when|time|date|dates|season|month|calendar)\b/, 'when time date dates season month calendar sow sowing sown plant planting planted seed seeding seeded best start farmers usually', 'cuándo se siembra el {P}', 'PL?'],
+    ['reap', /\b(when|time|date|dates|season|month)\b.*\b(harvest|harvesting|harvested|pick|picking|picked|reap)\b|\bharvest\b.*\b(when|date|dates|season|month|calendar)\b/, 'when time date dates season month calendar harvest harvesting harvested pick picking picked reap best start farmers usually', 'cuándo se cosecha el {P}', 'PL?'],
+    ['rent', /\b(rent|rents|renting|rental|lease|leasing)\b/, 'rent rents renting rental rates rate lease leasing farmland farm land agricultural field fields hectare hectares acre cost price prices value average typical', 'alquiler de tierras en {L}', 'L'],
+    ['land', /\b(farmland|agricultural land|farm land|hectare of land|hectare of farmland|land prices?|land values?|land cost)\b/, 'farmland agricultural farm land hectare hectares acre cost costs price prices value values worth average typical buy buying', 'cuánto vale una hectárea en {L}', 'L'],
+    ['subsidy', /\b(cap payments?|subsidies|subsidy|farm aid)\b/, 'cap payments payment subsidies subsidy farm eu aid agricultural farmers receive received', 'ayudas PAC en {L}', 'L'],
+    ['insurance', /\binsurance\b/, 'insurance crop farm agricultural', 'seguro agrario en {L}', 'L'],
+    ['income', /\b(income|earn|earnings)\b/, 'farm farmers farmer agricultural income earn earnings average', 'renta agraria en {L}', 'L'],
+    ['age', /\b(age|old)\b.*\bfarmers?\b|\bfarmers?\b.*\b(age|old)\b/, 'average age old farmers farmer typical', 'edad de los agricultores en {L}', 'L'],
+    ['farms', /\bfarms\b/, 'farms farm agricultural holdings', 'cuántas explotaciones hay en {L}', 'L'],
+    ['gdp', /\b(gdp|gross domestic product)\b/, 'gdp gross domestic product economy size', 'PIB de {L}', 'L'],
+    ['pop', /\b(population|inhabitants|people live)\b/, 'population inhabitants people live living', 'población en {L}', 'L'],
+    ['jobless', /\bunemployment|jobless\b/, 'unemployment jobless rate', 'paro en {L}', 'L'],
+    ['debt', /\b(debt)\b/, 'government public national debt ratio gdp to', 'deuda pública en {L}', 'L'],
+    ['gdppc', /\b(gdp|gross domestic product)\b.*\b(capita|head|person|inhabitant)\b/, 'gdp gross domestic product per capita head person inhabitant', 'PIB por habitante en {L}', 'L'],
+    ['inflation', /\binflation\b/, 'inflation rate consumer price', 'inflación en {L}', 'L'],
+    ['agri', /\b(share|weight|importance)\b.*\b(agriculture|farming)\b|\b(agriculture|farming)\b.*\b(share|weight|gdp|economy)\b/, 'share weight importance agriculture farming gdp economy economic big part percentage percent', 'peso del campo en {L}', 'L'],
+    ['foodinfl', /\bfood inflation\b|\bfood price inflation\b/, 'food inflation price rate', 'inflación de alimentos en {L}', 'L'],
+    ['exports', /\b(export|exports|exported|exporting|ship|ships|shipped)\b|\b(sell|sells|send|sends)\b.*\bto\b|\bwhere\b.*\b(send|sends|sell|sells)\b/, 'export exports exported exporting ship ships shipped sell sells sold send sends sent wheres abroad overseas value destination destinations markets market buyers customers where who main top biggest largest trade', 'exportaciones de {P} de {L}', 'PL'],
+    ['imports', /\b(import|imports|imported|importing)\b|\b(buy|buys)\b.*\bfrom\b|\bwhere\b.*\b(buy|buys)\b/, 'import imports imported importing buy buys bought abroad overseas value origin origins suppliers supplier where who main top biggest largest trade', 'importaciones de {P} de {L}', 'PL'],
+    ['yield', /\b(yields?|per hectare|productivity|productive)\b/, 'yield yields per hectare hectares productivity productive fields field average produce produces give gives tonnes crop', 'rendimiento de {P} en {L}', 'PL'],
+    ['area', /\b(area|acreage|hectares|hectarage|how much land|planted|sown|devote|devotes|devoted)\b/, 'area acreage hectares hectarage land planted sown under to grown grow grows crop devote devotes devoted dedicated covers cover used', 'superficie de {P} en {L}', 'PL'],
+    ['top', /\b(who|which|where|top|biggest|largest|leading|main)\b.*\b(growers?|grows?|produces?|grown|produced|producers?|production|harvests?)\b/, 'who which where top biggest largest leading main growers grower grow grows grown produce produces produced producers producer production harvest harvests countries regions region country', 'dónde se produce más {P}', 'P'],
+    ['herd', /\bzza\d\b.*\b(herd|numbers|population|census|flock|count|headcount|inventory)\b|\b(herd|numbers|population|census|flock|count|headcount|how many)\b.*\bzza\d\b/, 'herd numbers number population census flock count headcount inventory size big head are live kept raised have keep raise', 'cuántas {A} hay en {L}', 'AL'],
+    ['prod', /\b(production|produce|produces|produced|output|harvest|harvests|harvested|crop|grow|grows|grown|tonnage)\b/, 'production produce produces produced output harvest harvests harvested crop grow grows grown tonnage size big looking like year annual yearly volume tonnes', 'producción de {P} en {L}', 'PL'],
+    ['cheapest', /\bcheapest\b|\blowest\b.*\bprices?\b|\bprices?\b.*\blowest\b/, 'where wheres is are cheapest lowest price prices europe european country countries which has can i buy', 'dónde está más barato el {P}', 'P'],
+    ['dearest', /\b(most expensive|dearest|priciest)\b|\bhighest\b.*\bprices?\b/, 'where wheres is are most expensive dearest priciest highest price prices europe european country countries which has', 'dónde está más caro el {P}', 'P'],
+    ['versus', /\b(vs|versus|compare|compared|pricier|cheaper|dearer|expensive|difference)\b/, 'vs versus compare compared comparison pricier cheaper dearer more less expensive difference between which where is are price prices cost costs', 'precio del {P} en {L} y {M}', 'PLM'],
+    ['sell', /\bshould i\b.*\bsell\b|\bsell\b.*\b(now|wait)\b|\bgood time to sell\b/, 'should sell selling now or wait yet good time hold keep', 'debo vender el {P} ahora', 'P'],
+    ['forecast', /\b(will|forecast|prediction|outlook|expected to)\b.*\b(rise|fall|go up|go down|increase|drop|prices?)\b|\b(forecast|prediction|outlook)\b/, 'will forecast prediction outlook expected rise fall go going up down increase drop price prices this next year month soon', 'va a subir el {P}', 'P'],
+    ['yearago', /\b(last year|a year ago|one year ago|year earlier)\b/, 'last year a ago one earlier price prices cost was were did', 'precio del {P} hace un año', 'P'],
+    ['trend', /\b(cheaper|dearer|pricier|more expensive|less expensive|gone up|gone down|going up|going down|risen|fallen|rise|fall|drop|rising|falling|changed|change|increased|decreased|dropped|trend|past year|over the year|in a year)\b/, 'price prices cost cheaper dearer pricier expensive less getting become becoming gone going up down risen fallen rising falling changed change increased decreased dropped trend past last over year month months rise rises fall falls drop go this', 'ha subido el precio del {P}', 'P'],
+    ['price', /\b(price|prices|cost|costs|quote|quotes|quotation|rate|value|worth|fetch|fetches|fetching|pay|paying|paid|get for|gets for|go for|going for|trading|selling|sells for|sell for|market|expensive|cheap|how much)\b/, 'price prices cost costs quote quotes quotation rate value worth fetch fetches fetching pay pays paying paid get gets go going trading selling sell sells market expensive cheap farmers farmer producers buy buying price tonne ton kilo kg litre liter', 'precio del {P}', 'PL?']
+  ];
+  var WHENW = [['tomorrow', ' mañana'], ['this weekend', ' este fin de semana'], ['this week', ' esta semana']];
+  function free(n, M) {
+    var places = [], prods = [], anim = [], d = dict('en');
+    var s0 = markPlaces(' ' + n + ' ', 'en', M, places), sa = mark(s0, d.a, 'zza', anim).trim(), sp = mark(s0, d.p, 'zzp', prods).trim();
+    for (var i = 0; i < FREE.length; i++) {
+      var f = FREE[i], kind = f[4], str = kind.indexOf('A') >= 0 ? sa : sp;
+      if (!f[1].test(str)) continue;
+      var allowed = set(f[2]), left = str.split(' ').filter(function (w) { return w && !/^zz[lpa]\d$/.test(w) && !FILLER[w] && !allowed[w]; });
+      if (left.length) continue;
+      var L = places.slice(), eu = L.indexOf('Unión Europea'), out = f[3];
+      if (kind === 'P') { if (eu >= 0 && f[0] === 'top') L.splice(eu, 1); if (L.length || prods.length !== 1) continue; out = out.replace('{P}', prods[0]); if (f[0] === 'top' && (eu >= 0 || /\beurope(an)?\b/.test(n))) out += ' en la Unión Europea'; }
+      else if (kind === 'L') { if (L.length !== 1 || prods.length > 1) continue; out = out.replace('{L}', L[0]); }
+      else if (kind === 'PLM') { if (L.length !== 2 || prods.length !== 1) continue; out = out.replace('{P}', prods[0]).replace('{L}', L[0]).replace('{M}', L[1]); }
+      else if (kind === 'AL') { if (L.length !== 1 || anim.length !== 1) continue; out = out.replace('{A}', anim[0]).replace('{L}', L[0]); }
+      else if (kind === 'PL') { if (L.length !== 1 || prods.length !== 1) continue; out = out.replace('{P}', prods[0]).replace('{L}', L[0]); }
+      else {  // 'PL?': el lugar es opcional
+        if (prods.length !== 1 || L.length > 2) continue;
+        out = out.replace('{P}', prods[0]);
+        if (L.length) out += ' en ' + L.join(' y ');
+      }
+      if (/^(tiempo|va a llover|va a helar)/.test(out)) WHENW.forEach(function (w) { if ((' ' + n + ' ').indexOf(' ' + w[0] + ' ') >= 0 && out.indexOf(w[1]) < 0) out += w[1]; });
+      return out;
     }
     return null;
   }

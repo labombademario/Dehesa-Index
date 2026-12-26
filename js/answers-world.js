@@ -181,7 +181,7 @@
     if (_.has(ws, _.MILK) && !price && cc === 'US' && !P2._.MILKNOT.test(n) && (prod || rank) && !Lf(n, [_.MILK, _.PROD, _.RANK, _.COUNT, set('vaca cow cows vache vacca')])) return B({ k: reg ? 'wmilk' : 'wmilkrank' });
     c = !price && !prod && _.pick(n, _.SPEC, 3);
     if (c && c.row[1] !== '27' && !Lf(c.n, [_.COUNT, _.RANK, set('ganado livestock betail bestiame')])) { if (!reg) return B({ k: 'wliverank', p: c.row }); if (count || cc !== 'US' && cc !== 'CA') return B({ k: 'wlive', p: c.row }); }
-    c = _.pick(n, _.CROPS.concat([SOY, SORG, HAY, PNUT]), 3);
+    c = _.pick(n, _.CROPS.filter(function (r) { return r[1] !== 'IN1300' && r[1] !== 'CE1700'; }).concat([SOY, SORG, HAY, PNUT]), 3);
     if (c && !price && cc !== 'DE' && !Lf(c.n, [_.PROD, _.AREA, _.RANK, _.COUNT, set('toneladas tonnes tons tonnellate siembra sembrado')])) { if (!reg) return B({ k: 'wcroprank', p: c.row, area: area && !prod }); if (prod || area || cc !== 'US' && cc !== 'CA' && cc !== 'AU') return B({ k: 'wcrop', p: c.row, area: area && !prod }); }
     if (reg && price && EUR[cc] && cc !== 'UK' && !_.has(ws, _.LAND)) { var q = _.left(ws, [_.PRICE]).join(' '), pr = q && H.product(q, true); if (pr && !/_(us|ca|uk|ab|sk|on|qc|mb|ni)$/.test(pr.slug)) return B({ k: 'wprice', q: q, p: pr }); }
     return null;
