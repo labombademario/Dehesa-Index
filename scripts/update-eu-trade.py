@@ -24,7 +24,17 @@ HS4 = {"1001": "wheat and meslin", "1002": "rye", "1003": "barley", "1004": "oat
        "0201": "bovine meat, fresh or chilled", "0202": "bovine meat, frozen", "0203": "pig meat", "0204": "sheep and goat meat", "0207": "poultry meat", "0401": "milk and cream", "0405": "butter", "0406": "cheese and curd", "0407": "birds' eggs", "2204": "wine of fresh grapes"}   # solo producto x socio anual (top 6 socios); sin series mensuales para no engordar el indice global
 EXTRA = {"ES": {"1509": "olive oil", "45": "cork"}, "PT": {"1509": "olive oil", "45": "cork"}, "IT": {"1509": "olive oil"}, "FR": {"1509": "olive oil"}}
 for _c in ("EL", "DE", "BG", "CY", "CZ", "EE", "FI", "HR", "HU", "IE", "LT", "LU", "LV", "MT", "RO", "SE", "SI", "SK", "AT", "BE", "DK", "NL", "PL"): EXTRA.setdefault(_c, {"1509": "olive oil"})   # el aceite de oliva se importa y exporta en toda la UE
-HS6 = {"080420": "figs, fresh or dried"}   # producto concreto a 6 digitos (26-dic-2026): igual que HS4, solo anual por socio
+def _fv():
+    """Codigos de frutas y hortalizas (data/fv-products.json, campo hs): solo anual por socio. «a-b» = suma de codigos."""
+    out = {"0201-0202": {"es": "Carne de vacuno", "en": "Beef", "fr": "Viande bovine", "it": "Carne bovina"}}
+    for p in json.loads((ROOT / "data" / "fv-products.json").read_text(encoding="utf-8"))["products"]:
+        c = (p.get("hs") or {}).get("c")
+        if c and len(c) > 4:
+            for l, n in p["name"].items():
+                have = out.setdefault(c, {}).get(l)
+                out[c][l] = n if not have else have if n in have else have + " / " + n
+    return out
+HS6 = _fv()
 def get(params, tries=4):
     if params.get("reporter") in COMEXT: params = dict(params, reporter=COMEXT[params["reporter"]])
     q = urllib.parse.urlencode(params, doseq=True) + "&format=JSON&lang=EN&indicators=VALUE_IN_EUROS"
@@ -113,18 +123,27 @@ def products(cc):
     """Producto x socio, anual (ultimos 6 anos completos): top 10 socios + agregados extra/intra/mundo."""
     yr = datetime.date.today().year - 1; years = [str(y) for y in range(yr - 5, yr + 1)]
     label = dict(KEY); label.update(EXTRA.get(cc, {})); label.update(HS4); n = 0
-    label.update(HS6)
+    label.update({k: v["en"] for k, v in HS6.items()})
+    codes = sorted({p for c in label for p in c.split("-")})
     for flow, tag in (("2", "exp"), ("1", "imp")):
-        j = get({"reporter": cc, "product": list(label), "flow": flow, "freq": "A", "sinceTimePeriod": years[0], "untilTimePeriod": years[-1]})
-        names = j["dimension"]["partner"]["category"]["label"]
+        names, raw = {}, {}
+        for i in range(0, len(codes), 12):   # por tandas: una sola peticion con todos los codigos es demasiado grande
+            j = get({"reporter": cc, "product": codes[i:i + 12], "flow": flow, "freq": "A", "sinceTimePeriod": years[0], "untilTimePeriod": years[-1]})
+            names.update(j["dimension"]["partner"]["category"]["label"])
+            for r, v in cells(j): raw.setdefault(r["product"], {}).setdefault(r["partner"], {})[r["time"]] = v
         by = {}
-        for r, v in cells(j): by.setdefault(r["product"], {}).setdefault(r["partner"], {})[r["time"]] = v
+        for c in label:
+            for part in c.split("-"):
+                for k, v in raw.get(part, {}).items():
+                    d = by.setdefault(c, {}).setdefault(k, {})
+                    for y, x in v.items(): d[y] = d.get(y, 0) + x
         for c in label:
             d = by.get(c, {})
             cand = {k: v for k, v in d.items() if len(k) == 2 and k != cc and v.get(years[-1])}
             top = sorted(cand, key=lambda k: -cand[k][years[-1]])[:6 if c in HS4 or c in HS6 else 10]
             if not top: continue
             row = lambda k: [round(d[k].get(y, 0), 3) if d.get(k, {}).get(y) is not None else None for y in years]
+            if c in HS6: PRODS.setdefault(cc, {}).setdefault(c, {"name": label[c], "nm": HS6[c]})
             PRODS.setdefault(cc, {}).setdefault(c, {"name": label[c]})[tag] = {
                 "world": row("WORLD") if "WORLD" in d else None, "extra": row("EXT_EU27_2020") if "EXT_EU27_2020" in d else None, "intra": row("INT_EU27_2020") if "INT_EU27_2020" in d else None,
                 "partners": [{"c": k, "n": re.sub(r"\s*\(.*", "", names.get(k, k)).strip(), "v": row(k)} for k in top]}; n += 1

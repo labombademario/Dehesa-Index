@@ -94,6 +94,10 @@
     entUS: ['EE. UU.', 'United States', 'États-Unis', 'Stati Uniti'], entEU: ['Unión Europea', 'European Union', 'Union européenne', 'Unione europea'], entWORLD: ['Mundo (suma de países PSD)', 'World (sum of PSD countries)', 'Monde (somme des pays PSD)', 'Mondo (somma dei paesi PSD)'],
     forecast: ['previsión', 'forecast', 'prévision', 'previsione'], vsPY: ['vs campaña anterior', 'vs previous year', 'vs campagne précédente', 'vs campagna precedente'],
     attr: ['Concepto', 'Item', 'Poste', 'Voce'],
+    ctrade: ['Comercio exterior por país', 'Foreign trade by country', 'Commerce extérieur par pays', 'Commercio estero per paese'],
+    ctradeHint: ['A quién vende y a quién compra cada país de la UE (Eurostat Comext, en valor)', 'Who each EU country sells to and buys from (Eurostat Comext, by value)', 'À qui vend et achète chaque pays de l’UE (Eurostat Comext, en valeur)', 'A chi vende e da chi compra ogni paese UE (Eurostat Comext, in valore)'],
+    ctCountry: ['País', 'Country', 'Pays', 'Paese'],
+    ctNone: ['Comext no publica comercio de este producto para este país.', 'Comext publishes no trade in this product for this country.', 'Comext ne publie pas de commerce de ce produit pour ce pays.', 'Comext non pubblica scambi di questo prodotto per questo paese.'],
     trade: ['Comercio mundial', 'World trade', 'Commerce mondial', 'Commercio mondiale'],
     tradeHint: ['Principales exportadores e importadores (USDA PSD) y concentración', 'Main exporters and importers (USDA PSD) and concentration', 'Principaux exportateurs et importateurs (USDA PSD) et concentration', 'Principali esportatori e importatori (USDA PSD) e concentrazione'],
     noTrade: ['USDA PSD no cubre el comercio de este producto; no se muestra estructura de comercio.', 'USDA PSD does not cover trade in this product; no trade structure is shown.', 'USDA PSD ne couvre pas le commerce de ce produit ; aucune structure n’est affichée.', 'USDA PSD non copre il commercio di questo prodotto; non si mostra la struttura.'],
@@ -508,6 +512,28 @@
     var c = f.hhiLowerBound >= 2500 ? t('hhiHigh') : f.hhiLowerBound >= 1500 ? t('hhiMod') : t('hhiLow');
     return '<p class="pt-sub">' + esc(tf('coverage', nf(f.coveredShare, 1), '', nf(f.top3Share, 1))) + '<br>' + esc(tf('hhi', nf(f.hhiLowerBound, 0), c)) + '</p>';
   }
+  /* comercio exterior de cada país de la UE (Comext, js/trade-block.js): códigos de aduana de cada ficha */
+  var HS = { trigo: '1001', maiz: '1005', soja: '1201', arroz: '1006', cebada: '1003', colza: '1205', vacuno: '0201-0202', cerdo: '0203', leche: '0401', pollo: '0207', huevos: '0407', oliva: '1509', azucar: '1701' };
+  var HSN = { soja: ['Haba de soja (grano)', 'Soybeans (bean)', 'Fèves de soja', 'Fave di soia'], cerdo: ['Carne de porcino fresca y congelada', 'Fresh and frozen pig meat', 'Viande porcine fraîche et congelée', 'Carne suina fresca e congelata'], vacuno: ['Carne fresca y congelada', 'Fresh and frozen meat', 'Viande fraîche et congelée', 'Carne fresca e congelata'], leche: ['Leche y nata sin concentrar', 'Milk and cream, not concentrated', 'Lait et crème non concentrés', 'Latte e crema non concentrati'] };
+  var CCS = 'AT BE BG CY CZ DE DK EE EL ES FI FR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK'.split(' ');
+  function ctCountry() { var q = new URLSearchParams(location.search), c = (ST.cc || q.get('c') || 'ES').toUpperCase(); return CCS.indexOf(c) < 0 ? 'ES' : c; }
+  function blkCtrade() {
+    var cc = ST.cc = ctCountry(), det = document.querySelector('#pt-ctrade details.pt-fold');
+    function go() { return fetch('data/views/trade-products/' + cc + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) { return { cc: cc, doc: d }; }); }
+    if (!det || det.open) return go();
+    // plegado: los datos (un fichero por pais) no se bajan hasta que se abre
+    return new Promise(function (res, rej) { det.addEventListener('toggle', function h() { if (!det.open) return; det.removeEventListener('toggle', h); go().then(res, rej); }); });
+  }
+  function htmlCtrade(x) {
+    var lg = LANGS[li()], B = window.DITradeBlock, body = B ? B.body(x.doc, x.cc, HS[CTX.pid], lg, { note: HSN[CTX.pid] && HSN[CTX.pid][li()] }) : '';
+    var opts = CCS.map(function (c) { return [c, B ? B.cname(c, lg) : c]; }).sort(function (a, b) { return a[1].localeCompare(b[1], lg); }).map(function (o) { return '<option value="' + o[0] + '"' + (o[0] === x.cc ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('');
+    return '<label class="pt-tabs-sel" style="display:block;max-width:320px"><span>' + esc(t('ctCountry')) + '</span> <select data-cpick="1" data-ct="1" class="di-compare-select" aria-label="' + esc(t('ctCountry')) + '">' + opts + '</select></label>' + (body || '<p class="di-movers-hint">' + esc(t('ctNone')) + '</p>');
+  }
+  function onChange(e) {
+    if (!e.target.getAttribute || !e.target.getAttribute('data-ct')) return;
+    ST.cc = e.target.value; try { var u = new URL(location.href); u.searchParams.set('c', ST.cc); history.replaceState(null, '', u.toString()); } catch (x) { /* nada */ }
+    BLK.ctrade = null; CUR.forEach(function (b) { if (b.id === 'ctrade') run(b); });
+  }
   function htmlTrade() {
     var tr = CTX.prof && CTX.prof.trade;
     if (!tr) return '<div class="pt-note">' + esc(t('noTrade')) + '</div>';
@@ -664,18 +690,20 @@
       { id: 'hist', title: t('hist'), hint: t('histHint'), load: loadHist, html: htmlHist },
       { id: 'sd', title: t('sd'), hint: t('sdHint'), load: blkSd, html: htmlSd },
       { id: 'trade', title: t('trade'), hint: t('tradeHint'), load: blkSd, html: htmlTrade },
+      HS[CTX.pid] ? { id: 'ctrade', title: t('ctrade'), hint: t('ctradeHint'), load: blkCtrade, html: htmlCtrade } : null,
       { id: 'tariffs', title: t('tariffs'), hint: t('tariffsHint'), load: blkSd, html: htmlTariffs },
       { id: 'costs', title: t('costs'), hint: t('costsHint'), load: function () { return Promise.resolve(); }, html: htmlCosts },
       { id: 'rels', title: t('rels'), hint: t('relsHint'), load: loadRels, html: htmlRels },
       { id: 'drivers', title: t('drivers'), hint: t('driversHint'), load: loadDrivers, html: htmlDrivers },
       { id: 'news', title: t('news'), hint: t('newsHint'), load: blkNews, html: htmlNews }
     ];
+    all = all.filter(Boolean);
     return all.slice(0, 1).concat(loc, prm, all.slice(1));
   }
   // Tres tipos de informacion que no deben parecer lo mismo: dato publicado, lectura de Dehesa (texto generado a partir de cifras) y relacion historica (descriptiva).
   var KIND = { drivers: 'insight', rels: 'rel' }, KT = { data: ['Dato publicado', 'Published data', 'Donnée publiée', 'Dato pubblicato'], insight: ['Lectura de Dehesa', 'Dehesa reading', 'Lecture de Dehesa', 'Lettura di Dehesa'], rel: ['Relación histórica', 'Historical relationship', 'Relation historique', 'Relazione storica'] };
   // Disclosure progresivo: lo esencial (precio, cambios, países, histórico, noticias) va abierto; el detalle profundo va plegado y se abre al pulsar o al saltar desde la barra fija.
-  var FOLD = { sd: 1, trade: 1, tariffs: 1, costs: 1, rels: 1, drivers: 1 };
+  var FOLD = { sd: 1, trade: 1, ctrade: 1, tariffs: 1, costs: 1, rels: 1, drivers: 1 };
   function secHtml(b) {
     var k = KIND[b.id] || 'data', head = '<div class="di-movers-head-row"><h2 id="pt-' + b.id + '-h">' + esc(b.title) + '</h2>' + (k === 'data' ? '' : '<span class="pt-kind pt-kind-' + k + '">' + esc(KT[k][li()]) + '</span>') + '<span class="di-movers-hint">' + esc(b.hint) + '</span></div>', body = '<div class="pt-body"><div class="pt-skel">' + esc(t('loading')) + '</div></div>';
     return '<section class="pt-sec pt-k-' + k + '" id="pt-' + b.id + '" data-blk="' + b.id + '" aria-labelledby="pt-' + b.id + '-h">' + (FOLD[b.id] ? '<details class="pt-fold"><summary>' + head + '</summary>' + body + '</details>' : head + body) + '</section>';
@@ -709,7 +737,7 @@
       '<label class="pt-tabs-sel"><span>' + esc(({ es: 'Producto', en: 'Product', fr: 'Produit', it: 'Prodotto' })[['es', 'en', 'fr', 'it'][li()]]) + '</span> <select data-di-act="go" data-di-base="producto.html?p=">' + Object.keys(META.products).map(function (k) { return '<option value="' + k + '"' + (k === ST.p ? ' selected' : '') + '>' + esc(nm(k)) + '</option>'; }).join('') + '</select></label>';
   }
   // Barra contextual fija bajo el menu: salta a cada bloque de ESTA ficha (solo los que existen para el producto).
-  var CTXL = { head: ['Precio', 'Price', 'Prix', 'Prezzo'], alerts: ['Alertas', 'Alerts', 'Alertes', 'Avvisi'], changed: ['Cambios', 'Changes', 'Changements', 'Cambiamenti'], local: ['Ofertas locales', 'Local bids', 'Offres locales', 'Offerte locali'], prem: ['Prima', 'Premium', 'Prime', 'Premio'], compare: ['Países', 'Countries', 'Pays', 'Paesi'], hist: ['Histórico', 'History', 'Historique', 'Storico'], sd: ['Oferta y demanda', 'Supply & demand', 'Offre et demande', 'Offerta e domanda'], trade: ['Comercio', 'Trade', 'Commerce', 'Commercio'], tariffs: ['Aranceles', 'Tariffs', 'Droits de douane', 'Dazi'], costs: ['Costes', 'Costs', 'Coûts', 'Costi'], rels: ['Relaciones', 'Relationships', 'Relations', 'Relazioni'], drivers: ['Factores', 'Factors', 'Facteurs', 'Fattori'], news: ['Noticias', 'News', 'Actualités', 'Notizie'] },
+  var CTXL = { head: ['Precio', 'Price', 'Prix', 'Prezzo'], alerts: ['Alertas', 'Alerts', 'Alertes', 'Avvisi'], changed: ['Cambios', 'Changes', 'Changements', 'Cambiamenti'], local: ['Ofertas locales', 'Local bids', 'Offres locales', 'Offerte locali'], ctrade: ['Comercio por país', 'Trade by country', 'Commerce par pays', 'Commercio per paese'], prem: ['Prima', 'Premium', 'Prime', 'Premio'], compare: ['Países', 'Countries', 'Pays', 'Paesi'], hist: ['Histórico', 'History', 'Historique', 'Storico'], sd: ['Oferta y demanda', 'Supply & demand', 'Offre et demande', 'Offerta e domanda'], trade: ['Comercio', 'Trade', 'Commerce', 'Commercio'], tariffs: ['Aranceles', 'Tariffs', 'Droits de douane', 'Dazi'], costs: ['Costes', 'Costs', 'Coûts', 'Costi'], rels: ['Relaciones', 'Relationships', 'Relations', 'Relazioni'], drivers: ['Factores', 'Factors', 'Facteurs', 'Fattori'], news: ['Noticias', 'News', 'Actualités', 'Notizie'] },
     CTXA = ['Alertas', 'Alerts', 'Alertes', 'Avvisi'];
   function ctxBar() {
     var ids = ['head', 'alerts'].concat(CUR.map(function (b) { return b.id; })).filter(function (id) { return CTXL[id]; });
@@ -782,7 +810,7 @@
     if (q.get('i')) ST.i = q.get('i');
     var root = document.getElementById('pr-body');
     root.innerHTML = '<div class="pt-wrap"><div class="pt-skel">' + esc(t('loading')) + '</div></div>';
-    if (!root.__ptBound) { root.__ptBound = 1; root.addEventListener('click', onClick); }
+    if (!root.__ptBound) { root.__ptBound = 1; root.addEventListener('click', onClick); root.addEventListener('change', onChange); }
     return load(pid).then(function (c) {
       CTX = c; BLK = {}; shell(root); var f = document.getElementById('pt-follow'); if (f && window.DIWatch && window.DIWatch.bindEditor) window.DIWatch.bindEditor(f, drawFollow); return c;
     });

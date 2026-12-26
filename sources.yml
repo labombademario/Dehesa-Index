@@ -1951,8 +1951,8 @@ sources:
     name: Update EU trade (Eurostat Comext)
     cron: ['40 9 16,18,22 * *']
     script: scripts/update-eu-trade.py
-    timeout: 80
-    script_timeout: 70
+    timeout: 160
+    script_timeout: 150
     continue: true
     data: [eu-trade-stats.json]
     extra: [eu-trade-products.json]
