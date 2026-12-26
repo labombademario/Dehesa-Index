@@ -9,6 +9,7 @@ dehesaindex.com: precios y estadísticas agrarias de Europa, EE. UU. y otros pa�
 Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página ni más páginas en masa por ahora (desde el 22-dic).
 
 ## Hecho recientemente
+- App (26-dic): las mismas vistas de precio y el calendario de España en las fichas (commit 8844a86 del repo de la app). Sin probar en un dispositivo.
 - Fichas de producto y hortalizas (26-dic): barra de dónde está el precio en hasta 5 años y minigráfica de 12 meses (`js/price-view.js`), y vista simple de siembra y cosecha encima del detalle del calendario. La barra no va en la lista de precios (obligaría a bajar todos los históricos).
 - Páginas de región: resumen, cuatro cifras y peso del campo en Europa (22 y 25-dic).
 - Fichas de datos flojas y denominaciones sin grupo de productores: `noindex` y fuera del sitemap (22-dic).
