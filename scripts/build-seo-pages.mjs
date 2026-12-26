@@ -40,6 +40,7 @@ const T = {
 function licenseUrl(t) {
   t = String(t || '');
   if (/CC BY 4\.0/.test(t)) return 'https://creativecommons.org/licenses/by/4.0/';
+  if (/Eurostat reuse policy/.test(t)) return 'https://ec.europa.eu/eurostat/en/help/copyright-notice';
   if (/Datenlizenz Deutschland/.test(t)) return 'https://www.govdata.de/dl-de/by-2-0';
   if (/Statistics Canada Open Licence/.test(t)) return 'https://www.statcan.gc.ca/en/reference/licence';
   if (/Licence Ouverte 2\.0/.test(t)) return 'https://www.etalab.gouv.fr/licence-ouverte-open-licence/';

@@ -190,9 +190,15 @@ for (const lg of Object.keys(L)) {
     const head = fresh.slice(0, 2).map(o => rgs(o) + ' ' + line(o)).join(' · ');
     const head1 = fresh.slice(0, 1).map(o => rgs(o) + ' ' + line(o)).join(' · ');
     // <= ~62 caracteres: si dos mercados no caben, solo el primero (el resto va en la descripcion); si ni asi cabe en 65 (cifra de precio mas larga), solo la cifra sin el lugar
-    const head0 = fresh.length ? line(fresh[0]) : head1, title = seoTitle(T.title(de, T.title(de, head).length <= 62 ? head : T.title(de, head1).length <= 65 ? head1 : head0));
+    // fr/it, cereales y colza: se busca «al quintale» / «à la tonne». El titulo lo dice y la descripcion empieza por esa cifra, con el dato original al lado.
+    const wt = QUINTAL.has(p) && (lg === 'it' || lg === 'fr') ? fresh.find(o => !STALE.has(o.id) && (o.unit === 'tonelada' || o.unit === '100kg')) : null;
+    const tde = wt ? de + (lg === 'it' ? ' al quintale' : ' à la tonne') : de;
+    const conv = () => { const t = wt.unit === 'tonelada' ? wt.value : wt.value * 10, orig = wt.unit === 'tonelada' ? '' : ' (' + line(wt) + ')';
+      return lg === 'it' ? 'Al quintale: ' + rgs(wt) + ' ' + nf(wt.unit === 'tonelada' ? wt.value / 10 : wt.value) + ' ' + CUR[wt.currency] + ' (' + line(wt) + ', ' + per(wt.observationDate) + '). '
+        : 'À la tonne : ' + rgs(wt) + ' ' + nf(t) + ' ' + CUR[wt.currency] + orig + ', ' + per(wt.observationDate) + '. '; };
+    const head0 = fresh.length ? line(fresh[0]) : head1, title = wt ? seoTitle(T.title(tde, rgs(wt) + ' ' + line(wt))) : seoTitle(T.title(tde, T.title(tde, head).length <= 62 ? head : T.title(tde, head1).length <= 65 ? head1 : head0));
     const latest = obs.reduce((m, o) => o.observationDate > m ? o.observationDate : m, '');
-    const desc = (T.descIntro(de) + obs.map(o => rg(o) + ' ' + line(o) + ' (' + per(o.observationDate) + (o.changePct != null ? ', ' + pct(o.changePct) : '') + ')').join('; ') + T.descEnd).slice(0, 300);
+    const desc = ((wt ? conv() : '') + T.descIntro(de) + obs.map(o => rg(o) + ' ' + line(o) + ' (' + per(o.observationDate) + (o.changePct != null ? ', ' + pct(o.changePct) : '') + ')').join('; ') + T.descEnd).slice(0, 300);
     const rows = obs.map(o => { const s = cite[o.sourceId] || {};
       return '<tr><th scope="row" style="text-align:left;padding:8px 6px">' + esc(rg(o)) + '</th><td style="text-align:right;padding:8px 6px"><b>' + esc(nf(o.value)) + '</b></td><td style="padding:8px 6px">' + esc(CUR[o.currency] + un(o)) + '</td><td style="padding:8px 6px">' + esc(per(o.observationDate) + (STALE.has(o.id) ? ' (' + STALE_T[lg] + ')' : '')) + '</td><td style="text-align:right;padding:8px 6px">' + esc(pct(o.changePct)) + '</td><td style="padding:8px 6px">' + (s.url ? '<a href="' + esc(s.url) + '" rel="noopener">' + esc(s.short || s.name || o.sourceId) + '</a>' : esc(o.sourceId)) + '</td></tr>'; }).join('\n');
     // Historico de 12 meses (solo mercados con historico completo hasta el ultimo dato publicado)

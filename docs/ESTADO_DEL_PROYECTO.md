@@ -10,6 +10,8 @@ Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página 
 
 ## Hecho recientemente
 
+- 26-dic: fichas de precio fr/it de cereales y colza con «à la tonne» / «al quintale» en titulo y descripcion (conversion junto al dato original); licencia en los conjuntos de datos de /precios y de Eurostat (Search Console).
+
 - 26-dic: revisados los 404 de Search Console (338): 154 ya redirigen y 183 son rutas antiguas ya corregidas (se dejan en 404). Anadido `/comercio` -> `/comercio-pais` (301).
 - App (26-dic): las mismas vistas de precio y el calendario de España en las fichas (commit 8844a86 del repo de la app). Sin probar en un dispositivo.
 - Fichas de producto y hortalizas (26-dic): barra de dónde está el precio en hasta 5 años y minigráfica de 12 meses (`js/price-view.js`), y vista simple de siembra y cosecha encima del detalle del calendario. La barra no va en la lista de precios (obligaría a bajar todos los históricos).
