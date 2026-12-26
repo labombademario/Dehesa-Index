@@ -35,9 +35,9 @@ def _fv():
                 out[c][l] = n if not have else have if n in have else have + " / " + n
     return out
 HS6 = _fv()
-def get(params, tries=4):
+def get(params, tries=4, ind="VALUE_IN_EUROS"):
     if params.get("reporter") in COMEXT: params = dict(params, reporter=COMEXT[params["reporter"]])
-    q = urllib.parse.urlencode(params, doseq=True) + "&format=JSON&lang=EN&indicators=VALUE_IN_EUROS"
+    q = urllib.parse.urlencode(params, doseq=True) + "&format=JSON&lang=EN&indicators=" + ind
     last = None
     for i in range(tries):
         try:
@@ -131,6 +131,11 @@ def products(cc):
             j = get({"reporter": cc, "product": codes[i:i + 12], "flow": flow, "freq": "A", "sinceTimePeriod": years[0], "untilTimePeriod": years[-1]})
             names.update(j["dimension"]["partner"]["category"]["label"])
             for r, v in cells(j): raw.setdefault(r["product"], {}).setdefault(r["partner"], {})[r["time"]] = v
+        qraw = {}   # cantidad en toneladas (Comext publica cientos de kg)
+        for i in range(0, len(codes), 12):
+            j = get({"reporter": cc, "product": codes[i:i + 12], "flow": flow, "freq": "A", "sinceTimePeriod": years[0], "untilTimePeriod": years[-1]}, ind="QUANTITY_IN_100KG")
+            for r, v in cells(j): qraw.setdefault(r["product"], {}).setdefault(r["partner"], {})[r["time"]] = v * 1e6 / 10
+        qt = lambda c, k: [round(sum(qraw.get(p, {}).get(k, {}).get(y, 0) for p in c.split("-"))) if any(y in qraw.get(p, {}).get(k, {}) for p in c.split("-")) else None for y in years]
         by = {}
         for c in label:
             for part in c.split("-"):
@@ -145,8 +150,8 @@ def products(cc):
             row = lambda k: [round(d[k].get(y, 0), 3) if d.get(k, {}).get(y) is not None else None for y in years]
             if c in HS6: PRODS.setdefault(cc, {}).setdefault(c, {"name": label[c], "nm": HS6[c]})
             PRODS.setdefault(cc, {}).setdefault(c, {"name": label[c]})[tag] = {
-                "world": row("WORLD") if "WORLD" in d else None, "extra": row("EXT_EU27_2020") if "EXT_EU27_2020" in d else None, "intra": row("INT_EU27_2020") if "INT_EU27_2020" in d else None,
-                "partners": [{"c": k, "n": re.sub(r"\s*\(.*", "", names.get(k, k)).strip(), "v": row(k)} for k in top]}; n += 1
+                "world": row("WORLD") if "WORLD" in d else None, "t": qt(c, "WORLD"), "extra": row("EXT_EU27_2020") if "EXT_EU27_2020" in d else None, "intra": row("INT_EU27_2020") if "INT_EU27_2020" in d else None,
+                "partners": [{"c": k, "n": re.sub(r"\s*\(.*", "", names.get(k, k)).strip(), "v": row(k), "t": qt(c, k)[-1]} for k in top]}; n += 1
     return n
 def main():
     for cc in REP:
