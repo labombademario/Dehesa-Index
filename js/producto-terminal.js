@@ -95,7 +95,7 @@
     forecast: ['previsión', 'forecast', 'prévision', 'previsione'], vsPY: ['vs campaña anterior', 'vs previous year', 'vs campagne précédente', 'vs campagna precedente'],
     attr: ['Concepto', 'Item', 'Poste', 'Voce'],
     ctrade: ['Comercio exterior por país', 'Foreign trade by country', 'Commerce extérieur par pays', 'Commercio estero per paese'],
-    ctradeHint: ['A quién vende y a quién compra cada país de la UE (Eurostat Comext, en valor)', 'Who each EU country sells to and buys from (Eurostat Comext, by value)', 'À qui vend et achète chaque pays de l’UE (Eurostat Comext, en valeur)', 'A chi vende e da chi compra ogni paese UE (Eurostat Comext, in valore)'],
+    ctradeHint: ['A quién vende y a quién compra cada país (UE y, donde hay dato, EE. UU., Reino Unido y Chile)', 'Who each country sells to and buys from (EU and, where data exist, US, UK and Chile)', 'À qui vend et achète chaque pays (UE et, si disponible, États-Unis, Royaume-Uni et Chili)', 'A chi vende e da chi compra ogni paese (UE e, se disponibile, USA, Regno Unito e Cile)'],
     ctCountry: ['País', 'Country', 'Pays', 'Paese'],
     ctNone: ['Comext no publica comercio de este producto para este país.', 'Comext publishes no trade in this product for this country.', 'Comext ne publie pas de commerce de ce produit pour ce pays.', 'Comext non pubblica scambi di questo prodotto per questo paese.'],
     trade: ['Comercio mundial', 'World trade', 'Commerce mondial', 'Commercio mondiale'],
@@ -515,8 +515,12 @@
   /* comercio exterior de cada país de la UE (Comext, js/trade-block.js): códigos de aduana de cada ficha */
   var HS = { trigo: '1001', maiz: '1005', soja: '1201', arroz: '1006', cebada: '1003', colza: '1205', vacuno: '0201-0202', cerdo: '0203', leche: '0401', pollo: '0207', huevos: '0407', oliva: '1509', azucar: '1701' };
   var HSN = { soja: ['Haba de soja (grano)', 'Soybeans (bean)', 'Fèves de soja', 'Fave di soia'], cerdo: ['Carne de porcino fresca y congelada', 'Fresh and frozen pig meat', 'Viande porcine fraîche et congelée', 'Carne suina fresca e congelata'], vacuno: ['Carne fresca y congelada', 'Fresh and frozen meat', 'Viande fraîche et congelée', 'Carne fresca e congelata'], leche: ['Leche y nata sin concentrar', 'Milk and cream, not concentrated', 'Lait et crème non concentrés', 'Latte e crema non concentrati'] };
+  /* fuera de la UE solo donde el fichero del país trae ese producto por separado */
+  var HSX = { US: { trigo: 'trigo', maiz: 'maiz', soja: 'soja', arroz: 'arroz', cebada: 'cebada', colza: 'colza', vacuno: 'vacuno', cerdo: 'cerdo', pollo: 'pollo', huevos: 'huevos', oliva: 'aceite_oliva', azucar: 'azucar' },
+    UK: { trigo: '1001', cebada: '1003', maiz: '1005', vacuno: '0201-0202', cerdo: '0203', pollo: '0207' }, CL: { trigo: '1001', cebada: '1003', maiz: '1005', vacuno: '0201-0202', cerdo: '0203', pollo: '0207', oliva: '1509' } };
+  function ctCode(cc) { return HSX[cc] ? HSX[cc][CTX.pid] : HS[CTX.pid]; }
   var CCS = 'AT BE BG CY CZ DE DK EE EL ES FI FR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK'.split(' ');
-  function ctCountry() { var q = new URLSearchParams(location.search), c = (ST.cc || q.get('c') || 'ES').toUpperCase(); return CCS.indexOf(c) < 0 ? 'ES' : c; }
+  function ctCountry() { var q = new URLSearchParams(location.search), c = (ST.cc || q.get('c') || 'ES').toUpperCase(); return CCS.indexOf(c) < 0 && !(HSX[c] && HSX[c][CTX.pid]) ? 'ES' : c; }
   function blkCtrade() {
     var cc = ST.cc = ctCountry(), det = document.querySelector('#pt-ctrade details.pt-fold');
     function go() { return fetch('data/views/trade-products/' + cc + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) { return { cc: cc, doc: d }; }); }
@@ -525,8 +529,8 @@
     return new Promise(function (res, rej) { det.addEventListener('toggle', function h() { if (!det.open) return; det.removeEventListener('toggle', h); go().then(res, rej); }); });
   }
   function htmlCtrade(x) {
-    var lg = LANGS[li()], B = window.DITradeBlock, body = B ? B.body(x.doc, x.cc, HS[CTX.pid], lg, { note: HSN[CTX.pid] && HSN[CTX.pid][li()] }) : '';
-    var opts = CCS.map(function (c) { return [c, B ? B.cname(c, lg) : c]; }).sort(function (a, b) { return a[1].localeCompare(b[1], lg); }).map(function (o) { return '<option value="' + o[0] + '"' + (o[0] === x.cc ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('');
+    var lg = LANGS[li()], B = window.DITradeBlock, body = B ? B.body(x.doc, x.cc, ctCode(x.cc), lg, { note: !HSX[x.cc] && HSN[CTX.pid] && HSN[CTX.pid][li()] }) : '';
+    var opts = CCS.concat(Object.keys(HSX).filter(function (c) { return HSX[c][CTX.pid]; })).map(function (c) { return [c, B ? B.cname(c, lg) : c]; }).sort(function (a, b) { return a[1].localeCompare(b[1], lg); }).map(function (o) { return '<option value="' + o[0] + '"' + (o[0] === x.cc ? ' selected' : '') + '>' + esc(o[1]) + '</option>'; }).join('');
     return '<label class="pt-tabs-sel" style="display:block;max-width:320px"><span>' + esc(t('ctCountry')) + '</span> <select data-cpick="1" data-ct="1" class="di-compare-select" aria-label="' + esc(t('ctCountry')) + '">' + opts + '</select></label>' + (body || '<p class="di-movers-hint">' + esc(t('ctNone')) + '</p>');
   }
   function onChange(e) {
@@ -766,7 +770,8 @@
     var legacy = OPTS && OPTS.legacy && OPTS.legacy.has ? '<section class="pt-sec" id="pt-legacy"><div class="di-movers-head-row"><h2>' + esc(t('legacy')) + '</h2><span class="di-movers-hint">' + esc(t('legacyHint')) + '</span></div><div id="pr-legacy-body"><button type="button" class="pt-chip" id="pt-legacy-btn">' + esc(t('legacyBtn')) + '</button></div></section>' : '';
     el.innerHTML = '<div class="pt-wrap">' + tabsHtml() + ctxBar() + '<section class="pt-sec" id="pt-head" style="margin-top:6px"><div class="di-movers-head-row"><h2>' + esc(t('price')) + '</h2><span class="di-movers-hint">' + esc(nm(CTX.pid)) + '</span></div>' + headHtml() + '</section>' +
       '<section class="pt-sec" id="pt-alerts"><div class="di-movers-head-row"><h2>' + esc(t('alerts')) + '</h2><span class="di-movers-hint">' + esc(t('alertsHint')) + '</span></div><div id="pt-follow">' + followHtml() + '</div></section>' +
-      CUR.map(secHtml).join('') + legacy + '<section class="pt-sec" id="pt-sources"><div class="di-movers-head-row"><h2>' + esc(t('sources')) + '</h2></div>' + htmlSources() + '</section></div>';
+      CUR.map(secHtml).join('') + (window.DIProductExtra ? window.DIProductExtra.html(CTX.pid, ctCountry(), LANGS[li()]) : '') + legacy + '<section class="pt-sec" id="pt-sources"><div class="di-movers-head-row"><h2>' + esc(t('sources')) + '</h2></div>' + htmlSources() + '</section></div>';
+    if (window.DIProductExtra) window.DIProductExtra.bind(el);
     CUR.forEach(function (b) { if (BLK[b.id] && BLK[b.id].done) paint(b); else if (BLK[b.id] && BLK[b.id].err) { BLK[b.id] = null; } });
     observe(); ctxSpy();
     var lb = document.getElementById('pt-legacy-btn');

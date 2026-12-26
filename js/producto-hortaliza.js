@@ -218,6 +218,8 @@
         }
         // 2c) comercio exterior del país elegido (Comext, solo países de la UE y productos con código de aduana propio)
         if (TRD && P.hs && window.DITradeBlock) h += window.DITradeBlock.html(TRD, cc, P.hs.c, lg, { name: cN, note: P.hs.n && P.hs.n[lg] });
+        // 2d) producción por país, calendario y denominaciones (plegados; bajan sus datos al abrirse)
+        if (window.DIProductExtra) h += window.DIProductExtra.html(P.id, cc, lg);
         // 3) dónde se cultiva (MAPA, por provincia)
         if (isES && CR && CR.campaigns && P.crops) {
           var camps = Object.keys(CR.campaigns).sort(), cy = camps[camps.length - 1], cp = camps.length > 1 ? camps[camps.length - 2] : null, ex = P.crops.extra || {};
@@ -272,6 +274,7 @@
         el.innerHTML = h;
         var h1 = document.getElementById('pg-h1'), sb = document.getElementById('pg-sub'); if (h1) h1.textContent = (P.emoji ? P.emoji + ' ' : '') + nm; if (sb) sb.textContent = P.uk && !P.annual && !P.perc && !ccs.length ? t.ukSub : P.annual && !ccs.length ? t.subA : isES ? t.sub : (t.subX || t.sub).replace('{c}', cN); seoTags(P, nm, t, lg);
         binds.forEach(function (b) { bind(el, b[0], t, F, b[1]); });
+        if (window.DIProductExtra) window.DIProductExtra.bind(el);
         if (!el.getAttribute('data-vg')) {
           el.setAttribute('data-vg', '1');
           el.addEventListener('change', function (ev) {
