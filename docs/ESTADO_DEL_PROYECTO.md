@@ -15,6 +15,8 @@ Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página 
 - Buscador en inglés, francés e italiano: `js/answers-lang.js` (26-dic).
 - Buscador: preguntas libres en inglés y datos de país desde Eurostat y `country-macro.json` (PIB, paro, inflación, deuda, peso del campo, sequía), cultivos por provincia y más productos: `js/answers-eu.js` (26-dic). Banco de prueba en inglés de 15.192 preguntas generadas: 8.141 con datos (antes 7.007 en la misma batería, antes de este cambio). Pruebas fijas: `scripts/answers-cases*.json`.
 - App: buscador al día con la web (26-dic). Sin probar en un dispositivo.
+- Fichas de producto (26-dic): comercio exterior por país en euros y toneladas (`js/trade-block.js`), producción por país de la UE, calendario de España y denominaciones plegados (`js/product-extra.js`). Solo web. Comercio por fruta solo en la UE (Comext); EE. UU., Reino Unido y Chile solo en materias primas.
+- Ficha de aceite (26-dic): solo denominaciones de aceite de oliva, por país y comunidad, más aceitunas de mesa. El código de aduana de eAmbrosia no sirve para separarlo (solo 34 llevan 1509): se excluye por nombre.
 
 ## Pendiente
 - Nueva compilación de la app (Xcode y TestFlight) y prueba en iPhone.
@@ -24,4 +26,5 @@ Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página 
 - Cattle on Feed, rendimientos por condado y calendario oficial: faltan las direcciones de NASS y WASDE.
 
 ## Propuesto, sin aprobar
+- Consumo por persona y límites de pesticidas: solo miradas las licencias (26-dic).
 - Atajos de Siri en la app (`expo-app-intents`; requiere actualizar de Expo 57 a 58). En Gemini, AppFunctions sigue en vista previa (consultado el 26-dic).
