@@ -955,20 +955,40 @@
       return { kind: 'country', heading: pname(i.product, lang) + ' · ' + names.join(' / '), cards: cards, notes: [tx(lang).notComp], link: { href: cards[0].href, label: tx(lang).countryLink }, intent: { kind: 'country', product: i.product.slug, regions: [], states: [], countries: i.countries, full: false } };
     });
   }
+  // En inglés, francés e italiano: si la frase se reconoce entera, se responde como su equivalente en español, en el idioma original
   function answer(query, lang, env) {
     lang = LANGS.indexOf(lang) >= 0 ? lang : 'es';
+    var T2 = TRAD || root.DehesaAnswersLang, cq = null;
+    if (lang !== 'es' && T2) { try { cq = T2.canon(query, lang, helpers(lang, env), MORE || root.DehesaAnswersMore); } catch (e) { cq = null; } }
+    var ok = function (a) { return a && lang !== 'es' && T2 && T2.wrong(query, a, helpers(lang, env)) ? null : a; };
+    if (!cq) return Promise.resolve(native(query, lang, env)).then(ok);
+    var e4 = {}; Object.keys(env).forEach(function (k) { e4[k] = env[k]; }); e4.noFix = true; e4.prev = null;
+    var full = function (a) { return !!(a && a.cards && a.cards.length); };
+    var mine = Promise.resolve(route(cq, lang, e4)).then(function (a) { return a || retry(cq, 'es', lang, env); }).then(ok);
+    return mine.then(function (a) {
+      if (full(a)) { a.intent.q = query; return a; }
+      return Promise.resolve(native(query, lang, env)).then(ok).then(function (b) { if (full(b) || !a) return b; a.intent.q = query; return a; });
+    });
+  }
+  // otra forma de preguntar lo mismo («a cómo va», «¿vendo?»): qlang es el idioma de la frase, lang el de la respuesta
+  function retry(query, qlang, lang, env) {
+    var FA = FARM || root.DehesaAnswersFarm, alt = null;
+    if (!FA) return null;
+    try { alt = FA.rephrase(query, lang, helpers(lang, env), qlang); } catch (e) { alt = null; }
+    if (!alt) return null;
+    var e3 = {}; Object.keys(env).forEach(function (k) { e3[k] = env[k]; }); e3.noFix = true;
+    return Promise.resolve(route(alt.q, lang, e3)).then(function (a) {
+      if (!a) return null;
+      if (alt.note) (a.notes = a.notes || []).unshift(alt.note);
+      a.intent.q = alt.q; return a;
+    });
+  }
+  function native(query, lang, env) {
     var run = route(query, lang, env), FA = FARM || root.DehesaAnswersFarm;
     if (!FA || env.noFix) return run || Promise.resolve(null);
     return Promise.resolve(run).then(function (r) {
       if (r) return r;
-      var alt = null; try { alt = FA.rephrase(query, lang, helpers(lang, env)); } catch (e) { alt = null; }
-      if (!alt) return typo();
-      var e3 = {}; Object.keys(env).forEach(function (k) { e3[k] = env[k]; }); e3.noFix = true;
-      return Promise.resolve(route(alt.q, lang, e3)).then(function (a) {
-        if (!a) return typo();
-        if (alt.note) (a.notes = a.notes || []).unshift(alt.note);
-        a.intent.q = alt.q; return a;
-      });
+      return Promise.resolve(retry(query, lang, lang, env)).then(function (a) { return a || typo(); });
     });
     function typo() {
       var q2 = null; try { q2 = FA.fix(query, helpers(lang, env), vocabOf(env)); } catch (e) { q2 = null; }
@@ -1094,7 +1114,7 @@
     return h + '</div>';
   }
 
-  var MORE = typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./answers-more.js') : null, WORLD = MORE ? require('./answers-world.js') : null, DATA = MORE ? require('./answers-data.js') : null, FARM = MORE ? require('./answers-farm.js') : null, EXTRA = MORE ? require('./answers-extra.js') : null;
+  var MORE = typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./answers-more.js') : null, WORLD = MORE ? require('./answers-world.js') : null, DATA = MORE ? require('./answers-data.js') : null, FARM = MORE ? require('./answers-farm.js') : null, TRAD = MORE ? require('./answers-lang.js') : null, EXTRA = MORE ? require('./answers-extra.js') : null;
   var API = { answer: answer, parse: parse, render: render, productsFrom: productsFrom, _norm: norm, _yoy: yoy };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.DehesaAnswers = API;
 })(typeof window !== 'undefined' ? window : globalThis);

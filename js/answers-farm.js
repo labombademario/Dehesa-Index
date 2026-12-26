@@ -531,21 +531,22 @@
     [/^(?:should i sell) (?:my |the )?(.+?)(?: now)?$/, 'futuro'],
     [/^(?:will) (?:the )?(.+?) (?:price )?(?:go up|go down|rise|fall|drop)$/, 'futuro']
   ];
-  function rephrase(q, lang, H) {
+  function rephrase(q, lang, H, qlang) {
+    qlang = qlang || lang;
     var n = H.norm(q).trim().replace(/\bdle\b/g, 'del'), kind = null, x = null, i, m;
     for (i = 0; i < REPH.length; i++) { m = n.match(REPH[i][0]); if (m) { x = m[1]; kind = REPH[i][1]; break; } }
-    var en = lang === 'en';
+    var en = qlang === 'en';
     var out = x === null ? n : kind === 'precio' ? (en ? x + ' price' : 'precio del ' + x) : (en ? x + ' price change' : 'ha subido el precio del ' + x);
     var note = null;
     if (kind === 'caro') note = LG(['No decimos si es caro o barato. Aquí va cómo ha cambiado, para compararlo.', 'We do not say whether it is dear or cheap. Here is how it has changed, to compare.', 'Nous ne disons pas si c’est cher. Voici son évolution, pour comparer.', 'Non diciamo se è caro. Ecco come è cambiato, per confrontare.'], lang);
     if (kind === 'futuro') note = LG(['No hacemos predicciones ni aconsejamos cuándo vender. Esto es lo que ha pasado en el último año.', 'We do not forecast prices or advise when to sell. This is what happened over the last year.', 'Nous ne faisons pas de prévisions et ne conseillons pas quand vendre. Voici l’évolution sur un an.', 'Non facciamo previsioni né consigliamo quando vendere. Ecco cosa è successo nell’ultimo anno.'], lang);
     // el vino se publica por país: sin país, España
     var w = out.match(/^precio (?:del |de )?vino( blanco| tinto)?(?: (hace un ano|en (?:19|20)\d\d))?(?: en (.+))?$/);
-    if (w && lang === 'es') {
+    if (w && qlang === 'es') {
       var pl = w[3] ? MORE().findPlace(' en ' + w[3] + ' ') : null;
       if (w[3] && !pl) return null;
       out = 'precio del vino en España';
-      note = pl && !(pl.t === 'c' && pl.id === 'ES') ? 'No tenemos precio del vino por comunidad ni provincia: es la media de España.' : note;
+      note = pl && !(pl.t === 'c' && pl.id === 'ES') ? LG(['No tenemos precio del vino por comunidad ni provincia: es la media de España.', 'We have no wine price by region or province: this is the Spanish average.', 'Nous n’avons pas de prix du vin par région ni province : c’est la moyenne de l’Espagne.', 'Non abbiamo il prezzo del vino per regione o provincia: è la media della Spagna.'], lang) : note;
     }
     return out === H.norm(q).trim() ? null : { q: out, note: note };
   }

@@ -241,5 +241,13 @@ for (const c of cases) {
   for (const k of a.cites || []) if (!html.includes('data-src="' + k.sid + '"')) bad(c, 'cita ' + k.sid + ' ausente');
 }
 for (const [q, want] of TYPOS) { env.today = '2026-10-01'; env.prev = null; const a = await A.answer(q, 'es', env); if (!a) bad({ q, lang: 'es' }, 'errata sin respuesta'); else if (!(a.notes || []).some(n => n.includes('«' + want + '»'))) bad({ q, lang: 'es' }, 'no dice que ha entendido «' + want + '»'); }
-console.log(cases.length + TYPOS.length + ' preguntas, ' + fail + ' fallos');
+// Inglés, francés e italiano: la frase entera se reconoce y la respuesta es la del mismo tema (por su título)
+const langCases = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'answers-cases-lang.json'), 'utf8'));
+for (const c of langCases) {
+  const a = await A.answer(c.q, c.lang, env);
+  const got = a && a.cards && a.cards.length ? a.heading : null;
+  if (c.head === null ? got !== null : got !== c.head) { fail++; console.log(`FALLA "${c.q}" (${c.lang}): «${got}» en vez de «${c.head}»`); }
+}
+
+console.log(cases.length + TYPOS.length + langCases.length + ' preguntas, ' + fail + ' fallos');
 process.exit(fail ? 1 : 0);
