@@ -961,11 +961,21 @@
     if (!FA || env.noFix) return run || Promise.resolve(null);
     return Promise.resolve(run).then(function (r) {
       if (r) return r;
+      var alt = null; try { alt = FA.rephrase(query, lang, helpers(lang, env)); } catch (e) { alt = null; }
+      if (!alt) return typo();
+      var e3 = {}; Object.keys(env).forEach(function (k) { e3[k] = env[k]; }); e3.noFix = true;
+      return Promise.resolve(route(alt.q, lang, e3)).then(function (a) {
+        if (!a) return typo();
+        if (alt.note) (a.notes = a.notes || []).unshift(alt.note);
+        a.intent.q = alt.q; return a;
+      });
+    });
+    function typo() {
       var q2 = null; try { q2 = FA.fix(query, helpers(lang, env), vocabOf(env)); } catch (e) { q2 = null; }
       if (!q2) return null;
       var e2 = {}; Object.keys(env).forEach(function (k) { e2[k] = env[k]; }); e2.noFix = true;
       return Promise.resolve(route(q2, lang, e2)).then(function (a) { if (a) { (a.notes = a.notes || []).unshift(FA.understood(q2, lang)); if (a.intent && !a.intent.q) a.intent.q = q2; } return a; });
-    });
+    }
   }
   function vocabOf(env) {
     if (env._vocab) return env._vocab;

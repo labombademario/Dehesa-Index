@@ -507,6 +507,8 @@
     [/^(heno de )?alfalfa( deshidratada)?$|^luzerne$|^erba medica$/, ['es-perc-heno-de-alfalfa', 'es-pag-alfalfa-deshidratada'], ['Alfalfa', 'Alfalfa', 'Luzerne', 'Erba medica']],
     [/^aceitunas?( de (almazara|mesa|aderezo))?$/, ['es-perc-aceituna-de-almazara', 'es-perc-aceituna-para-aderezo'], ['Aceituna', 'Olives', 'Olives', 'Olive']],
     [/^(cereza|cerezas|picota|picotas)( del? jerte)?$/, ['es-perc-cereza'], ['Cereza', 'Cherries', 'Cerises', 'Ciliegie'], /jerte|picota/],
+    [/^leche (de )?cabra$/, ['es-perc-leche-cabra'], ['Leche de cabra', 'Goat milk', 'Lait de chèvre', 'Latte di capra']],
+    [/^leche (de )?oveja$/, ['es-perc-leche-oveja'], ['Leche de oveja', 'Sheep milk', 'Lait de brebis', 'Latte di pecora']],
     [/^cabritos?( lechal(es)?)?$/, ['es-perc-cabrito-lechal'], ['Cabrito lechal', 'Suckling kid', 'Chevreau de lait', 'Capretto da latte']]
   ];
   var MSTOP = /^(de|del|la|el|los|las|en|the|of|is|what|hoy|y|ahora|actual|espana|spain|espagne|spagna|euros?|kilo|kg)$/;
@@ -515,6 +517,39 @@
   var CMPP = { trigo: ['es-perc-trigo', 'trigo', 'wheat', 'blé', 'grano'], cebada: ['es-perc-cebada', 'cebada', 'barley', 'orge', 'orzo'], maiz: ['es-perc-maiz', 'maíz', 'maize', 'maïs', 'mais'], avena: ['es-perc-avena', 'avena', 'oats', 'avoine', 'avena'], centeno: ['es-perc-centeno', 'centeno', 'rye', 'seigle', 'segale'] };
   var CMPW = [['trigo', 'trigo|wheat|ble|grano|frumento'], ['cebada', 'cebada|barley|orge|orzo'], ['maiz', 'maiz|maize|corn|mais'], ['avena', 'avena|oats|avoine'], ['centeno', 'centeno|rye|seigle|segale']];
   var CMPX = set('que cual es esta mas caro cara barato barata o y entre el la de del precio comparar compara which what is more expensive cheaper or and between price of the plus cher chere moins qui est ou le lequel piu caro cara meno costa quale e tra il lo vale mejor paga se paga hoy espana en spain espagne spagna');
+  /* Otra forma de preguntar lo mismo («a cómo va el trigo»). Solo se usa cuando la pregunta tal cual no tiene respuesta. */
+  var REPH = [
+    [/^(?:a )?como (?:va|esta|anda|se paga|se vende) (?:hoy )?(?:el |la |los |las )?(.+?)(?: hoy| ahora)?$/, 'precio'],
+    [/^(?:que|cual es el) precio (?:tiene|tienen|lleva|de) (?:hoy )?(?:el |la |los |las )?(.+?)(?: hoy| ahora)?$/, 'precio'],
+    [/^(?:a )?cuanto (?:pagan|se paga|estan pagando) (?:por )?(?:el |la |los |las )?(.+?)(?: hoy| ahora)?$/, 'precio'],
+    [/^(?:a )?cuanto (?:costaba|valia|estaba|se pagaba) (?:el |la |los |las )?(.+? (?:en )?(?:19|20)\d\d)$/, 'precio'],
+    [/^(?:es|esta) (?:muy )?(?:caro|cara|barato|barata) (?:ahora )?(?:el |la )?(.+?)(?: ahora| hoy)?$/, 'caro'],
+    [/^(?:el |la )?(.+?) (?:es|esta) (?:muy )?(?:caro|cara|barato|barata)(?: ahora| hoy)?$/, 'caro'],
+    [/^(?:debo|deberia|me conviene|es buen momento para|cuando) vender (?:ya |ahora )?(?:el |la |los |las |mi |mis )?(.+?)(?: ya| ahora)?$/, 'futuro'],
+    [/^(?:vendo (?:ya |ahora )?)(?:el |la |los |las |mi |mis )?(.+?)(?: o espero| ya| ahora)?$/, 'futuro'],
+    [/^(?:va a (?:subir|bajar)|subira|bajara) (?:el precio (?:del |de la |de los )?|el |la |los |las )?(.+?)(?: este ano| pronto)?$/, 'futuro'],
+    [/^(?:should i sell) (?:my |the )?(.+?)(?: now)?$/, 'futuro'],
+    [/^(?:will) (?:the )?(.+?) (?:price )?(?:go up|go down|rise|fall|drop)$/, 'futuro']
+  ];
+  function rephrase(q, lang, H) {
+    var n = H.norm(q).trim().replace(/\bdle\b/g, 'del'), kind = null, x = null, i, m;
+    for (i = 0; i < REPH.length; i++) { m = n.match(REPH[i][0]); if (m) { x = m[1]; kind = REPH[i][1]; break; } }
+    var en = lang === 'en';
+    var out = x === null ? n : kind === 'precio' ? (en ? x + ' price' : 'precio del ' + x) : (en ? x + ' price change' : 'ha subido el precio del ' + x);
+    var note = null;
+    if (kind === 'caro') note = LG(['No decimos si es caro o barato. Aquí va cómo ha cambiado, para compararlo.', 'We do not say whether it is dear or cheap. Here is how it has changed, to compare.', 'Nous ne disons pas si c’est cher. Voici son évolution, pour comparer.', 'Non diciamo se è caro. Ecco come è cambiato, per confrontare.'], lang);
+    if (kind === 'futuro') note = LG(['No hacemos predicciones ni aconsejamos cuándo vender. Esto es lo que ha pasado en el último año.', 'We do not forecast prices or advise when to sell. This is what happened over the last year.', 'Nous ne faisons pas de prévisions et ne conseillons pas quand vendre. Voici l’évolution sur un an.', 'Non facciamo previsioni né consigliamo quando vendere. Ecco cosa è successo nell’ultimo anno.'], lang);
+    // el vino se publica por país: sin país, España
+    var w = out.match(/^precio (?:del |de )?vino( blanco| tinto)?(?: (hace un ano|en (?:19|20)\d\d))?(?: en (.+))?$/);
+    if (w && lang === 'es') {
+      var pl = w[3] ? MORE().findPlace(' en ' + w[3] + ' ') : null;
+      if (w[3] && !pl) return null;
+      out = 'precio del vino en España';
+      note = pl && !(pl.t === 'c' && pl.id === 'ES') ? 'No tenemos precio del vino por comunidad ni provincia: es la media de España.' : note;
+    }
+    return out === H.norm(q).trim() ? null : { q: out, note: note };
+  }
+
   function parseMore(n, lang, H) {
     var M = MORE(), ws = words1(n), pl = M.findPlace(n), rest = pl ? pl.n : n, x, t, i, es;
     var foreign = / (francia|france|italia|italy|portugal|alemania|germany|polonia|reino unido|uk|eeuu|ee uu|estados unidos|usa|united states|canada|australia|europa|europe|ue|eu) /.test(rest);
@@ -692,6 +727,6 @@
   }
   function understood(q, lang) { return fmt(L(['Entendido como: «{q}».', 'Understood as: “{q}”.', 'Compris comme : « {q} ».', 'Interpretato come: «{q}».'], lang), { q: q }); }
 
-  var API = { answer: answer, parse: parse, fix: fix, understood: understood };
+  var API = { answer: answer, parse: parse, fix: fix, understood: understood, rephrase: rephrase };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.DehesaAnswersFarm = API;
 })(typeof window !== 'undefined' ? window : globalThis);
