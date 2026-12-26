@@ -11,10 +11,10 @@
   /* palabras (sin acentos) con las que se reconoce el producto en el nombre de una denominacion; solo categoria fruta y hortalizas (aceite: categoria aceites) */
   var GIW = { tomate: 'tomate|tomates|pomodoro|pomodorino|tomaten|pomidory', pimiento: 'pimiento|pimientos|peperone|peperoni|piment|pimenton|paprika', pepino: 'cetriolo|gurke|gurken|concombre', calabacin: 'zucchina|zucchini', berenjena: 'berenjena|melanzana', lechuga: 'lattuga|salat|lechuga', col: 'kraut|kohl|cavolo|chou|repollo', coliflor: 'cavolfiore|coliflor', alcachofa: 'alcachofa|carciofo|artichaut', esparrago: 'esparrago|asparago|asperge|asperges|spargel', cebolla: 'cebolla|cipolla|cipollotto|oignon|zwiebel', ajo: 'ajo|aglio|ail', zanahoria: 'carota|carotte|mohren', patata: 'patata|patatas|patate|pomme de terre|kartoffel|kartoffeln|potato|potatoes', melon: 'melon|melone', sandia: 'anguria|cocomero|karpouzi', fresa: 'fresa|fragola|fraise|erdbeere', manzana: 'manzana|mela|pomme|apfel|apple|apples|maca|jablka', pera: 'pera|peras|poire|pear|pears|pere', melocoton: 'melocoton|pesca|peche', nectarina: 'nettarina|nectarine', albaricoque: 'albicocca|abricot|abricots|marille|albaricoque|apricot', cereza: 'cereza|cerezas|ciliegia|cerise|kirsche|cherries|cereja', ciruela: 'ciruela|susina|prune|pruneau|pruneaux|ameixa|zwetschge', 'uva-mesa': 'uva|uvas|raisin', kiwi: 'kiwi', aguacate: 'aguacate|avocado', platano: 'platano|banana|banane', naranja: 'naranja|naranjas|arancia|laranja|orange|oranges', mandarina: 'mandarino|mandarine|clementine|mandarina', clementina: 'clementine|clementina|clementines', limon: 'limon|limone|citron|lemon', higo: 'higo|higos|figue|figues|fico|fichi|figo', chirimoya: 'chirimoya', caqui: 'caqui|kaki|cachi', granada: 'melagrana', almendra: 'mandorla|amande|amendoa|almendra', avellana: 'avellana|nocciola|noisette', nuez: 'noix|noce|nuez', pistacho: 'pistacchio|pistachio|pistacho', arandano: 'mirtillo|myrtille', frambuesa: 'lampone|framboise', champinon: 'champignon|champignons|funghi|fungo' };
   var T = {
-    es: { prod: 'Producción por país de la UE', prodHow: 'Producción cosechada (Eurostat apro_cpsh1), en toneladas. Cada país, su último año publicado.', ue: 'Los primeros productores', cal: 'Siembra, floración y cosecha · España', calHow: 'Reparto medio por meses, ponderado por las toneladas de cada provincia. Calendario del MAPA, campaña {c}.', s: 'Siembra', f: 'Floración', h: 'Cosecha', gi: 'Denominaciones con este producto en el nombre', oil: 'Denominaciones de aceite', oilHow: 'Del registro europeo, categoría de aceites y grasas sin mantequillas. Alguna puede no ser de oliva.', giHow: 'Del registro europeo. La lista sale del nombre: puede faltar alguna que no lo mencione.', none: 'No hay datos publicados.', load: 'Cargando…', src: 'Fuente', code: 'Código Eurostat {k}', also: ' (coliflor y brócoli juntos)' },
-    en: { prod: 'Production by EU country', prodHow: 'Harvested production (Eurostat apro_cpsh1), in tonnes. Each country’s latest published year.', ue: 'Top producers', cal: 'Sowing, flowering and harvest · Spain', calHow: 'Average monthly share, weighted by each province’s tonnes. MAPA calendar, {c} season.', s: 'Sowing', f: 'Flowering', h: 'Harvest', gi: 'Designations with this product in the name', oil: 'Oil designations', oilHow: 'From the EU register, oils and fats category without butters. Some may not be olive oil.', giHow: 'From the EU register. The list comes from the name, so some may be missing.', none: 'No published data.', load: 'Loading…', src: 'Source', code: 'Eurostat code {k}', also: ' (cauliflower and broccoli together)' },
-    fr: { prod: 'Production par pays de l’UE', prodHow: 'Production récoltée (Eurostat apro_cpsh1), en tonnes. Dernière année publiée pour chaque pays.', ue: 'Premiers producteurs', cal: 'Semis, floraison et récolte · Espagne', calHow: 'Répartition mensuelle moyenne, pondérée par les tonnes de chaque province. Calendrier du MAPA, campagne {c}.', s: 'Semis', f: 'Floraison', h: 'Récolte', gi: 'Appellations dont le nom cite ce produit', oil: 'Appellations d’huile', oilHow: 'Tirées du registre européen, catégorie huiles et matières grasses hors beurres. Certaines ne sont pas des huiles d’olive.', giHow: 'Tirées du registre européen. La liste vient du nom : il peut en manquer.', none: 'Aucune donnée publiée.', load: 'Chargement…', src: 'Source', code: 'Code Eurostat {k}', also: ' (chou-fleur et brocoli ensemble)' },
-    it: { prod: 'Produzione per paese UE', prodHow: 'Produzione raccolta (Eurostat apro_cpsh1), in tonnellate. Ultimo anno pubblicato di ogni paese.', ue: 'Primi produttori', cal: 'Semina, fioritura e raccolta · Spagna', calHow: 'Ripartizione mensile media, ponderata per le tonnellate di ogni provincia. Calendario MAPA, campagna {c}.', s: 'Semina', f: 'Fioritura', h: 'Raccolta', gi: 'Denominazioni con questo prodotto nel nome', oil: 'Denominazioni di olio', oilHow: 'Dal registro europeo, categoria oli e grassi senza burri. Alcune possono non essere di oliva.', giHow: 'Dal registro europeo. L’elenco viene dal nome: ne può mancare qualcuna.', none: 'Nessun dato pubblicato.', load: 'Caricamento…', src: 'Fonte', code: 'Codice Eurostat {k}', also: ' (cavolfiore e broccoli insieme)' }
+    es: { prod: 'Producción por país de la UE', prodHow: 'Producción cosechada (Eurostat apro_cpsh1), en toneladas. Cada país, su último año publicado.', ue: 'Los primeros productores', cal: 'Siembra, floración y cosecha · España', calHow: 'Reparto medio por meses, ponderado por las toneladas de cada provincia. Calendario del MAPA, campaña {c}.', s: 'Siembra', f: 'Floración', h: 'Cosecha', gi: 'Denominaciones con este producto en el nombre', oil: 'Aceite de oliva con DOP o IGP', oilHow: 'Del registro europeo.', oilSum: '{n} denominaciones en {c} países.', table: 'Aceitunas de mesa con DOP o IGP', web: 'web', noReg: 'Sin comunidad asignada', giHow: 'Del registro europeo. La lista sale del nombre: puede faltar alguna que no lo mencione.', none: 'No hay datos publicados.', load: 'Cargando…', src: 'Fuente', code: 'Código Eurostat {k}', also: ' (coliflor y brócoli juntos)' },
+    en: { prod: 'Production by EU country', prodHow: 'Harvested production (Eurostat apro_cpsh1), in tonnes. Each country’s latest published year.', ue: 'Top producers', cal: 'Sowing, flowering and harvest · Spain', calHow: 'Average monthly share, weighted by each province’s tonnes. MAPA calendar, {c} season.', s: 'Sowing', f: 'Flowering', h: 'Harvest', gi: 'Designations with this product in the name', oil: 'Olive oil with PDO or PGI', oilHow: 'From the EU register.', oilSum: '{n} designations in {c} countries.', table: 'Table olives with PDO or PGI', web: 'website', noReg: 'No region assigned', giHow: 'From the EU register. The list comes from the name, so some may be missing.', none: 'No published data.', load: 'Loading…', src: 'Source', code: 'Eurostat code {k}', also: ' (cauliflower and broccoli together)' },
+    fr: { prod: 'Production par pays de l’UE', prodHow: 'Production récoltée (Eurostat apro_cpsh1), en tonnes. Dernière année publiée pour chaque pays.', ue: 'Premiers producteurs', cal: 'Semis, floraison et récolte · Espagne', calHow: 'Répartition mensuelle moyenne, pondérée par les tonnes de chaque province. Calendrier du MAPA, campagne {c}.', s: 'Semis', f: 'Floraison', h: 'Récolte', gi: 'Appellations dont le nom cite ce produit', oil: 'Huile d’olive AOP ou IGP', oilHow: 'Tirées du registre européen.', oilSum: '{n} appellations dans {c} pays.', table: 'Olives de table AOP ou IGP', web: 'site', noReg: 'Sans région attribuée', giHow: 'Tirées du registre européen. La liste vient du nom : il peut en manquer.', none: 'Aucune donnée publiée.', load: 'Chargement…', src: 'Source', code: 'Code Eurostat {k}', also: ' (chou-fleur et brocoli ensemble)' },
+    it: { prod: 'Produzione per paese UE', prodHow: 'Produzione raccolta (Eurostat apro_cpsh1), in tonnellate. Ultimo anno pubblicato di ogni paese.', ue: 'Primi produttori', cal: 'Semina, fioritura e raccolta · Spagna', calHow: 'Ripartizione mensile media, ponderata per le tonnellate di ogni provincia. Calendario MAPA, campagna {c}.', s: 'Semina', f: 'Fioritura', h: 'Raccolta', gi: 'Denominazioni con questo prodotto nel nome', oil: 'Olio di oliva DOP o IGP', oilHow: 'Dal registro europeo.', oilSum: '{n} denominazioni in {c} paesi.', table: 'Olive da tavola DOP o IGP', web: 'sito', noReg: 'Senza regione assegnata', giHow: 'Dal registro europeo. L’elenco viene dal nome: ne può mancare qualcuna.', none: 'Nessun dato pubblicato.', load: 'Caricamento…', src: 'Fonte', code: 'Codice Eurostat {k}', also: ' (cavolfiore e broccoli insieme)' }
   };
   var LOC = { es: 'es-ES', en: 'en-GB', fr: 'fr-FR', it: 'it-IT' }, GIR = { es: 'denominaciones', en: 'en/designations', fr: 'fr/appellations', it: 'it/denominazioni' };
   var FILES = {};
@@ -59,22 +59,66 @@
   }
   function norm(s) { return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
   function giList(pid) {
-    /* aceite: en el registro va junto a otras grasas y muchos nombres no dicen "aceite" (Baena, Siurana): se toma toda la categoria sin mantequillas ni otras grasas */
-    var oil = pid === 'oliva', cat = oil ? 'oil' : 'fruitveg', re = oil ? null : new RegExp(' (' + GIW[pid] + ') '), no = / (mantequilla|mantega|manteiga|beurre|burro|butter|boter|smor|maslo|creme|lard|lardo|slanina|essentielle|kurbiskernol|leinol|argan|noix|pumpkin|seed) /;
-    return get('data/gi/search.json').then(function (d) { return d.items.filter(function (i) { var n = ' ' + norm(i[0] + ' ' + i[1]) + ' '; if (i[3] !== cat) return false; if (oil) return !no.test(n);
-      return re.test(n) && !(pid === 'manzana' && / pommes? de terre /.test(n)); }).map(function (i) { return { n: i[0], c: d.cs[i[2]], t: d.ty[i[4]], s: i[6] }; }); });
+    var re = new RegExp(' (' + GIW[pid] + ') ');
+    return get('data/gi/search.json').then(function (d) { return d.items.filter(function (i) { var n = ' ' + norm(i[0] + ' ' + i[1]) + ' '; return i[3] === 'fruitveg' && re.test(n) && !(pid === 'manzana' && / pommes? de terre /.test(n)); }).map(function (i) { return { n: i[0], c: d.cs[i[2]], t: d.ty[i[4]], s: i[6] }; }); });
   }
   function gi(pid, cc, lg) {
-    var t = T[lg], root = GIR[lg], oil = pid === 'oliva';
+    if (pid === 'oliva') return oilBlock(cc, lg);
+    var t = T[lg], root = GIR[lg];
     return Promise.all([giList(pid), get(root + '/index.html', true)]).then(function (a) {
       var L = a[0], m = /id="gi-cfg">([\s\S]*?)<\/script>/.exec(a[1]), cfg = m ? JSON.parse(m[1]) : { cs: [], detail: false, ty: {} };
       if (!L.length) return '<p class="di-movers-hint">' + esc(t.none) + '</p>';
       var folder = {}; cfg.cs.forEach(function (c) { folder[c[0]] = c[2]; });
       L.sort(function (x, y) { return (y.c === cc) - (x.c === cc) || x.n.localeCompare(y.n); });
-      return '<p class="di-field-hint" style="margin:8px 0">' + esc(oil ? t.oilHow : t.giHow) + '</p><ul style="margin:0;padding-left:18px;max-height:340px;overflow:auto" tabindex="0">' + L.map(function (x) {
+      return '<p class="di-field-hint" style="margin:8px 0">' + esc(t.giHow) + '</p><ul style="margin:0;padding-left:18px;max-height:340px;overflow:auto" tabindex="0">' + L.map(function (x) {
         var f = folder[x.c], name = f ? '<a href="' + esc(root + '/' + f + '/' + (cfg.detail ? x.s + '/' : '#' + x.s)) + '">' + esc(x.n) + '</a>' : esc(x.n);
         return '<li style="margin:3px 0">' + name + ' <span class="di-movers-hint">' + esc((cfg.ty[x.t] || x.t) + ' · ' + cname(x.c, lg)) + '</span></li>';
       }).join('') + '</ul>';
+    });
+  }
+  /* aceite de oliva: en el registro va junto a mantequillas y aceites de semillas; el resto de la categoria es de oliva. Muchos nombres no dicen "aceite" (Baena, Siurana) */
+  var NOTOLIVE = / (mantequilla|mantega|manteiga|beurre|burro|butter|boter|sviests|smor|maslo|creme|lard|lardo|slanina|essentielle|kurbiskernol|leinol|argan|noix|pumpkin|seed|bucno|bucino|tokmagolaj) /;
+  var OLIVES = / (aceituna|aceitunas|olive|olives|olivas|elia|elies|azeitona|azeitonas|zeytin|zeytini) /;
+  var CCAA = { AN: 'Andalucía', AR: 'Aragón', AS: 'Asturias', IB: 'Illes Balears', CN: 'Canarias', CB: 'Cantabria', CM: 'Castilla-La Mancha', CL: 'Castilla y León', CT: 'Cataluña', VC: 'Comunitat Valenciana', EX: 'Extremadura', GA: 'Galicia', MD: 'Madrid', MC: 'Murcia', NC: 'Navarra', PV: 'País Vasco', RI: 'La Rioja' };
+  function flag(c) { var i = c === 'EL' ? 'GR' : c === 'UK' ? 'GB' : c; return /^[A-Z]{2}$/.test(i) ? String.fromCodePoint(127397 + i.charCodeAt(0), 127397 + i.charCodeAt(1)) : ''; }
+  function oilBlock(cc, lg) {
+    var t = T[lg], root = GIR[lg];
+    return Promise.all([get('data/gi/search.json'), get(root + '/index.html', true)]).then(function (a) {
+      var d = a[0], m = /id="gi-cfg">([\s\S]*?)<\/script>/.exec(a[1]), cfg = m ? JSON.parse(m[1]) : { cs: [], detail: false, ty: {} };
+      var folder = {}; cfg.cs.forEach(function (c) { folder[c[0]] = c[2]; });
+      var by = {}, mesa = [], n = 0;
+      d.items.forEach(function (i) {
+        var name = ' ' + norm(i[0] + ' ' + i[1]) + ' ', x = { n: i[0], tr: i[1], c: d.cs[i[2]], t: d.ty[i[4]], y: i[5], s: i[6] };
+        if (i[3] === 'oil' && !NOTOLIVE.test(name)) { (by[x.c] = by[x.c] || []).push(x); n++; }
+        else if (i[3] === 'fruitveg' && OLIVES.test(name)) mesa.push(x);
+      });
+      var cs = Object.keys(by).sort(function (x, y) { return (y === cc) - (x === cc) || by[y].length - by[x].length || cname(x, lg).localeCompare(cname(y, lg)); });
+      var item = function (x, extra, withC) {
+        var f = folder[x.c], lab = x.tr && x.tr !== x.n && !/^[\u0000-\u024f]+$/.test(x.n) ? x.tr + ' · ' + x.n : x.n;
+        var a = f ? '<a href="' + esc(root + '/' + f + '/' + (cfg.detail ? x.s + '/' : '#' + x.s)) + '">' + esc(lab) + '</a>' : esc(lab);
+        var web = extra && extra.u ? ' · <a href="https://' + esc(extra.u) + '" target="_blank" rel="noopener noreferrer">' + esc(t.web) + '</a>' : '';
+        return '<li style="margin:5px 0">' + a + ' <span class="di-movers-hint">' + esc((cfg.ty[x.t] || x.t) + (x.y ? ' · ' + x.y : '') + (withC ? ' · ' + cname(x.c, lg) : '')) + web + '</span></li>';
+      };
+      var ul = function (h) { return '<ul style="margin:4px 0 8px;padding-left:18px">' + h + '</ul>'; };
+      var grp = function (key, title, open) { return '<details data-oil="' + esc(key) + '"' + (open ? ' open' : '') + ' style="border-top:1px solid var(--border);padding:8px 0"><summary style="cursor:pointer;font-weight:700">' + title + '</summary><div class="oil-list"><p class="di-movers-hint">' + esc(t.load) + '</p></div></details>'; };
+      var first = by[cc] ? cc : '';
+      var h = '<p class="di-field-hint" style="margin:8px 0">' + esc(t.oilSum.replace('{n}', n).replace('{c}', cs.length)) + ' ' + esc(t.oilHow) + '</p>' +
+        cs.map(function (c) { return grp(c, flag(c) + ' ' + esc(cname(c, lg)) + ' · ' + by[c].length, c === first); }).join('') +
+        (mesa.length ? grp('mesa', '🫒 ' + esc(t.table) + ' · ' + mesa.length, false) : '');
+      var box = document.createElement('div'); box.innerHTML = h;
+      var fill = function (g) {
+        if (g.getAttribute('data-done')) return; g.setAttribute('data-done', '1');
+        var k = g.getAttribute('data-oil'), el = g.querySelector('.oil-list'), L = (k === 'mesa' ? mesa : by[k]).slice().sort(function (x, y) { return x.n.localeCompare(y.n); });
+        if (k === 'mesa') { el.innerHTML = ul(L.map(function (x) { return item(x, null, true); }).join('')); return; }
+        get('data/gi/' + k + '.json').then(function (j) { return j; }, function () { return {}; }).then(function (j) {
+          var ex = {}; (j.food || []).forEach(function (e) { ex[e.s] = { u: e.g && e.g.u, r: e.r }; });
+          if (k !== 'ES') { el.innerHTML = ul(L.map(function (x) { return item(x, ex[x.s]); }).join('')); return; }
+          var reg = {}; L.forEach(function (x) { var r = ex[x.s] && ex[x.s].r, key = r && r.length === 1 && CCAA[r[0]] ? CCAA[r[0]] : r && r.length > 1 ? r.map(function (c) { return CCAA[c] || c; }).join(' y ') : t.noReg; (reg[key] = reg[key] || []).push(x); });
+          el.innerHTML = Object.keys(reg).sort(function (x, y) { return (x === t.noReg) - (y === t.noReg) || reg[y].length - reg[x].length || x.localeCompare(y); }).map(function (r) { return '<p style="margin:8px 0 0;font-size:13.5px;font-weight:600">' + esc(r) + ' · ' + reg[r].length + '</p>' + ul(reg[r].map(function (x) { return item(x, ex[x.s]); }).join('')); }).join('');
+        });
+      };
+      Array.prototype.forEach.call(box.querySelectorAll('details[data-oil]'), function (g) { g.addEventListener('toggle', function () { if (g.open) fill(g); }); if (g.open) fill(g); });
+      return box;
     });
   }
   var FN = { prod: prod, cal: cal, gi: gi };
@@ -91,7 +135,7 @@
       d.addEventListener('toggle', function () {
         if (!d.open || d.getAttribute('data-done')) return; d.setAttribute('data-done', '1');
         var b = d.querySelector('.px-body');
-        FN[d.getAttribute('data-px')](d.getAttribute('data-pid'), d.getAttribute('data-cc'), d.getAttribute('data-lg')).then(function (h) { b.innerHTML = h; }, function () { d.removeAttribute('data-done'); b.innerHTML = '<p class="di-movers-hint">' + esc(T[d.getAttribute('data-lg')].none) + '</p>'; });
+        FN[d.getAttribute('data-px')](d.getAttribute('data-pid'), d.getAttribute('data-cc'), d.getAttribute('data-lg')).then(function (h) { if (typeof h === 'string') b.innerHTML = h; else { b.innerHTML = ''; b.appendChild(h); } }, function () { d.removeAttribute('data-done'); b.innerHTML = '<p class="di-movers-hint">' + esc(T[d.getAttribute('data-lg')].none) + '</p>'; });
       });
     });
   }
