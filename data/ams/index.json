@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.0",
- "generatedAt": "2026-12-26T18:22:53.700Z",
+ "generatedAt": "2026-12-26T19:29:55.078Z",
  "source": "USDA AMS Market News (MARS API)",
  "reports": [
   {
@@ -260,8 +260,8 @@
    "title": "Joplin Regional Stockyards Feeder Cattle - Carthage, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
-   "series": 8,
+   "lastDate": "2026-12-21",
+   "series": 7,
    "kb": 2
   },
   {
@@ -278,7 +278,7 @@
    "title": "Ozarks Regional Stockyards Feeder Cattle - West Plains, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-22",
    "series": 15,
    "kb": 4
   },
@@ -297,7 +297,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 13,
+   "series": 11,
    "kb": 3
   },
   {
@@ -306,8 +306,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 11,
-   "kb": 3
+   "series": 9,
+   "kb": 2
   },
   {
    "id": 1281,
@@ -315,7 +315,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 13,
+   "series": 12,
    "kb": 3
   },
   {
@@ -324,7 +324,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 13,
+   "series": 12,
    "kb": 6
   },
   {
@@ -413,9 +413,9 @@
    "title": "Ozarks Regional Stockyards Slaughter / Replacement Cattle - West Plains, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-16",
-   "series": 49,
-   "kb": 33
+   "lastDate": "2026-12-23",
+   "series": 50,
+   "kb": 34
   },
   {
    "id": 1655,
@@ -468,8 +468,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-30",
-   "series": 19,
-   "kb": 5
+   "series": 15,
+   "kb": 4
   },
   {
    "id": 1773,
@@ -477,8 +477,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 57,
-   "kb": 24
+   "series": 56,
+   "kb": 23
   },
   {
    "id": 1774,
@@ -486,8 +486,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-02",
-   "series": 79,
-   "kb": 33
+   "series": 76,
+   "kb": 32
   },
   {
    "id": 1775,
@@ -514,7 +514,7 @@
    "freq": "w",
    "lastDate": "2026-12-17",
    "series": 53,
-   "kb": 18
+   "kb": 17
   },
   {
    "id": 1778,
@@ -531,8 +531,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 191,
-   "kb": 77
+   "series": 183,
+   "kb": 73
   },
   {
    "id": 1782,
@@ -540,8 +540,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-07",
-   "series": 139,
-   "kb": 53
+   "series": 131,
+   "kb": 50
   },
   {
    "id": 1783,
@@ -549,8 +549,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-18",
-   "series": 92,
-   "kb": 43
+   "series": 90,
+   "kb": 42
   },
   {
    "id": 1784,
@@ -577,7 +577,7 @@
    "freq": "w",
    "lastDate": "2026-12-14",
    "series": 44,
-   "kb": 26
+   "kb": 25
   },
   {
    "id": 1789,
@@ -594,8 +594,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 64,
-   "kb": 32
+   "series": 62,
+   "kb": 31
   },
   {
    "id": 1798,
@@ -611,9 +611,9 @@
    "title": "Springfield Livestock Marketing Center Replacement Cattle Special - Springfield, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 22,
-   "kb": 5
+   "lastDate": "2026-12-19",
+   "series": 28,
+   "kb": 7
   },
   {
    "id": 1800,
@@ -648,8 +648,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 30,
-   "kb": 8
+   "series": 28,
+   "kb": 7
   },
   {
    "id": 1806,
@@ -657,8 +657,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-14",
-   "series": 18,
-   "kb": 5
+   "series": 11,
+   "kb": 3
   },
   {
    "id": 1807,
@@ -675,8 +675,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-18",
-   "series": 48,
-   "kb": 22
+   "series": 45,
+   "kb": 21
   },
   {
    "id": 1811,
@@ -684,8 +684,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 25,
-   "kb": 10
+   "series": 22,
+   "kb": 9
   },
   {
    "id": 1812,
@@ -702,7 +702,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 22,
+   "series": 21,
    "kb": 8
   },
   {
@@ -711,7 +711,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 30,
+   "series": 28,
    "kb": 10
   },
   {
@@ -747,8 +747,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 39,
-   "kb": 16
+   "series": 38,
+   "kb": 15
   },
   {
    "id": 1821,
@@ -765,8 +765,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 49,
-   "kb": 24
+   "series": 46,
+   "kb": 23
   },
   {
    "id": 1824,
@@ -775,7 +775,7 @@
    "freq": "w",
    "lastDate": "2026-12-15",
    "series": 43,
-   "kb": 26
+   "kb": 25
   },
   {
    "id": 1825,
@@ -783,8 +783,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 69,
-   "kb": 33
+   "series": 66,
+   "kb": 32
   },
   {
    "id": 1826,
@@ -801,8 +801,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 27,
-   "kb": 19
+   "series": 26,
+   "kb": 18
   },
   {
    "id": 1828,
@@ -846,8 +846,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 60,
-   "kb": 28
+   "series": 59,
+   "kb": 27
   },
   {
    "id": 1833,
@@ -900,8 +900,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 68,
-   "kb": 41
+   "series": 65,
+   "kb": 39
   },
   {
    "id": 1845,
@@ -927,8 +927,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 8,
-   "kb": 2
+   "series": 5,
+   "kb": 1
   },
   {
    "id": 1849,
@@ -936,7 +936,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-18",
-   "series": 11,
+   "series": 10,
    "kb": 2
   },
   {
@@ -954,7 +954,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-18",
-   "series": 5,
+   "series": 3,
    "kb": 1
   },
   {
@@ -971,8 +971,8 @@
    "title": "Ericson Livestock Market - Ericson, NE",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
-   "series": 12,
+   "lastDate": "2026-12-19",
+   "series": 11,
    "kb": 3
   },
   {
@@ -1025,8 +1025,8 @@
    "title": "Buckhannon Stockyards Livestock Auction - Buckhannon, WV",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-18",
-   "series": 17,
+   "lastDate": "2026-12-16",
+   "series": 18,
    "kb": 6
   },
   {
@@ -1035,8 +1035,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-04",
-   "series": 14,
-   "kb": 4
+   "series": 9,
+   "kb": 3
   },
   {
    "id": 1878,
@@ -1062,8 +1062,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-21",
-   "series": 42,
-   "kb": 18
+   "series": 39,
+   "kb": 16
   },
   {
    "id": 1889,
@@ -1071,8 +1071,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 60,
-   "kb": 27
+   "series": 58,
+   "kb": 26
   },
   {
    "id": 1891,
@@ -1125,8 +1125,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 10,
-   "kb": 4
+   "series": 9,
+   "kb": 3
   },
   {
    "id": 1900,
@@ -1187,9 +1187,9 @@
    "title": "New Holland Livestock Cattle Auction (Monday) - New Holland, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
-   "series": 68,
-   "kb": 34
+   "lastDate": "2026-12-21",
+   "series": 67,
+   "kb": 35
   },
   {
    "id": 1909,
@@ -1198,15 +1198,15 @@
    "freq": "w",
    "lastDate": "2026-12-17",
    "series": 44,
-   "kb": 20
+   "kb": 19
   },
   {
    "id": 1913,
    "title": "New Holland Sheep and Goat Auction - New Holland, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
-   "series": 18,
+   "lastDate": "2026-12-21",
+   "series": 17,
    "kb": 5
   },
   {
@@ -1214,7 +1214,7 @@
    "title": "Greencastle Livestock Auction (Monday) - Greencastle, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
+   "lastDate": "2026-12-21",
    "series": 42,
    "kb": 24
   },
@@ -1225,7 +1225,7 @@
    "freq": "w",
    "lastDate": "2026-12-08",
    "series": 36,
-   "kb": 18
+   "kb": 17
   },
   {
    "id": 1919,
@@ -1251,8 +1251,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 54,
-   "kb": 42
+   "series": 53,
+   "kb": 41
   },
   {
    "id": 1930,
@@ -1269,7 +1269,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-30",
-   "series": 7,
+   "series": 6,
    "kb": 2
   },
   {
@@ -1278,8 +1278,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-19",
-   "series": 54,
-   "kb": 38
+   "series": 53,
+   "kb": 37
   },
   {
    "id": 1934,
@@ -1288,7 +1288,7 @@
    "freq": "w",
    "lastDate": "2026-12-15",
    "series": 30,
-   "kb": 17
+   "kb": 16
   },
   {
    "id": 1935,
@@ -1297,7 +1297,7 @@
    "freq": "w",
    "lastDate": "2026-12-15",
    "series": 29,
-   "kb": 21
+   "kb": 20
   },
   {
    "id": 1937,
@@ -1305,8 +1305,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 20,
-   "kb": 11
+   "series": 19,
+   "kb": 10
   },
   {
    "id": 1938,
@@ -1314,8 +1314,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 22,
-   "kb": 12
+   "series": 19,
+   "kb": 11
   },
   {
    "id": 1939,
@@ -1323,8 +1323,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 27,
-   "kb": 16
+   "series": 25,
+   "kb": 15
   },
   {
    "id": 1940,
@@ -1332,8 +1332,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 27,
-   "kb": 18
+   "series": 26,
+   "kb": 17
   },
   {
    "id": 1941,
@@ -1341,8 +1341,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 25,
-   "kb": 14
+   "series": 24,
+   "kb": 13
   },
   {
    "id": 1942,
@@ -1350,8 +1350,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 18,
-   "kb": 8
+   "series": 16,
+   "kb": 7
   },
   {
    "id": 1944,
@@ -1359,7 +1359,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 23,
+   "series": 22,
    "kb": 10
   },
   {
@@ -1368,8 +1368,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 32,
-   "kb": 17
+   "series": 31,
+   "kb": 16
   },
   {
    "id": 1947,
@@ -1395,8 +1395,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 24,
-   "kb": 13
+   "series": 23,
+   "kb": 12
   },
   {
    "id": 1950,
@@ -1413,7 +1413,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 42,
+   "series": 41,
    "kb": 15
   },
   {
@@ -1422,8 +1422,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 25,
-   "kb": 9
+   "series": 22,
+   "kb": 8
   },
   {
    "id": 1955,
@@ -1431,8 +1431,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-19",
-   "series": 122,
-   "kb": 58
+   "series": 120,
+   "kb": 56
   },
   {
    "id": 1956,
@@ -1440,8 +1440,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 76,
-   "kb": 28
+   "series": 69,
+   "kb": 25
   },
   {
    "id": 1958,
@@ -1449,7 +1449,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 50,
+   "series": 49,
    "kb": 19
   },
   {
@@ -1458,8 +1458,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 67,
-   "kb": 25
+   "series": 65,
+   "kb": 24
   },
   {
    "id": 1961,
@@ -1476,8 +1476,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-19",
-   "series": 120,
-   "kb": 46
+   "series": 105,
+   "kb": 41
   },
   {
    "id": 1964,
@@ -1485,16 +1485,16 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 63,
-   "kb": 23
+   "series": 57,
+   "kb": 21
   },
   {
    "id": 1970,
    "title": "Shipshewana Livestock Auction - Shipshewana, IN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-16",
-   "series": 57,
+   "lastDate": "2026-12-23",
+   "series": 61,
    "kb": 29
   },
   {
@@ -1511,8 +1511,8 @@
    "title": "Canandaigua Stockyards Livestock Auction - Canandaigua, NY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-02",
-   "series": 50,
+   "lastDate": "2026-12-16",
+   "series": 51,
    "kb": 27
   },
   {
@@ -1520,9 +1520,9 @@
    "title": "Indiana Weekly Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
-   "series": 61,
-   "kb": 30
+   "lastDate": "2026-12-19",
+   "series": 63,
+   "kb": 31
   },
   {
    "id": 1979,
@@ -1538,9 +1538,9 @@
    "title": "Canandaigua Stockyards Feeder and Replacement Cattle Sale - Canandaigua, NY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-05",
-   "series": 8,
-   "kb": 3
+   "lastDate": "2026-12-19",
+   "series": 10,
+   "kb": 4
   },
   {
    "id": 1984,
@@ -1548,8 +1548,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 14,
-   "kb": 5
+   "series": 13,
+   "kb": 4
   },
   {
    "id": 1985,
@@ -1557,8 +1557,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 23,
-   "kb": 9
+   "series": 22,
+   "kb": 8
   },
   {
    "id": 1986,
@@ -1584,8 +1584,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 19,
-   "kb": 10
+   "series": 17,
+   "kb": 9
   },
   {
    "id": 1989,
@@ -1594,7 +1594,7 @@
    "freq": "w",
    "lastDate": "2026-12-15",
    "series": 15,
-   "kb": 7
+   "kb": 6
   },
   {
    "id": 1991,
@@ -1611,8 +1611,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 69,
-   "kb": 45
+   "series": 66,
+   "kb": 44
   },
   {
    "id": 1995,
@@ -1620,8 +1620,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 20,
-   "kb": 12
+   "series": 19,
+   "kb": 11
   },
   {
    "id": 1996,
@@ -1629,8 +1629,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 26,
-   "kb": 13
+   "series": 25,
+   "kb": 12
   },
   {
    "id": 1997,
@@ -1639,7 +1639,7 @@
    "freq": "w",
    "lastDate": "2026-12-14",
    "series": 29,
-   "kb": 17
+   "kb": 16
   },
   {
    "id": 1998,
@@ -1657,7 +1657,7 @@
    "freq": "w",
    "lastDate": "2026-12-16",
    "series": 31,
-   "kb": 18
+   "kb": 17
   },
   {
    "id": 2000,
@@ -1665,8 +1665,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 28,
-   "kb": 15
+   "series": 27,
+   "kb": 14
   },
   {
    "id": 2001,
@@ -1675,7 +1675,7 @@
    "freq": "w",
    "lastDate": "2026-12-15",
    "series": 21,
-   "kb": 13
+   "kb": 12
   },
   {
    "id": 2003,
@@ -1683,8 +1683,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 17,
-   "kb": 8
+   "series": 15,
+   "kb": 7
   },
   {
    "id": 2006,
@@ -1692,8 +1692,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-19",
-   "series": 68,
-   "kb": 40
+   "series": 66,
+   "kb": 39
   },
   {
    "id": 2007,
@@ -1701,7 +1701,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 20,
+   "series": 19,
    "kb": 11
   },
   {
@@ -1737,8 +1737,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 52,
-   "kb": 20
+   "series": 48,
+   "kb": 19
   },
   {
    "id": 2017,
@@ -1817,7 +1817,7 @@
    "title": "Sioux Falls Regional Cattle Auction - Worthing, SD",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
+   "lastDate": "2026-12-21",
    "series": 9,
    "kb": 2
   },
@@ -1826,9 +1826,9 @@
    "title": "South Dakota Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
-   "series": 32,
-   "kb": 13
+   "lastDate": "2026-12-19",
+   "series": 30,
+   "kb": 12
   },
   {
    "id": 2029,
@@ -1854,8 +1854,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 45,
-   "kb": 17
+   "series": 42,
+   "kb": 16
   },
   {
    "id": 2037,
@@ -1863,8 +1863,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 41,
-   "kb": 19
+   "series": 39,
+   "kb": 18
   },
   {
    "id": 2039,
@@ -1889,8 +1889,8 @@
    "title": "Greenville Livestock Cattle Auction - Greenville, IL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-16",
-   "series": 25,
+   "lastDate": "2026-12-22",
+   "series": 24,
    "kb": 10
   },
   {
@@ -1908,7 +1908,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 6,
+   "series": 5,
    "kb": 1
   },
   {
@@ -1916,9 +1916,9 @@
    "title": "Fairview Sale Barn Slaughter Cattle - Fairview, IL",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-15",
-   "series": 37,
-   "kb": 21
+   "lastDate": "2026-12-22",
+   "series": 35,
+   "kb": 20
   },
   {
    "id": 2050,
@@ -1927,7 +1927,7 @@
    "freq": "w",
    "lastDate": "2026-12-16",
    "series": 41,
-   "kb": 20
+   "kb": 19
   },
   {
    "id": 2051,
@@ -1935,8 +1935,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 37,
-   "kb": 17
+   "series": 35,
+   "kb": 16
   },
   {
    "id": 2052,
@@ -1945,7 +1945,7 @@
    "freq": "w",
    "lastDate": "2026-12-15",
    "series": 40,
-   "kb": 19
+   "kb": 18
   },
   {
    "id": 2053,
@@ -1954,15 +1954,15 @@
    "freq": "w",
    "lastDate": "2026-12-17",
    "series": 46,
-   "kb": 21
+   "kb": 20
   },
   {
    "id": 2055,
    "title": "Cleburne County Livestock Auction - Heber Springs, AR",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-07",
-   "series": 46,
+   "lastDate": "2026-12-21",
+   "series": 45,
    "kb": 17
   },
   {
@@ -1981,7 +1981,7 @@
    "freq": "w",
    "lastDate": "2026-12-16",
    "series": 38,
-   "kb": 15
+   "kb": 14
   },
   {
    "id": 2058,
@@ -1989,8 +1989,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 31,
-   "kb": 16
+   "series": 30,
+   "kb": 15
   },
   {
    "id": 2059,
@@ -1998,8 +1998,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-18",
-   "series": 28,
-   "kb": 14
+   "series": 27,
+   "kb": 13
   },
   {
    "id": 2060,
@@ -2007,8 +2007,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 46,
-   "kb": 21
+   "series": 45,
+   "kb": 20
   },
   {
    "id": 2061,
@@ -2016,15 +2016,15 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-12",
-   "series": 41,
-   "kb": 18
+   "series": 40,
+   "kb": 17
   },
   {
    "id": 2062,
    "title": "Smith County Commission Co. - Carthage, TN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
+   "lastDate": "2026-12-19",
    "series": 18,
    "kb": 11
   },
@@ -2033,9 +2033,9 @@
    "title": "Tennessee Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
+   "lastDate": "2026-12-19",
    "series": 164,
-   "kb": 70
+   "kb": 69
   },
   {
    "id": 2064,
@@ -2043,8 +2043,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 43,
-   "kb": 20
+   "series": 37,
+   "kb": 18
   },
   {
    "id": 2065,
@@ -2052,8 +2052,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 24,
-   "kb": 10
+   "series": 22,
+   "kb": 9
   },
   {
    "id": 2066,
@@ -2061,7 +2061,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 53,
+   "series": 52,
    "kb": 22
   },
   {
@@ -2070,7 +2070,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 31,
+   "series": 30,
    "kb": 12
   },
   {
@@ -2079,8 +2079,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 46,
-   "kb": 18
+   "series": 45,
+   "kb": 17
   },
   {
    "id": 2069,
@@ -2097,8 +2097,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-12",
-   "series": 37,
-   "kb": 15
+   "series": 36,
+   "kb": 14
   },
   {
    "id": 2071,
@@ -2106,8 +2106,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 14,
-   "kb": 6
+   "series": 13,
+   "kb": 5
   },
   {
    "id": 2072,
@@ -2133,8 +2133,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 40,
-   "kb": 18
+   "series": 38,
+   "kb": 17
   },
   {
    "id": 2081,
@@ -2160,7 +2160,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 9,
+   "series": 8,
    "kb": 2
   },
   {
@@ -2169,8 +2169,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-18",
-   "series": 21,
-   "kb": 12
+   "series": 19,
+   "kb": 11
   },
   {
    "id": 2088,
@@ -2178,8 +2178,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 21,
-   "kb": 14
+   "series": 20,
+   "kb": 13
   },
   {
    "id": 2089,
@@ -2188,7 +2188,7 @@
    "freq": "w",
    "lastDate": "2026-12-16",
    "series": 22,
-   "kb": 10
+   "kb": 9
   },
   {
    "id": 2090,
@@ -2196,7 +2196,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 37,
+   "series": 36,
    "kb": 16
   },
   {
@@ -2214,8 +2214,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 23,
-   "kb": 12
+   "series": 22,
+   "kb": 11
   },
   {
    "id": 2093,
@@ -2223,7 +2223,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 17,
+   "series": 16,
    "kb": 12
   },
   {
@@ -2232,15 +2232,15 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 22,
-   "kb": 10
+   "series": 21,
+   "kb": 9
   },
   {
    "id": 2095,
    "title": "Carolina Stockyards Livestock Auction (Monday) - Siler City, NC",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
+   "lastDate": "2026-12-21",
    "series": 18,
    "kb": 9
   },
@@ -2276,8 +2276,8 @@
    "title": "North Dakota Weekly Cattle Auction Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
-   "series": 6,
+   "lastDate": "2026-12-19",
+   "series": 7,
    "kb": 1
   },
   {
@@ -2340,8 +2340,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 154,
-   "kb": 84
+   "series": 148,
+   "kb": 81
   },
   {
    "id": 2112,
@@ -2358,8 +2358,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 45,
-   "kb": 20
+   "series": 43,
+   "kb": 18
   },
   {
    "id": 2114,
@@ -2367,8 +2367,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 16,
-   "kb": 10
+   "series": 15,
+   "kb": 9
   },
   {
    "id": 2115,
@@ -2376,8 +2376,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-19",
-   "series": 148,
-   "kb": 72
+   "series": 144,
+   "kb": 69
   },
   {
    "id": 2116,
@@ -2386,7 +2386,7 @@
    "freq": "w",
    "lastDate": "2026-12-15",
    "series": 23,
-   "kb": 10
+   "kb": 9
   },
   {
    "id": 2117,
@@ -2394,8 +2394,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 27,
-   "kb": 13
+   "series": 26,
+   "kb": 12
   },
   {
    "id": 2118,
@@ -2403,7 +2403,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 31,
+   "series": 30,
    "kb": 14
   },
   {
@@ -2412,7 +2412,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 13,
+   "series": 10,
    "kb": 4
   },
   {
@@ -2457,8 +2457,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 66,
-   "kb": 31
+   "series": 60,
+   "kb": 29
   },
   {
    "id": 2126,
@@ -2475,8 +2475,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 44,
-   "kb": 19
+   "series": 42,
+   "kb": 18
   },
   {
    "id": 2128,
@@ -2484,8 +2484,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 32,
-   "kb": 13
+   "series": 30,
+   "kb": 12
   },
   {
    "id": 2129,
@@ -2502,8 +2502,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 47,
-   "kb": 17
+   "series": 41,
+   "kb": 15
   },
   {
    "id": 2136,
@@ -2529,7 +2529,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 3,
+   "series": 2,
    "kb": 1
   },
   {
@@ -2537,7 +2537,7 @@
    "title": "Virginia Weekly Feeder Cattle Board Sale Summary",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
+   "lastDate": "2026-12-19",
    "series": 2,
    "kb": 1
   },
@@ -2556,8 +2556,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 52,
-   "kb": 16
+   "series": 49,
+   "kb": 15
   },
   {
    "id": 2154,
@@ -2565,8 +2565,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-05",
-   "series": 23,
-   "kb": 8
+   "series": 20,
+   "kb": 7
   },
   {
    "id": 2155,
@@ -2574,8 +2574,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-18",
-   "series": 6,
-   "kb": 2
+   "series": 4,
+   "kb": 1
   },
   {
    "id": 2157,
@@ -2610,7 +2610,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-09",
-   "series": 5,
+   "series": 4,
    "kb": 1
   },
   {
@@ -2618,7 +2618,7 @@
    "title": "Dunlap Livestock Slaughter Cattle - Dunlap, IA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-22",
    "series": 15,
    "kb": 6
   },
@@ -2629,7 +2629,7 @@
    "freq": "w",
    "lastDate": "2026-12-16",
    "series": 23,
-   "kb": 14
+   "kb": 13
   },
   {
    "id": 2166,
@@ -2673,7 +2673,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-10",
-   "series": 5,
+   "series": 4,
    "kb": 1
   },
   {
@@ -2709,7 +2709,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 4,
+   "series": 3,
    "kb": 1
   },
   {
@@ -2736,7 +2736,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 12,
+   "series": 10,
    "kb": 3
   },
   {
@@ -2764,7 +2764,7 @@
    "freq": "w",
    "lastDate": "2026-12-15",
    "series": 23,
-   "kb": 8
+   "kb": 7
   },
   {
    "id": 2189,
@@ -2772,8 +2772,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 39,
-   "kb": 17
+   "series": 37,
+   "kb": 16
   },
   {
    "id": 2190,
@@ -2790,8 +2790,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 28,
-   "kb": 15
+   "series": 27,
+   "kb": 14
   },
   {
    "id": 2192,
@@ -2799,8 +2799,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-19",
-   "series": 35,
-   "kb": 15
+   "series": 34,
+   "kb": 14
   },
   {
    "id": 2193,
@@ -2816,9 +2816,9 @@
    "title": "Lake Cumberland Livestock - Somerset, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-12",
-   "series": 53,
-   "kb": 23
+   "lastDate": "2026-12-19",
+   "series": 54,
+   "kb": 24
   },
   {
    "id": 2195,
@@ -2826,8 +2826,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 23,
-   "kb": 11
+   "series": 21,
+   "kb": 10
   },
   {
    "id": 2196,
@@ -2835,8 +2835,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 50,
-   "kb": 21
+   "series": 49,
+   "kb": 20
   },
   {
    "id": 2198,
@@ -2844,15 +2844,15 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 89,
-   "kb": 48
+   "series": 87,
+   "kb": 46
   },
   {
    "id": 2199,
    "title": "Farmers Regional Livestock Auction of Glasgow Dairy Auction - Smiths Grove, KY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-22",
    "series": 94,
    "kb": 46
   },
@@ -2871,7 +2871,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 25,
+   "series": 24,
    "kb": 11
   },
   {
@@ -2880,8 +2880,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 50,
-   "kb": 21
+   "series": 48,
+   "kb": 20
   },
   {
    "id": 2203,
@@ -2889,8 +2889,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 36,
-   "kb": 14
+   "series": 34,
+   "kb": 13
   },
   {
    "id": 2204,
@@ -2898,8 +2898,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 37,
-   "kb": 20
+   "series": 36,
+   "kb": 19
   },
   {
    "id": 2206,
@@ -2907,8 +2907,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 62,
-   "kb": 28
+   "series": 60,
+   "kb": 27
   },
   {
    "id": 2207,
@@ -2916,7 +2916,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 30,
+   "series": 29,
    "kb": 14
   },
   {
@@ -2925,8 +2925,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 52,
-   "kb": 20
+   "series": 50,
+   "kb": 19
   },
   {
    "id": 2209,
@@ -2934,8 +2934,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 26,
-   "kb": 13
+   "series": 24,
+   "kb": 12
   },
   {
    "id": 2210,
@@ -2943,8 +2943,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-18",
-   "series": 49,
-   "kb": 19
+   "series": 44,
+   "kb": 17
   },
   {
    "id": 2211,
@@ -2952,8 +2952,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 51,
-   "kb": 24
+   "series": 48,
+   "kb": 22
   },
   {
    "id": 2212,
@@ -2961,8 +2961,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 37,
-   "kb": 16
+   "series": 35,
+   "kb": 15
   },
   {
    "id": 2213,
@@ -2979,8 +2979,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-10",
-   "series": 17,
-   "kb": 5
+   "series": 13,
+   "kb": 4
   },
   {
    "id": 2216,
@@ -2988,8 +2988,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-16",
-   "series": 7,
-   "kb": 2
+   "series": 6,
+   "kb": 1
   },
   {
    "id": 2217,
@@ -2997,8 +2997,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-11-23",
-   "series": 18,
-   "kb": 5
+   "series": 17,
+   "kb": 4
   },
   {
    "id": 2218,
@@ -3006,8 +3006,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 17,
-   "kb": 4
+   "series": 12,
+   "kb": 3
   },
   {
    "id": 2219,
@@ -3033,7 +3033,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-10",
-   "series": 2,
+   "series": 1,
    "kb": 1
   },
   {
@@ -3095,9 +3095,9 @@
    "title": "West Point Livestock Feeder Cattle - West Point, NE",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-16",
-   "series": 1,
-   "kb": 0
+   "lastDate": "2026-12-21",
+   "series": 2,
+   "kb": 1
   },
   {
    "id": 2257,
@@ -3474,8 +3474,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 37,
-   "kb": 14
+   "series": 34,
+   "kb": 13
   },
   {
    "id": 2386,
@@ -3663,8 +3663,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 30,
-   "kb": 19
+   "series": 29,
+   "kb": 18
   },
   {
    "id": 2707,
@@ -3717,8 +3717,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 30,
-   "kb": 8
+   "series": 28,
+   "kb": 7
   },
   {
    "id": 2714,
@@ -4572,8 +4572,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 52,
-   "kb": 21
+   "series": 50,
+   "kb": 20
   },
   {
    "id": 3412,
@@ -4589,9 +4589,9 @@
    "title": "Topeka Livestock Auction - Topeka, IN",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-15",
-   "series": 27,
-   "kb": 12
+   "lastDate": "2026-12-22",
+   "series": 28,
+   "kb": 13
   },
   {
    "id": 3416,
@@ -4671,8 +4671,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 23,
-   "kb": 11
+   "series": 22,
+   "kb": 10
   },
   {
    "id": 3489,
@@ -4787,8 +4787,8 @@
    "title": "Greencastle Livestock Auction Sheep and Goat Sale (Monday) - Greencastle, PA",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
-   "series": 9,
+   "lastDate": "2026-12-21",
+   "series": 8,
    "kb": 3
   },
   {
@@ -4796,8 +4796,8 @@
    "title": "Tina Livestock Market Cattle Auction - Tina, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-14",
-   "series": 30,
+   "lastDate": "2026-12-21",
+   "series": 29,
    "kb": 13
   },
   {
@@ -4887,8 +4887,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 41,
-   "kb": 18
+   "series": 39,
+   "kb": 17
   },
   {
    "id": 3660,
@@ -4942,7 +4942,7 @@
    "freq": "w",
    "lastDate": "2026-12-12",
    "series": 10,
-   "kb": 3
+   "kb": 2
   },
   {
    "id": 3675,
@@ -4967,9 +4967,9 @@
    "title": "Empire Livestock Sale - Bath, NY",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-10",
-   "series": 34,
-   "kb": 16
+   "lastDate": "2026-12-17",
+   "series": 42,
+   "kb": 18
   },
   {
    "id": 3724,
@@ -4978,7 +4978,7 @@
    "freq": "w",
    "lastDate": "2026-12-14",
    "series": 57,
-   "kb": 32
+   "kb": 31
   },
   {
    "id": 3731,
@@ -4995,8 +4995,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 34,
-   "kb": 11
+   "series": 32,
+   "kb": 10
   },
   {
    "id": 3776,
@@ -5012,9 +5012,9 @@
    "title": "Y & R Livestock Sales - Sheep & Goat Auction - Booneville, MS",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-11-21",
-   "series": 5,
-   "kb": 1
+   "lastDate": "2026-12-19",
+   "series": 8,
+   "kb": 2
   },
   {
    "id": 3784,
@@ -5032,7 +5032,7 @@
    "freq": "w",
    "lastDate": "2026-12-16",
    "series": 21,
-   "kb": 9
+   "kb": 8
   },
   {
    "id": 3790,
@@ -5040,8 +5040,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 81,
-   "kb": 31
+   "series": 72,
+   "kb": 28
   },
   {
    "id": 3791,
@@ -5049,7 +5049,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-15",
-   "series": 8,
+   "series": 7,
    "kb": 3
   },
   {
@@ -5085,8 +5085,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 74,
-   "kb": 39
+   "series": 73,
+   "kb": 38
   },
   {
    "id": 3796,
@@ -5193,8 +5193,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-16",
-   "series": 33,
-   "kb": 11
+   "series": 31,
+   "kb": 10
   },
   {
    "id": 3904,
@@ -5273,7 +5273,7 @@
    "title": "Four State Stockyards – Cattle Auction - Exeter, MO",
    "fam": "auction",
    "freq": "w",
-   "lastDate": "2026-12-15",
+   "lastDate": "2026-12-18",
    "series": 55,
    "kb": 24
   },
@@ -5283,8 +5283,8 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-17",
-   "series": 52,
-   "kb": 21
+   "series": 51,
+   "kb": 20
   },
   {
    "id": 3919,
@@ -5292,7 +5292,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-14",
-   "series": 28,
+   "series": 26,
    "kb": 14
   },
   {
@@ -5301,7 +5301,7 @@
    "fam": "auction",
    "freq": "w",
    "lastDate": "2026-12-07",
-   "series": 8,
+   "series": 7,
    "kb": 2
   },
   {
