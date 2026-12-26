@@ -1,2 +1,2 @@
 SEMANA DESCARTADA cattle-sheep-goat-prices-2026-12-04.pdf: Killarney: fecha de venta 2153-10-31 fuera de la semana del informe 2026-12-04
-escrito cattle.json 14 semanas; 2 leidas
+escrito cattle.json 15 semanas; 3 leidas
