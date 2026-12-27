@@ -30,7 +30,12 @@ function dataCheck(c, a) {
   if (e.data === 'follow') { const t = A.render(a, c.lang, String); e.has.forEach(h => { if (!t.includes(h)) out.push('seguimiento sin «' + h + '»'); }); if (!a.intent.follow) out.push('no dice cómo lo ha entendido'); return out; }
   if (k !== e.data) out.push('tipo ' + k + ' != ' + e.data);
   if (e.noCards) { if (a.cards.length) out.push('no debía haber tarjetas'); if (!a.notes.length) out.push('sin explicación'); return out; }
-  if (!a.cards.length) out.push('sin tarjetas');
+  // Noticias por tema: sin tarjetas solo vale si news.json de verdad no tiene titulares del tema (se comprueba aquí aparte)
+  const newsNorm = t => ' ' + String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ') + ' ';
+  const DISK = [['lengua azul', 'bluetongue', 'fievre catarrhale', 'lingua blu', 'blue tongue'], ['peste porcina', 'swine fever', 'peste porcine', 'peste suina'], ['gripe aviar', 'influenza aviar', 'bird flu', 'avian influenza', 'grippe aviaire', 'aviaria']];
+  const topicW = k === 'topicnews' ? newsNorm(String(a.heading || '').split(' · ')[1] || '') : '', topicK = DISK.find(g => g.some(w => newsNorm(w) === topicW));
+  const noNews = k === 'topicnews' && !!topicK && a.notes.length && !J('news.json').items.some(x => topicK.some(w => newsNorm(Object.values(x.headline).join(' ')).includes(newsNorm(w))));
+  if (!a.cards.length && !noNews) out.push('sin tarjetas');
   for (const x of a.cards) { if (!x.dateTxt) out.push('tarjeta sin fecha'); if (!x.source) out.push('tarjeta sin fuente'); if (!x.raw) out.push('tarjeta sin cifras comprobables'); }
   if (k === 'eucmp') { const all = fs.readdirSync(D('eu')).filter(f => f.endsWith('.json')).flatMap(f => J('eu/' + f).series || []); if (a.cards.length && !all.some(s => a.cards.every(x => x.raw.every(r => { const v = s.regions.filter(g => g.c === r.k && g.last).map(g => g.last[1]); return v.some(y => near(r.v, y)) || (v.length > 1 && r.v >= Math.min(...v) && r.v <= Math.max(...v)); })))) out.push('las cifras no salen de una sola serie'); }
   if (k === 'cal') { const d = J('es-crop-calendar.json'); a.cards.forEach(x => x.raw.forEach(r => { const [id, code, kk, m] = r.k.split('|'), c = d.crops.find(y => y.id === id); eq(r.k, r.v, c && c.places[code][kk][m]); })); }
