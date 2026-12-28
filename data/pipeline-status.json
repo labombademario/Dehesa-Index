@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T15:32:00Z",
+ "generatedAt": "2026-12-28T16:34:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-28T11:23:10.445172+00:00",
   "repoGeneratedAt": "2026-12-28T11:23:10.445172+00:00",
-  "checkedAt": "2026-12-28T15:32:00Z"
+  "checkedAt": "2026-12-28T16:34:00Z"
  },
  "pipelines": [
   {
@@ -783,7 +783,7 @@
    "crons": [
     "10 16 * * 1-5"
    ],
-   "nextRun": "2026-12-28T16:10:00Z",
+   "nextRun": "2026-12-29T16:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -1095,7 +1095,7 @@
    "crons": [
     "35 15 * * 1,4"
    ],
-   "nextRun": "2026-12-28T15:35:00Z",
+   "nextRun": "2026-12-31T15:35:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4472,9 +4472,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-25T13:38:19Z",
-    "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51793614846"
+    "startedAt": "2026-12-28T16:28:41Z",
+    "durationSec": 37,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52337016554"
    },
    "recent": {
     "runs": 10,
@@ -5379,9 +5379,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-27T13:01:31Z",
+    "startedAt": "2026-12-28T16:23:14Z",
     "durationSec": 33,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52112406707"
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52336024367"
    },
    "recent": {
     "runs": 10,
@@ -5585,7 +5585,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-28T15:47:00Z",
+   "nextRun": "2026-12-28T18:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5998,7 +5998,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-28T15:07:25Z"
+     "lastChange": "2026-12-28T15:35:55Z"
     },
     {
      "path": "data/source-candidates.json",
