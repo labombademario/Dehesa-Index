@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T12:33:00Z",
+ "generatedAt": "2026-12-28T14:20:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-28T11:23:10.445172+00:00",
   "repoGeneratedAt": "2026-12-28T11:23:10.445172+00:00",
-  "checkedAt": "2026-12-28T12:33:00Z"
+  "checkedAt": "2026-12-28T14:20:00Z"
  },
  "pipelines": [
   {
@@ -1147,7 +1147,7 @@
    "crons": [
     "40 13 * * 1,4"
    ],
-   "nextRun": "2026-12-28T13:40:00Z",
+   "nextRun": "2026-12-31T13:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2035,7 +2035,7 @@
    "crons": [
     "25 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-28T13:25:00Z",
+   "nextRun": "2026-12-28T21:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5437,7 +5437,7 @@
     "30 22 * * 5",
     "10 14 * * 1"
    ],
-   "nextRun": "2026-12-28T14:10:00Z",
+   "nextRun": "2027-01-01T22:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5585,7 +5585,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-28T12:47:00Z",
+   "nextRun": "2026-12-28T15:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5998,7 +5998,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-28T11:20:01Z"
+     "lastChange": "2026-12-28T12:36:27Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6535,7 +6535,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-28T13:40:00Z",
+   "nextRun": "2026-12-28T21:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -6564,9 +6564,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-27T11:44:25Z",
-    "durationSec": 56,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52103479824"
+    "startedAt": "2026-12-28T14:08:56Z",
+    "durationSec": 71,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52311825777"
    },
    "recent": {
     "runs": 10,
@@ -7581,7 +7581,7 @@
     "15 14 * * 1-5",
     "30 23 * * 1-5"
    ],
-   "nextRun": "2026-12-28T14:15:00Z",
+   "nextRun": "2026-12-28T23:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8257,7 +8257,7 @@
    "crons": [
     "15 14 * * 1,4"
    ],
-   "nextRun": "2026-12-28T14:15:00Z",
+   "nextRun": "2026-12-31T14:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8843,7 +8843,7 @@
    "crons": [
     "0 13 * * *"
    ],
-   "nextRun": "2026-12-28T13:00:00Z",
+   "nextRun": "2026-12-29T13:00:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
