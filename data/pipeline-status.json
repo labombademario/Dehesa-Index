@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T20:15:00Z",
+ "generatedAt": "2026-12-28T20:33:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
+  "ok": 334,
   "late": 2,
-  "error": 20,
+  "error": 19,
   "not_run": 3,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-28T11:23:10.445172+00:00",
   "repoGeneratedAt": "2026-12-28T11:23:10.445172+00:00",
-  "checkedAt": "2026-12-28T20:15:00Z"
+  "checkedAt": "2026-12-28T20:33:00Z"
  },
  "pipelines": [
   {
@@ -5562,7 +5562,7 @@
    "crons": [
     "20 20 * * 1"
    ],
-   "nextRun": "2026-12-28T20:20:00Z",
+   "nextRun": "2027-01-04T20:20:00Z",
    "files": [],
    "last": {
     "conclusion": "failure",
@@ -5999,7 +5999,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-28T20:02:02Z"
+     "lastChange": "2026-12-28T20:18:10Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7404,21 +7404,20 @@
    "nextRun": "2027-01-04T09:45:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-21T21:41:11Z",
-    "durationSec": 338,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50880490613",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · no se encontraron las Main Tables del censo de Escocia"
+    "startedAt": "2026-12-28T20:19:12Z",
+    "durationSec": 44,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52377603340"
    },
    "recent": {
     "runs": 10,
     "success": 9,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-uk-structure.yml",
@@ -8041,7 +8040,7 @@
    "crons": [
     "30 20 * * 1-5"
    ],
-   "nextRun": "2026-12-28T20:30:00Z",
+   "nextRun": "2026-12-29T20:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
