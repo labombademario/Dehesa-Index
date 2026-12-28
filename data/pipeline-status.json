@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T22:44:00Z",
+ "generatedAt": "2026-12-28T23:01:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -11,13 +11,13 @@
  },
  "global": "error",
  "deploy": {
-  "status": "error",
+  "status": "ok",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 11.1,
-  "prodGeneratedAt": "2026-12-28T11:23:10.445172+00:00",
+  "lagHours": 0.0,
+  "prodGeneratedAt": "2026-12-28T22:30:55.487513+00:00",
   "repoGeneratedAt": "2026-12-28T22:30:55.487513+00:00",
-  "checkedAt": "2026-12-28T22:44:00Z"
+  "checkedAt": "2026-12-28T23:01:00Z"
  },
  "pipelines": [
   {
@@ -5417,9 +5417,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-26T02:28:04Z",
-    "durationSec": 53,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51883997857"
+    "startedAt": "2026-12-28T22:51:21Z",
+    "durationSec": 60,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52402803197"
    },
    "recent": {
     "runs": 10,
@@ -5590,9 +5590,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-28T12:29:41Z",
-    "durationSec": 154,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52295207898"
+    "startedAt": "2026-12-28T22:59:37Z",
+    "durationSec": 149,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52404048543"
    },
    "recent": {
     "runs": 10,
@@ -5983,11 +5983,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-28T22:26:49Z"
+     "lastChange": "2026-12-28T22:52:13Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-28T22:26:49Z"
+     "lastChange": "2026-12-28T22:52:13Z"
     },
     {
      "path": "data/products"
@@ -5998,7 +5998,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-28T22:26:49Z"
+     "lastChange": "2026-12-28T22:47:35Z"
     },
     {
      "path": "data/source-candidates.json",
