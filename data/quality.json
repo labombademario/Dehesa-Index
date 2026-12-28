@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T22:25:56.049Z",
+  "generatedAt": "2026-12-28T22:52:03.827Z",
   "scope": {
     "latestObservations": 210,
     "historyObservations": 49639,
@@ -1921,7 +1921,7 @@
       "comparability": "directional",
       "observationDate": "2026-12-18",
       "publicationDate": "2026-12-18",
-      "verifiedAt": "2026-12-26T02:28:37.021Z",
+      "verifiedAt": "2026-12-28T22:52:01.123Z",
       "frequency": "weekly",
       "historyPoints": 27,
       "ageDays": 10,
@@ -2145,7 +2145,7 @@
       "comparability": "directional",
       "observationDate": "2026-12-25",
       "publicationDate": "2026-12-25",
-      "verifiedAt": "2026-12-26T02:28:37.093Z",
+      "verifiedAt": "2026-12-28T22:52:01.203Z",
       "frequency": "weekly",
       "historyPoints": 25,
       "ageDays": 3,
