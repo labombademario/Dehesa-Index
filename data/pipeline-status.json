@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T10:21:00Z",
+ "generatedAt": "2026-12-29T13:00:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
+  "ok": 336,
   "late": 2,
   "error": 18,
-  "not_run": 3,
+  "not_run": 2,
   "unknown": 0
  },
  "global": "error",
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-29T07:06:23.826024+00:00",
   "repoGeneratedAt": "2026-12-29T07:06:23.826024+00:00",
-  "checkedAt": "2026-12-29T10:21:00Z"
+  "checkedAt": "2026-12-29T13:00:00Z"
  },
  "pipelines": [
   {
@@ -52,10 +52,21 @@
    ],
    "nextRun": "2027-01-05T06:37:00Z",
    "files": [],
-   "last": null,
-   "recent": null,
-   "status": "not_run",
-   "expectedEveryHours": 168.0
+   "last": {
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-29T11:39:52Z",
+    "durationSec": 38,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52512725951"
+   },
+   "recent": {
+    "runs": 1,
+    "success": 1,
+    "failed": 0
+   },
+   "status": "ok",
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-alberta-weekly.yml",
@@ -229,7 +240,7 @@
    "crons": [
     "45 12 * * 2"
    ],
-   "nextRun": "2026-12-29T12:45:00Z",
+   "nextRun": "2027-01-05T12:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -1564,9 +1575,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-26T11:05:58Z",
-    "durationSec": 58,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51938757455"
+    "startedAt": "2026-12-29T12:48:21Z",
+    "durationSec": 119,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52523953114"
    },
    "recent": {
     "runs": 10,
@@ -1867,7 +1878,7 @@
    "crons": [
     "35 12 * * 2"
    ],
-   "nextRun": "2026-12-29T12:35:00Z",
+   "nextRun": "2027-01-05T12:35:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2541,7 +2552,7 @@
    "crons": [
     "40 10 * * 2"
    ],
-   "nextRun": "2026-12-29T10:40:00Z",
+   "nextRun": "2027-01-05T10:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2685,7 +2696,7 @@
    "crons": [
     "20 11 * * *"
    ],
-   "nextRun": "2026-12-29T11:20:00Z",
+   "nextRun": "2026-12-30T11:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -3481,7 +3492,7 @@
    "crons": [
     "50 10 * * 2"
    ],
-   "nextRun": "2026-12-29T10:50:00Z",
+   "nextRun": "2027-01-05T10:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5121,7 +5132,7 @@
    "crons": [
     "45 12 * * 2,5"
    ],
-   "nextRun": "2026-12-29T12:45:00Z",
+   "nextRun": "2027-01-01T12:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5586,7 +5597,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-29T12:47:00Z",
+   "nextRun": "2026-12-29T15:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5610,7 +5621,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-29T12:17:00Z",
+   "nextRun": "2026-12-29T15:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5948,7 +5959,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-29T12:10:00Z",
+   "nextRun": "2026-12-29T15:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5999,7 +6010,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-29T10:07:54Z"
+     "lastChange": "2026-12-29T10:24:48Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6101,7 +6112,7 @@
    "crons": [
     "40 12 * * 2"
    ],
-   "nextRun": "2026-12-29T12:40:00Z",
+   "nextRun": "2027-01-05T12:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8843,7 +8854,7 @@
    "crons": [
     "0 13 * * *"
    ],
-   "nextRun": "2026-12-29T13:00:00Z",
+   "nextRun": "2026-12-30T13:00:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
