@@ -3,3 +3,4 @@ uk-fuel-diesel-pump 1229 ['2026-12-21', 181.7]
 uk-fuel-petrol-pump 1229 ['2026-12-21', 148.3]
 uk-fuel-diesel-duty 1229 ['2026-12-21', 52.95]
 uk-fuel-diesel-vat 1229 ['2026-12-21', 20.0]
+sin cambios
