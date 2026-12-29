@@ -29,6 +29,8 @@ pub = json.loads((ROOT / "data" / "canada-grain.json").read_text())
 T("los datos publicados coinciden con lo que sale de los extractos en las semanas comunes", all(
     G[x["id"]]["exports"][weeks.index(w)] == x["exports"][i] for x in pub["grains"] if x["id"] in G for i, w in enumerate(pub["weeks"]) if w in weeks and x["exports"][i] is not None))
 T("asOf = ultima semana", pub["asOf"] == pub["weeks"][-1])
+head = "Crop Year,Grain Week,Week Ending Date,worksheet,metric,period,grain,grade,Region,ktonnes\n2026-2027,1,09/08/2026,Primary,Deliveries,Current Week,Wheat,,Alberta,1.5\n"
+T("la columna ktonnes en minuscula (canada.ca, 2026-27) se lee como Ktonnes", g.rows_of(head)[0]["Ktonnes"] == "1.5")
 u = g.urls("2026-27")
 T("la campana actual se pide primero a canada.ca con el nombre de 2026-27", u[0].endswith("/2026-2027/grain-stats-weekly-2026-2027.csv") and u[0].startswith("https://www.canada.ca/"))
 T("quedan el nombre largo de 2024-25 y la direccion antigua como reserva", g.urls("2024-25")[1].endswith("/grain-statistics-weekly-2024-2025.csv") and "grainscanada.gc.ca" in u[-1])

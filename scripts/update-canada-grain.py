@@ -121,7 +121,7 @@ def fetch(fy):
 def rows_of(text):
     rd = csv.DictReader(io.StringIO(text))
     # Las campanas antiguas (hasta 2023-24 al menos) traen las cabeceras en snake_case (grain_week, crop_year...): se pasan a las actuales.
-    ALIAS = {"grain_week": "Grain Week", "crop_year": "Crop Year", "week_ending_date": "Week Ending Date", "region": "Region"}
+    ALIAS = {"ktonnes": "Ktonnes", "grain_week": "Grain Week", "crop_year": "Crop Year", "week_ending_date": "Week Ending Date", "region": "Region"}
     names = [ALIAS.get(n, n) for n in (rd.fieldnames or [])]
     if not NEED <= set(names): raise ValueError("columnas inesperadas: %s" % (rd.fieldnames,))
     rd.fieldnames = names
