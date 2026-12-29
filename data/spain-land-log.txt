@@ -1,3 +1,1 @@
-precios de la tierra: Precios medios de las tierras de uso agrario. Resultados provisionales 2025 https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/1.economicas/precios-medios-anuales-de-las-tierras-de-uso-agrario/precios-medios-de-las-tierras-de-uso-agrario--resultados-2025.xlsx
-canones: Tablas Cánones de arrendamiento 2024 Base 2020 https://www.mapa.gob.es/dam/mapa/contenido/estadisticas/temas/estadisticas-agrarias/1.economicas/canones-de-arrendamientos-rusticos/tablas-c-nones-de-arrendamiento-2024-base-2020-2.xlsx
-libros sin cambios; no se escribe nada
+ERROR: https://www.mapa.gob.es/es/estadistica/temas/estadisticas-agrarias/economia/tierra-precios -> <urlopen error [Errno 110] Connection timed out>
