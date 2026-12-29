@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T17:20:24.077Z",
+  "generatedAt": "2026-12-29T20:36:51.139Z",
   "scope": {
     "latestObservations": 210,
     "historyObservations": 49639,
@@ -3345,7 +3345,7 @@
       "comparability": "not_comparable",
       "observationDate": "2026-11-01",
       "publicationDate": "2026-12-02",
-      "verifiedAt": "2026-12-28T23:11:05Z",
+      "verifiedAt": "2026-12-29T20:36:47Z",
       "frequency": "monthly",
       "historyPoints": 563,
       "ageDays": 29,
