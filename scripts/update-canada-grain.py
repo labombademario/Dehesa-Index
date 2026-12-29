@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Canadian Grain Commission, Grain Statistics Weekly -> data/canada-grain.json.
 CSV abiertos (Open Government Licence - Canada), uno por campana (1 ago - 31 jul):
-https://www.grainscanada.gc.ca/en/grain-research/statistics/grain-statistics-weekly/<AAAA-AA>/gsw-shg-en.csv
+https://www.canada.ca/content/dam/cgc-ccg/documents/statistiques-statistics/grain-statistics-weekly/<AAAA-AAAA>/grain-stats-weekly-<AAAA-AAAA>.csv
+(campanas anteriores: grain-statistics-weekly-..., y la direccion antigua de grainscanada.gc.ca como reserva).
 Por semana (termina en domingo) y grano, en miles de toneladas:
   exports    exportaciones por terminales portuarias (hoja "Terminal Exports", periodo "Current Week"); NO incluye lo que sale por carretera o ferrocarril directo a EE. UU.
   cumExports lo mismo acumulado en la campana (periodo "Crop Year"), tal como lo publica la CGC (sirve para contrastar la suma de semanas)
@@ -15,7 +16,17 @@ from collections import defaultdict
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "canada-grain.json"
-URL = "https://www.grainscanada.gc.ca/en/grain-research/statistics/grain-statistics-weekly/%s/gsw-shg-en.csv"
+# Desde la campana 2026-27 la CGC publica en canada.ca; la direccion antigua de grainscanada.gc.ca dejo de avanzar el 4-oct-2026.
+NEW = "https://www.canada.ca/content/dam/cgc-ccg/documents/statistiques-statistics/grain-statistics-weekly/%s/%s-%s.csv"
+OLD = "https://www.grainscanada.gc.ca/en/grain-research/statistics/grain-statistics-weekly/%s/gsw-shg-en.csv"
+PAGE = "https://www.canada.ca/en/grain-commission/services/statistics/grain-statistics-weekly.html"
+MAX_AGE_DAYS = 35  # la CGC publica cada semana: mas retraso es una fuente parada o una direccion muerta
+def urls(fy):
+    """Direcciones de una campana '2026-27', por orden: canada.ca (dos nombres de fichero) y la antigua."""
+    long = fy[:4] + "-" + str(int(fy[:4]) + 1)
+    return [NEW % (long, n, long) for n in ("grain-stats-weekly", "grain-statistics-weekly")] + [OLD % fy]
+def stale(last, today=None):
+    return ((today or datetime.date.today()) - datetime.date.fromisoformat(last)).days > MAX_AGE_DAYS
 H = {"User-Agent": "Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)"}
 # grano de la CGC -> (id, nombre en ingles)
 GRAINS = {"Wheat": ("wheat", "Wheat (excluding durum)"), "Amber Durum": ("durum", "Amber durum"), "Barley": ("barley", "Barley"), "Canola": ("canola", "Canola"),
@@ -94,14 +105,19 @@ def build(files):
         grains.append(dict(id=gid, name=label, **cols))
     if not grains: raise ValueError("sin granos")
     return weeks, grains
+def get(url):
+    req = urllib.request.Request(url, headers=H)
+    with urllib.request.urlopen(req, timeout=60) as r: return r.read().decode("utf-8", "replace")
 def fetch(fy):
-    last = None
-    for i in range(4):
-        try:
-            req = urllib.request.Request(URL % fy, headers=H)
-            with urllib.request.urlopen(req, timeout=180) as r: return r.read().decode("utf-8", "replace")
-        except Exception as e: last = e; time.sleep(5 * (i + 1))
-    raise RuntimeError("%s: %r" % (fy, last))
+    """Filas de la campana desde la primera direccion que responda con las columnas esperadas."""
+    errs = []
+    for url in urls(fy):
+        for i in range(2):
+            try:
+                rows = rows_of(get(url)); print("campana", fy, len(rows), "filas de", url); return rows
+            except urllib.error.HTTPError as e: errs.append("%s: %s" % (url, e.code)); break
+            except Exception as e: errs.append("%s: %r" % (url, e)); time.sleep(5)
+    raise RuntimeError("; ".join(errs))
 def rows_of(text):
     rd = csv.DictReader(io.StringIO(text))
     # Las campanas antiguas (hasta 2023-24 al menos) traen las cabeceras en snake_case (grain_week, crop_year...): se pasan a las actuales.
@@ -121,12 +137,13 @@ def main():
         if fx: files = {k: rows_of(v) for k, v in fx.items()}
         else:
             for fy in crop_years():
-                try: files[fy] = rows_of(fetch(fy)); print("campana", fy, len(files[fy]), "filas")
+                try: files[fy] = fetch(fy)
                 except Exception as e: print("AVISO sin campana", fy, e)
         weeks, grains = build(files)
+        if not fx and stale(weeks[-1]): raise ValueError("la ultima semana es %s: la fuente esta parada o ha cambiado de direccion" % weeks[-1])
     except Exception as e: print("FALLO:", e); return 1
     doc = {"schemaVersion": 1, "generatedAt": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-           "source": {"name": "Canadian Grain Commission, Grain Statistics Weekly", "url": "https://www.grainscanada.gc.ca/en/grain-research/statistics/grain-statistics-weekly/", "license": "Open Government Licence - Canada"},
+           "source": {"name": "Canadian Grain Commission, Grain Statistics Weekly", "url": PAGE, "license": "Open Government Licence - Canada"},
            "unit": "thousand tonnes", "asOf": weeks[-1], "weeks": weeks, "grains": grains,
            "note": "Exports are shipments through licensed port terminals (not direct rail or truck shipments to the United States). Stocks are commercial stocks in primary, process and terminal elevators. The CGC revises recent weeks."}
     outp.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
