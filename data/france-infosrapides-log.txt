@@ -1,3 +1,4 @@
-escaneo: 161 numeros probados, 1 ediciones,  0 sin respuesta
-ok IraGcu26164 {'kind': 'Gcu', 'tries': 1, 'published': '2026-12-16', 'status': 'ok', 'edition': '2026-12'}
+escaneo: 161 numeros probados, 2 ediciones,  0 sin respuesta
+EDICION ILEGIBLE IraFru26160 falta la hoja annexe
+ok IraCex26165 {'kind': 'Cex', 'tries': 1, 'published': '2026-12-16', 'status': 'ok', 'series': 8}
 series de catalogo: 39
