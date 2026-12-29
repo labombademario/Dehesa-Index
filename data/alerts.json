@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T23:30:44.484Z",
+  "generatedAt": "2026-12-29T04:53:58.265Z",
   "status": "informational",
   "rules": [
     {
@@ -16,6 +16,22 @@
       "product": "coste_maiz_etanol_us",
       "region": "us",
       "sourceId": "usda_ers",
+      "severity": "watch",
+      "message": "Latest observation is older than the configured freshness threshold."
+    },
+    {
+      "type": "stale_data",
+      "product": "petroleo_brent",
+      "region": "eu",
+      "sourceId": "eia",
+      "severity": "watch",
+      "message": "Latest observation is older than the configured freshness threshold."
+    },
+    {
+      "type": "stale_data",
+      "product": "petroleo_wti",
+      "region": "us",
+      "sourceId": "eia",
       "severity": "watch",
       "message": "Latest observation is older than the configured freshness threshold."
     },
