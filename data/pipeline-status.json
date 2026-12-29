@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T05:25:00Z",
+ "generatedAt": "2026-12-29T06:59:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-28T22:30:55.487513+00:00",
   "repoGeneratedAt": "2026-12-28T22:30:55.487513+00:00",
-  "checkedAt": "2026-12-29T05:25:00Z"
+  "checkedAt": "2026-12-29T06:59:00Z"
  },
  "pipelines": [
   {
@@ -50,7 +50,7 @@
    "crons": [
     "37 6 * * 2"
    ],
-   "nextRun": "2026-12-29T06:37:00Z",
+   "nextRun": "2027-01-05T06:37:00Z",
    "files": [],
    "last": null,
    "recent": null,
@@ -711,7 +711,7 @@
    "crons": [
     "40 6 * * *"
    ],
-   "nextRun": "2026-12-29T06:40:00Z",
+   "nextRun": "2026-12-30T06:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -1770,7 +1770,7 @@
    "crons": [
     "25 6 * * 2"
    ],
-   "nextRun": "2026-12-29T06:25:00Z",
+   "nextRun": "2027-01-05T06:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4082,7 +4082,7 @@
    "crons": [
     "50 6 * * *"
    ],
-   "nextRun": "2026-12-29T06:50:00Z",
+   "nextRun": "2026-12-30T06:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4660,7 +4660,7 @@
    "crons": [
     "17 6 * * *"
    ],
-   "nextRun": "2026-12-29T06:17:00Z",
+   "nextRun": "2026-12-30T06:17:00Z",
    "files": [
     {
      "path": "data/gats.json",
@@ -5049,7 +5049,7 @@
    "crons": [
     "45 6 * * 1-5"
    ],
-   "nextRun": "2026-12-29T06:45:00Z",
+   "nextRun": "2026-12-30T06:45:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5064,7 +5064,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0,
+   "expectedEveryHours": 72.0,
    "consecutiveFailures": 0
   },
   {
@@ -5374,7 +5374,7 @@
    "crons": [
     "10 6 * * *"
    ],
-   "nextRun": "2026-12-29T06:10:00Z",
+   "nextRun": "2026-12-30T06:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5586,7 +5586,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-29T06:47:00Z",
+   "nextRun": "2026-12-29T09:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5610,7 +5610,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-29T06:17:00Z",
+   "nextRun": "2026-12-29T09:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5641,8 +5641,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52398153609"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -5871,7 +5871,7 @@
    "crons": [
     "50 6 * * *"
    ],
-   "nextRun": "2026-12-29T06:50:00Z",
+   "nextRun": "2026-12-30T06:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5948,7 +5948,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-29T06:10:00Z",
+   "nextRun": "2026-12-29T09:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -5999,7 +5999,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-29T05:11:52Z"
+     "lastChange": "2026-12-29T05:27:21Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6087,8 +6087,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52398049688"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -6536,7 +6536,7 @@
    "crons": [
     "40 5,13,21 * * *"
    ],
-   "nextRun": "2026-12-29T05:40:00Z",
+   "nextRun": "2026-12-29T13:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8112,7 +8112,7 @@
    "crons": [
     "30 6 * * *"
    ],
-   "nextRun": "2026-12-29T06:30:00Z",
+   "nextRun": "2026-12-30T06:30:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8522,7 +8522,7 @@
    "crons": [
     "40 6 * * 1-5"
    ],
-   "nextRun": "2026-12-29T06:40:00Z",
+   "nextRun": "2026-12-30T06:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8537,7 +8537,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 24.0,
+   "expectedEveryHours": 72.0,
    "consecutiveFailures": 0
   },
   {
