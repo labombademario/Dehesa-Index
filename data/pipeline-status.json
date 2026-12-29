@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T16:36:00Z",
+ "generatedAt": "2026-12-29T16:55:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 336,
+  "ok": 333,
   "late": 2,
-  "error": 18,
+  "error": 21,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-29T07:06:23.826024+00:00",
   "repoGeneratedAt": "2026-12-29T07:06:23.826024+00:00",
-  "checkedAt": "2026-12-29T16:36:00Z"
+  "checkedAt": "2026-12-29T16:55:00Z"
  },
  "pipelines": [
   {
@@ -1013,20 +1013,21 @@
    "nextRun": "2026-12-31T08:20:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-24T15:45:26Z",
-    "durationSec": 49,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51617750080"
+    "startedAt": "2026-12-29T16:37:18Z",
+    "durationSec": 179,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52565566492",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · /home/runner/work/Dehesa-Index/Dehesa-Index/scripts/update-canada-drought.py:58: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https:/"
    },
    "recent": {
     "runs": 10,
-    "success": 10,
-    "failed": 0
+    "success": 9,
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 120.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-canada-grain.yml",
@@ -2747,20 +2748,21 @@
    "nextRun": "2026-12-30T08:30:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-28T20:45:34Z",
-    "durationSec": 37,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52367164655"
+    "startedAt": "2026-12-29T16:42:16Z",
+    "durationSec": 362,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52566469962",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-es-rasve.py' has timed out after 5 minutes."
    },
    "recent": {
     "runs": 10,
-    "success": 10,
-    "failed": 0
+    "success": 9,
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 24.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-es-income.yml",
@@ -3089,9 +3091,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-28T19:14:22Z",
-    "durationSec": 53,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52366317452"
+    "startedAt": "2026-12-29T16:37:29Z",
+    "durationSec": 48,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52565600990"
    },
    "recent": {
     "runs": 10,
@@ -4434,10 +4436,10 @@
    "files": [],
    "last": {
     "conclusion": "success",
-    "event": "workflow_dispatch",
-    "startedAt": "2026-12-23T02:43:19Z",
-    "durationSec": 38,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51230766988"
+    "event": "schedule",
+    "startedAt": "2026-12-29T16:45:08Z",
+    "durationSec": 40,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52566999747"
    },
    "recent": {
     "runs": 10,
@@ -5839,9 +5841,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-25T15:56:20Z",
-    "durationSec": 39,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51810599747"
+    "startedAt": "2026-12-29T16:44:50Z",
+    "durationSec": 41,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52566941924"
    },
    "recent": {
     "runs": 10,
@@ -6010,7 +6012,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-29T16:22:43Z"
+     "lastChange": "2026-12-29T16:40:22Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6306,7 +6308,7 @@
    "crons": [
     "55 16 * * 2,5"
    ],
-   "nextRun": "2026-12-29T16:55:00Z",
+   "nextRun": "2027-01-01T16:55:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -6330,7 +6332,7 @@
    "crons": [
     "40 16 * * 2,5"
    ],
-   "nextRun": "2026-12-29T16:40:00Z",
+   "nextRun": "2027-01-01T16:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -6742,20 +6744,21 @@
    "nextRun": "2027-01-05T08:25:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-22T15:57:23Z",
-    "durationSec": 35,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51102599982"
+    "startedAt": "2026-12-29T16:37:21Z",
+    "durationSec": 475,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52565576478",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR: https://www.mapa.gob.es/es/estadistica/temas/estadisticas-agrarias/economia/tierra-precios -> <urlopen error [Errno 110] Connection timed out>"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 9,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-spain-livestock.yml",
