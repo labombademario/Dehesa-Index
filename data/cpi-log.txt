@@ -1,67 +1,64 @@
-16:46:59 Eurostat prc_hicp_minr coicop18=TOTAL (I25): 29 paises, hasta 2026-11
-16:46:59 EU: I15 enlazado con I25 (factor 1.3342, +11 meses hasta 2026-11)
-16:46:59 EA: I15 enlazado con I25 (factor 1.2875, +11 meses hasta 2026-11)
-16:46:59 BE: I15 enlazado con I25 (factor 1.3549, +11 meses hasta 2026-11)
-16:46:59 BG: I15 enlazado con I25 (factor 1.4250, +11 meses hasta 2026-11)
-16:46:59 CZ: I15 enlazado con I25 (factor 1.5544, +11 meses hasta 2026-11)
-16:46:59 DK: I15 enlazado con I25 (factor 1.2132, +11 meses hasta 2026-11)
-16:46:59 DE: I15 enlazado con I25 (factor 1.3194, +11 meses hasta 2026-11)
-16:46:59 EE: I15 enlazado con I25 (factor 1.6257, +11 meses hasta 2026-11)
-16:46:59 IE: I15 enlazado con I25 (factor 1.2186, +11 meses hasta 2026-11)
-16:46:59 EL: I15 enlazado con I25 (factor 1.2275, +11 meses hasta 2026-11)
-16:46:59 ES: I15 enlazado con I25 (factor 1.2665, +11 meses hasta 2026-11)
-16:46:59 FR: I15 enlazado con I25 (factor 1.2443, +11 meses hasta 2026-11)
-16:46:59 HR: I15 enlazado con I25 (factor 1.3782, +11 meses hasta 2026-11)
-16:46:59 IT: I15 enlazado con I25 (factor 1.2428, +11 meses hasta 2026-11)
-16:46:59 CY: I15 enlazado con I25 (factor 1.1806, +11 meses hasta 2026-11)
-16:46:59 LV: I15 enlazado con I25 (factor 1.5086, +11 meses hasta 2026-11)
-16:46:59 LT: I15 enlazado con I25 (factor 1.5599, +11 meses hasta 2026-11)
-16:46:59 LU: I15 enlazado con I25 (factor 1.2793, +11 meses hasta 2026-11)
-16:46:59 HU: I15 enlazado con I25 (factor 1.7396, +11 meses hasta 2026-11)
-16:46:59 MT: I15 enlazado con I25 (factor 1.2590, +11 meses hasta 2026-11)
-16:46:59 NL: I15 enlazado con I25 (factor 1.3586, +11 meses hasta 2026-11)
-16:46:59 AT: I15 enlazado con I25 (factor 1.3901, +11 meses hasta 2026-11)
-16:46:59 PL: I15 enlazado con I25 (factor 1.5367, +11 meses hasta 2026-11)
-16:46:59 PT: I15 enlazado con I25 (factor 1.2483, +11 meses hasta 2026-11)
-16:46:59 RO: I15 enlazado con I25 (factor 1.6005, +11 meses hasta 2026-11)
-16:46:59 SI: I15 enlazado con I25 (factor 1.3104, +11 meses hasta 2026-11)
-16:46:59 SK: I15 enlazado con I25 (factor 1.4923, +11 meses hasta 2026-11)
-16:46:59 FI: I15 enlazado con I25 (factor 1.2201, +11 meses hasta 2026-11)
-16:46:59 SE: I15 enlazado con I25 (factor 1.3235, +11 meses hasta 2026-11)
-16:47:01 EU: eurostat, 323 meses hasta 2026-11
-16:47:01 EA: eurostat, 323 meses hasta 2026-11
-16:47:01 BE: eurostat, 323 meses hasta 2026-11
-16:47:01 BG: eurostat, 323 meses hasta 2026-11
-16:47:01 CZ: eurostat, 323 meses hasta 2026-11
-16:47:01 DK: eurostat, 323 meses hasta 2026-11
-16:47:01 DE: eurostat, 323 meses hasta 2026-11
-16:47:01 EE: eurostat, 323 meses hasta 2026-11
-16:47:01 IE: eurostat, 323 meses hasta 2026-11
-16:47:01 EL: eurostat, 323 meses hasta 2026-11
-16:47:01 ES: eurostat, 323 meses hasta 2026-11
-16:47:01 FR: eurostat, 323 meses hasta 2026-11
-16:47:01 HR: eurostat, 323 meses hasta 2026-11
-16:47:01 IT: eurostat, 323 meses hasta 2026-11
-16:47:01 CY: eurostat, 323 meses hasta 2026-11
-16:47:01 LV: eurostat, 323 meses hasta 2026-11
-16:47:01 LT: eurostat, 323 meses hasta 2026-11
-16:47:01 LU: eurostat, 323 meses hasta 2026-11
-16:47:01 HU: eurostat, 323 meses hasta 2026-11
-16:47:01 MT: eurostat, 323 meses hasta 2026-11
-16:47:01 NL: eurostat, 323 meses hasta 2026-11
-16:47:01 AT: eurostat, 323 meses hasta 2026-11
-16:47:01 PL: eurostat, 323 meses hasta 2026-11
-16:47:01 PT: eurostat, 323 meses hasta 2026-11
-16:47:01 RO: eurostat, 323 meses hasta 2026-11
-16:47:01 SI: eurostat, 323 meses hasta 2026-11
-16:47:01 SK: eurostat, 323 meses hasta 2026-11
-16:47:01 FI: eurostat, 323 meses hasta 2026-11
-16:47:01 SE: eurostat, 323 meses hasta 2026-11
-16:47:01 UK: ons, 467 meses hasta 2026-11
-16:47:01 US: bls, 322 meses hasta 2026-11
-16:47:01 CA: statcan, 363 meses hasta 2026-11
-16:47:01 AR: indec, 27 meses hasta 2026-10
-16:47:01 escrito cpi.json (37 países)
-16:47:01 inflación en country-macro.json: 36 países
-16:47:01 contrato: 0 errores
-16:47:01 AR infl: {"v": 33.13, "y": 2026, "m": "2026-10", "src": "indec", "kind": "cpi"}
+17:11:42 Eurostat prc_hicp_minr coicop18=TOTAL (I25): 29 paises, hasta 2026-11
+17:11:42 EU: I15 enlazado con I25 (factor 1.3342, +11 meses hasta 2026-11)
+17:11:42 EA: I15 enlazado con I25 (factor 1.2875, +11 meses hasta 2026-11)
+17:11:42 BE: I15 enlazado con I25 (factor 1.3549, +11 meses hasta 2026-11)
+17:11:42 BG: I15 enlazado con I25 (factor 1.4250, +11 meses hasta 2026-11)
+17:11:42 CZ: I15 enlazado con I25 (factor 1.5544, +11 meses hasta 2026-11)
+17:11:42 DK: I15 enlazado con I25 (factor 1.2132, +11 meses hasta 2026-11)
+17:11:42 DE: I15 enlazado con I25 (factor 1.3194, +11 meses hasta 2026-11)
+17:11:42 EE: I15 enlazado con I25 (factor 1.6257, +11 meses hasta 2026-11)
+17:11:42 IE: I15 enlazado con I25 (factor 1.2186, +11 meses hasta 2026-11)
+17:11:42 EL: I15 enlazado con I25 (factor 1.2275, +11 meses hasta 2026-11)
+17:11:42 ES: I15 enlazado con I25 (factor 1.2665, +11 meses hasta 2026-11)
+17:11:42 FR: I15 enlazado con I25 (factor 1.2443, +11 meses hasta 2026-11)
+17:11:42 HR: I15 enlazado con I25 (factor 1.3782, +11 meses hasta 2026-11)
+17:11:42 IT: I15 enlazado con I25 (factor 1.2428, +11 meses hasta 2026-11)
+17:11:42 CY: I15 enlazado con I25 (factor 1.1806, +11 meses hasta 2026-11)
+17:11:42 LV: I15 enlazado con I25 (factor 1.5086, +11 meses hasta 2026-11)
+17:11:42 LT: I15 enlazado con I25 (factor 1.5599, +11 meses hasta 2026-11)
+17:11:42 LU: I15 enlazado con I25 (factor 1.2793, +11 meses hasta 2026-11)
+17:11:42 HU: I15 enlazado con I25 (factor 1.7396, +11 meses hasta 2026-11)
+17:11:42 MT: I15 enlazado con I25 (factor 1.2590, +11 meses hasta 2026-11)
+17:11:42 NL: I15 enlazado con I25 (factor 1.3586, +11 meses hasta 2026-11)
+17:11:42 AT: I15 enlazado con I25 (factor 1.3901, +11 meses hasta 2026-11)
+17:11:42 PL: I15 enlazado con I25 (factor 1.5367, +11 meses hasta 2026-11)
+17:11:42 PT: I15 enlazado con I25 (factor 1.2483, +11 meses hasta 2026-11)
+17:11:42 RO: I15 enlazado con I25 (factor 1.6005, +11 meses hasta 2026-11)
+17:11:42 SI: I15 enlazado con I25 (factor 1.3104, +11 meses hasta 2026-11)
+17:11:42 SK: I15 enlazado con I25 (factor 1.4923, +11 meses hasta 2026-11)
+17:11:42 FI: I15 enlazado con I25 (factor 1.2201, +11 meses hasta 2026-11)
+17:11:42 SE: I15 enlazado con I25 (factor 1.3235, +11 meses hasta 2026-11)
+17:11:44 EU: eurostat, 323 meses hasta 2026-11
+17:11:44 EA: eurostat, 323 meses hasta 2026-11
+17:11:44 BE: eurostat, 323 meses hasta 2026-11
+17:11:44 BG: eurostat, 323 meses hasta 2026-11
+17:11:44 CZ: eurostat, 323 meses hasta 2026-11
+17:11:44 DK: eurostat, 323 meses hasta 2026-11
+17:11:44 DE: eurostat, 323 meses hasta 2026-11
+17:11:44 EE: eurostat, 323 meses hasta 2026-11
+17:11:44 IE: eurostat, 323 meses hasta 2026-11
+17:11:44 EL: eurostat, 323 meses hasta 2026-11
+17:11:44 ES: eurostat, 323 meses hasta 2026-11
+17:11:44 FR: eurostat, 323 meses hasta 2026-11
+17:11:44 HR: eurostat, 323 meses hasta 2026-11
+17:11:44 IT: eurostat, 323 meses hasta 2026-11
+17:11:44 CY: eurostat, 323 meses hasta 2026-11
+17:11:44 LV: eurostat, 323 meses hasta 2026-11
+17:11:44 LT: eurostat, 323 meses hasta 2026-11
+17:11:44 LU: eurostat, 323 meses hasta 2026-11
+17:11:44 HU: eurostat, 323 meses hasta 2026-11
+17:11:44 MT: eurostat, 323 meses hasta 2026-11
+17:11:44 NL: eurostat, 323 meses hasta 2026-11
+17:11:44 AT: eurostat, 323 meses hasta 2026-11
+17:11:44 PL: eurostat, 323 meses hasta 2026-11
+17:11:44 PT: eurostat, 323 meses hasta 2026-11
+17:11:44 RO: eurostat, 323 meses hasta 2026-11
+17:11:44 SI: eurostat, 323 meses hasta 2026-11
+17:11:44 SK: eurostat, 323 meses hasta 2026-11
+17:11:44 FI: eurostat, 323 meses hasta 2026-11
+17:11:44 SE: eurostat, 323 meses hasta 2026-11
+17:11:44 UK: ons, 467 meses hasta 2026-11
+17:11:44 US: bls, 322 meses hasta 2026-11
+17:11:44 CA: statcan, 363 meses hasta 2026-11
+17:11:44 AR: indec, 27 meses hasta 2026-10
+17:11:44 sin cambios
