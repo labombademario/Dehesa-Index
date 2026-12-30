@@ -5,10 +5,10 @@ OK ch-foag-milk-price-cheese-conv 330 pts 1999-05..2026-10 FOAG: etapa Ex-farm (
 OK ch-foag-milk-price-ipsuisse 56 pts 2022-03..2026-10 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
 OK ch-foag-milk-prod-total 320 pts 2000-01..2026-08 FOAG: etapa Ex-farm (production stage) / Production, not further defined; base de IVA: NA. Convertido de kg a toneladas.
 OK ch-foag-milk-prod-organic 200 pts 2010-01..2026-08 FOAG: etapa Ex-farm (production stage); base de IVA: NA. Convertido de kg a toneladas.
-OK ch-foag-egg-price-all 130 pts 2016-01..2026-10 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
-OK ch-foag-egg-price-barn 130 pts 2016-01..2026-10 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
-OK ch-foag-egg-price-freerange 130 pts 2016-01..2026-10 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
-OK ch-foag-egg-price-organic 130 pts 2016-01..2026-10 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
+OK ch-foag-egg-price-all 131 pts 2016-01..2026-11 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
+OK ch-foag-egg-price-barn 131 pts 2016-01..2026-11 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
+OK ch-foag-egg-price-freerange 131 pts 2016-01..2026-11 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
+OK ch-foag-egg-price-organic 131 pts 2016-01..2026-11 FOAG: etapa Ex-farm (production stage); base de IVA: incl. VAT.
 OK ch-foag-feed-wheat 159 pts 2013-07..2026-09 FOAG: etapa Franco mill; base de IVA: excl. VAT.
 OK ch-foag-feed-barley 159 pts 2013-07..2026-09 FOAG: etapa Franco mill; base de IVA: excl. VAT.
 OK ch-foag-feed-maize 159 pts 2013-07..2026-09 FOAG: etapa Franco mill; base de IVA: excl. VAT.
