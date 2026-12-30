@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pruebas negativas de los contratos: parte de datos REALES, los corrompe de una forma concreta y exige que validate-data los rechace.
 Garantiza que los esquemas y tests semanticos 'muerden' (un validador que siempre dice OK es peor que ninguno). Uso: python3 scripts/test-contracts.py"""
-import copy, fnmatch, importlib.util, json, sys, tempfile
+import copy, datetime as _dt, fnmatch, importlib.util, json, sys, tempfile
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; D = ROOT / "data"
 spec = importlib.util.spec_from_file_location("vd", ROOT / "scripts" / "validate-data.py")
@@ -859,7 +859,8 @@ CASES = [
  ("cap/es/rules.json", "traduccion de una regla inexistente", lambda d: d["i18n"]["rules"].__setitem__("no-existe", {"en": "x"})),
  ("cap/es/rules.json", "regla sin base legal", lambda d: d["rules"][2].__setitem__("legalBasis", "")),
  ("forest-fires-season.json", "acumulado que baja", lambda d: d["countries"]["ES"]["weeks"][30].__setitem__(2, 1)),
- ("forest-fires-season.json", "semana futura con dato", lambda d: d["countries"]["PT"]["weeks"][-1].__setitem__(2, 10**6)),
+ # la fecha se pone en manana: a fin de año la ultima semana del fichero ya no es futura
+ ("forest-fires-season.json", "semana futura con dato", lambda d: (d["countries"]["PT"]["weeks"][-1].__setitem__(1, (_dt.date.today() + _dt.timedelta(days=1)).isoformat()), d["countries"]["PT"]["weeks"][-1].__setitem__(2, 10**6))),
  ("forest-fires-season.json", "pais que falta", lambda d: d["countries"].pop("US")),
  ("forest-fires-season.json", "media fuera de minimo-maximo", lambda d: d["countries"]["ES"]["weeks"][10].__setitem__(3, 10**9)),
  ("forest-fires.json", "pais que falta", lambda d: d["countries"].pop("ES")),
