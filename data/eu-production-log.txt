@@ -1,57 +1,72 @@
 FALLO cereal: https://api.tech.ec.europa.eu/agrifood/api/cereal/production: <HTTPError 404: 'Not Found'>
 FALLO oilseeds: https://api.tech.ec.europa.eu/agrifood/api/oilseeds/production: <HTTPError 404: 'Not Found'>
-rice: 585 filas, +99 series
-descartada eu-prod-at-sugar-austria-area: 2 puntos, ultimo 2024
-descartada eu-prod-at-sugar-austria-production: 2 puntos, ultimo 2024
-descartada eu-prod-at-sugar-austria-yield: 2 puntos, ultimo 2024
-descartada eu-prod-be-sugar-belgium-area: 2 puntos, ultimo 2024
-descartada eu-prod-be-sugar-belgium-production: 2 puntos, ultimo 2024
-descartada eu-prod-be-sugar-belgium-yield: 2 puntos, ultimo 2024
-descartada eu-prod-cz-sugar-czechia-area: 2 puntos, ultimo 2024
-descartada eu-prod-cz-sugar-czechia-production: 2 puntos, ultimo 2024
-descartada eu-prod-cz-sugar-czechia-yield: 2 puntos, ultimo 2024
-descartada eu-prod-de-sugar-germany-area: 2 puntos, ultimo 2024
-descartada eu-prod-de-sugar-germany-production: 2 puntos, ultimo 2024
-descartada eu-prod-de-sugar-germany-yield: 2 puntos, ultimo 2024
-descartada eu-prod-es-sugar-spain-area: 2 puntos, ultimo 2024
-descartada eu-prod-es-sugar-spain-production: 2 puntos, ultimo 2024
-descartada eu-prod-es-sugar-spain-yield: 2 puntos, ultimo 2024
-descartada eu-prod-eu-sugar-denmark-finland-sweden-area: 2 puntos, ultimo 2024
-descartada eu-prod-eu-sugar-denmark-finland-sweden-production: 2 puntos, ultimo 2024
-descartada eu-prod-eu-sugar-denmark-finland-sweden-yield: 2 puntos, ultimo 2024
-descartada eu-prod-fr-sugar-france-dom-area: 2 puntos, ultimo 2024
-descartada eu-prod-fr-sugar-france-dom-production: 2 puntos, ultimo 2024
-descartada eu-prod-fr-sugar-france-dom-yield: 2 puntos, ultimo 2024
-descartada eu-prod-fr-sugar-france-met-area: 2 puntos, ultimo 2024
-descartada eu-prod-fr-sugar-france-met-production: 2 puntos, ultimo 2024
-descartada eu-prod-fr-sugar-france-met-yield: 2 puntos, ultimo 2024
-descartada eu-prod-hr-sugar-croatia-area: 2 puntos, ultimo 2024
-descartada eu-prod-hr-sugar-croatia-production: 2 puntos, ultimo 2024
-descartada eu-prod-hr-sugar-croatia-yield: 2 puntos, ultimo 2024
-descartada eu-prod-hu-sugar-hungary-area: 2 puntos, ultimo 2024
-descartada eu-prod-hu-sugar-hungary-production: 2 puntos, ultimo 2024
-descartada eu-prod-hu-sugar-hungary-yield: 2 puntos, ultimo 2024
-descartada eu-prod-it-sugar-italy-area: 2 puntos, ultimo 2024
-descartada eu-prod-it-sugar-italy-production: 2 puntos, ultimo 2024
-descartada eu-prod-it-sugar-italy-yield: 2 puntos, ultimo 2024
-descartada eu-prod-lt-sugar-lithuania-area: 2 puntos, ultimo 2024
-descartada eu-prod-lt-sugar-lithuania-production: 2 puntos, ultimo 2024
-descartada eu-prod-lt-sugar-lithuania-yield: 2 puntos, ultimo 2024
-descartada eu-prod-nl-sugar-netherlands-area: 2 puntos, ultimo 2024
-descartada eu-prod-nl-sugar-netherlands-production: 2 puntos, ultimo 2024
-descartada eu-prod-nl-sugar-netherlands-yield: 2 puntos, ultimo 2024
-descartada eu-prod-pl-sugar-poland-area: 2 puntos, ultimo 2024
-descartada eu-prod-pl-sugar-poland-production: 2 puntos, ultimo 2024
-descartada eu-prod-pl-sugar-poland-yield: 2 puntos, ultimo 2024
-descartada eu-prod-ro-sugar-romania-area: 2 puntos, ultimo 2024
-descartada eu-prod-ro-sugar-romania-production: 2 puntos, ultimo 2024
-descartada eu-prod-ro-sugar-romania-yield: 2 puntos, ultimo 2024
-descartada eu-prod-sk-sugar-slovakia-area: 2 puntos, ultimo 2024
-descartada eu-prod-sk-sugar-slovakia-production: 2 puntos, ultimo 2024
-descartada eu-prod-sk-sugar-slovakia-yield: 2 puntos, ultimo 2024
-sugar: 65 filas, +9 series
-descartada eu-prod-cy-olive-oil-monthly: 65 puntos, ultimo 2020-12
-descartada eu-prod-mt-olive-oil-monthly: 18 puntos, ultimo 2015-11
-olive: 675 filas, +7 series
+descartada eu-prod-bg-rice-medium-grain-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-bg-rice-medium-grain-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-bg-rice-medium-grain-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-bg-rice-long-grain-b-paddy-ric-area: 6 puntos, ultimo 2013
+descartada eu-prod-bg-rice-long-grain-b-paddy-ric-milled: 6 puntos, ultimo 2013
+descartada eu-prod-bg-rice-long-grain-b-paddy-ric-husked: 6 puntos, ultimo 2013
+descartada eu-prod-el-rice-medium-grain-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-el-rice-medium-grain-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-el-rice-medium-grain-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-el-rice-long-grain-b-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-el-rice-long-grain-b-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-el-rice-long-grain-b-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-es-rice-medium-grain-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-es-rice-medium-grain-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-es-rice-medium-grain-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-es-rice-long-grain-b-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-es-rice-long-grain-b-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-es-rice-long-grain-b-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-round-grain-paddy-rice-area: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-round-grain-paddy-rice-milled: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-round-grain-paddy-rice-husked: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-medium-grain-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-medium-grain-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-medium-grain-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-long-grain-a-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-long-grain-a-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-long-grain-a-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-long-grain-b-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-long-grain-b-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-eu-rice-long-grain-b-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-fr-rice-round-grain-paddy-rice-area: 8 puntos, ultimo 2013
+descartada eu-prod-fr-rice-round-grain-paddy-rice-milled: 8 puntos, ultimo 2013
+descartada eu-prod-fr-rice-round-grain-paddy-rice-husked: 8 puntos, ultimo 2013
+descartada eu-prod-fr-rice-long-grain-b-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-fr-rice-long-grain-b-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-fr-rice-long-grain-b-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-hu-rice-medium-grain-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-hu-rice-medium-grain-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-hu-rice-medium-grain-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-it-rice-round-grain-paddy-rice-area: 2 puntos, ultimo 2013
+descartada eu-prod-it-rice-round-grain-paddy-rice-milled: 2 puntos, ultimo 2013
+descartada eu-prod-it-rice-round-grain-paddy-rice-husked: 2 puntos, ultimo 2013
+descartada eu-prod-it-rice-medium-grain-paddy-ric-area: 2 puntos, ultimo 2013
+descartada eu-prod-it-rice-medium-grain-paddy-ric-milled: 2 puntos, ultimo 2013
+descartada eu-prod-it-rice-medium-grain-paddy-ric-husked: 2 puntos, ultimo 2013
+descartada eu-prod-it-rice-long-grain-a-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-it-rice-long-grain-a-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-it-rice-long-grain-a-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-it-rice-long-grain-b-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-it-rice-long-grain-b-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-it-rice-long-grain-b-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-pt-rice-long-grain-a-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-pt-rice-long-grain-a-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-pt-rice-long-grain-a-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-pt-rice-long-grain-b-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-pt-rice-long-grain-b-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-pt-rice-long-grain-b-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-ro-rice-long-grain-a-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-ro-rice-long-grain-a-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-ro-rice-long-grain-a-paddy-ric-husked: 8 puntos, ultimo 2013
+descartada eu-prod-ro-rice-long-grain-b-paddy-ric-area: 8 puntos, ultimo 2013
+descartada eu-prod-ro-rice-long-grain-b-paddy-ric-milled: 8 puntos, ultimo 2013
+descartada eu-prod-ro-rice-long-grain-b-paddy-ric-husked: 8 puntos, ultimo 2013
+rice: 172 filas, +0 series
+FALLO sugar: https://api.tech.ec.europa.eu/agrifood/api/sugar/production: <HTTPError 404: 'Not Found'>
+FALLO olive: https://api.tech.ec.europa.eu/agrifood/api/oliveOil/production?granularity=monthly: <HTTPError 404: 'Not Found'>
 MANTENIDO cereal: 611 series del fichero anterior (la fuente fallo; se reintenta en la proxima ejecucion)
 MANTENIDO oilseeds: 449 series del fichero anterior (la fuente fallo; se reintenta en la proxima ejecucion)
+MANTENIDO sugar: 9 series del fichero anterior (la fuente fallo; se reintenta en la proxima ejecucion)
+MANTENIDO olive: 7 series del fichero anterior (la fuente fallo; se reintenta en la proxima ejecucion)
