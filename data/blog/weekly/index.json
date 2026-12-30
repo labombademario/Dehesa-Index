@@ -2,12 +2,21 @@
  "schemaVersion": 1,
  "weeks": [
   {
+   "week": "2026-W53",
+   "from": "2026-12-28",
+   "to": "2027-01-03",
+   "complete": false,
+   "items": 736,
+   "sources": 231,
+   "coverageFrom": "2026-12-28"
+  },
+  {
    "week": "2026-W52",
    "from": "2026-12-21",
    "to": "2026-12-27",
    "complete": true,
-   "items": 2311,
-   "sources": 443,
+   "items": 2316,
+   "sources": 444,
    "coverageFrom": "2026-12-21"
   },
   {
@@ -119,5 +128,5 @@
    "coverageFrom": "2026-09-29"
   }
  ],
- "generatedAt": "2026-12-29T05:08:12Z"
+ "generatedAt": "2026-12-30T03:57:30Z"
 }
