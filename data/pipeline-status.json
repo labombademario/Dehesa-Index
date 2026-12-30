@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T16:20:00Z",
+ "generatedAt": "2026-12-30T16:37:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 331,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-30T14:13:33.131611+00:00",
   "repoGeneratedAt": "2026-12-30T14:13:33.131611+00:00",
-  "checkedAt": "2026-12-30T16:20:00Z"
+  "checkedAt": "2026-12-30T16:37:00Z"
  },
  "pipelines": [
   {
@@ -1720,8 +1720,8 @@
     "note": "cancelled"
    },
    "recent": {
-    "runs": 10,
-    "success": 8,
+    "runs": 9,
+    "success": 7,
     "failed": 0
    },
    "status": "late",
@@ -2750,9 +2750,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-29T17:20:47Z",
-    "durationSec": 40,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52566469962"
+    "startedAt": "2026-12-30T16:24:08Z",
+    "durationSec": 37,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52791049176"
    },
    "recent": {
     "runs": 10,
@@ -3690,8 +3690,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-30T15:32:34Z",
-    "durationSec": 521,
+    "startedAt": "2026-12-30T16:29:34Z",
+    "durationSec": 527,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52781676418",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-eu-wood-prices.py' has timed out after 8 minutes."
    },
@@ -5678,8 +5678,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51376077661"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -5697,9 +5697,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-23T15:58:03Z",
-    "durationSec": 100,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51375358438"
+    "startedAt": "2026-12-30T16:28:15Z",
+    "durationSec": 89,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52791786999"
    },
    "recent": {
     "runs": 10,
@@ -6012,7 +6012,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-30T16:07:01Z"
+     "lastChange": "2026-12-30T16:22:57Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8542,10 +8542,10 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-30T14:40:41Z",
-    "durationSec": 143,
+    "startedAt": "2026-12-30T16:29:35Z",
+    "durationSec": 556,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52772296717",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · NASS 2026-11: <HTTPError 403: 'Forbidden'>"
+    "reason": "no se pudo publicar tras 10 intentos"
    },
    "recent": {
     "runs": 10,
