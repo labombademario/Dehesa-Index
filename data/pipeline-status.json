@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T21:55:00Z",
+ "generatedAt": "2026-12-30T22:12:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 331,
+  "ok": 330,
   "late": 3,
-  "error": 22,
+  "error": 23,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-30T14:13:33.131611+00:00",
   "repoGeneratedAt": "2026-12-30T14:13:33.131611+00:00",
-  "checkedAt": "2026-12-30T21:55:00Z"
+  "checkedAt": "2026-12-30T22:12:00Z"
  },
  "pipelines": [
   {
@@ -797,20 +797,21 @@
    "nextRun": "2026-12-31T16:10:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-29T22:10:35Z",
-    "durationSec": 75,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52624674657"
+    "startedAt": "2026-12-30T21:59:39Z",
+    "durationSec": 63,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52848521883",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError(\"https://open.alberta.ca/api/3/action/package_search?q=%22Alberta+farm+input+prices%22&rows=60: <HTTPError 403: 'Forbidden'>\")"
    },
    "recent": {
     "runs": 10,
-    "success": 10,
-    "failed": 0
+    "success": 9,
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 72.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-ca-boc-bcpi.yml",
@@ -5578,20 +5579,19 @@
    "files": [],
    "last": {
     "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-29T03:37:29Z",
-    "durationSec": 795,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52437307682",
-    "reason": "no se pudo publicar tras 10 intentos"
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-30T21:54:08Z",
+    "durationSec": 493,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52847696731"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 4,
-    "failed": 5
+    "failed": 6
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 2
+   "consecutiveFailures": 3
   },
   {
    "workflow": "update-news-translations.yml",
@@ -6012,7 +6012,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-30T21:39:29Z"
+     "lastChange": "2026-12-30T21:58:38Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8103,7 +8103,7 @@
    "crons": [
     "10 22 * * 1-5"
    ],
-   "nextRun": "2026-12-30T22:10:00Z",
+   "nextRun": "2026-12-31T22:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
