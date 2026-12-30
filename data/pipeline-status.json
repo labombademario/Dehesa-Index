@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T00:03:00Z",
+ "generatedAt": "2026-12-30T01:39:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 334,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-29T23:37:57.465762+00:00",
   "repoGeneratedAt": "2026-12-29T23:37:57.465762+00:00",
-  "checkedAt": "2026-12-30T00:03:00Z"
+  "checkedAt": "2026-12-30T01:39:00Z"
  },
  "pipelines": [
   {
@@ -5505,9 +5505,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-26T02:16:39Z",
-    "durationSec": 48,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51882749323"
+    "startedAt": "2026-12-30T01:32:41Z",
+    "durationSec": 50,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52655379707"
    },
    "recent": {
     "runs": 10,
@@ -5597,7 +5597,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2026-12-30T00:47:00Z",
+   "nextRun": "2026-12-30T03:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -5621,7 +5621,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-30T00:17:00Z",
+   "nextRun": "2026-12-30T03:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5959,7 +5959,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-30T00:10:00Z",
+   "nextRun": "2026-12-30T03:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -6010,7 +6010,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-29T23:50:19Z"
+     "lastChange": "2026-12-30T00:06:38Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6287,8 +6287,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-29T23:52:43Z",
-    "durationSec": 716,
+    "startedAt": "2026-12-30T01:18:06Z",
+    "durationSec": 707,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52640607236",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR prices RuntimeError('https://bdl.stat.gov.pl/api/v1/variables?subject-id=P1459&lang=en&format=json&page-size=100&page=0 -> HTTP Error 503: Service Unavailable')"
    },
@@ -8058,9 +8058,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-29T03:09:39Z",
-    "durationSec": 39,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52438745723"
+    "startedAt": "2026-12-30T01:28:47Z",
+    "durationSec": 33,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52654827977"
    },
    "recent": {
     "runs": 10,
