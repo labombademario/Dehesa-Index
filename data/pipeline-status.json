@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T16:59:00Z",
+ "generatedAt": "2026-12-31T17:15:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 331,
+  "ok": 332,
   "late": 2,
-  "error": 23,
+  "error": 22,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
   "repoGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
-  "checkedAt": "2026-12-31T16:59:00Z"
+  "checkedAt": "2026-12-31T17:15:00Z"
  },
  "pipelines": [
   {
@@ -438,19 +438,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-31T15:53:04Z",
-    "durationSec": 112,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52994368657",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO unemp RuntimeError(\"<HTTPError 503: 'Service Temporarily Unavailable'>\")"
+    "startedAt": "2026-12-24T16:23:52Z",
+    "durationSec": 629,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51612751891",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · no se pudo publicar tras 10 intentos · FALLO unemp RuntimeError(\"<HTTPError 503: 'Service Temporarily Unavailable'>\")"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 8,
-    "failed": 2
+    "failed": 1
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 2
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-au-states.yml",
@@ -2124,19 +2124,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-31T15:17:18Z",
-    "durationSec": 459,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52989051818",
+    "startedAt": "2026-12-24T15:08:54Z",
+    "durationSec": 458,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51608545731",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError StatBank tableinfo: <urlopen error [Errno 110] Connection timed out> · FALLO: RuntimeError StatBank tableinfo: <urlopen error [Errno 110] Connection timed out> | Traceback (most recent call last):"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 8,
-    "failed": 2
+    "failed": 1
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 2
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-denmark.yml",
@@ -4625,7 +4625,7 @@
    "crons": [
     "0 17 * * 1-5"
    ],
-   "nextRun": "2026-12-31T17:00:00Z",
+   "nextRun": "2027-01-01T17:00:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -6011,7 +6011,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T16:45:05Z"
+     "lastChange": "2026-12-31T17:02:32Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6794,8 +6794,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-31T16:17:20Z",
-    "durationSec": 53,
+    "startedAt": "2026-12-31T17:15:12Z",
+    "durationSec": 59,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52998005967",
     "reason": "hubo datos invalidos descartados · datos invalidos: se descarta el cambio de data/spain-milk/infolac.json · ERROR    spain-milk/infolac.json            spain-milk 2025-11: las comunidades suman 585441 t y las entregas 612604.0 t"
    },
@@ -6817,21 +6817,20 @@
    "nextRun": "2027-01-07T07:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-31T15:41:47Z",
-    "durationSec": 447,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52992703215",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR: no se pudo leer la pagina: https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/cultivos-herbaceos/leguminosas-y-oleaginosas/balances-gestion -> <urlopen error timed out>"
+    "startedAt": "2026-12-31T17:15:13Z",
+    "durationSec": 58,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52992703215"
    },
    "recent": {
     "runs": 10,
-    "success": 8,
-    "failed": 2
+    "success": 9,
+    "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-olive.yml",
@@ -6893,9 +6892,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T16:25:12Z",
-    "durationSec": 43,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51624358438"
+    "startedAt": "2026-12-31T17:07:13Z",
+    "durationSec": 62,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53005371900"
    },
    "recent": {
     "runs": 10,
