@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T14:31:00Z",
+ "generatedAt": "2026-12-31T14:36:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 332,
@@ -15,9 +15,9 @@
   "site": "https://dehesaindex.com",
   "build": null,
   "lagHours": 0.0,
-  "prodGeneratedAt": "2026-12-31T06:17:29.550211+00:00",
-  "repoGeneratedAt": "2026-12-31T06:17:29.550211+00:00",
-  "checkedAt": "2026-12-31T14:31:00Z"
+  "prodGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
+  "repoGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
+  "checkedAt": "2026-12-31T14:36:00Z"
  },
  "pipelines": [
   {
@@ -133,7 +133,8 @@
      "path": "data/ams"
     },
     {
-     "path": "data/search-index.json"
+     "path": "data/search-index.json",
+     "lastChange": "2026-12-31T04:05:03Z"
     },
     {
      "path": "data/ams-grain-daily.json",
@@ -6010,7 +6011,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T14:01:48Z"
+     "lastChange": "2026-12-31T14:35:21Z"
     },
     {
      "path": "data/source-candidates.json",
