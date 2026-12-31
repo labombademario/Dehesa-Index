@@ -1,1 +1,42 @@
-informe sin cambios (gas/informe-base-entregas-de-leche_octubre2026.pdf)
+revision del MAPA: 2025-11 ES deliveries 585442.0 -> 612604.0
+revision del MAPA: 2026-01 ES deliveries 636324.0 -> 636367.0
+revision del MAPA: 2026-02 ES deliveries 589818.0 -> 589856.0
+revision del MAPA: 2026-03 ES deliveries 668317.0 -> 668366.0
+revision del MAPA: 2026-04 ES deliveries 648114.0 -> 648162.0
+revision del MAPA: 2026-05 ES deliveries 660909.0 -> 660954.0
+revision del MAPA: 2026-06 ES deliveries 630093.0 -> 630134.0
+revision del MAPA: 2026-07 ES deliveries 638452.0 -> 638492.0
+revision del MAPA: 2026-08 ES deliveries 625945.0 -> 625984.0
+revision del MAPA: 2026-09 ES deliveries 598672.0 -> 598741.0
+revision del MAPA: 2026-10 ES deliveries 612356.0 -> 612604.0
+revision del MAPA: 2026-01 ES farmers 8715.0 -> 8716.0
+revision del MAPA: 2026-02 ES farmers 8670.0 -> 8671.0
+revision del MAPA: 2026-03 ES farmers 8645.0 -> 8646.0
+revision del MAPA: 2026-04 ES farmers 8605.0 -> 8606.0
+revision del MAPA: 2026-05 ES farmers 8583.0 -> 8584.0
+revision del MAPA: 2026-06 ES farmers 8528.0 -> 8529.0
+revision del MAPA: 2026-07 ES farmers 8490.0 -> 8491.0
+revision del MAPA: 2026-08 ES farmers 8437.0 -> 8438.0
+revision del MAPA: 2026-09 ES farmers 8410.0 -> 8411.0
+revision del MAPA: 2026-10 ES farmers 8365.0 -> 8367.0
+revision del MAPA: 2026-09 ES buyers 299.0 -> 300.0
+revision del MAPA: 2026-10 ES buyers 292.0 -> 299.0
+revision del MAPA: 2026-02 ES organic 3100.0 -> 3099.0
+revision del MAPA: 2026-09 aragon production 14923.0 -> 14949.0
+revision del MAPA: 2026-10 aragon production 14828.0 -> 14884.0
+revision del MAPA: 2026-09 aragon fat 3.89 -> 3.88
+revision del MAPA: 2026-10 canarias production 4287.0 -> 4325.0
+revision del MAPA: 2026-10 canarias fat 3.76 -> 3.75
+revision del MAPA: 2026-10 cataluna production 61196.0 -> 61240.0
+revision del MAPA: 2026-10 cataluna farmers 314.0 -> 315.0
+revision del MAPA: 2026-10 madrid production 3978.0 -> 4060.0
+revision del MAPA: 2026-01 paisvasco production 12647.0 -> 12690.0
+revision del MAPA: 2026-02 paisvasco production 11703.0 -> 11742.0
+revision del MAPA: 2026-03 paisvasco production 13318.0 -> 13367.0
+revision del MAPA: 2026-04 paisvasco production 12853.0 -> 12901.0
+revision del MAPA: 2026-05 paisvasco production 13166.0 -> 13211.0
+revision del MAPA: 2026-06 paisvasco production 12376.0 -> 12417.0
+revision del MAPA: 2026-07 paisvasco production 12563.0 -> 12604.0
+revision del MAPA: 2026-08 paisvasco production 12449.0 -> 12489.0
+... y 15 revisiones mas
+OK: informe 2026-11; 59 meses (2022-01..2026-11); 55 revisiones
