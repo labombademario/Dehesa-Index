@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T16:06:00Z",
+ "generatedAt": "2026-12-31T16:23:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 331,
   "late": 2,
-  "error": 22,
+  "error": 23,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
   "repoGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
-  "checkedAt": "2026-12-31T16:06:00Z"
+  "checkedAt": "2026-12-31T16:23:00Z"
  },
  "pipelines": [
   {
@@ -794,7 +794,7 @@
    "crons": [
     "10 16 * * 1-5"
    ],
-   "nextRun": "2026-12-31T16:10:00Z",
+   "nextRun": "2027-01-01T16:10:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -4971,9 +4971,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-30T15:58:55Z",
-    "durationSec": 44,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52786381754"
+    "startedAt": "2026-12-31T16:18:12Z",
+    "durationSec": 47,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52998134340"
    },
    "recent": {
     "runs": 10,
@@ -5744,9 +5744,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-30T15:59:02Z",
-    "durationSec": 43,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52786401393"
+    "startedAt": "2026-12-31T16:18:19Z",
+    "durationSec": 48,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52998149685"
    },
    "recent": {
     "runs": 10,
@@ -6011,7 +6011,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T15:53:11Z"
+     "lastChange": "2026-12-31T16:09:31Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6234,7 +6234,7 @@
    "crons": [
     "15 7,10,13,16,19 * * 4,5"
    ],
-   "nextRun": "2026-12-31T16:15:00Z",
+   "nextRun": "2026-12-31T19:15:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -6792,20 +6792,21 @@
    "nextRun": "2027-01-07T08:05:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-24T15:37:21Z",
-    "durationSec": 50,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51616407322"
+    "startedAt": "2026-12-31T16:17:20Z",
+    "durationSec": 53,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52998005967",
+    "reason": "hubo datos invalidos descartados · datos invalidos: se descarta el cambio de data/spain-milk/infolac.json · ERROR    spain-milk/infolac.json            spain-milk 2025-11: las comunidades suman 585441 t y las entregas 612604.0 t"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 8,
+    "failed": 2
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-spain-oilseeds.yml",
