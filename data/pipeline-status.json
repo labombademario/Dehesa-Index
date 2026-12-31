@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T17:51:00Z",
+ "generatedAt": "2026-12-31T18:23:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 333,
   "late": 2,
-  "error": 22,
+  "error": 21,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
   "repoGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
-  "checkedAt": "2026-12-31T17:51:00Z"
+  "checkedAt": "2026-12-31T18:23:00Z"
  },
  "pipelines": [
   {
@@ -191,7 +191,7 @@
    "crons": [
     "10 18 * * 4"
    ],
-   "nextRun": "2026-12-31T18:10:00Z",
+   "nextRun": "2027-01-07T18:10:00Z",
    "files": [],
    "last": {
     "conclusion": "failure",
@@ -5622,7 +5622,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2026-12-31T18:17:00Z",
+   "nextRun": "2026-12-31T21:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5960,7 +5960,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-31T18:10:00Z",
+   "nextRun": "2026-12-31T21:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -6011,7 +6011,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T17:36:26Z"
+     "lastChange": "2026-12-31T17:54:46Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6841,21 +6841,20 @@
    "nextRun": "2027-01-07T07:50:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-31T15:46:50Z",
-    "durationSec": 441,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52993457998",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR: no se pudo leer la pagina: GET https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/aceite-oliva-y-aceituna-mesa/balances -> <urlopen error timed out>"
+    "startedAt": "2026-12-31T18:11:57Z",
+    "durationSec": 59,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52993457998"
    },
    "recent": {
     "runs": 10,
-    "success": 8,
-    "failed": 2
+    "success": 9,
+    "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-spain-siega.yml",
@@ -8670,10 +8669,10 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-31T17:28:27Z",
-    "durationSec": 261,
+    "startedAt": "2026-12-31T18:11:57Z",
+    "durationSec": 679,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53008490766",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · AVISO boletin no leido: 032023boletinpreciosdelvinodel16al22deenero.pdf sin cifras"
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · no se pudo publicar tras 10 intentos · AVISO boletin no leido: 032023boletinpreciosdelvinodel16al22deenero.pdf sin cifras"
    },
    "recent": {
     "runs": 10,
