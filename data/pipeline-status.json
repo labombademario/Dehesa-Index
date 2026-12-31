@@ -1,10 +1,10 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T02:50:00Z",
+ "generatedAt": "2026-12-31T03:09:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 331,
-  "late": 3,
+  "ok": 332,
+  "late": 2,
   "error": 22,
   "not_run": 2,
   "unknown": 0
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-30T22:27:53.071205+00:00",
   "repoGeneratedAt": "2026-12-30T22:27:53.071205+00:00",
-  "checkedAt": "2026-12-31T02:50:00Z"
+  "checkedAt": "2026-12-31T03:09:00Z"
  },
  "pipelines": [
   {
@@ -1704,29 +1704,29 @@
      "series": 215,
      "points": 21623,
      "lines": 0,
-     "lastChange": "2026-12-16T22:27:22Z"
+     "lastChange": "2026-12-31T02:55:47Z"
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-31T00:00:21Z"
+     "lastChange": "2026-12-31T02:55:47Z"
     }
    ],
    "last": {
-    "conclusion": "cancelled",
+    "conclusion": "failure",
     "event": "workflow_dispatch",
-    "startedAt": "2026-12-30T23:41:08Z",
-    "durationSec": 920,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52863981125",
-    "note": "cancelled"
+    "startedAt": "2026-12-31T02:51:22Z",
+    "durationSec": 270,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52889412237",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien)"
    },
    "recent": {
     "runs": 10,
-    "success": 5,
-    "failed": 0
+    "success": 4,
+    "failed": 1
    },
-   "status": "late",
+   "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-cpi.yml",
@@ -5577,20 +5577,20 @@
    "nextRun": "2027-01-04T20:20:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "workflow_dispatch",
-    "startedAt": "2026-12-31T02:17:42Z",
-    "durationSec": 275,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52885152449"
+    "startedAt": "2026-12-31T03:01:55Z",
+    "durationSec": 330,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52890714726"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 3,
-    "failed": 6
+    "failed": 7
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 4
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-news-translations.yml",
@@ -5935,7 +5935,7 @@
     },
     {
      "path": "data/revisions.json",
-     "lastChange": "2026-12-31T00:00:21Z"
+     "lastChange": "2026-12-31T02:55:47Z"
     }
    ],
    "last": {
@@ -6011,7 +6011,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T02:43:21Z"
+     "lastChange": "2026-12-31T02:54:48Z"
     },
     {
      "path": "data/source-candidates.json",
