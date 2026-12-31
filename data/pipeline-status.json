@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T17:15:00Z",
+ "generatedAt": "2026-12-31T17:32:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 332,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
   "repoGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
-  "checkedAt": "2026-12-31T17:15:00Z"
+  "checkedAt": "2026-12-31T17:32:00Z"
  },
  "pipelines": [
   {
@@ -438,19 +438,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-24T16:23:52Z",
-    "durationSec": 629,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51612751891",
+    "startedAt": "2026-12-31T17:15:11Z",
+    "durationSec": 631,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52994368657",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · no se pudo publicar tras 10 intentos · FALLO unemp RuntimeError(\"<HTTPError 503: 'Service Temporarily Unavailable'>\")"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 8,
-    "failed": 1
+    "failed": 2
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-au-states.yml",
@@ -583,9 +583,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-30T17:08:42Z",
-    "durationSec": 53,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52799071566"
+    "startedAt": "2026-12-31T17:21:32Z",
+    "durationSec": 46,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53007486070"
    },
    "recent": {
     "runs": 10,
@@ -679,9 +679,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T16:37:13Z",
-    "durationSec": 90,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51626348062"
+    "startedAt": "2026-12-31T17:20:32Z",
+    "durationSec": 71,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53007335058"
    },
    "recent": {
     "runs": 10,
@@ -2124,19 +2124,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-24T15:08:54Z",
-    "durationSec": 458,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51608545731",
+    "startedAt": "2026-12-31T17:15:12Z",
+    "durationSec": 463,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52989051818",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO: RuntimeError StatBank tableinfo: <urlopen error [Errno 110] Connection timed out> · FALLO: RuntimeError StatBank tableinfo: <urlopen error [Errno 110] Connection timed out> | Traceback (most recent call last):"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 8,
-    "failed": 1
+    "failed": 2
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-denmark.yml",
@@ -2342,9 +2342,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-30T17:12:01Z",
-    "durationSec": 61,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52799679034"
+    "startedAt": "2026-12-31T17:24:49Z",
+    "durationSec": 82,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53007962609"
    },
    "recent": {
     "runs": 10,
@@ -3306,9 +3306,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T16:37:39Z",
-    "durationSec": 45,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51626416525"
+    "startedAt": "2026-12-31T17:21:22Z",
+    "durationSec": 46,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53007461341"
    },
    "recent": {
     "runs": 10,
@@ -5296,9 +5296,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-28T20:12:05Z",
-    "durationSec": 43,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52376344715"
+    "startedAt": "2026-12-31T17:23:23Z",
+    "durationSec": 35,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53007750729"
    },
    "recent": {
     "runs": 10,
@@ -5603,9 +5603,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-31T07:24:08Z",
-    "durationSec": 95,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52923106011"
+    "startedAt": "2026-12-31T17:30:55Z",
+    "durationSec": 147,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53008858145"
    },
    "recent": {
     "runs": 10,
@@ -6011,7 +6011,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T17:02:32Z"
+     "lastChange": "2026-12-31T17:18:56Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6432,14 +6432,14 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T16:49:19Z",
-    "durationSec": 224,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51628289928"
+    "startedAt": "2026-12-31T17:28:35Z",
+    "durationSec": 226,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53008509708"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 10,
+    "failed": 0
    },
    "status": "ok",
    "expectedEveryHours": 168.0,
@@ -8670,19 +8670,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-24T16:54:57Z",
-    "durationSec": 720,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51628233719",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · no se pudo publicar tras 10 intentos · AVISO boletin no leido: 032023boletinpreciosdelvinodel16al22deenero.pdf sin cifras"
+    "startedAt": "2026-12-31T17:28:27Z",
+    "durationSec": 261,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53008490766",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · AVISO boletin no leido: 032023boletinpreciosdelvinodel16al22deenero.pdf sin cifras"
    },
    "recent": {
     "runs": 10,
-    "success": 3,
-    "failed": 7
+    "success": 2,
+    "failed": 8
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 7
+   "consecutiveFailures": 8
   },
   {
    "workflow": "update-wood-energy.yml",
