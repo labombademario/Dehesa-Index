@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T15:48:00Z",
+ "generatedAt": "2026-12-31T16:06:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
+  "ok": 332,
   "late": 2,
-  "error": 21,
+  "error": 22,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
   "repoGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
-  "checkedAt": "2026-12-31T15:48:00Z"
+  "checkedAt": "2026-12-31T16:06:00Z"
  },
  "pipelines": [
   {
@@ -438,19 +438,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-24T16:23:52Z",
-    "durationSec": 629,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51612751891",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · no se pudo publicar tras 10 intentos · FALLO unemp RuntimeError(\"<HTTPError 503: 'Service Temporarily Unavailable'>\")"
+    "startedAt": "2026-12-31T15:53:04Z",
+    "durationSec": 112,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52994368657",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · FALLO unemp RuntimeError(\"<HTTPError 503: 'Service Temporarily Unavailable'>\")"
    },
    "recent": {
     "runs": 10,
-    "success": 9,
-    "failed": 1
+    "success": 8,
+    "failed": 2
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-au-states.yml",
@@ -770,7 +770,7 @@
    "crons": [
     "50 15 * * 3,4,5"
    ],
-   "nextRun": "2026-12-31T15:50:00Z",
+   "nextRun": "2027-01-01T15:50:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2222,9 +2222,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-30T15:50:06Z",
-    "durationSec": 44,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52784820380"
+    "startedAt": "2026-12-31T16:01:39Z",
+    "durationSec": 49,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52995621729"
    },
    "recent": {
     "runs": 10,
@@ -5091,9 +5091,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-30T15:38:43Z",
-    "durationSec": 41,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52782782564"
+    "startedAt": "2026-12-31T15:51:48Z",
+    "durationSec": 54,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52994185165"
    },
    "recent": {
     "runs": 10,
@@ -6011,7 +6011,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T15:33:14Z"
+     "lastChange": "2026-12-31T15:53:11Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6841,20 +6841,21 @@
    "nextRun": "2027-01-07T07:50:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-24T15:07:41Z",
-    "durationSec": 61,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51611346142"
+    "startedAt": "2026-12-31T15:46:50Z",
+    "durationSec": 441,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52993457998",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR: no se pudo leer la pagina: GET https://www.mapa.gob.es/es/agricultura/temas/producciones-agricolas/aceite-oliva-y-aceituna-mesa/balances -> <urlopen error timed out>"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 8,
-    "failed": 1
+    "failed": 2
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-spain-siega.yml",
