@@ -11,8 +11,8 @@ const Y0 = new Date().getUTCFullYear() - 5;
 const MON = { JAN: 1, FEB: 2, MAR: 3, APR: 4, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, OCT: 10, NOV: 11, DEC: 12 };
 let FAILED = 0;
 // Los 403/429 de Quick Stats son rechazos sueltos por ritmo: ante ellos se espera mas (30 s, 60 s...),
-// con un tope de 2,5 min por modo (4 modos: +10 min como mucho, el trabajo tiene 30). Sin cabeceras falsas.
-let SLOW_BUDGET = 150000;
+// con un tope de 5 min por modo (4 modos: +20 min como mucho, el trabajo tiene 40): cada bloqueo dura unos 2,5 min y suele haber dos por ejecucion. Sin cabeceras falsas.
+let SLOW_BUDGET = 300000;
 async function q(params) {
   const p = new URLSearchParams({ key: KEY, format: 'JSON', year__GE: String(Y0), ...params });
   let err = '';
