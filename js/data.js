@@ -750,7 +750,7 @@
     'cereales-trigo-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED observation; USD/bushel. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:40.813Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:10.734Z'
     },
     'cereales-trigo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
@@ -761,32 +761,32 @@
     'cereales-maiz-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED observation; USD/bushel. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:43.084Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:11.292Z'
     },
     'cereales-arroz-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED observation; USD/cwt. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:44.577Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:11.887Z'
     },
     'cereales-cebada-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED observation; USD/bushel. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:46.712Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:12.484Z'
     },
     'cereales-avena-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED observation; USD/bushel. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:48.847Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:12.999Z'
     },
     'cereales-colza-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for canola; USD/cwt. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:50.431Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:13.441Z'
     },
     'cereales-sorgo-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for grain sorghum; USD/cwt. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:51.679Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:13.957Z'
     },
     'cereales-maiz-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
@@ -797,7 +797,7 @@
     'lacteos-leche-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for all milk sold to plants (not Class III); USD/cwt. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:53.950Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:14.579Z'
     },
     'lacteos-leche-uk': {
       sourceId: 'defra', frequency: 'monthly',
@@ -901,27 +901,27 @@
     'cereales-soja_grano-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for soybeans; USD/bushel. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:55:02.404Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:17.756Z'
     },
     'cereales-lenteja-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for lentils; USD/cwt. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:55:03.543Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:18.172Z'
     },
     'cereales-guisante_seco-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for dry edible peas; USD/cwt. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:55:04.898Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:18.617Z'
     },
     'cereales-lino-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for flaxseed; USD/bushel. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:55:06.260Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:19.138Z'
     },
     'ovino-cordero-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for lambs, live weight; USD/cwt. Not comparable with the EU heavy-lamb carcass price. Published in the September 2011 Agricultural Prices release.',
-      comparability: 'not_comparable', observationDate: '2011-09', publicationDate: '2011-09-30', status: 'verified', verifiedAt: '2026-12-30T21:55:07.764Z'
+      comparability: 'not_comparable', observationDate: '2011-09', publicationDate: '2011-09-30', status: 'verified', verifiedAt: '2026-12-31T02:18:19.626Z'
     },
     'azucar-azucar-us': {
       sourceId: 'usda_ers', frequency: 'monthly',
@@ -1006,7 +1006,7 @@
     'porcino-cerdo-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for all hogs, live weight; USD/cwt. Not comparable with the EU carcass price (class S). Published in the November 2026 Agricultural Prices release.',
-      comparability: 'not_comparable', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:57.310Z'
+      comparability: 'not_comparable', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:15.654Z'
     },
     'porcino-cerdo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
@@ -1017,7 +1017,7 @@
     'ganado-vaca-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for steers and heifers of 500 lb or more, live weight; USD/cwt. Not comparable with the EU carcass price (young bulls A-R3). Published in the November 2026 Agricultural Prices release.',
-      comparability: 'not_comparable', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:59.437Z'
+      comparability: 'not_comparable', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:16.415Z'
     },
     'ganado-vaca-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
@@ -1034,7 +1034,7 @@
     'avicultura-pollo-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for broilers, live weight; USD/lb. Not comparable with the EU whole-carcass price (65 % yield). Published in the November 2026 Agricultural Prices release.',
-      comparability: 'not_comparable', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:55:00.958Z'
+      comparability: 'not_comparable', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:16.907Z'
     },
     'avicultura-pollo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
@@ -1063,7 +1063,7 @@
     'avicultura-huevos-us': {
       sourceId: 'usda_nass', frequency: 'monthly',
       methodology: 'National USDA NASS PRICE RECEIVED for table eggs (producer price, not retail); USD/dozen. Published in the November 2026 Agricultural Prices release.',
-      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-30T21:54:55.741Z'
+      comparability: 'directional', observationDate: '2026-11', publicationDate: '2026-11-30', status: 'verified', verifiedAt: '2026-12-31T02:18:15.088Z'
     },
     'avicultura-huevos-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
