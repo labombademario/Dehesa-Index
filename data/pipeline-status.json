@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T14:57:00Z",
+ "generatedAt": "2026-12-31T15:14:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 333,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
   "repoGeneratedAt": "2026-12-31T14:26:32.046507+00:00",
-  "checkedAt": "2026-12-31T14:57:00Z"
+  "checkedAt": "2026-12-31T15:14:00Z"
  },
  "pipelines": [
   {
@@ -5960,7 +5960,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2026-12-31T15:10:00Z",
+   "nextRun": "2026-12-31T18:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -6011,7 +6011,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T14:41:41Z"
+     "lastChange": "2026-12-31T15:00:44Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6245,8 +6245,8 @@
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-pl-zsrir.py' has timed out after 15 minutes."
    },
    "recent": {
-    "runs": 10,
-    "success": 6,
+    "runs": 9,
+    "success": 5,
     "failed": 4
    },
    "status": "error",
@@ -6675,13 +6675,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-24T14:24:22Z",
-    "durationSec": 770,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51604096766"
+    "startedAt": "2026-12-31T14:54:43Z",
+    "durationSec": 482,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52985668978"
    },
    "recent": {
-    "runs": 9,
-    "success": 8,
+    "runs": 10,
+    "success": 9,
     "failed": 1
    },
    "status": "ok",
