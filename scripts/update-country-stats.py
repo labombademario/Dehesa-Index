@@ -2,7 +2,7 @@
 """Producción, sacrificio, cultivos y exportaciones por país (no precios): Dinamarca (Statistics Denmark, CC BY 4.0),
 Países Bajos (CBS StatLine, CC BY 4.0) y Australia (ABS, CC BY 4.0). Escribe data/country-stats.json.
 Cada serie se pide por separado: si una falla o viene vacía, se omite y se anota; nunca se rellena."""
-import csv, io, json, sys, urllib.request
+import csv, io, json, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -10,11 +10,24 @@ ROOT = Path(__file__).resolve().parents[1]
 UA = {"User-Agent": "Dehesa-Index-data-bot/1.0"}
 log = []
 
-def http(url, body=None, headers=None, timeout=180):
+HOST_DOWN = {}   # host -> primer error de conexion; las demas peticiones a ese host no se intentan
+
+def http(url, body=None, headers=None, timeout=120):
+    host = urllib.parse.urlsplit(url).hostname
+    if host in HOST_DOWN:
+        raise RuntimeError("host sin respuesta en esta ejecucion (%s): no se reintenta" % HOST_DOWN[host])
     h = dict(UA); h.update(headers or {})
     req = urllib.request.Request(url, data=body, headers=h)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read().decode("utf-8-sig", "replace")
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.read().decode("utf-8-sig", "replace")
+    except urllib.error.HTTPError:
+        raise   # el servidor contesta (404, 503...): solo falla esta serie
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        HOST_DOWN[host] = str(e)[:120]
+        log.append("HOST SIN RESPUESTA " + str(host) + ": " + HOST_DOWN[host])
+        print("HOST SIN RESPUESTA", host, HOST_DOWN[host], flush=True)
+        raise
 
 def norm_period(p):
     p = str(p)
@@ -288,6 +301,19 @@ for flow, col, unit, items in [
 
 countries["AU"] = {"name": "Australia", "source": {"name": "Australian Bureau of Statistics (ABS Data API)", "url": "https://www.abs.gov.au/", "license": "CC BY 4.0"}, "series": au}
 
+# Una serie ya publicada que en esta ejecucion no se pudo pedir (host sin respuesta, 503, 404...) se conserva tal cual,
+# con sus puntos y su ultimo periodo originales: no se rellena ni se recalcula, y queda anotada en el log.
+try:
+    prev = json.loads((ROOT / "data" / "country-stats.json").read_text(encoding="utf-8")).get("countries", {})
+except Exception:
+    prev = {}
+for cc, c in countries.items():
+    have = {s["id"] for s in c["series"]}
+    kept = [s for s in prev.get(cc, {}).get("series", []) if s.get("id") not in have]
+    if kept:
+        c["series"].extend(kept)
+        log.append("CONSERVADAS %d series publicadas de %s (no se pudieron pedir hoy): %s" % (len(kept), cc, ", ".join(s["id"] for s in kept[:12]) + (" ..." if len(kept) > 12 else "")))
+
 total = sum(len(c["series"]) for c in countries.values())
 if total == 0:
     print("Sin series", log, file=sys.stderr); sys.exit(1)
@@ -298,3 +324,6 @@ for k, v in countries.items():
     for s in v["series"]:
         print(" ", s["id"], "|", s["label"], "|", s["latestPeriod"], s["latest"], "| n=", len(s["points"]), "| first", s["points"][0][0])
 for l in log: print("LOG", l)
+# Fallar cerrado: lo bueno se publica igual, pero la ejecucion queda en rojo si algo no se pudo pedir (paso «Cierre» del workflow).
+if HOST_DOWN or any(l.startswith("ERROR") for l in log):
+    sys.exit(1)

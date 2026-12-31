@@ -18,7 +18,9 @@ jobs:
         with:
           python-version: '3.12'
       - name: Update country statistics
-        run: python scripts/update-country-stats.py | tee data/country-stats-log.txt
+        id: update
+        continue-on-error: true   # lo que si llego se publica; el cierre deja la ejecucion en rojo
+        run: python -u scripts/update-country-stats.py 2>&1 | tee data/country-stats-log.txt; test ${PIPESTATUS[0]} -eq 0
       - name: Validar datos (esquema y tests); lo invalido se descarta y la ejecucion queda en rojo
         uses: ./.github/actions/validate-files
         with:
@@ -34,3 +36,5 @@ jobs:
       - name: Cierre (rojo si hubo datos invalidos)
         if: always()
         uses: ./.github/actions/finish
+        with:
+          outcomes: ${{ steps.update.outcome }}
