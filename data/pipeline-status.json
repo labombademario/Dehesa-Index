@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T02:39:00Z",
+ "generatedAt": "2026-12-31T02:50:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 331,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2026-12-30T22:27:53.071205+00:00",
   "repoGeneratedAt": "2026-12-30T22:27:53.071205+00:00",
-  "checkedAt": "2026-12-31T02:39:00Z"
+  "checkedAt": "2026-12-31T02:50:00Z"
  },
  "pipelines": [
   {
@@ -5584,9 +5584,9 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52885152449"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 3,
-    "failed": 7
+    "failed": 6
    },
    "status": "error",
    "expectedEveryHours": 168.0,
@@ -5968,22 +5968,22 @@
      "series": 35,
      "points": 4818,
      "lines": 0,
-     "lastChange": "2026-12-30T06:14:24Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/series-registry.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/watch"
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/product-compare.json",
-     "lastChange": "2026-12-29T07:04:16Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/catalog"
@@ -5996,26 +5996,26 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2026-12-31T02:18:29Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2026-12-31T02:18:29Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/products"
     },
     {
      "path": "data/relationships.json",
-     "lastChange": "2026-12-30T06:14:24Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2026-12-31T02:35:04Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -6039,30 +6039,30 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/fv-farm.json",
@@ -6070,7 +6070,7 @@
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2026-12-30T21:27:35Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/home-explore.json",
@@ -6078,7 +6078,7 @@
     },
     {
      "path": "data/cap/index.json",
-     "lastChange": "2026-12-30T06:14:24Z"
+     "lastChange": "2026-12-31T02:43:21Z"
     },
     {
      "path": "data/blog/posts.json",
@@ -6093,14 +6093,14 @@
    ],
    "last": {
     "conclusion": "success",
-    "event": "schedule",
-    "startedAt": "2026-12-30T21:17:10Z",
-    "durationSec": 634,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52841763931"
+    "event": "workflow_dispatch",
+    "startedAt": "2026-12-31T02:37:48Z",
+    "durationSec": 341,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52887721277"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
