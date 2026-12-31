@@ -1,3 +1,4 @@
+HOST SIN RESPUESTA api.statbank.dk <urlopen error timed out>
 Series: {'DK': 59, 'NL': 67, 'AU': 89}
   dk-cattle-prod | Cattle: meat production (total) | 2026-10 11.0 | n= 382 | first 1995-01
   dk-cattle-slaught | Cattle: slaughterings and live exports (total) | 2026-10 42.3 | n= 382 | first 1995-01
@@ -58,8 +59,8 @@ Series: {'DK': 59, 'NL': 67, 'AU': 89}
   dk-stock-maize-farms | Maize: stocks on farms at 30 June (annual survey, KORN2) | 2025 20.4 | n= 12 | first 2014
   dk-stock-wheat-yearend | Wheat: stocks at year end (KORN) | 2025 2751.0 | n= 31 | first 1995
   dk-stock-barley-yearend | Barley: stocks at year end (KORN) | 2025 3076.0 | n= 31 | first 1995
-  nl-milk-supply | Milk supply to dairy factories | 2026-09 1122041.0 | n= 381 | first 1995-01
-  nl-cheese-prod | Cheese production (dairy factories) | 2026-09 78686.0 | n= 381 | first 1995-01
+  nl-milk-supply | Milk supply to dairy factories | 2026-10 1137529.0 | n= 382 | first 1995-01
+  nl-cheese-prod | Cheese production (dairy factories) | 2026-10 79286.0 | n= 382 | first 1995-01
   nl-wheat-prod | Wheat: production | 2026 1069291.0 | n= 33 | first 1994
   nl-wheat-area | Wheat: area under cultivation | 2026 114214.0 | n= 33 | first 1994
   nl-wheat-yield | Wheat: gross yield per ha | 2026 9.4 | n= 33 | first 1994
@@ -214,16 +215,64 @@ Series: {'DK': 59, 'NL': 67, 'AU': 89}
   au-chicken-meat-prod-qld | Chicken meat produced - Queensland | 2026-Q3 69990.0 | n= 147 | first 1990-Q1
   au-chicken-meat-prod-sa | Chicken meat produced - South Australia | 1997-Q2 10269.0 | n= 30 | first 1990-Q1
   au-chicken-meat-prod-wa | Chicken meat produced - Western Australia | 1997-Q2 11052.0 | n= 30 | first 1990-Q1
-LOG JORD1 sin partida para seed
-LOG JORD1 sin partida para pest
-LOG JORD1 sin partida para wages
-LOG JORD1 sin partida para revenue
-LOG LPRIS38 insumos elegidos: 14
-LOG OMITIDA dk-stock-rapeseed-yearend (menos de 3 puntos)
-LOG VACIA dk-stock-rapeseed-yearend
-LOG KORN H105: origen 004
-LOG KORN H145: origen 004
+LOG HOST SIN RESPUESTA api.statbank.dk: <urlopen error timed out>
+LOG ERROR DK dk-cattle-prod: <urlopen error timed out>
+LOG ERROR DK dk-cattle-slaught: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR DK dk-pig-prod: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR DK dk-pig-slaught: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR DK dk-milk-prod: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR DK dk-butter-prod: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR DK dk-cheese-prod: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-poultry-prod: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-poultry-slaught: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-chicken-slaught: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-chicken-quote: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-eggs-consumption: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-eggs-caged: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-eggs-freerange: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-eggs-litter: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-eggs-organic: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR DK AFG6: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-harvarea-winter-wheat: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-harvarea-winter-barley: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-harvarea-winter-rape: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-farmgate-wheat: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-farmgate-barley: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR DK JORD1: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR DK LPRIS38: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-wheat-trade: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-wheat-farms: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-rye-trade: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-rye-farms: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-barley-trade: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-barley-farms: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-oats-trade: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-oats-farms: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-maize-trade: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-maize-farms: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-rapeseed-yearend: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-wheat-yearend: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
+LOG ERROR dk-stock-barley-yearend: host sin respuesta en esta ejecucion (<urlopen error timed out>): no se reintenta
 LOG OMITIDA nl-butter-prod (menos de 3 puntos)
-LOG ABS slaughter cols: STRUCTURE,STRUCTURE_ID,STRUCTURE_NAME,ACTION,LSTOCK_SLAUGHT,Livestock slaughtered,STATE,State,TSEST,Adjustment Type,FREQ,Frequency,TIME_PERIOD,Time Period,OBS_VALUE,Observation Value,UNIT_MEASURE,Unit of Measure,UNIT_MULT,Unit of Multiplier,OBS_STATUS,Observation Status,OBS_COMMENT,Observation Comment
-LOG OMITIDA au-chicken-slaught-tas (menos de 3 puntos)
-LOG OMITIDA au-chicken-meat-prod-tas (menos de 3 puntos)
+LOG ERROR AU slaughter: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU meat produced: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-exp-wheat: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-exp-barley: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-exp-maize: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-exp-oilseeds: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-exp-beef: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-exp-sheepmeat: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-exp-cheese: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-exp-live: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-xpi-fruit: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-xpi-cereals: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-xpi-meat: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-xpi-dairy: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-xpi-oilseeds: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-xpi-live: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-xpi-sugar: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU au-xpi-wool: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU states LSTOCK_SLAUGHT: HTTP Error 503: Service Temporarily Unavailable
+LOG ERROR AU states LSTOCK_MEAT: HTTP Error 503: Service Temporarily Unavailable
+LOG CONSERVADAS 59 series publicadas de DK (no se pudieron pedir hoy): dk-cattle-prod, dk-cattle-slaught, dk-pig-prod, dk-pig-slaught, dk-milk-prod, dk-butter-prod, dk-cheese-prod, dk-poultry-prod, dk-poultry-slaught, dk-chicken-slaught, dk-chicken-quote, dk-eggs-consumption ...
+LOG CONSERVADAS 89 series publicadas de AU (no se pudieron pedir hoy): au-cattle-slaught, au-pig-slaught, au-sheep-slaught, au-lamb-slaught, au-steer-slaught, au-cow-slaught, au-calf-slaught, au-chicken-slaught, au-chicken-meat-prod, au-pig-meat-prod, au-beef-prod, au-veal-prod ...
