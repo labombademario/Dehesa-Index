@@ -1,5 +1,6 @@
-CSV: https://www.ers.usda.gov/media/6478/us-bioenergy-statistics.csv?v=84823
+CSV: https://www.ers.usda.gov/media/6478/us-bioenergy-statistics.csv?v=43596
 filas: 13856
+descartada us-ersbio-t1-fuel-ethanol-imports-united-sta-a-my: 32 puntos, ultimo 2023
 descartada us-ersbio-t1-fuel-ethanol-imports-united-sta-m-myq: 118 puntos, ultimo 2023-11
 descartada us-ersbio-t11-fuel-ethanol-number-of-plants-california-a: 1 puntos, ultimo 2026
 descartada us-ersbio-t11-fuel-ethanol-production-capacity-california-a: 1 puntos, ultimo 2026
@@ -255,6 +256,7 @@ descartada us-ersbio-t16-biodiesel-price-for-freight-on-board-truck-deliver-ia-m
 descartada us-ersbio-t16-biodiesel-price-for-freight-on-board-truck-deliver-ia-mn-il-i-a: 1 puntos, ultimo 2023
 descartada us-ersbio-t16-biodiesel-price-for-freight-on-board-truck-deliver-il-m: 14 puntos, ultimo 2025-02
 descartada us-ersbio-t16-biodiesel-price-for-freight-on-board-truck-deliver-il-mn-m: 5 puntos, ultimo 2023-12
+descartada us-ersbio-t2-fuel-ethanol-imports-united-sta-a: 31 puntos, ultimo 2023
 descartada us-ersbio-t3-fuel-ethanol-imports-united-sta-m: 327 puntos, ultimo 2023-09
 descartada us-ersbio-t4-3-renewable-dies-balance-calculation-discrepancy-united-sta-a-my: 1 puntos, ultimo 2024
 descartada us-ersbio-t4-3-renewable-dies-exports-united-sta-a-my: 2 puntos, ultimo 2025
@@ -265,4 +267,4 @@ descartada us-ersbio-t4-4-renewable-dies-total-use-united-sta-a: 2 puntos, ultim
 descartada us-ersbio-t7-corn-oil-price-for-edible-corn-oil-chicago-il-a-my: 43 puntos, ultimo 2022
 descartada us-ersbio-t9-distillers-dri-wholesale-price-lawrencebu-a-my: 19 puntos, ultimo 1999
 descartada us-ersbio-t9-distillers-dri-wholesale-price-lawrencebu-m-my: 214 puntos, ultimo 2000-07
-OK: 133 series
+OK: 131 series
