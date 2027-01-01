@@ -1,19 +1,19 @@
-rendimiento omitido (no cuadra con produccion/superficie) I5000 ['2016']
-rendimiento omitido (no cuadra con produccion/superficie) I2100 ['2010']
 rendimiento omitido (no cuadra con produccion/superficie) I1130 ['2010']
-rendimiento omitido (no cuadra con produccion/superficie) G2000 ['2010']
+rendimiento omitido (no cuadra con produccion/superficie) I5000 ['2016']
 rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011', '2012', '2013', '2014']
-rendimiento omitido (no cuadra con produccion/superficie) R9000 ['2010']
+rendimiento omitido (no cuadra con produccion/superficie) G2000 ['2010']
+rendimiento omitido (no cuadra con produccion/superficie) I2100 ['2010']
 rendimiento omitido (no cuadra con produccion/superficie) G1000 ['2010']
-cultivos 344 series
+rendimiento omitido (no cuadra con produccion/superficie) R9000 ['2010']
+cultivos 343 series
 censos 74 series
-carne 42 series
-sacrificio mensual 46 series
+carne 40 series
+sacrificio mensual 42 series
 leche 19 series
 huevos 1 series
 aves 71 series
 indices de precios 64 series
-precios absolutos 49 series
+precios absolutos 48 series
 cuentas agrarias 144 series
 indices de precios de insumos 55 series
 fertilizantes 2 series
