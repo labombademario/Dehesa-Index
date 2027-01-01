@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T15:20:00Z",
+ "generatedAt": "2027-01-01T15:38:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 331,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-01T06:50:03.801938+00:00",
   "repoGeneratedAt": "2027-01-01T06:50:03.801938+00:00",
-  "checkedAt": "2027-01-01T15:20:00Z"
+  "checkedAt": "2027-01-01T15:38:00Z"
  },
  "pipelines": [
   {
@@ -4101,9 +4101,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-31T14:55:14Z",
-    "durationSec": 60,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52985744018"
+    "startedAt": "2027-01-01T15:25:14Z",
+    "durationSec": 74,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53158452503"
    },
    "recent": {
     "runs": 10,
@@ -5068,9 +5068,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-31T14:53:54Z",
-    "durationSec": 47,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52985551325"
+    "startedAt": "2027-01-01T15:24:10Z",
+    "durationSec": 41,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53158324857"
    },
    "recent": {
     "runs": 10,
@@ -5889,9 +5889,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-31T14:56:19Z",
-    "durationSec": 131,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52985900538"
+    "startedAt": "2027-01-01T15:25:33Z",
+    "durationSec": 161,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53158490866"
    },
    "recent": {
     "runs": 10,
@@ -6012,7 +6012,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-01T15:14:07Z"
+     "lastChange": "2027-01-01T15:24:45Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -8321,7 +8321,7 @@
    "crons": [
     "35 15 * * 5"
    ],
-   "nextRun": "2027-01-01T15:35:00Z",
+   "nextRun": "2027-01-08T15:35:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
