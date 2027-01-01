@@ -15,7 +15,9 @@ doc = {"observations": [{"d": d, "W.AGRI": {"v": "%.2f" % (300 + i)}, "W.FISH": 
 s = {x["id"]: x for x in B.series_from(doc, "weekly")}
 eq(sorted(s), ["ca-boc-bcpi-agri-w", "ca-boc-bcpi-bcpi-w"], "semanal: sin pesca ni codigos desconocidos")
 eq(s["ca-boc-bcpi-agri-w"]["latestPeriod"], wk[-1], "ultima semana"); eq(s["ca-boc-bcpi-agri-w"]["latest"], 419.0, "ultimo valor")
-months = ["%d-%02d" % (2020 + i // 12, i % 12 + 1) for i in range(72)]
+# 72 meses que acaban el mes pasado: el lector descarta series con mas de un año de antiguedad, asi que no pueden ser años fijos
+_k0 = today.year * 12 + today.month - 1 - 72
+months = ["%d-%02d" % ((_k0 + i) // 12, (_k0 + i) % 12 + 1) for i in range(72)]
 doc = {"observations": [{"d": m + "-01", "M.FISH": {"v": "1600"}, "M.AGRI": {"v": "360.5"}, "M.ENER": {"v": "oops"}} for m in months]}
 m_ = {x["id"]: x for x in B.series_from(doc, "monthly")}
 eq(sorted(m_), ["ca-boc-bcpi-agri-m", "ca-boc-bcpi-fish-m"], "mensual: valor no numerico se ignora")

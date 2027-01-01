@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Prueba sin red del lector de Alberta Farm Input Prices con texto con la estructura real de los PDF."""
-import importlib.util, sys
+import datetime, importlib.util, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("ab", ROOT / "scripts" / "update-ca-alberta-inputs.py"); A = importlib.util.module_from_spec(spec); spec.loader.exec_module(A)
@@ -28,9 +28,13 @@ eq("Seed, Barley, Canada No. 1, Feed Certified, bulk, per bushel" in d, False, "
 eq(A.unit_of("Fertilizer, 46-0-0, Urea, bulk, tonne"), "CAD/tonne", "unidad tonelada"); eq(A.unit_of("Electricity, farm use, (excluding service or delivery charge), 100 kwh"), "CAD/100 kWh", "kWh")
 eq(A.unit_of("Natural Gas, (excluding service or delivery charge, prov. rebate deducted where applicable), GJ"), "CAD/GJ", "GJ"); eq(A.unit_of("Diesel Fuel, marked farm fuel, (provincial allowance deducted), 100 litres"), "CAD/100 L", "diesel")
 eq(A.group_of("Seed, Barley, Canada No. 1, Feed Certified, bulk, per bushel"), "inputs", "semilla no es pienso"); eq(A.unit_of("Roundup WeatherMAX, liquid, 10 litre"), "CAD", "bidon: sin unidad por litro"); eq(A.group_of("Fertilizer, 46-0-0, Urea, bulk, tonne"), "inputs_f", "grupo fertilizante"); eq(A.group_of("Hog Grower Ration, pellets, 15-17% protein, bagged, 25 kg"), "inputs_a", "grupo pienso"); eq(A.group_of("Diesel Fuel, marked farm fuel, 100 litres"), "inputs", "grupo otros")
-months = {"%d-%02d" % (2023 + i // 12, i % 12 + 1): {"Fertilizer, 46-0-0, Urea, bulk, tonne": 800.0 + i, "Diesel Fuel, marked farm fuel, 100 litres": 120.0} for i in range(36)}
-months["2026-02"] = {"Fertilizer, 46-0-0, Urea, bulk, tonne": 900.0}
-for i in range(14): months["%d-%02d" % (2023 + i // 12, i % 12 + 1)]["Old spec product, each"] = 5.0
+# meses relativos a hoy (el lector descarta series con mas de un año de antiguedad): 36 meses que acaban hace 3 meses, la urea con un mes mas (el pasado)
+# y un producto antiguo de 14 meses que acaba hace 25 meses y debe descartarse
+_t = datetime.date.today(); _k0 = _t.year * 12 + _t.month - 1 - 38
+def _ym(k): return "%d-%02d" % (k // 12, k % 12 + 1)
+months = {_ym(_k0 + i): {"Fertilizer, 46-0-0, Urea, bulk, tonne": 800.0 + i, "Diesel Fuel, marked farm fuel, 100 litres": 120.0} for i in range(36)}
+months[_ym(_k0 + 37)] = {"Fertilizer, 46-0-0, Urea, bulk, tonne": 900.0}
+for i in range(14): months[_ym(_k0 + i)]["Old spec product, each"] = 5.0
 s = {x["id"]: x for x in A.build(months)}
 eq(sorted(s), ["ca-ab-inputs-diesel-fuel-marked-farm-fuel-100-litres-m", "ca-ab-inputs-fertilizer-46-0-0-urea-bulk-tonne-m"], "ids")
 try:
