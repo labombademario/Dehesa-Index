@@ -302,4 +302,4 @@ serie 010776763 IPPAP d2 IPPAP_0202 Other fruits and vegetables 263 2026-11
 serie 010776764 IPPAP d3 IPPAP_020201 Fruits and vegetables for processing 263 2026-11
 serie 010776766 IPPAP d4 IPPAP_02020102 Apples for processing 83 2026-11
 serie 010776767 IPPAP d3 IPPAP_020202 Banana 263 2026-11
-resumen {'total': 853, 'arretee': 61, 'no_m': 451, 'no_indice': 0, 'old': 3, 'short': 2, 'detail': 75} guardadas 261
+resumen {'total': 853, 'arretee': 61, 'no_m': 451, 'no_indice': 0, 'old': 4, 'short': 2, 'detail': 74} guardadas 261
