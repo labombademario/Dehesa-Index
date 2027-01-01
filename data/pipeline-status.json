@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T23:32:00Z",
+ "generatedAt": "2027-01-01T23:45:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 329,
@@ -11,13 +11,13 @@
  },
  "global": "error",
  "deploy": {
-  "status": "ok",
+  "status": "error",
   "site": "https://dehesaindex.com",
   "build": null,
-  "lagHours": 0.0,
+  "lagHours": 6.1,
   "prodGeneratedAt": "2027-01-01T17:31:33.553233+00:00",
-  "repoGeneratedAt": "2027-01-01T17:31:33.553233+00:00",
-  "checkedAt": "2027-01-01T23:32:00Z"
+  "repoGeneratedAt": "2027-01-01T23:38:21.661624+00:00",
+  "checkedAt": "2027-01-01T23:45:00Z"
  },
  "pipelines": [
   {
@@ -127,7 +127,7 @@
     "45 23 * * 1-5",
     "30 13 * * 6"
    ],
-   "nextRun": "2027-01-01T23:45:00Z",
+   "nextRun": "2027-01-02T13:30:00Z",
    "files": [
     {
      "path": "data/ams"
@@ -1131,7 +1131,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2027-01-01T23:40:00Z",
+   "nextRun": "2027-01-04T23:40:00Z",
    "files": [
     {
      "path": "data/ca"
@@ -1150,7 +1150,7 @@
     "failed": 0
    },
    "status": "ok",
-   "expectedEveryHours": 72.0,
+   "expectedEveryHours": 24.0,
    "consecutiveFailures": 0
   },
   {
@@ -4583,8 +4583,8 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2027-01-01T21:39:26Z",
-    "durationSec": 72,
+    "startedAt": "2027-01-01T23:40:58Z",
+    "durationSec": 73,
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53203645182",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · ERROR cereals https://visionet.franceagrimer.fr/Pages/SeriesChronologiques.aspx?menuurl=SeriesChronologiques/productions%20vegetales/grandes%20cultures/cotations -> HTTP Error 503: Service Unavailable"
    },
@@ -5628,35 +5628,35 @@
    "files": [
     {
      "path": "data/news.json",
-     "lastChange": "2027-01-01T17:31:35Z"
+     "lastChange": "2027-01-01T23:38:23Z"
     },
     {
      "path": "data/news-status.json",
-     "lastChange": "2027-01-01T17:31:35Z"
+     "lastChange": "2027-01-01T23:38:23Z"
     },
     {
      "path": "data/views/news-index.json",
-     "lastChange": "2027-01-01T17:31:35Z"
+     "lastChange": "2027-01-01T23:38:23Z"
     },
     {
      "path": "data/views/news-feed.json",
-     "lastChange": "2027-01-01T17:31:35Z"
+     "lastChange": "2027-01-01T23:38:23Z"
     },
     {
      "path": "data/views/news-product.json",
-     "lastChange": "2027-01-01T17:31:35Z"
+     "lastChange": "2027-01-01T23:38:23Z"
     }
    ],
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2027-01-01T17:19:18Z",
-    "durationSec": 740,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53172187450"
+    "startedAt": "2027-01-01T23:31:24Z",
+    "durationSec": 423,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53216687095"
    },
    "recent": {
-    "runs": 9,
-    "success": 8,
+    "runs": 10,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
@@ -5998,11 +5998,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2027-01-01T22:56:25Z"
+     "lastChange": "2027-01-01T23:40:17Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2027-01-01T22:56:25Z"
+     "lastChange": "2027-01-01T23:40:17Z"
     },
     {
      "path": "data/products"
@@ -6013,7 +6013,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-01T23:30:07Z"
+     "lastChange": "2027-01-01T23:35:25Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6241,19 +6241,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2027-01-01T22:13:27Z",
-    "durationSec": 944,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53207652188",
+    "startedAt": "2027-01-01T17:28:00Z",
+    "durationSec": 945,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53161011588",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-pl-zsrir.py' has timed out after 15 minutes."
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 3,
-    "failed": 7
+    "failed": 6
    },
    "status": "error",
    "expectedEveryHours": 3.0,
-   "consecutiveFailures": 3
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-poland-eurostat.yml",
@@ -7014,19 +7014,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2027-01-01T21:25:29Z",
-    "durationSec": 753,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53201997115",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · File \"/usr/lib/python3.12/urllib/request.py\", line 532, in _open"
+    "startedAt": "2026-12-29T23:41:49Z",
+    "durationSec": 40,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52617363524",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · demasiado pocas series: 0"
    },
    "recent": {
-    "runs": 10,
+    "runs": 9,
     "success": 5,
-    "failed": 5
+    "failed": 4
    },
    "status": "error",
    "expectedEveryHours": 96.0,
-   "consecutiveFailures": 5
+   "consecutiveFailures": 4
   },
   {
    "workflow": "update-sweden-scb.yml",
@@ -7375,9 +7375,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-29T23:40:13Z",
-    "durationSec": 60,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52638734235"
+    "startedAt": "2027-01-01T23:39:35Z",
+    "durationSec": 52,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53217601700"
    },
    "recent": {
     "runs": 10,
@@ -8226,7 +8226,7 @@
    "crons": [
     "40 23 * * 1-5"
    ],
-   "nextRun": "2027-01-01T23:40:00Z",
+   "nextRun": "2027-01-04T23:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8241,7 +8241,7 @@
     "failed": 1
    },
    "status": "ok",
-   "expectedEveryHours": 72.0,
+   "expectedEveryHours": 24.0,
    "consecutiveFailures": 0
   },
   {
