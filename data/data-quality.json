@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T23:32:55Z",
+ "generatedAt": "2027-01-01T23:46:42Z",
  "summary": {
   "files": 105,
   "errors": 0,
@@ -758,17 +758,17 @@
     "BG/bg-es-meatm-b1000-ths_t: salto 620.0 -> 16360.0 en 2007-12 (mediana previa 570)",
     "BG/bg-es-meatm-b1100-ths_t: salto 80.0 -> 10380.0 en 2007-12 (mediana previa 70)",
     "BG/bg-es-meatm-b1230-ths_t: salto 150.0 -> 4760.0 en 2007-12 (mediana previa 150)",
-    "BG/bg-es-meatm-b4120-ths_hd: salto 430.0 -> 12880.0 en 2007-10 (mediana previa 500)",
-    "BG/bg-es-meatm-b4120-ths_t: salto 170.0 -> 1930.0 en 2007-12 (mediana previa 10)",
     "BG/bg-es-meatm-b4200-ths_hd: salto 10990.0 -> 66580.0 en 2008-04 (mediana previa 2.32e+03)",
-    "BG/bg-es-meatm-b4200-ths_hd: salto 66580.0 -> 150990.0 en 2008-05 (mediana previa 3.39e+03)"
+    "BG/bg-es-meatm-b4200-ths_hd: salto 66580.0 -> 150990.0 en 2008-05 (mediana previa 3.39e+03)",
+    "BG/bg-es-meatm-b4200-ths_hd: salto 160.0 -> 810.0 en 2016-04 (mediana previa 30)",
+    "BG/bg-es-meatm-b4200-ths_t: salto 10.0 -> 5680.0 en 2007-12 (mediana previa 20)"
    ],
    "stats": {
-    "series": 2899,
-    "points": 187952,
+    "series": 2854,
+    "points": 182120,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T23:31:02Z",
+   "generatedAt": "2027-01-01T23:31:47Z",
    "info": [
     "BG/bg-es-crop-i1100-area: salto 22500.0 -> 772010.0 en 2007 (mediana previa 2.11e+04) [KNOWN_VERIFIED_ANOMALY]",
     "BG/bg-es-crop-i1100-area: salto 772010.0 -> 797400.0 en 2008 (mediana previa 2.19e+04) [KNOWN_VERIFIED_ANOMALY]",
@@ -777,7 +777,7 @@
     "BG/bg-es-crop-i1100-area: salto 944800.0 -> 987300.0 en 2011 (mediana previa 2.25e+04) [KNOWN_VERIFIED_ANOMALY]",
     "BG/bg-es-crop-i1100-area: salto 987300.0 -> 915600.0 en 2012 (mediana previa 2.34e+04) [KNOWN_VERIFIED_ANOMALY]"
    ],
-   "nWarnings": 179,
+   "nWarnings": 174,
    "nErrors": 0
   },
   {
@@ -805,19 +805,19 @@
     "NL/nl-es-meatm-b4110-ths_t: salto 260.0 -> 310.0 en 1983-07 (mediana previa 10)",
     "NL/nl-es-meatm-b4110-ths_t: salto 310.0 -> 420.0 en 1983-08 (mediana previa 10)",
     "NL/nl-es-meatm-b4110-ths_t: salto 420.0 -> 510.0 en 1983-09 (mediana previa 10)",
-    "NL/nl-es-meatm-b7300-ths_hd: salto 110.0 -> 610.0 en 2012-12 (mediana previa 10)",
-    "NL/nl-es-meatm-b7300-ths_hd: salto 610.0 -> 370.0 en 2013-01 (mediana previa 10)",
-    "NL/nl-es-meatm-b7300-ths_hd: salto 370.0 -> 360.0 en 2013-02 (mediana previa 10)",
-    "NL/nl-es-meatm-b7300-ths_hd: salto 90.0 -> 620.0 en 2013-12 (mediana previa 10)",
     "DK/dk-es-eaa-am022000: salto 10.82 -> 61.25 en 1984 (mediana previa 1.52)",
-    "DK/dk-es-eaa-am022000: salto 61.25 -> 136.18 en 1985 (mediana previa 1.54)"
+    "DK/dk-es-eaa-am022000: salto 61.25 -> 136.18 en 1985 (mediana previa 1.54)",
+    "DK/dk-es-eaa-am022000: salto 136.18 -> 136.09 en 1986 (mediana previa 1.79)",
+    "DK/dk-es-eaa-am022000: salto 136.09 -> 127.84 en 1987 (mediana previa 2.15)",
+    "DK/dk-es-herd-a2010b-m05_m06: salto 6000 -> 274000 en 2010 (mediana previa 6e+03)",
+    "DK/dk-es-herd-a2010b-m05_m06: salto 274000 -> 276000 en 2011 (mediana previa 6e+03)"
    ],
    "stats": {
-    "series": 2226,
-    "points": 189694,
+    "series": 2180,
+    "points": 181974,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T23:31:02Z",
+   "generatedAt": "2027-01-01T23:31:47Z",
    "info": [
     "DE/de-es-meatm-b1210-ths_hd: salto 14660.0 -> 43310.0 en 1979-10 (mediana previa 1.58e+03) [KNOWN_VERIFIED_ANOMALY]",
     "DE/de-es-meatm-b1210-ths_hd: salto 15830.0 -> 44720.0 en 1980-10 (mediana previa 1.34e+03) [KNOWN_VERIFIED_ANOMALY]",
@@ -830,7 +830,7 @@
     "DE/de-es-meatm-b1210-ths_hd: salto 8860.0 -> 29280.0 en 1988-10 (mediana previa 930) [KNOWN_VERIFIED_ANOMALY]",
     "DE/de-es-meatm-b1210-ths_hd: salto 3230.0 -> 27160.0 en 1989-10 (mediana previa 840) [KNOWN_VERIFIED_ANOMALY]"
    ],
-   "nWarnings": 60,
+   "nWarnings": 43,
    "nErrors": 0
   },
   {
@@ -854,25 +854,16 @@
     "LV/lv-es-meat-slaught-b7300-ths_hd: salto 1670.0 -> 1620.0 en 2024 (mediana previa 10)",
     "LV/lv-es-meat-slaught-b7300-ths_hd: salto 1620.0 -> 1540.0 en 2025 (mediana previa 10)",
     "LV/lv-es-meat-slaught-b7490-ths_hd: salto 11880.0 -> 47550.0 en 2017 (mediana previa 520)",
-    "LV/lv-es-meat-slaught-b7490-ths_hd: salto 47550.0 -> 40010.0 en 2018 (mediana previa 520)",
-    "LV/lv-es-meatm-b7490-ths_hd: salto 0 -> 9800.0 en 2015-08 (mediana previa 20)",
-    "LV/lv-es-meatm-b7490-ths_hd: salto 9800.0 -> 1900.0 en 2015-09 (mediana previa 30)",
-    "LV/lv-es-meatm-b7490-ths_hd: salto 0 -> 5030.0 en 2016-01 (mediana previa 30)",
-    "LV/lv-es-meatm-b7490-ths_hd: salto 0 -> 1540.0 en 2016-07 (mediana previa 50)",
-    "LV/lv-es-meatm-b7490-ths_hd: salto 980.0 -> 4000 en 2016-10 (mediana previa 50)",
-    "LV/lv-es-meatm-b7490-ths_hd: salto 260.0 -> 1470.0 en 2017-01 (mediana previa 50)"
+    "LV/lv-es-meat-slaught-b7490-ths_hd: salto 47550.0 -> 40010.0 en 2018 (mediana previa 520)"
    ],
    "stats": {
-    "series": 1639,
-    "points": 89615,
+    "series": 1608,
+    "points": 85921,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T23:31:02Z",
-   "info": [
-    "CZ/cz-es-meatm-b7490-ths_hd: salto 2030.0 -> 5920.0 en 2022-11 (mediana previa 160) [KNOWN_VERIFIED_ANOMALY]",
-    "CZ/cz-es-meatm-b7490-ths_hd: salto 3040.0 -> 5230.0 en 2023-11 (mediana previa 170) [KNOWN_VERIFIED_ANOMALY]"
-   ],
-   "nWarnings": 22,
+   "generatedAt": "2027-01-01T23:31:47Z",
+   "info": [],
+   "nWarnings": 16,
    "nErrors": 0
   },
   {
@@ -901,11 +892,11 @@
     "MT/mt-es-meatm-b7300-ths_t: salto 2800.0 -> 2800.0 en 2002-08 (mediana previa 70)"
    ],
    "stats": {
-    "series": 1989,
-    "points": 124079,
+    "series": 1948,
+    "points": 118189,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T23:31:02Z",
+   "generatedAt": "2027-01-01T23:31:47Z",
    "info": [
     "RO/ro-es-meatm-b4110-ths_hd: salto 90.0 -> 83410.0 en 2010-03 (mediana previa 770) [KNOWN_VERIFIED_ANOMALY]",
     "RO/ro-es-meatm-b4110-ths_hd: salto 0 -> 38530.0 en 2012-03 (mediana previa 630) [KNOWN_VERIFIED_ANOMALY]",
