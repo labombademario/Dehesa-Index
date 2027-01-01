@@ -155,7 +155,7 @@ def check(doc):
     errs = []; Y = doc["years"]; n = len(Y)
     if n < 5 or Y != list(range(Y[0], Y[0] + n)): errs.append("campañas no consecutivas o menos de 5: %s" % Y)
     if doc["latestYear"] != Y[-1]: errs.append("latestYear distinto de la ultima campaña")
-    if Y[-1] < datetime.date.today().year - 3: errs.append("la ultima campaña (%s) es demasiado antigua" % Y[-1])
+    # Sin tope de antigüedad (decisión de Mario, 1-ene-2027): el SPW publica el parcelario anónimo con varios años de retraso (en ene-2027 llega a 2023); la web muestra la campaña y su fecha.
     T = doc["totals"]
     for i, y in enumerate(Y):
         if not 650000 < T["ha"][i] < 950000: errs.append("%s: superficie total %s ha fuera de rango" % (y, T["ha"][i]))
