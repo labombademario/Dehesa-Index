@@ -1,11 +1,11 @@
+rendimiento omitido (no cuadra con produccion/superficie) C1120 ['2011']
 rendimiento omitido (no cuadra con produccion/superficie) P1200 ['2010', '2011']
 rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011', '2012', '2013', '2014']
-rendimiento omitido (no cuadra con produccion/superficie) C1120 ['2011']
 cultivos 112 series
 censos 47 series
-carne 44 series
-sacrificio mensual 46 series
-leche 21 series
+carne 40 series
+sacrificio mensual 42 series
+leche 20 series
 huevos 1 series
 indices de precios 43 series
 precios absolutos 24 series
@@ -13,16 +13,16 @@ cuentas agrarias 58 series
 indices de precios de insumos 19 series
 fertilizantes 2 series
 empleo agrario 3 series
-BG series 420
+BG series 411
 rendimiento omitido (no cuadra con produccion/superficie) C1900 ['2005', '2010']
 rendimiento omitido (no cuadra con produccion/superficie) G1000 ['2010', '2013', '2014']
-rendimiento omitido (no cuadra con produccion/superficie) I1130 ['2003']
 rendimiento omitido (no cuadra con produccion/superficie) I1140 ['2013', '2014']
 rendimiento omitido (no cuadra con produccion/superficie) I1100 ['2005', '2010', '2011', '2014', '2015', '2016', '2017', '2018']
+rendimiento omitido (no cuadra con produccion/superficie) I1130 ['2003']
 cultivos 113 series
 censos 70 series
-carne 44 series
-sacrificio mensual 46 series
+carne 40 series
+sacrificio mensual 42 series
 leche 20 series
 huevos 0 series
 indices de precios 44 series
@@ -31,31 +31,31 @@ cuentas agrarias 58 series
 indices de precios de insumos 22 series
 fertilizantes 2 series
 empleo agrario 3 series
-EL series 452
+EL series 444
+rendimiento omitido (no cuadra con produccion/superficie) I6000 ['2013']
 rendimiento omitido (no cuadra con produccion/superficie) I1140 ['2012', '2013']
 rendimiento omitido (no cuadra con produccion/superficie) C1420 ['2008', '2009']
-rendimiento omitido (no cuadra con produccion/superficie) P1100 ['2004']
-rendimiento omitido (no cuadra con produccion/superficie) I6000 ['2013']
 rendimiento omitido (no cuadra con produccion/superficie) I5000 ['2009']
+rendimiento omitido (no cuadra con produccion/superficie) P1100 ['2004']
 cultivos 110 series
 censos 60 series
-carne 46 series
-sacrificio mensual 42 series
-leche 16 series
+carne 44 series
+sacrificio mensual 38 series
+leche 14 series
 huevos 1 series
 indices de precios 30 series
-precios absolutos 12 series
+precios absolutos 11 series
 cuentas agrarias 54 series
 indices de precios de insumos 20 series
 fertilizantes 2 series
 empleo agrario 3 series
-FI series 396
+FI series 387
 rendimiento omitido (no cuadra con produccion/superficie) P9000 ['2009', '2019']
 cultivos 112 series
 censos 47 series
-carne 36 series
-sacrificio mensual 46 series
-leche 20 series
+carne 34 series
+sacrificio mensual 42 series
+leche 18 series
 huevos 1 series
 indices de precios 48 series
 precios absolutos 34 series
@@ -63,12 +63,12 @@ cuentas agrarias 58 series
 indices de precios de insumos 19 series
 fertilizantes 2 series
 empleo agrario 3 series
-HR series 426
-cultivos 104 series
+HR series 418
+cultivos 102 series
 censos 81 series
 carne 40 series
 sacrificio mensual 42 series
-leche 19 series
+leche 18 series
 huevos 1 series
 indices de precios 23 series
 precios absolutos 10 series
@@ -76,13 +76,13 @@ cuentas agrarias 53 series
 indices de precios de insumos 21 series
 fertilizantes 2 series
 empleo agrario 3 series
-IE series 399
+IE series 396
 rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2011', '2013']
 cultivos 112 series
 censos 70 series
-carne 42 series
-sacrificio mensual 42 series
-leche 18 series
+carne 40 series
+sacrificio mensual 40 series
+leche 16 series
 huevos 1 series
 indices de precios 32 series
 precios absolutos 17 series
@@ -90,15 +90,15 @@ cuentas agrarias 58 series
 indices de precios de insumos 21 series
 fertilizantes 2 series
 empleo agrario 3 series
-LT series 418
+LT series 412
+rendimiento omitido (no cuadra con produccion/superficie) C1120 ['2013']
 rendimiento omitido (no cuadra con produccion/superficie) P1200 ['2012']
 rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011', '2012', '2013', '2014']
-rendimiento omitido (no cuadra con produccion/superficie) C1120 ['2013']
 rendimiento omitido (no cuadra con produccion/superficie) G9900 ['2015']
 cultivos 111 series
 censos 37 series
 carne 28 series
-sacrificio mensual 41 series
+sacrificio mensual 39 series
 leche 18 series
 huevos 1 series
 indices de precios 41 series
@@ -107,45 +107,45 @@ cuentas agrarias 58 series
 indices de precios de insumos 21 series
 fertilizantes 2 series
 empleo agrario 3 series
-SK series 388
+SK series 386
 cultivos 106 series
 censos 80 series
-carne 45 series
-sacrificio mensual 46 series
+carne 43 series
+sacrificio mensual 44 series
 leche 20 series
 huevos 1 series
 indices de precios 38 series
-precios absolutos 25 series
+precios absolutos 23 series
 cuentas agrarias 58 series
 indices de precios de insumos 22 series
 fertilizantes 2 series
 empleo agrario 3 series
-DE series 446
-rendimiento omitido (no cuadra con produccion/superficie) I2100 ['2015', '2021']
+DE series 440
 rendimiento omitido (no cuadra con produccion/superficie) I1140 ['2019']
-rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011', '2012', '2013', '2014']
+rendimiento omitido (no cuadra con produccion/superficie) I2100 ['2015', '2021']
 rendimiento omitido (no cuadra con produccion/superficie) C1700 ['2012']
+rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011', '2012', '2013', '2014']
 cultivos 118 series
 censos 84 series
-carne 46 series
-sacrificio mensual 46 series
-leche 22 series
+carne 44 series
+sacrificio mensual 44 series
+leche 20 series
 huevos 1 series
 indices de precios 51 series
-precios absolutos 38 series
+precios absolutos 35 series
 cuentas agrarias 58 series
 indices de precios de insumos 21 series
 fertilizantes 2 series
 empleo agrario 3 series
-ES series 490
-rendimiento omitido (no cuadra con produccion/superficie) C1600 ['2014']
+ES series 481
 rendimiento omitido (no cuadra con produccion/superficie) C1200 ['2011', '2013', '2014']
+rendimiento omitido (no cuadra con produccion/superficie) C1600 ['2014']
 rendimiento omitido (no cuadra con produccion/superficie) C1410 ['2011']
 cultivos 111 series
 censos 84 series
-carne 36 series
-sacrificio mensual 42 series
-leche 20 series
+carne 34 series
+sacrificio mensual 38 series
+leche 10 series
 huevos 0 series
 indices de precios 30 series
 precios absolutos 17 series
@@ -153,25 +153,25 @@ cuentas agrarias 58 series
 indices de precios de insumos 24 series
 fertilizantes 2 series
 empleo agrario 3 series
-NL series 427
+NL series 411
 cultivos 109 series
 censos 74 series
-carne 46 series
-sacrificio mensual 46 series
+carne 44 series
+sacrificio mensual 42 series
 leche 20 series
 huevos 1 series
 indices de precios 34 series
 precios absolutos 19 series
 cuentas agrarias 58 series
-indices de precios de insumos 22 series
+indices de precios de insumos 21 series
 fertilizantes 2 series
 empleo agrario 3 series
-DK series 434
+DK series 427
 cultivos 110 series
 censos 84 series
-carne 48 series
-sacrificio mensual 46 series
-leche 20 series
+carne 46 series
+sacrificio mensual 42 series
+leche 18 series
 huevos 1 series
 indices de precios 25 series
 precios absolutos 14 series
@@ -179,12 +179,12 @@ cuentas agrarias 58 series
 indices de precios de insumos 18 series
 fertilizantes 2 series
 empleo agrario 3 series
-SE series 429
+SE series 421
 cultivos 114 series
 censos 68 series
-carne 43 series
-sacrificio mensual 44 series
-leche 22 series
+carne 41 series
+sacrificio mensual 40 series
+leche 20 series
 huevos 1 series
 indices de precios 36 series
 precios absolutos 22 series
@@ -192,16 +192,16 @@ cuentas agrarias 58 series
 indices de precios de insumos 19 series
 fertilizantes 2 series
 empleo agrario 3 series
-CZ series 432
+CZ series 424
 rendimiento omitido (no cuadra con produccion/superficie) C1900 ['2006', '2009']
 rendimiento omitido (no cuadra con produccion/superficie) I1140 ['2006', '2007', '2013']
 rendimiento omitido (no cuadra con produccion/superficie) P1200 ['2009', '2011']
 rendimiento omitido (no cuadra con produccion/superficie) G9900 ['2012']
 cultivos 108 series
 censos 37 series
-carne 36 series
-sacrificio mensual 40 series
-leche 19 series
+carne 34 series
+sacrificio mensual 38 series
+leche 17 series
 huevos 1 series
 indices de precios 27 series
 precios absolutos 7 series
@@ -209,18 +209,18 @@ cuentas agrarias 58 series
 indices de precios de insumos 19 series
 fertilizantes 2 series
 empleo agrario 3 series
-EE series 357
+EE series 351
 rendimiento omitido (no cuadra con produccion/superficie) C1900 ['2010']
 rendimiento omitido (no cuadra con produccion/superficie) P1200 ['2011']
-rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011', '2012']
 rendimiento omitido (no cuadra con produccion/superficie) R2000 ['2013']
-rendimiento omitido (no cuadra con produccion/superficie) C2000 ['2010']
 rendimiento omitido (no cuadra con produccion/superficie) C1700 ['2010', '2012']
+rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011', '2012']
+rendimiento omitido (no cuadra con produccion/superficie) C2000 ['2010']
 cultivos 112 series
 censos 84 series
-carne 46 series
-sacrificio mensual 46 series
-leche 20 series
+carne 44 series
+sacrificio mensual 42 series
+leche 18 series
 huevos 1 series
 indices de precios 42 series
 precios absolutos 21 series
@@ -228,40 +228,40 @@ cuentas agrarias 54 series
 indices de precios de insumos 23 series
 fertilizantes 2 series
 empleo agrario 3 series
-HU series 454
+HU series 446
 cultivos 117 series
 censos 84 series
-carne 40 series
-sacrificio mensual 40 series
-leche 18 series
+carne 38 series
+sacrificio mensual 38 series
+leche 15 series
 huevos 1 series
-indices de precios 41 series
+indices de precios 40 series
 precios absolutos 30 series
 cuentas agrarias 58 series
 indices de precios de insumos 22 series
 fertilizantes 2 series
 empleo agrario 3 series
-RO series 456
-rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011']
+RO series 448
 rendimiento omitido (no cuadra con produccion/superficie) C1700 ['2016']
+rendimiento omitido (no cuadra con produccion/superficie) I1110-1130 ['2010', '2011']
 cultivos 111 series
 censos 44 series
-carne 44 series
-sacrificio mensual 46 series
-leche 20 series
+carne 42 series
+sacrificio mensual 42 series
+leche 18 series
 huevos 1 series
 indices de precios 34 series
-precios absolutos 19 series
+precios absolutos 18 series
 cuentas agrarias 58 series
 indices de precios de insumos 20 series
 fertilizantes 2 series
 empleo agrario 3 series
-SI series 402
+SI series 393
 cultivos 101 series
 censos 47 series
-carne 44 series
-sacrificio mensual 46 series
-leche 22 series
+carne 42 series
+sacrificio mensual 42 series
+leche 20 series
 huevos 1 series
 indices de precios 43 series
 precios absolutos 20 series
@@ -269,15 +269,15 @@ cuentas agrarias 58 series
 indices de precios de insumos 23 series
 fertilizantes 0 series
 empleo agrario 3 series
-CY series 408
-rendimiento omitido (no cuadra con produccion/superficie) R9000 ['2011']
+CY series 400
 rendimiento omitido (no cuadra con produccion/superficie) P9000 ['2013']
+rendimiento omitido (no cuadra con produccion/superficie) R9000 ['2011']
 rendimiento omitido (no cuadra con produccion/superficie) I5000 ['2023', '2024']
 cultivos 115 series
 censos 37 series
-carne 48 series
-sacrificio mensual 46 series
-leche 8 series
+carne 46 series
+sacrificio mensual 42 series
+leche 6 series
 huevos 1 series
 indices de precios 34 series
 precios absolutos 11 series
@@ -285,12 +285,12 @@ cuentas agrarias 45 series
 indices de precios de insumos 23 series
 fertilizantes 2 series
 empleo agrario 3 series
-LU series 373
+LU series 365
 cultivos 90 series
 censos 47 series
-carne 46 series
-sacrificio mensual 46 series
-leche 14 series
+carne 44 series
+sacrificio mensual 42 series
+leche 12 series
 huevos 1 series
 indices de precios 20 series
 precios absolutos 8 series
@@ -298,21 +298,21 @@ cuentas agrarias 58 series
 indices de precios de insumos 15 series
 fertilizantes 2 series
 empleo agrario 3 series
-MT series 350
-rendimiento omitido (no cuadra con produccion/superficie) I2100 ['2003', '2009', '2011', '2012', '2020']
+MT series 342
+rendimiento omitido (no cuadra con produccion/superficie) I2200 ['2013', '2015', '2016']
+rendimiento omitido (no cuadra con produccion/superficie) P9000 ['2004', '2008']
 rendimiento omitido (no cuadra con produccion/superficie) I1140 ['2000', '2001', '2008', '2013', '2016']
 rendimiento omitido (no cuadra con produccion/superficie) P1200 ['2009']
 rendimiento omitido (no cuadra con produccion/superficie) R9000 ['2022', '2023']
-rendimiento omitido (no cuadra con produccion/superficie) I1100 ['2013']
-rendimiento omitido (no cuadra con produccion/superficie) I2200 ['2013', '2015', '2016']
 rendimiento omitido (no cuadra con produccion/superficie) P1300 ['2000', '2003', '2004', '2007', '2012', '2015']
-rendimiento omitido (no cuadra con produccion/superficie) P9000 ['2004', '2008']
+rendimiento omitido (no cuadra con produccion/superficie) I1100 ['2013']
 rendimiento omitido (no cuadra con produccion/superficie) I5000 ['2001', '2003', '2006', '2009', '2022']
-cultivos 109 series
+rendimiento omitido (no cuadra con produccion/superficie) I2100 ['2003', '2009', '2011', '2012', '2020']
+cultivos 108 series
 censos 45 series
-carne 46 series
-sacrificio mensual 46 series
-leche 16 series
+carne 44 series
+sacrificio mensual 42 series
+leche 14 series
 huevos 1 series
 indices de precios 37 series
 precios absolutos 19 series
@@ -320,4 +320,4 @@ cuentas agrarias 58 series
 indices de precios de insumos 14 series
 fertilizantes 2 series
 empleo agrario 3 series
-LV series 396
+LV series 387
