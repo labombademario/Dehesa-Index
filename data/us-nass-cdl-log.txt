@@ -1,3 +1,4 @@
+sin CDL de 2027 RuntimeError("https://nassgeodata.gmu.edu/axis2/services/CDLService/GetCDLStat?y
 sin CDL de 2026 RuntimeError("https://nassgeodata.gmu.edu/axis2/services/CDLService/GetCDLStat?y
 ultimo ano de CDL: 2025
 pendientes: 1
@@ -7,5 +8,7 @@ descartada us-cdl-durum-wheat-09-a: 8 puntos, ultimo 2021
 descartada us-cdl-canola-19-a: 6 puntos, ultimo 2020
 descartada us-cdl-canola-23-a: 15 puntos, ultimo 2022
 descartada us-cdl-durum-wheat-25-a: 6 puntos, ultimo 2021
+descartada us-cdl-spring-wheat-40-a: 13 puntos, ultimo 2023
 descartada us-cdl-winter-wheat-44-a: 6 puntos, ultimo 2022
+descartada us-cdl-soybeans-49-a: 10 puntos, ultimo 2023
 OK: 515 series
