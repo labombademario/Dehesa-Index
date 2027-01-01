@@ -1,10 +1,10 @@
 cultivos 511 series
 censos 62 series
-carne 148 series
-leche 114 series
+carne 144 series
+leche 96 series
 aves 125 series
 huevos 1 series
-precios absolutos 94 series
+precios absolutos 85 series
 indices de precios 300 series
 insumos 117 series
 comercio UE 22 series
