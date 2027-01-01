@@ -5,6 +5,13 @@ import copy, datetime, importlib.util, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sp = importlib.util.spec_from_file_location("m", ROOT / "scripts" / "update-be-wallonia-crops.py"); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
+# el chequeo de antiguedad compara con la fecha de hoy: los datos sinteticos (campañas 2018-2023) se prueban con el «hoy» del test (26-oct-2026), no con el reloj real
+class _FixedDate(datetime.date):
+    @classmethod
+    def today(cls): return cls(2026, 10, 26)
+class _FixedDatetimeModule(object):
+    def __getattr__(self, k): return _FixedDate if k == "date" else getattr(datetime, k)
+m.datetime = _FixedDatetimeModule()
 ok = True
 def chk(name, cond):
     global ok

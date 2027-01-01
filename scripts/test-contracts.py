@@ -28,6 +28,13 @@ def _smk(d): return d["ccaa"]["galicia"]
 def _swm(d): return d["national"]
 def _swn(d): return d["national"]
 def _ssl(d): return d["national"]["bovino"]
+def _ssl_known_unnoted(d):
+    """Reproduce el descuadre conocido del MAPA (ago-2026, ovino, cabezas: comunidades 515310 y nacional 509527) sin la nota ccaaSum.
+    Sirve aunque el MAPA ya lo haya corregido en los datos publicados (desde el informe de nov-2026 no hay descuadre ni nota)."""
+    i = d["periods"].index("2026-08"); d["national"]["ovino"]["heads"][i] = 509527.0
+    cc = [c for c in d["ccaa"].values() if c["ovino"]["heads"][i] is not None]
+    cc[0]["ovino"]["heads"][i] += 515310.0 - sum(c["ovino"]["heads"][i] for c in cc)
+    for x in d["notes"]: x.pop("ccaaSum", None)
 def SB(d, c, a): return next(s for s in d["series"] if s["commodity"] == c and s["attribute"] == a)
 C = "ca-dfo-landings.json"
 CASES = [
@@ -89,7 +96,7 @@ CASES = [
  ("spain-slaughter/slaughter.json", "cabezas negativas", lambda d: _ssl(d)["heads"].__setitem__(-1, -1)),
  ("spain-slaughter/slaughter.json", "peso canal imposible", lambda d: d["national"]["porcino"]["carcass"].__setitem__(-1, 9e6)),
  ("spain-slaughter/slaughter.json", "comunidades que superan el nacional", lambda d: d["ccaa"]["galicia"]["bovino"]["heads"].__setitem__(-1, 9e7)),
- ("spain-slaughter/slaughter.json", "descuadre conocido sin anotar", lambda d: [x.pop("ccaaSum", None) for x in d["notes"]]),
+ ("spain-slaughter/slaughter.json", "descuadre conocido sin anotar", lambda d: _ssl_known_unnoted(d)),
  ("spain-slaughter/slaughter.json", "comunidad que falta", lambda d: d["ccaa"].pop("galicia")),
  ("spain-slaughter/slaughter.json", "serie mas corta que los periodos", lambda d: d["national"]["ovino"]["heads"].pop()),
  ("spain-slaughter/slaughter.json", "libro que no es el ultimo periodo", lambda d: d["report"].__setitem__("last", "2025-01")),
