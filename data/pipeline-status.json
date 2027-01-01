@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T21:07:00Z",
+ "generatedAt": "2027-01-01T21:30:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 331,
+  "ok": 330,
   "late": 2,
-  "error": 23,
+  "error": 24,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-01T17:31:33.553233+00:00",
   "repoGeneratedAt": "2027-01-01T17:31:33.553233+00:00",
-  "checkedAt": "2027-01-01T21:07:00Z"
+  "checkedAt": "2027-01-01T21:30:00Z"
  },
  "pipelines": [
   {
@@ -74,7 +74,7 @@
    "crons": [
     "30 21 * * 5,6"
    ],
-   "nextRun": "2027-01-01T21:30:00Z",
+   "nextRun": "2027-01-02T21:30:00Z",
    "files": [
     {
      "path": "data/alberta-weekly-debug.txt"
@@ -2048,7 +2048,7 @@
    "crons": [
     "25 5,13,21 * * *"
    ],
-   "nextRun": "2027-01-01T21:25:00Z",
+   "nextRun": "2027-01-02T05:25:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -2150,9 +2150,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-29T21:15:33Z",
-    "durationSec": 283,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52615418985"
+    "startedAt": "2027-01-01T21:21:35Z",
+    "durationSec": 270,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53201529420"
    },
    "recent": {
     "runs": 10,
@@ -4197,19 +4197,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-25T21:32:49Z",
-    "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51839997214",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · recurso HISTORIQUE_ÉTAT DES CULTURES_CÉRÉ'OBS_MAÏS 2026-11-19T13:11:52.047890+00:00 · recurso HISTORIQUE_ÉTAT DES CULTURES_CÉRÉ'OBS_MAÏS 2026-11-19T13:11:52.047890+00:00 | FALLO: BadZipFile File is not a zip file"
+    "startedAt": "2027-01-01T21:24:11Z",
+    "durationSec": 66,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53201843270",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · recurso HISTORIQUE_ÉTAT DES CULTURES_CÉRÉ'OBS_MAÏS 2026-11-19T13:11:52.047890+00:00 · recurso HISTORIQUE_ÉTAT DES CULTURES_CÉRÉ'OBS_MAÏS 2026-11-19T13:11:52.047890+00:00 | FALLO: RuntimeError https://visionet.franceagrimer.fr/Pages/Ope"
    },
    "recent": {
     "runs": 10,
-    "success": 3,
-    "failed": 7
+    "success": 2,
+    "failed": 8
    },
    "status": "error",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 7
+   "consecutiveFailures": 8
   },
   {
    "workflow": "update-fr-climate-departements.yml",
@@ -4556,20 +4556,21 @@
    "nextRun": "2027-01-07T14:20:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-31T20:55:55Z",
-    "durationSec": 34,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53036965010"
+    "startedAt": "2027-01-01T21:20:50Z",
+    "durationSec": 29,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53201437820",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · File \"/usr/lib/python3.12/urllib/request.py\", line 630, in http_response"
    },
    "recent": {
     "runs": 10,
     "success": 9,
     "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 144.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-france.yml",
@@ -5623,7 +5624,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2027-01-01T21:17:00Z",
+   "nextRun": "2027-01-02T00:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5961,7 +5962,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2027-01-01T21:10:00Z",
+   "nextRun": "2027-01-02T00:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -6012,7 +6013,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-01T20:54:11Z"
+     "lastChange": "2027-01-01T21:10:34Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -7019,8 +7020,8 @@
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · demasiado pocas series: 0"
    },
    "recent": {
-    "runs": 10,
-    "success": 6,
+    "runs": 9,
+    "success": 5,
     "failed": 4
    },
    "status": "error",
@@ -7350,9 +7351,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-25T22:15:19Z",
-    "durationSec": 46,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51838506780"
+    "startedAt": "2027-01-01T21:17:36Z",
+    "durationSec": 151,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53201039523"
    },
    "recent": {
     "runs": 10,
@@ -7602,9 +7603,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2027-01-01T03:54:30Z",
-    "durationSec": 43,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53085000384"
+    "startedAt": "2027-01-01T21:19:19Z",
+    "durationSec": 53,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53201246529"
    },
    "recent": {
     "runs": 10,
@@ -8152,7 +8153,7 @@
    "crons": [
     "20 21 * * 5"
    ],
-   "nextRun": "2027-01-01T21:20:00Z",
+   "nextRun": "2027-01-08T21:20:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -8302,9 +8303,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-31T20:57:20Z",
-    "durationSec": 85,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53037137766"
+    "startedAt": "2027-01-01T21:23:03Z",
+    "durationSec": 68,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53201708046"
    },
    "recent": {
     "runs": 10,
@@ -8620,8 +8621,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53123510680"
    },
    "recent": {
-    "runs": 10,
-    "success": 10,
+    "runs": 9,
+    "success": 9,
     "failed": 0
    },
    "status": "ok",
