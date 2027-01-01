@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T17:24:56Z",
+ "generatedAt": "2027-01-01T23:32:55Z",
  "summary": {
   "files": 105,
   "errors": 0,
@@ -192,7 +192,7 @@
     "points": 21193,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T21:55:58Z",
+   "generatedAt": "2027-01-01T21:50:21Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -204,11 +204,11 @@
    "errors": [],
    "warnings": [],
    "stats": {
-    "series": 254,
-    "points": 9364,
+    "series": 176,
+    "points": 7724,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T22:17:06Z",
+   "generatedAt": "2027-01-01T22:21:24Z",
    "info": [
     "AT/at-slaughter-ths_hd-b4110: salto 246 -> 248 en 2013 (mediana previa 0.01) [KNOWN_VERIFIED_ANOMALY]"
    ],
@@ -226,7 +226,7 @@
     "points": 47908,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T17:19:52Z",
+   "generatedAt": "2027-01-01T17:30:33Z",
    "info": [
     "UK/uk-egg-exports-eu: salto 1.556 -> 57.111 en 2019-12 (mediana previa 1.86) [KNOWN_VERIFIED_ANOMALY]",
     "UK/uk-egg-exports-products: salto 0.5 -> 10.1 en 2016-12 (mediana previa 0.3) [KNOWN_VERIFIED_ANOMALY]",
@@ -243,11 +243,11 @@
    "errors": [],
    "warnings": [],
    "stats": {
-    "series": 547,
-    "points": 24695,
+    "series": 546,
+    "points": 24657,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T22:24:33Z",
+   "generatedAt": "2027-01-01T22:27:41Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -259,11 +259,11 @@
    "errors": [],
    "warnings": [],
    "stats": {
-    "series": 285,
-    "points": 12035,
+    "series": 160,
+    "points": 9089,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T22:29:41Z",
+   "generatedAt": "2027-01-01T22:29:09Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -301,11 +301,11 @@
     "IT/it-es-poultry-exp_xeu-a5130p: salto 34000 -> 1660000 en 1998 (mediana previa 1e+03)"
    ],
    "stats": {
-    "series": 952,
-    "points": 56582,
+    "series": 946,
+    "points": 55885,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T22:46:43Z",
+   "generatedAt": "2027-01-01T22:50:36Z",
    "info": [
     "IT/it-es-eaa-am021100: salto 6.44 -> 21.84 en 1986 (mediana previa 0.27) [KNOWN_VERIFIED_ANOMALY]",
     "IT/it-es-eaa-am021100: salto 21.84 -> 23.12 en 1987 (mediana previa 0.27) [KNOWN_VERIFIED_ANOMALY]"
@@ -570,11 +570,11 @@
     "BE/be-eus-poultry-imp_ieu-a5231p: salto 226000 -> 464000 en 1999 (mediana previa 1.4e+04)"
    ],
    "stats": {
-    "series": 822,
-    "points": 40002,
+    "series": 807,
+    "points": 38770,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T22:50:17Z",
+   "generatedAt": "2027-01-01T22:52:49Z",
    "info": [
     "BE/be-eus-poultry-exp_xeu-a5130pn: salto 53300.0 -> 1245700.0 en 2007 (mediana previa 2.9e+04) [KNOWN_VERIFIED_ANOMALY]"
    ],
@@ -702,33 +702,33 @@
     "PL/pl-es-meatm-b4200-ths_hd: salto 3280.0 -> 2900.0 en 2003-08 (mediana previa 20)",
     "PL/pl-es-meatm-b4200-ths_hd: salto 2900.0 -> 3100.0 en 2003-09 (mediana previa 60)",
     "PL/pl-es-meatm-b4200-ths_hd: salto 3100.0 -> 3250.0 en 2003-10 (mediana previa 60)",
-    "PL/pl-es-meatm-b7490-ths_hd: salto 0 -> 260.0 en 2005-01 (mediana previa 10)",
-    "PL/pl-es-meatm-b7490-ths_hd: salto 320.0 -> 3546720.0 en 2009-01 (mediana previa 330)",
-    "PL/pl-es-meatm-b7490-ths_hd: salto 3546720.0 -> 2568450.0 en 2009-02 (mediana previa 330)",
-    "PL/pl-es-meatm-b7490-ths_hd: salto 2568450.0 -> 3537680.0 en 2009-03 (mediana previa 390)",
-    "PL/pl-es-meatm-b7490-ths_hd: salto 3537680.0 -> 3977810.0 en 2009-04 (mediana previa 400)",
-    "PL/pl-es-meatm-b7490-ths_hd: salto 3977810.0 -> 4706660.0 en 2009-05 (mediana previa 410)",
-    "PL/pl-es-meatm-b7490-ths_hd: salto 4706660.0 -> 4717580.0 en 2009-06 (mediana previa 450)",
-    "PL/pl-es-meatm-b7490-ths_t: salto 20.0 -> 5850.0 en 2009-01 (mediana previa 20)",
-    "PL/pl-es-meatm-b7490-ths_t: salto 5850.0 -> 3870.0 en 2009-02 (mediana previa 20)",
-    "PL/pl-es-meatm-b7490-ths_t: salto 3870.0 -> 4740.0 en 2009-03 (mediana previa 30)",
-    "PL/pl-es-meatm-b7490-ths_t: salto 4740.0 -> 6790.0 en 2009-04 (mediana previa 30)",
-    "PL/pl-es-meatm-b7490-ths_t: salto 6790.0 -> 8910.0 en 2009-05 (mediana previa 30)",
-    "PL/pl-es-meatm-b7490-ths_t: salto 8910.0 -> 9330.0 en 2009-06 (mediana previa 30)",
     "PL/pl-es-poultry-exp-a5130o: salto 2000 -> 362580.0 en 2021 (mediana previa 260)",
-    "PL/pl-es-poultry-exp-a5130o: salto 362580.0 -> 987500.0 en 2022 (mediana previa 2e+03)"
+    "PL/pl-es-poultry-exp-a5130o: salto 362580.0 -> 987500.0 en 2022 (mediana previa 2e+03)",
+    "PL/pl-es-poultry-exp-a5130o: salto 987500.0 -> 1368440.0 en 2023 (mediana previa 2.5e+03)",
+    "PL/pl-es-poultry-exp-a5130o: salto 1368440.0 -> 1016050.0 en 2024 (mediana previa 2.5e+03)",
+    "PL/pl-es-poultry-exp-a5130o: salto 1016050.0 -> 2505150.0 en 2025 (mediana previa 5e+03)",
+    "PL/pl-es-poultry-exp-a5221p: salto 900.0 -> 391120.0 en 2021 (mediana previa 1.14e+04)",
+    "PL/pl-es-poultry-exp-a5221p: salto 391120.0 -> 411340.0 en 2022 (mediana previa 1.49e+04)",
+    "PL/pl-es-poultry-exp-a5221p: salto 411340.0 -> 443150.0 en 2023 (mediana previa 1.49e+04)",
+    "PL/pl-es-poultry-exp-a5241p: salto 0 -> 134740.0 en 2023 (mediana previa 200)",
+    "PL/pl-es-poultry-exp-a5241p: salto 134740.0 -> 20880.0 en 2024 (mediana previa 780)",
+    "PL/pl-es-poultry-exp_ieu-a5130o: salto 2000 -> 362580.0 en 2021 (mediana previa 260)",
+    "PL/pl-es-poultry-exp_ieu-a5221p: salto 0 -> 391020.0 en 2021 (mediana previa 1.14e+04)",
+    "PL/pl-es-poultry-exp_ieu-a5221p: salto 391020.0 -> 411340.0 en 2022 (mediana previa 1.4e+04)",
+    "PL/pl-es-poultry-exp_ieu-a5221p: salto 411340.0 -> 443150.0 en 2023 (mediana previa 1.4e+04)",
+    "PL/pl-es-poultry-imp_xeu-a5130on: salto 107100.0 -> 70560.0 en 2023 (mediana previa 1.26e+03)"
    ],
    "stats": {
-    "series": 922,
-    "points": 33927,
+    "series": 914,
+    "points": 32895,
     "lines": 0
    },
-   "generatedAt": "2026-12-29T22:51:27Z",
+   "generatedAt": "2027-01-01T22:54:10Z",
    "info": [
     "PL/pl-es-crop-i1130-area: salto 6200.0 -> 7600.0 en 2016 (mediana previa 300) [KNOWN_VERIFIED_ANOMALY]",
     "PL/pl-es-crop-i1130-area: salto 7600.0 -> 9330.0 en 2017 (mediana previa 300) [KNOWN_VERIFIED_ANOMALY]"
    ],
-   "nWarnings": 38,
+   "nWarnings": 25,
    "nErrors": 0
   },
   {
@@ -1015,7 +1015,7 @@
     "points": 1962,
     "lines": 0
    },
-   "generatedAt": "2026-12-31T21:51:12Z",
+   "generatedAt": "2027-01-01T22:13:03Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1031,7 +1031,7 @@
     "points": 5720,
     "lines": 0
    },
-   "generatedAt": "2026-12-31T21:34:19Z",
+   "generatedAt": "2027-01-01T21:51:00Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1047,7 +1047,7 @@
     "points": 7733,
     "lines": 0
    },
-   "generatedAt": "2026-12-25T20:41:19Z",
+   "generatedAt": "2027-01-01T21:44:29Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1091,7 +1091,7 @@
     "points": 20254,
     "lines": 0
    },
-   "generatedAt": "2026-12-25T21:29:01Z",
+   "generatedAt": "2027-01-01T22:24:48Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1107,7 +1107,7 @@
     "points": 23046,
     "lines": 0
    },
-   "generatedAt": "2026-12-25T21:17:26Z",
+   "generatedAt": "2027-01-01T22:13:02Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1123,7 +1123,7 @@
     "points": 5755,
     "lines": 0
    },
-   "generatedAt": "2026-12-25T20:48:48Z",
+   "generatedAt": "2027-01-01T21:48:26Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
@@ -1151,11 +1151,11 @@
     "US/us-ersbio-t4-2-biodiesel-total-use-united-sta-a: salto 634933.0 -> 1003818.0 en 2008 (mediana previa 3.22e+04)"
    ],
    "stats": {
-    "series": 133,
-    "points": 9683,
+    "series": 131,
+    "points": 9620,
     "lines": 0
    },
-   "generatedAt": "2026-12-25T20:38:25Z",
+   "generatedAt": "2027-01-01T21:43:52Z",
    "info": [],
    "nWarnings": 15,
    "nErrors": 0
@@ -1167,11 +1167,11 @@
    "errors": [],
    "warnings": [],
    "stats": {
-    "series": 108,
-    "points": 2604,
+    "series": 105,
+    "points": 2579,
     "lines": 0
    },
-   "generatedAt": "2026-12-20T20:17:35Z",
+   "generatedAt": "2027-01-01T22:26:40Z",
    "info": [],
    "nWarnings": 0,
    "nErrors": 0
