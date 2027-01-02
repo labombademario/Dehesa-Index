@@ -181,7 +181,8 @@
     // exportación o sacrificio del ibérico: no se publica separado
     if ((iber || bel) && (has(rw, IBEXP) || has(rw, IBSLAU)) && only(rw, [IBPIG, IBHAM, IBEXP, IBSLAU, IBCOUNT, IBTREND, IBPROD, IBNOP])) return pl ? null : { k: 'ibno', what: has(rw, IBEXP) ? 'exp' : 'slau' };
     // bellota, montanera o jamón: no hay precio publicado
-    if (price && bel && only(rw, [IBHAM, IBPIG, IBNOP, IBFAT, PRICE, IBTREND, IBEXT])) return { k: 'ibno', what: 'price' };
+    // «precio de la bellota» y «precio del jamón ibérico de bellota» ya tenían su respuesta: no se tocan
+    if (price && bel && !(iber && ham) && (ham || iber || / montanera /.test(m)) && only(rw, [IBHAM, IBPIG, IBNOP, IBFAT, PRICE, IBTREND, IBEXT])) return { k: 'ibno', what: 'price' };
     if (!price && bel && (ham || iber) && only(rw, [IBHAM, IBDEN, IBDAT, IBNOP, IBPIG, IBPROD, IBCOUNT])) return pig ? null : { k: 'ibgi' };
     if (!iber) return null;
     // precio del cerdo: recorrido, máximo y mínimo
