@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T11:48:00Z",
+ "generatedAt": "2027-01-02T12:05:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 333,
-  "late": 3,
-  "error": 20,
+  "ok": 335,
+  "late": 2,
+  "error": 19,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-02T06:07:22.411198+00:00",
   "repoGeneratedAt": "2027-01-02T06:07:22.411198+00:00",
-  "checkedAt": "2027-01-02T11:48:00Z"
+  "checkedAt": "2027-01-02T12:05:00Z"
  },
  "pipelines": [
   {
@@ -2388,20 +2388,20 @@
    "nextRun": "2027-01-06T15:15:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "workflow_dispatch",
-    "startedAt": "2027-01-02T11:45:12Z",
-    "durationSec": 46,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53292743044"
+    "startedAt": "2027-01-02T11:54:55Z",
+    "durationSec": 146,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53293755543"
    },
    "recent": {
     "runs": 10,
     "success": 4,
     "failed": 6
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 120.0,
-   "consecutiveFailures": 6
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-energy.yml",
@@ -2412,21 +2412,20 @@
    "nextRun": "2027-01-08T12:30:00Z",
    "files": [],
    "last": {
-    "conclusion": "cancelled",
+    "conclusion": "success",
     "event": "workflow_dispatch",
-    "startedAt": "2027-01-02T11:45:10Z",
-    "durationSec": 4,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53292740447",
-    "note": "cancelled"
+    "startedAt": "2027-01-02T11:57:41Z",
+    "durationSec": 56,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53294034718"
    },
    "recent": {
-    "runs": 10,
-    "success": 6,
+    "runs": 9,
+    "success": 4,
     "failed": 3
    },
-   "status": "late",
+   "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 3
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-ers-baseline.yml",
@@ -3667,13 +3666,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-03T04:49:40Z",
-    "durationSec": 44,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/47038085567"
+    "startedAt": "2027-01-02T12:04:35Z",
+    "durationSec": 39,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53294785622"
    },
    "recent": {
-    "runs": 2,
-    "success": 2,
+    "runs": 3,
+    "success": 3,
     "failed": 0
    },
    "status": "ok",
@@ -5998,11 +5997,11 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2027-01-02T06:05:21Z"
+     "lastChange": "2027-01-02T11:58:29Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2027-01-02T06:05:21Z"
+     "lastChange": "2027-01-02T11:58:29Z"
     },
     {
      "path": "data/products"
@@ -6013,7 +6012,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-02T10:00:29Z"
+     "lastChange": "2027-01-02T11:51:29Z"
     },
     {
      "path": "data/source-candidates.json",
