@@ -267,7 +267,7 @@
     } else if (has(ws, IBW) && (has(ws, IBDEN) || has(ws, IBHAM) || has(ws, IBDAT)) && !has(ws, PRICE) && !left(ws, [IBFILL, IBW, IBHAM, IBDAT, IBPROD]).length) return { k: 'ibgi' };
 
     // ---- jamón y cerdo ibérico
-    if (/ (jamon|jamones|ham|jambon|prosciutto) /.test(n) && / (iberico|ibericos|iberian|iberique) /.test(n) && has(ws, PRICE) && !left(ws, [PRICE, set('jamon jamones ham jambon prosciutto iberico ibericos iberian iberique bellota cebo pata negra acorn')]).length) return { k: 'jcyl', p: { row: JCYL[0] }, pl: { t: 'c', id: 'CL' }, ham: true, only: true };
+    if (/ (jamon|jamones|ham|jambon|prosciutto) /.test(n) && / (iberico|ibericos|iberian|iberique) /.test(n) && has(ws, PRICE) && !left(ws, [PRICE, set('jamon jamones ham jambon prosciutto iberico ibericos iberian iberique iberici bellota cebo pata negra acorn fed gland ghianda')]).length) return { k: 'jcyl', p: { row: JCYL[0] }, pl: { t: 'c', id: 'CL' }, ham: true, only: true };
 
     // ---- a partir de aquí, España
     n = n.replace(SPAIN, function () { spain = true; return ' '; }); var pl = findPlace(n); if (pl) n = pl.n;
