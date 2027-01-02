@@ -12,6 +12,9 @@ Todos los conjuntos se descubren en tiempo de ejecucion con la API CKAN (package
 Sin estimaciones: una serie con menos de 3 puntos o sin dato en los ultimos 3 anos se descarta y se anota en el log; los valores vacios no se rellenan."""
 import csv, datetime, io, json, re, sys, time, urllib.error, urllib.request
 from collections import defaultdict
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 CKAN = 'https://datos.gob.ar/api/3/action/package_show?id='
 UA = {'User-Agent': 'DehesaIndex/1.0 (+https://dehesaindex.com)', 'Accept': '*/*'}
 LOG = []
@@ -101,7 +104,7 @@ def num(s):
 def mk(id_, group, label, unit, freq, pts, sg, note=None):
     pts = sorted(p for p in pts if p[1] is not None)
     if len(pts) < 3: log('descartada', id_, len(pts), 'puntos'); return
-    if int(pts[-1][0][:4]) < NOW.year - 3: log('descartada', id_, 'ultimo', pts[-1][0]); return
+    if int(pts[-1][0][:4]) < ref_year() - 3: log('descartada', id_, 'ultimo', pts[-1][0]); return
     last, prev = pts[-1], pts[-2]
     s = dict(id=id_, group=group, label=label, unit=unit, frequency=freq, latestPeriod=last[0], latest=last[1],
              changePct=round((last[1] / prev[1] - 1) * 100, 2) if prev[1] else None, points=[[p, v] for p, v in pts], sourceGroup=sg)

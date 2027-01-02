@@ -10,6 +10,9 @@ Precios mensuales (ara0052 compra de cultivos, ara0053 compra de ganado y produc
 Formato STADAT: CSV ISO-8859-2 con ';', cabecera «Year;col;col...», '..' = sin dato. Nada se estima; una celda vacia se omite; una serie con <3 puntos o parada >3 anos no se publica."""
 import csv, datetime, io, json, re, time, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "hu-ksh-stats.json"
 URL = "https://www.ksh.hu/stadat_files/%s/en/%s.csv"
@@ -63,7 +66,7 @@ def col_unit(h):
 def build(sid, group, label, unit, pts, tab, note=None):
     pts = sorted({p: v for p, v in pts if v is not None}.items())
     pts = [[p, round(v, 3)] for p, v in pts]
-    if len(pts) < 3 or int(pts[-1][0]) < datetime.date.today().year - 3: return None
+    if len(pts) < 3 or int(pts[-1][0]) < ref_year() - 3: return None
     prev = pts[-2][1]
     s = dict(id=sid, group=group, label=label, unit=unit, frequency="annual", latestPeriod=pts[-1][0], latest=pts[-1][1],
              changePct=round((pts[-1][1] / prev - 1) * 100, 2) if prev else None, points=pts, sourceGroup="KSH STADAT %s" % tab)

@@ -13,6 +13,9 @@ Unidades: el cubo sp1826ms etiqueta como «Tonnes» los precios de aves, carpa y
 «ton of butcher weight» la lana; se publican como EUR/t con nota. Una serie con <3 puntos o parada >3 anos no se publica."""
 import csv, datetime, io, json, re, time, urllib.request, zipfile
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "sk-statdata-stats.json"
 URL = "https://statdata.statistics.sk/public/api/dc/opendata/cube/dataset/%s/download?lang=EN&type=CSV"
@@ -65,7 +68,7 @@ def series(sid, group, label, unit, freq, pts, sg, note=None):
     pts = sorted((p, v) for p, v in pts.items() if v is not None)
     if len(pts) < 3: return None
     last = pts[-1][0]; yr = int(last[:4])
-    if datetime.date.today().year - yr > 3: return None
+    if ref_year() - yr > 3: return None
     prev = pts[-2]
     # variacion frente al periodo anterior solo si es de verdad el anterior (series estacionales con meses sin dato: None)
     consec = prev[0] == prev_period(last, freq)

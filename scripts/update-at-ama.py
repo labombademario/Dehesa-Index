@@ -18,6 +18,9 @@ Valores tal cual; la fecha de cada punto es el lunes de la semana ISO. Si algo f
 Uso: update-at-ama.py [--out DIR] [--cache DIR]"""
 import datetime, html, json, os, re, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; DehesaIndex/1.0; +https://dehesaindex.com)"}
 BASE = "https://www.ama.at"
@@ -188,7 +191,7 @@ def build(state):
         rg = next(v for v in REG.values() if kk.startswith("at-ama-%s-" % v[0])); key = kk[len("at-ama-%s-" % rg[0]):]
         if key.startswith("fert-"):
             last = pl[-1][0]
-            if int(last[:4]) < datetime.date.today().year - 1: continue   # abono que ya no se cotiza
+            if int(last[:4]) < ref_year() - 1: continue   # abono que ya no se cotiza
             prev = pl[-2][1]
             out.append({"id": k, "group": "inputs", "label": "Austria, %s: farmer price, bulk, excl. VAT (AMA)" % FERT_EN[key[5:]], "unit": "EUR/100 kg", "frequency": "monthly",
                         "latestPeriod": last, "latest": pl[-1][1], "changePct": round((pl[-1][1] - prev) / prev * 100, 2) if prev else None, "points": [[p, v] for p, v in pl],

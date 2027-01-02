@@ -7,6 +7,9 @@ Licencia: politica de reutilizacion de Eurostat (Decision 2011/833/UE), con cita
 Uso: update-eu-stocks.py [--out DIR]"""
 import datetime, json, sys, time, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 H = {"User-Agent": "Mozilla/5.0 (compatible; Dehesa-Index-data-bot/1.0; +https://dehesaindex.com)"}
 API = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/"
@@ -60,7 +63,7 @@ def main():
             if not meta: continue
             pl = sorted((t, v) for t, v in pts.items() if len(t) == 4 and t.isdigit())
             if len(pl) < 3: skipped["short"] += 1; continue
-            if int(pl[-1][0]) < NOW.year - 4: skipped["old"] += 1; continue
+            if int(pl[-1][0]) < ref_year() - 4: skipped["old"] += 1; continue
             prev = pl[-2][1] if len(pl) > 1 else None
             ch = round((pl[-1][1] - prev) / prev * 100, 2) if prev else None
             names[cc] = NAME.get(cc) or lab["geo"].get(geo, cc)

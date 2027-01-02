@@ -6,6 +6,9 @@ import datetime, json, re, sys, urllib.request, urllib.parse
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 from lib_breaks import clean as _clean_breaks   # rupturas de serie (cambios de unidad): ver scripts/lib_breaks.py
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 API = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
 LOG = []
 def log(*a):
@@ -43,7 +46,7 @@ def put(sid, group, label, unit, freq, pts, extra=None):
     for p, v in pts:
         if v is not None: d[p] = v
     pts = [[p, round(v, 3)] for p, v in sorted(d.items())]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 2: return  # series discontinued / stale
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 2: return  # series discontinued / stale
     last, prev = pts[-1], pts[-2]
     ch = round((last[1] / prev[1] - 1) * 100, 2) if prev[1] else None
     s = dict(id=sid, group=group, label=label, unit=unit, frequency=freq, latestPeriod=last[0], latest=last[1], changePct=ch, points=pts)

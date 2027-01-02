@@ -32,7 +32,7 @@ def fresh(period, today=None):
     y, sub = int(m.group(1)), m.group(2)
     if sub and sub[0] == "Q": sub = str(int(sub[1:]) * 3)   # trimestre -> su ultimo mes
     if sub is None or not sub.isdigit() or "/" in period[:7]:   # anual, semestre o campana 2026/27
-        return y >= t.year - 2
+        return y >= min(t.year, 2026) - 2
     mo = min(int(sub), 12)
     return (t.year * 12 + t.month) - (y * 12 + mo) <= 12
 

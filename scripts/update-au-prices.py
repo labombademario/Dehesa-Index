@@ -6,6 +6,9 @@ Notas honestas: las series CPI se rebasan (Sep 2025=100), por eso siempre se baj
 materia prima agraria que paga la industria, no el coste de insumos del agricultor; la base del PPI/ITPI no la publica la API."""
 import csv, datetime, io, json, sys, time, urllib.error, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://data.api.abs.gov.au/rest/data/"
 LOG = []; OUT = {}
@@ -29,7 +32,7 @@ def abs_csv(path): return list(csv.DictReader(io.StringIO(get(BASE + path, "appl
 def put(sid, group, label, unit, freq, pts, src, note=None, ref=None):
     d = {p: v for p, v in pts if v is not None}
     pts = [[p, round(v, 3)] for p, v in sorted(d.items())]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 2: return
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 2: return
     prev = pts[-2][1]
     o = dict(id=sid, group=group, label=label, unit=unit, frequency=freq, latestPeriod=pts[-1][0], latest=pts[-1][1], changePct=round((pts[-1][1] / prev - 1) * 100, 2) if prev else None, points=pts, sourceGroup=src)
     if note: o["periodNote"] = note

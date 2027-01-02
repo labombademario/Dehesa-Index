@@ -6,6 +6,9 @@ Declarante EU27_2020 (el agregado de la UE: solo comercio extra-UE). Escribe dat
 Valores en millones de euros. Si la consulta falla o no trae socios, no se toca el fichero. Uso: python3 scripts/update-eu-trade-extra.py"""
 import datetime, json, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409"
 UA = {"User-Agent": "Dehesa-Index-data-bot/1.0"}
@@ -39,7 +42,7 @@ def cells(j):
         yield rec, v / 1e6
 def series(sid, group, label, pts):
     pts = [[p, round(v, 3)] for p, v in sorted(pts)]
-    if len(pts) < 5 or int(pts[-1][0][:4]) < datetime.date.today().year - 2: return None
+    if len(pts) < 5 or int(pts[-1][0][:4]) < ref_year() - 2: return None
     prev = pts[-2][1]
     return dict(id=sid, group=group, label=label, unit="EUR million", frequency="annual", latestPeriod=pts[-1][0], latest=pts[-1][1],
                 changePct=round((pts[-1][1] / prev - 1) * 100, 2) if prev else None, points=pts, sourceGroup="Eurostat Comext")

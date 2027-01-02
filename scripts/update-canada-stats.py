@@ -4,6 +4,9 @@
 Los precios mensuales de las tarjetas siguen en update-statcan-canada.py (tabla 32-10-0077)."""
 import csv, io, json, re, sys, time, urllib.request, urllib.error, zipfile, datetime
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 WDS = "https://www150.statcan.gc.ca/t1/wds/rest/"
 UA = {"User-Agent": "Dehesa-Index-data-bot/1.0", "Content-Type": "application/json"}
@@ -62,7 +65,7 @@ def put(sid, group, label, unit, freq, pts, src):
     for p, v in pts:
         if v is not None: d[p] = v
     pts = [[p, round(v, 3)] for p, v in sorted(d.items())]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 3:
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 3:
         log("descartada %s: %d puntos, ultimo %s" % (sid, len(pts), pts[-1][0] if pts else "-")); return
     last, prev = pts[-1], pts[-2]
     ch = round((last[1] / prev[1] - 1) * 100, 2) if prev[1] else None
@@ -353,7 +356,7 @@ def partners():
         if v is not None: by.setdefault((r[pk], r["Trade"]), {})[r["REF_DATE"]] = v / 1e6
     for tr, tag, word in (("Export", "exp", "Exports to"), ("Import", "imp", "Imports from")):
         cand = {k[0]: sorted(d.items()) for k, d in by.items() if k[1] == tr and k[0] != "All countries" and d}
-        top = sorted(cand, key=lambda k: -(cand[k][-1][1] if cand[k][-1][0] >= str(datetime.date.today().year - 2) else 0))[:12]
+        top = sorted(cand, key=lambda k: -(cand[k][-1][1] if cand[k][-1][0] >= str(ref_year() - 2) else 0))[:12]
         for c in top:
             put("ca-tpa-%s-%s" % (tag, slug(c)), "partners", "%s %s: farm, fishing and food (annual)" % (word, c), "CAD million", "annual", cand[c], "StatCan 12-10-0173"); n += 1
     log("socios", n)

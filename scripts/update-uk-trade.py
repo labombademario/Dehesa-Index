@@ -7,6 +7,9 @@ Por cada producto (capitulo o partida del Sistema Armonizado) se piden las sumas
 El ano en curso se omite (incompleto). Sin estimaciones: si una consulta falla o un mes falta, ese ano no se publica. Se limitan las peticiones a ~1 por segundo."""
 import datetime, json, sys, time, urllib.parse, urllib.request
 from collections import defaultdict
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year, TOPE
 BASE = 'https://api.uktradeinfo.com/'
 UA = {'User-Agent': 'DehesaIndex/1.0 (+https://dehesaindex.com)', 'Accept': 'application/json'}
 LOG = []
@@ -98,7 +101,7 @@ def main():
             for y in sorted(by):
                 if y >= year: continue
                 if len(by[y]) == 12: pts.append([str(y), round(sum(by[y].values()) / 1000.0, 3)])   # solo anos con los 12 meses publicados
-            if len(pts) < 3 or int(pts[-1][0]) < year - 3: log('descartada', key, tag, len(pts), 'puntos'); continue
+            if len(pts) < 3 or int(pts[-1][0]) < min(year, TOPE) - 3: log('descartada', key, tag, len(pts), 'puntos'); continue
             last, prev = pts[-1], pts[-2]
             OUT['uk-hmrc-trade-%s-%s' % (key, tag)] = dict(id='uk-hmrc-trade-%s-%s' % (key, tag), group='trade', label='%s: UK %s, world, net mass (HMRC)' % (nm, word), unit='t', frequency='annual', latestPeriod=last[0],
                 latest=last[1], changePct=round((last[1] / prev[1] - 1) * 100, 2) if prev[1] else None, points=pts, sourceGroup='HMRC UK Trade Info OTS %s' % key); n += 1

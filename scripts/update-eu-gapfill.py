@@ -7,6 +7,9 @@ Solo lo que el pais no publica ya por otra via en la web (ver claude/huecos-taxo
   - Destatis 41253-0001 (cosecha de mosto de vino, 1991-) por la descarga publica (Datenlizenz Deutschland 2.0).
 Todo como lo publica la fuente (miles de t -> t, x1000 exacto). Si un bloque falla se registra y el resto sigue; si no sale casi nada no se escribe."""
 import datetime, json, re, sys, urllib.request, urllib.parse
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 API = 'https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/'
 UA = {'User-Agent': 'DehesaIndex/1.0 (+https://dehesaindex.com)'}
 LOG = []
@@ -38,7 +41,7 @@ OUT = {}
 def put(cc, sid, group, label, unit, pts, src, note=None):
     d = {str(p): v for p, v in pts if v is not None}
     pts = [[p, round(v, 3)] for p, v in sorted(d.items())]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 3: log('omitida (corta o antigua)', sid, pts[-1][0] if pts else '-'); return
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 3: log('omitida (corta o antigua)', sid, pts[-1][0] if pts else '-'); return
     last, prev = pts[-1], pts[-2]
     s = dict(id=sid, group=group, label=label, unit=unit, frequency='annual', latestPeriod=last[0], latest=last[1], changePct=round((last[1] / prev[1] - 1) * 100, 2) if prev[1] else None, points=pts, sourceGroup=src)
     if note: s['periodNote'] = note

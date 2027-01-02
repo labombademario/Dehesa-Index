@@ -32,6 +32,9 @@ Modo local de prueba: python3 scripts/update-uruguay.py --local DIR [--out DIR_S
 import csv, datetime, http.client, io, json, re, sys, time, urllib.parse, urllib.request, calendar
 from collections import defaultdict
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 
 CKAN = 'https://catalogodatos.gub.uy/api/3/action/package_show?id='
 UA = {'User-Agent': 'DehesaIndex/1.0 (+https://dehesaindex.com)', 'Accept': '*/*'}
@@ -113,7 +116,7 @@ def num(s):
 def mk(id_, group, label, unit, freq, pts, sg, note=None, minpts=3, maxage=3):
     pts = sorted((p, v) for p, v in pts if v is not None)
     if len(pts) < minpts: log('descartada', id_, len(pts), 'puntos'); return
-    if int(pts[-1][0][:4]) < NOW.year - maxage: log('descartada', id_, 'ultimo', pts[-1][0]); return
+    if int(pts[-1][0][:4]) < ref_year() - maxage: log('descartada', id_, 'ultimo', pts[-1][0]); return
     last, prev = pts[-1], pts[-2]
     s = dict(id=id_, group=group, label=label, unit=unit, frequency=freq, latestPeriod=last[0], latest=round(last[1], 3),
              changePct=round((last[1] / prev[1] - 1) * 100, 2) if prev[1] else None, points=[[p, round(v, 3)] for p, v in pts], sourceGroup=sg)

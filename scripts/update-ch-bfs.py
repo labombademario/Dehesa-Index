@@ -16,6 +16,9 @@ Los enlaces de descarga de la BFS cambian con cada publicacion: se resuelven en 
 Nada se suma, se resta ni se recalcula. Modo desarrollo: CH_BFS_DIR=<carpeta con erloes.xlsx, ppi.xlsx, epi.xlsx, mkpobta.json>."""
 import datetime, io, json, os, re, sys, time, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "switzerland-bfs-stats.json"
 LOGF = ROOT / "data" / "switzerland-bfs-log.txt"
@@ -57,7 +60,7 @@ def put(sid, group, label, unit, freq, pts, src, note=None):
     for p, v in pts:
         if isinstance(v, (int, float)): d[str(p)] = float(v)
     pts = [[p, round(v, 4)] for p, v in sorted(d.items())]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 3:
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 3:
         log("descartada", sid, len(pts)); return
     last, prev = pts[-1], pts[-2]
     s = {"id": sid, "group": group, "label": label, "unit": unit, "frequency": freq, "latestPeriod": last[0], "latest": last[1],

@@ -10,6 +10,7 @@ Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página 
 
 ## Hecho recientemente
 
+- 2-ene-2027: las series antiguas ya no desaparecen al cambiar de año. El corte de antigüedad queda fijo en 2026 (`scripts/lib_age.py`), se recuperaron 411 series del 31-dic y la ficha de país marca los datos antiguos.
 - Buscador (2-ene-2027): preguntas sobre el ibérico en los 4 idiomas (denominaciones y sus consejos reguladores, censo de cerdas y de cebo, peso sobre el porcino, evolución y recorrido del precio, y aviso claro de lo que no se publica). En la web y en la app (la app sin probar en un dispositivo).
 - 26-dic: fichas de precio fr/it de cereales y colza con «à la tonne» / «al quintale» en titulo y descripcion (conversion junto al dato original); licencia en los conjuntos de datos de /precios y de Eurostat (Search Console).
 

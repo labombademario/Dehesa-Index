@@ -8,6 +8,9 @@ Sin clave. Nada se estima: una celda vacia de la tabla se omite; una serie con m
 Los precios mensuales de leche (AJM07) y fertilizantes (AJM05) del CSO estan parados desde 2024 y no se cargan."""
 import datetime, json, re, sys, time, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "ie-cso-stats.json"
 CSO = "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/%s/JSON-stat/2.0/en"
@@ -43,7 +46,7 @@ def per(key):
 def build(sid, group, label, unit, freq, pts, src, note=None):
     pts = sorted({p: v for p, v in pts if v is not None}.items())
     pts = [[p, round(v, 3)] for p, v in pts]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 3: return None
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 3: return None
     prev = pts[-2][1]
     s = dict(id=sid, group=group, label=label, unit=unit, frequency=freq, latestPeriod=pts[-1][0], latest=pts[-1][1],
              changePct=round((pts[-1][1] / prev - 1) * 100, 2) if prev else None, points=pts, sourceGroup=src)

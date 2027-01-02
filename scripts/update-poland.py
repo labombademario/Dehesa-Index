@@ -6,6 +6,9 @@ Solo nivel nacional (unit-level=0, POLAND) y solo el valor definitivo de cada an
 Precios percibidos por el agricultor (mercado local) y de compra (acopio) anuales, cosechas por cultivo, ganado, produccion de carne, leche y huevos, y acopio mensual.
 Conversiones exactas: dt (quintal, 100 kg) -> t (x0,1; precio por dt -> por t x10). Sin estimaciones ni relleno de huecos."""
 import datetime, json, os, re, sys, time, urllib.error, urllib.request
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 B = 'https://bdl.stat.gov.pl/api/v1/'
 UA = {'User-Agent': 'DehesaIndex/1.0 (+https://dehesaindex.com)', 'Accept': 'application/json'}
 if os.environ.get('BDL_CLIENT_ID'): UA['X-ClientId'] = os.environ['BDL_CLIENT_ID']   # clave gratuita de la API de BDL (mas cupo de peticiones); sin ella, limites anonimos
@@ -62,7 +65,7 @@ def put(sid, group, label, unit, freq, pts, src, mult=1.0, note=None):
     d = {}
     for p, v in pts: d[str(p)] = round(v * mult, 4)
     pts = [[p, v] for p, v in sorted(d.items())]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 3: return False
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 3: return False
     if group in ('production', 'crops', 'milk', 'livestock') and any(v < 0 for _, v in pts): log('descartada (valor negativo en una cantidad)', sid, label); return False
     last, prev = pts[-1], pts[-2]
     s = dict(id=sid, group=group, label=label, unit=unit, frequency=freq, latestPeriod=last[0], latest=last[1], changePct=round((last[1] / prev[1] - 1) * 100, 2) if prev[1] else None, points=pts, sourceGroup=src)

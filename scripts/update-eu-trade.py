@@ -6,6 +6,9 @@ Escribe data/eu-trade-stats.json (extend: añade series a cada país) y data/eu-
 Valores en millones de euros."""
 import datetime, json, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 API = "https://ec.europa.eu/eurostat/api/comext/dissemination/statistics/1.0/data/DS-045409"
 UA = {"User-Agent": "Dehesa-Index-data-bot/1.0"}
@@ -64,7 +67,7 @@ def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:40]
 def put(cc, sid, group, label, unit, freq, pts, src, ch=True):
     d = {p: v for p, v in pts}
     pts = [[p, round(v, 3)] for p, v in sorted(d.items())]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 2: return
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 2: return
     prev = pts[-2][1]
     OUT.setdefault(cc, {})[sid] = dict(id=sid, group=group, label=label, unit=unit, frequency=freq, latestPeriod=pts[-1][0], latest=pts[-1][1],
         changePct=round((pts[-1][1] / prev - 1) * 100, 2) if ch and prev else None, points=pts, sourceGroup=src)

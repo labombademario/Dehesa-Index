@@ -28,6 +28,8 @@ CI ejecuta lo mismo (`Dehesa Quality`). Commits pequenos, un bloque por commit, 
 6. **Un cambio de JS/CSS visible**: restamp del service worker; un nuevo fichero de datos: esquema en `schemas/` + `schemas/registry.json` + test negativo en `scripts/test-contracts.py` + entrada de licencia si procede.
 7. Un pipeline nuevo: añadirlo a `sources.yml` (o workflow manual con las acciones de `.github/actions/`), clasificarlo en `scripts/lib_index.py` (`WORKFLOW_KINDS`) y espaciar su cron.
 
+8. **Antiguedad**: lo que se mostraba en 2026 se sigue mostrando, con su ano a la vista. Un corte por antiguedad usa `ref_year()` de `scripts/lib_age.py`, nunca `date.today().year`.
+
 ## Accesibilidad
 WCAG 2 A/AA: contraste ≥ 4,5:1 (usa los tokens `--text-faint`, `--positive`… no colores literales claros), `select` e inputs con etiqueta, SVG decorativos `aria-hidden`, regiones con scroll accesibles por teclado, `lang` sincronizado con el selector de idioma. `scripts/e2e.mjs` falla con `critical|serious`.
 

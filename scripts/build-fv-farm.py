@@ -8,11 +8,14 @@ España sigue con el MAPA (data/fv-products.json, campo perc). Aqui solo entran 
 Un indice no es un precio: la ficha lo rotula como indice y no lo compara con el EUR/kg semanal. No descarga nada. Uso: python3 scripts/build-fv-farm.py"""
 import datetime, glob, json
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 D = ROOT / 'data'
 OUT = D / 'fv-farm.json'
-MIN_ABS_YEAR = datetime.date.today().year - 4   # precio anual: como mucho 4 años de retraso
-MIN_IDX_YEAR = datetime.date.today().year - 2   # indices: el ultimo dato tiene que ser de los dos ultimos años
+MIN_ABS_YEAR = ref_year() - 4   # precio anual: como mucho 4 años de retraso
+MIN_IDX_YEAR = ref_year() - 2   # indices: el ultimo dato tiene que ser de los dos ultimos años
 # producto -> idbank del INSEE (IPPAP, Francia). «Chicory» del INSEE es la chicorée (escarola y rizada); «Endives» es la endivia de Bruselas y no se usa.
 INSEE = {'tomate': '010776759', 'pimiento': '010776747', 'pepino': '010776736', 'calabacin': '010776737', 'berenjena': '010776726', 'lechuga': '010776754',
          'escarola': '010776751', 'espinaca': '010776740', 'acelga': '010776727', 'col': ['010776732', '010776735'], 'coliflor': '010776734', 'brocoli': '010776733',

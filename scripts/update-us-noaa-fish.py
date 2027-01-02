@@ -8,6 +8,9 @@ Licencia: dominio publico (CC0 1.0 en el catalogo federal data.gov, ficha «Fish
 NOAA revisa los ultimos anos: el ultimo ano publicado puede cambiar. Series con <3 puntos o paradas (ultimo dato anterior a ano-3) no se publican."""
 import datetime, json, re, sys, time, urllib.parse, urllib.request
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "us-noaa-fish-stats.json"
 API = "https://apps-st.fisheries.noaa.gov/ods/foss/landings/"
@@ -42,7 +45,7 @@ def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:40]
 def build(sid, label, unit, pts, src, note=NOTE):
     pts = sorted((str(p), round(v, 2)) for p, v in pts.items() if v is not None)
     pts = [[p, v] for p, v in pts]
-    if len(pts) < 3 or int(pts[-1][0]) < datetime.date.today().year - 3: return None
+    if len(pts) < 3 or int(pts[-1][0]) < ref_year() - 3: return None
     prev = pts[-2][1]
     return dict(id=sid, group="fish", label=label, unit=unit, frequency="annual", latestPeriod=pts[-1][0], latest=pts[-1][1],
                 changePct=round((pts[-1][1] / prev - 1) * 100, 2) if prev else None, points=pts, sourceGroup=src, periodNote=note)

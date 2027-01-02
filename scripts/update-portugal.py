@@ -4,6 +4,9 @@ Fuente: Instituto Nacional de Estatística (INE), https://www.ine.pt/ine/json_in
 con licencia CC BY 4.0 (citar INE). No se usa SIMA/GPP (licencia de reutilización comercial sin aclarar).
 """
 import datetime, json, re, sys, urllib.request
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 BASE = 'https://www.ine.pt/ine/json_indicador/pindica.jsp?op=2&Dim1=T&lang=EN&varcd='
 LOG = []
 def log(*a):
@@ -56,7 +59,7 @@ def keep_failed():
         log('FALLO bloque %s*: se mantienen %d series ya publicadas' % (pre, len(kept)))
 def put(sid, group, label, unit, freq, pts, extra=None):
     d = dict(pts); pts = [[p, round(v, 3)] for p, v in sorted(d.items())]
-    if len(pts) < 3 or int(pts[-1][0][:4]) < datetime.date.today().year - 2: return
+    if len(pts) < 3 or int(pts[-1][0][:4]) < ref_year() - 2: return
     last, prev = pts[-1], pts[-2]
     ch = round((last[1] / prev[1] - 1) * 100, 2) if prev[1] else None
     s = dict(id=sid, group=group, label=label, unit=unit, frequency=freq, latestPeriod=last[0], latest=last[1], changePct=ch, points=pts)

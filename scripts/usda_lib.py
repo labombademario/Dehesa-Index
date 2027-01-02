@@ -5,6 +5,9 @@
 import json, os, re, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+import os as _age_os, sys as _age_sys
+_age_sys.path.insert(0, _age_os.path.dirname(_age_os.path.abspath(__file__)))
+from lib_age import ref_year
 ROOT = Path(__file__).resolve().parents[1]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; Dehesa-Index-data-bot/1.0; +https://dehesaindex.com)"}
 LOG = []
@@ -68,7 +71,7 @@ def mk_series(sid, group, label, unit, freq, pts, source_group, min_points=3, ma
         if v is not None: d[p] = v
     rows = [[p, round(v, 4)] for p, v in sorted(d.items())]
     if keep: rows = rows[-keep:]
-    if len(rows) < min_points or int(rows[-1][0][:4]) < datetime.now(timezone.utc).year - max_age_years:
+    if len(rows) < min_points or int(rows[-1][0][:4]) < ref_year() - max_age_years:
         log("descartada %s: %d puntos, ultimo %s" % (sid, len(rows), rows[-1][0] if rows else "-")); return None
     prev = rows[-2][1]
     s = {"id": sid, "group": group, "label": label, "unit": unit, "frequency": freq, "latestPeriod": rows[-1][0], "latest": rows[-1][1],
