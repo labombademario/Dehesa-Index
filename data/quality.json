@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-02T11:57:00.151Z",
+  "generatedAt": "2027-01-02T11:58:22.564Z",
   "scope": {
     "latestObservations": 210,
     "historyObservations": 49658,
     "verified": 210,
     "pending": 0,
-    "stale": 5,
+    "stale": 3,
     "freshness": {
       "FRESH": 78,
-      "LIVE": 112,
+      "LIVE": 114,
       "EXPECTED_DELAY": 14,
-      "DELAYED": 3,
+      "DELAYED": 1,
       "HISTORICAL": 1,
       "STALE": 2
     },
@@ -1615,14 +1615,14 @@
       "sourceId": "eu_oil_bulletin",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-12-14",
-      "publicationDate": "2026-12-18",
-      "verifiedAt": "2026-12-18T17:50:09.396078Z",
+      "observationDate": "2026-12-28",
+      "publicationDate": "2027-01-02",
+      "verifiedAt": "2027-01-02T11:58:20.530556Z",
       "frequency": "weekly",
       "historyPoints": 264,
-      "ageDays": 19,
-      "freshness": "DELAYED",
-      "stale": true
+      "ageDays": 5,
+      "freshness": "LIVE",
+      "stale": false
     },
     {
       "id": "di_diesel_us",
@@ -1631,14 +1631,14 @@
       "sourceId": "eia",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-12-14",
-      "publicationDate": "2026-12-14",
-      "verifiedAt": "2026-12-18T17:50:07.791Z",
+      "observationDate": "2026-12-28",
+      "publicationDate": "2026-12-28",
+      "verifiedAt": "2027-01-02T11:58:18.158Z",
       "frequency": "weekly",
       "historyPoints": 394,
-      "ageDays": 19,
-      "freshness": "DELAYED",
-      "stale": true
+      "ageDays": 5,
+      "freshness": "LIVE",
+      "stale": false
     },
     {
       "id": "di_energia_electricidad_ab_ca",
