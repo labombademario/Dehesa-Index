@@ -1069,6 +1069,15 @@
   };
 })(window);
 
+// Graficos: «Descargar imagen» (js/chart-export.js), cargado solo cuando aparece un grafico.
+(function () {
+  var loaded = false, SEL = 'svg[data-dh],svg[role="img"]';
+  function need() { return !!document.querySelector('main ' + SEL.split(',').join(',main ')); }
+  function load() { if (loaded) return; loaded = true; var sc = document.createElement('script'); sc.src = 'js/chart-export.js?v=20270102'; document.body.appendChild(sc); }
+  function start() { if (need()) { load(); return; } var tm = null, ob = new MutationObserver(function () { if (tm) return; tm = setTimeout(function () { tm = null; if (need()) { ob.disconnect(); load(); } }, 400); }); ob.observe(document.body, { childList: true, subtree: true }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+
 // Norma del sitio: los selectores de país (select[data-cpick]) se cargan con js/country-picker.js solo cuando aparecen.
 (function () {
   var loaded = false;

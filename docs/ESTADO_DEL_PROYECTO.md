@@ -10,6 +10,10 @@ Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página 
 
 ## Hecho recientemente
 
+- **Mi campaña de venta** (en `mis-compras`, 2-ene-2027): vendido, pendiente, precio medio frente al mercado y precio objetivo que crea un aviso de «Mi seguimiento». Todo en el navegador (`localStorage` `dehesaCampanas`). La app no lo tiene.
+- **Descargar imagen** en los graficos (`js/chart-export.js`, lo carga `shared.js`): PNG con titulo, leyenda, fuente visible junto al grafico y direccion de la pagina.
+- **Compartir receta con un enlace** en `modelo-costes` (la receta va en el fragmento `#r=`, no llega al servidor; no pisa la receta propia salvo «Guardar como la mia»).
+
 - 2-ene-2027: todas las descargas se identifican (`scripts/lib/ua.mjs`). La EIA respondía 403 a peticiones sin User-Agent; con él y `EIA_API_KEY` vuelven gasóleo, gas y petróleo.
 - 2-ene-2027: el vigilante reintenta un fallo programado lanzando el workflow sobre main, no repitiendo el commit antiguo (`rerun-failed-jobs` creaba fallos falsos).
 - 2-ene-2027: Valonia (SPW) envía su certificado sin el intermedio; se añade el de GlobalSign en `scripts/trust-globalsign-r46.sh`, con la verificación TLS activa.
