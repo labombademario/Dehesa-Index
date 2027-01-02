@@ -149,7 +149,7 @@
   <url><loc>https://dehesaindex.com/datos/ca-livestock/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/ca-milk/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/ca-partners/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/ca-prices/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/ca-prices/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/ca-production/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/ca-stocks/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/ca-trade/</loc><lastmod>2026-12-17</lastmod></url>
@@ -315,7 +315,7 @@
   <url><loc>https://dehesaindex.com/datos/en/ca-livestock/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/ca-milk/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/ca-partners/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/ca-prices/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/ca-prices/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/ca-production/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/ca-stocks/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/ca-trade/</loc><lastmod>2026-12-17</lastmod></url>
@@ -453,9 +453,9 @@
   <url><loc>https://dehesaindex.com/datos/en/fi-milk/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-organic/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-partners/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/fi-prices-lv/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/fi-prices/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/fi-production/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/fi-prices-lv/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/fi-prices/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/fi-production/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fi-trade/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fr-crops-regions/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/fr-crops/</loc><lastmod>2026-12-31</lastmod></url>
@@ -701,7 +701,7 @@
   <url><loc>https://dehesaindex.com/datos/en/us-prices-paid/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/us-prices/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/us-production/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/en/us-rates/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/en/us-rates/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/us-stocks/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/us-trade/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/en/uy-climate/</loc><lastmod>2026-12-19</lastmod></url>
@@ -747,9 +747,9 @@
   <url><loc>https://dehesaindex.com/datos/fi-milk/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-organic/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-partners/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/fi-prices-lv/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/fi-prices/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/fi-production/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/fi-prices-lv/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/fi-prices/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/fi-production/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fi-trade/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fr-crops-regions/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/fr-crops/</loc><lastmod>2026-12-31</lastmod></url>
@@ -995,7 +995,7 @@
   <url><loc>https://dehesaindex.com/datos/us-prices-paid/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/us-prices/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/us-production/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/datos/us-rates/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://dehesaindex.com/datos/us-rates/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/us-stocks/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/us-trade/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/datos/uy-climate/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1004,20 +1004,20 @@
   <!-- seo-pages:end -->
   <!-- product-pages:start -->
   <url><loc>https://dehesaindex.com/en/prices/barley/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/en/prices/brent-crude-oil/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://dehesaindex.com/en/prices/brent-crude-oil/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/butter/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/cattle/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/chicken/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/corn/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/dap-fertilizer/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://dehesaindex.com/en/prices/diesel/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dehesaindex.com/en/prices/diesel/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/durum-wheat/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/eggs/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/hogs/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/lamb/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/en/prices/milk-powder/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://dehesaindex.com/en/prices/milk-powder/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/milk/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://dehesaindex.com/en/prices/natural-gas/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dehesaindex.com/en/prices/natural-gas/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/oats/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/olive-oil/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/potash/</loc><lastmod>2026-12-29</lastmod></url>
@@ -1029,7 +1029,7 @@
   <url><loc>https://dehesaindex.com/en/prices/sugar/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/urea/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://dehesaindex.com/en/prices/wheat/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/en/prices/wti-crude-oil/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://dehesaindex.com/en/prices/wti-crude-oil/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/agneau/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/avoine/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/beurre/</loc><lastmod>2027-01-01</lastmod></url>
@@ -1037,16 +1037,16 @@
   <url><loc>https://dehesaindex.com/fr/prix/ble/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/bovins/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/colza/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/fr/prix/gaz-naturel/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://dehesaindex.com/fr/prix/gazole/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dehesaindex.com/fr/prix/gaz-naturel/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/fr/prix/gazole/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/huile-olive/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/fr/prix/lait-en-poudre/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://dehesaindex.com/fr/prix/lait-en-poudre/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/lait/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/mais/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/oeufs/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/orge/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/fr/prix/petrole-brent/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dehesaindex.com/fr/prix/petrole-wti/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://dehesaindex.com/fr/prix/petrole-brent/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/fr/prix/petrole-wti/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/phosphate-dap/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/porc/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/fr/prix/potasse/</loc><lastmod>2026-12-29</lastmod></url>
@@ -1064,17 +1064,17 @@
   <url><loc>https://dehesaindex.com/it/prezzi/colza/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/farina-di-soia/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/fosfato-dap/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://dehesaindex.com/it/prezzi/gas-naturale/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://dehesaindex.com/it/prezzi/gasolio/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dehesaindex.com/it/prezzi/gas-naturale/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/it/prezzi/gasolio/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/grano-duro/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/grano/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/it/prezzi/latte-in-polvere/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://dehesaindex.com/it/prezzi/latte-in-polvere/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/latte/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/mais/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/olio-oliva/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/orzo/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/it/prezzi/petrolio-brent/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dehesaindex.com/it/prezzi/petrolio-wti/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://dehesaindex.com/it/prezzi/petrolio-brent/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/it/prezzi/petrolio-wti/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/pollo/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/potassio/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://dehesaindex.com/it/prezzi/riso/</loc><lastmod>2027-01-01</lastmod></url>
@@ -1093,17 +1093,17 @@
   <url><loc>https://dehesaindex.com/precios/colza/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/cordero/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/dap/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://dehesaindex.com/precios/diesel/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://dehesaindex.com/precios/gas_natural/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://dehesaindex.com/precios/diesel/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/precios/gas_natural/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/harina_soja/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/huevos/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/leche/</loc><lastmod>2026-12-31</lastmod></url>
-  <url><loc>https://dehesaindex.com/precios/leche_polvo/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://dehesaindex.com/precios/leche_polvo/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/maiz/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/mantequilla/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/oliva/</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://dehesaindex.com/precios/petroleo_brent/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://dehesaindex.com/precios/petroleo_wti/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://dehesaindex.com/precios/petroleo_brent/</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://dehesaindex.com/precios/petroleo_wti/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/pollo/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/potasa/</loc><lastmod>2026-12-29</lastmod></url>
   <url><loc>https://dehesaindex.com/precios/sorgo/</loc><lastmod>2026-12-31</lastmod></url>
