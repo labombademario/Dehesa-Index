@@ -1,5 +1,5 @@
 {
- "_doc": "Cifras de la Comision Europea (DG AGRI), Short-term outlook: las que la propia pagina oficial da en texto para carne, leche y oleaginosas. Se copian a mano en cada edicion (no hay descarga); sin calculos propios. pct = variacion sobre el ano o campana anterior; Mt = millones de toneladas.",
+ "_doc": "Cifras de la Comision Europea (DG AGRI), Short-term outlook: las que la propia pagina oficial da en texto para carne, leche y oleaginosas. Las lee scripts/update-eu-outlook.py de las frases de la pagina (no hay descarga); sin calculos propios. pct = variacion sobre el ano o campana anterior; Mt = millones de toneladas.",
  "schemaVersion": "1",
  "generatedAt": "2027-01-02T15:30:00Z",
  "sourceId": "eu_agrifood",

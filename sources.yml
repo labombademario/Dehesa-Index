@@ -984,6 +984,14 @@ sources:
     continue: true
     data: [supply-balances/eu.json]
     message: Balance de cereales de la UE (Comisión Europea)
+  - id: eu-outlook
+    name: Update EU short-term outlook (European Commission, DG AGRI)
+    cron: ['50 9 * * 3']
+    script: scripts/update-eu-outlook.py
+    timeout: 10
+    continue: true
+    data: [eu-short-term-outlook.json]
+    message: Perspectiva a corto plazo de carne, leche y oleaginosas (Comisión Europea)
   - id: country-macro
     name: Update country macro indicators
     cron: ['15 7 3 * *']

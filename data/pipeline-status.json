@@ -6,7 +6,7 @@
   "ok": 335,
   "late": 2,
   "error": 19,
-  "not_run": 2,
+  "not_run": 3,
   "unknown": 0
  },
  "global": "error",
@@ -2931,6 +2931,16 @@
    "status": "ok",
    "expectedEveryHours": 96.0,
    "consecutiveFailures": 0
+  },
+  {
+   "workflow": "update-eu-outlook.yml",
+   "name": "Update EU short-term outlook (European Commission, DG AGRI)",
+   "crons": [
+    "50 9 * * 3"
+   ],
+   "nextRun": "2027-01-06T09:50:00Z",
+   "files": [],
+   "status": "not_run"
   },
   {
    "workflow": "update-eu-cap.yml",

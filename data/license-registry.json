@@ -7627,7 +7627,7 @@
    "sources": [
     "eu_agrifood"
    ],
-   "notes": "Cifras de la perspectiva a corto plazo de la Comision Europea (DG AGRI) para carne, leche y oleaginosas, copiadas a mano de la pagina oficial en cada edicion, sin calculos propios. Licencia: Decision 2011/833/UE."
+   "notes": "Cifras de la perspectiva a corto plazo de la Comision Europea (DG AGRI) para carne, leche y oleaginosas, leidas de las frases de la pagina oficial (scripts/update-eu-outlook.py, semanal), sin calculos propios. Licencia: Decision 2011/833/UE."
   },
   "data/supply-balances/": {
    "sources": [
