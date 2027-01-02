@@ -49656,3 +49656,4 @@ vacas_ni,uk,daera_ni,2026-12-01,2026-12-18,2026-12-18,4.321,GBP,kg,weekly,verifi
 vacas_r3_ni,uk,daera_ni,2026-12-01,2026-12-18,2026-12-18,5.032,GBP,kg,weekly,verified,2026-12-18T22:00:17Z,directional,
 vacuno_canal_us,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,345.03,USD,cwt,daily,verified,2026-12-04T11:39:51Z,directional,
 vacuno_vivo_us,us,usda_ams_lmr,2026-12-01,2026-12-04,2026-12-04,217,USD,cwt,daily,verified,2026-12-04T11:39:51Z,directional,
+leche_polvo,us,usda_ams_mars,2027-01-01,2027-01-01,2027-01-02,2.02,USD,lb,weekly,verified,2027-01-02T02:47:36.104Z,directional,

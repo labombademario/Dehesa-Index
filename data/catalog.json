@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-02T02:10:14.992Z",
-  "observationCount": 1023,
+  "generatedAt": "2027-01-02T02:47:37.325Z",
+  "observationCount": 1026,
   "products": [
     "aceite_cacahuete",
     "aceite_coco",
@@ -1824,7 +1824,7 @@
       "currency": "USD",
       "frequency": "weekly",
       "status": "verified",
-      "verifiedAt": "2026-12-28T22:52:01.123Z",
+      "verifiedAt": "2027-01-02T02:47:36.020Z",
       "comparability": "directional",
       "points": 27,
       "coverageStart": "2024-10-01",
@@ -2029,16 +2029,16 @@
       "product": "leche_polvo",
       "region": "us",
       "sourceId": "usda_ams_mars",
-      "observationDate": "2026-12-25",
+      "observationDate": "2027-01-01",
       "unit": "lb",
       "currency": "USD",
       "frequency": "weekly",
       "status": "verified",
-      "verifiedAt": "2026-12-28T22:52:01.203Z",
+      "verifiedAt": "2027-01-02T02:47:36.104Z",
       "comparability": "directional",
-      "points": 25,
+      "points": 26,
       "coverageStart": "2024-12-01",
-      "coverageEnd": "2026-12-01"
+      "coverageEnd": "2027-01-01"
     },
     {
       "product": "leche_ternero_ab",

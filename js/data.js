@@ -415,7 +415,7 @@
           eu: { price: 375.05, changePct: -1.7422, history: [414.03, 398.53, 406, 395.69, 405.49, 407.14, 407.68, 400.79, 383.78, 388.91, 381.7, 375.05], currency: 'EUR', kgPerUnit: 100 },
           quoteTypes: { eu: { type: 'referencia', market: 'Comisión Europea (mantequilla, agregado UE)' } } },
         { nameKey: 'leche_polvo', imperialUnitKey: 'lb', imperialKgPerUnit: 0.453592, metricUnitKey: '100kg', metricKgPerUnit: 100,
-          us: { price: 2.045, changePct: -1.92, history: [2.17, 2.185, 2.165, 2.105, 2.155, 2.205, 2.13, 2.065, 2.065, 2.055, 2.085, 2.045], currency: 'USD', kgPerUnit: 0.453592 },
+          us: { price: 2.02, changePct: -1.22, history: [2.185, 2.165, 2.105, 2.155, 2.205, 2.13, 2.065, 2.065, 2.055, 2.085, 2.045, 2.02], currency: 'USD', kgPerUnit: 0.453592 },
           eu: { price: 367.4, changePct: 0.5528, history: [325.33, 330.57, 340.04, 341.57, 351.99, 352.52, 358.05, 364.6, 365.23, 361.33, 365.38, 367.4], currency: 'EUR', kgPerUnit: 100 },
           quoteTypes: { us: { type: 'referencia', market: 'USDA AMS (leche desnatada en polvo, Este y Centro, calor bajo/medio, punto medio del rango)' }, eu: { type: 'referencia', market: 'Comisión Europea (leche desnatada en polvo, agregado UE)' } } }
       ]
@@ -1086,7 +1086,7 @@
     'pienso-harina_soja-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
       methodology: 'USDA AMS Market News (API MARS, informe 3511 «National Grain and Oilseed Processor Feedstuff Report», semanal): precio medio semanal de la harina de soja de 46,5-48 % de proteína en Iowa, FOB, cotización de venta (ask), en USD por tonelada. El informe solo indica «$ Per Ton»; se trata como tonelada corta (2.000 lb) porque el precio se expresa como base sobre el futuro de harina de soja de CBOT, que cotiza en toneladas cortas. Es un mercado regional, no un futuro ni la media nacional, y no es exactamente el mismo producto que la referencia europea (España, 40-50 % de proteína, salida de fábrica, EUR/t).',
-      comparability: 'directional', observationDate: '2026-12-18', publicationDate: '2026-12-18', status: 'verified', verifiedAt: '2026-12-28T22:52:01.123Z'
+      comparability: 'directional', observationDate: '2026-12-18', publicationDate: '2026-12-18', status: 'verified', verifiedAt: '2027-01-02T02:47:36.020Z'
     },
     'pienso-harina_soja-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
@@ -1121,7 +1121,7 @@
     'lacteos-leche_polvo-us': {
       sourceId: 'usda_ams_mars', frequency: 'weekly',
       methodology: 'USDA AMS Market News (API MARS, informe 1049 «Nonfat Dry Milk - East and Central U.S.», semanal): leche desnatada en polvo de calor bajo y medio, en USD por libra. El informe publica un rango semanal (mínimo y máximo) y el valor mostrado es el punto medio de ese rango, calculado por Dehesa Index. Es un mercado regional (Este y Centro de EE. UU.), no un futuro; el producto es equivalente en tipo al SMP europeo, pero no es idéntico.',
-      comparability: 'directional', observationDate: '2026-12-25', publicationDate: '2026-12-25', status: 'verified', verifiedAt: '2026-12-28T22:52:01.203Z'
+      comparability: 'directional', observationDate: '2027-01-01', publicationDate: '2027-01-01', status: 'verified', verifiedAt: '2027-01-02T02:47:36.104Z'
     },
     'lacteos-leche_polvo-eu': {
       sourceId: 'eu_agrifood', frequency: 'weekly',
