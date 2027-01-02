@@ -18,7 +18,7 @@
  "summary": {
   "files": 210,
   "excluded": 0,
-  "rows": 77025
+  "rows": 77035
  },
  "files": [
   {
@@ -509,13 +509,13 @@
    "unit": "mmbtu",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 1562,
+   "rows": 1564,
    "first": "1997-01-10",
-   "last": "2026-12-15",
+   "last": "2026-12-29",
    "csv": "data/pack/us/gas_natural.csv",
    "xlsx": "data/pack/us/gas_natural.xlsx",
-   "csvBytes": 281074,
-   "xlsxBytes": 75811
+   "csvBytes": 281433,
+   "xlsxBytes": 75896
   },
   {
    "product": "gasolina_base_us",
@@ -571,13 +571,13 @@
    "unit": "gal",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 1709,
+   "rows": 1711,
    "first": "1994-03-21",
-   "last": "2026-12-14",
+   "last": "2026-12-28",
    "csv": "data/pack/us/diesel.csv",
    "xlsx": "data/pack/us/diesel.xlsx",
-   "csvBytes": 316086,
-   "xlsxBytes": 82599
+   "csvBytes": 316456,
+   "xlsxBytes": 82686
   },
   {
    "product": "ddgs_us",
@@ -1160,13 +1160,13 @@
    "unit": "barril",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 2137,
+   "rows": 2139,
    "first": "1986-01-03",
-   "last": "2026-12-11",
+   "last": "2026-12-25",
    "csv": "data/pack/us/petroleo_wti.csv",
    "xlsx": "data/pack/us/petroleo_wti.xlsx",
-   "csvBytes": 386761,
-   "xlsxBytes": 103156
+   "csvBytes": 387123,
+   "xlsxBytes": 103255
   },
   {
    "product": "pollo",
@@ -2845,13 +2845,13 @@
    "unit": "litro",
    "currency": "EUR",
    "frequency": "weekly",
-   "rows": 1097,
+   "rows": 1099,
    "first": "2005-01-03",
-   "last": "2026-12-14",
+   "last": "2026-12-28",
    "csv": "data/pack/eu/diesel.csv",
    "xlsx": "data/pack/eu/diesel.xlsx",
-   "csvBytes": 234588,
-   "xlsxBytes": 65546
+   "csvBytes": 235015,
+   "xlsxBytes": 65664
   },
   {
    "product": "harina_pescado",
@@ -3124,13 +3124,13 @@
    "unit": "barril",
    "currency": "USD",
    "frequency": "weekly",
-   "rows": 2066,
+   "rows": 2068,
    "first": "1987-05-15",
-   "last": "2026-12-11",
+   "last": "2026-12-25",
    "csv": "data/pack/eu/petroleo_brent.csv",
    "xlsx": "data/pack/eu/petroleo_brent.xlsx",
-   "csvBytes": 365751,
-   "xlsxBytes": 100149
+   "csvBytes": 366104,
+   "xlsxBytes": 100242
   },
   {
    "product": "pollo",
