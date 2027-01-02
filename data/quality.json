@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-02T06:03:58.569Z",
+  "generatedAt": "2027-01-02T11:57:00.151Z",
   "scope": {
     "latestObservations": 210,
     "historyObservations": 49658,
     "verified": 210,
     "pending": 0,
-    "stale": 8,
+    "stale": 5,
     "freshness": {
       "FRESH": 78,
-      "LIVE": 109,
+      "LIVE": 112,
       "EXPECTED_DELAY": 14,
-      "DELAYED": 6,
+      "DELAYED": 3,
       "HISTORICAL": 1,
       "STALE": 2
     },
@@ -1745,7 +1745,7 @@
       "comparability": "directional",
       "observationDate": "2026-11-01",
       "publicationDate": "2026-12-02",
-      "verifiedAt": "2026-12-18T19:47:11Z",
+      "verifiedAt": "2027-01-02T11:56:57Z",
       "frequency": "monthly",
       "historyPoints": 563,
       "ageDays": 33,
@@ -1759,14 +1759,14 @@
       "sourceId": "eia",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-12-15",
-      "publicationDate": "2026-12-15",
-      "verifiedAt": "2026-12-18T19:47:08.355Z",
+      "observationDate": "2026-12-29",
+      "publicationDate": "2026-12-29",
+      "verifiedAt": "2027-01-02T11:56:52.782Z",
       "frequency": "weekly",
       "historyPoints": 360,
-      "ageDays": 18,
-      "freshness": "DELAYED",
-      "stale": true
+      "ageDays": 4,
+      "freshness": "LIVE",
+      "stale": false
     },
     {
       "id": "di_energia_gasolina_agr_ab_ca",
@@ -2671,14 +2671,14 @@
       "sourceId": "eia",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-12-11",
-      "publicationDate": "2026-12-11",
-      "verifiedAt": "2026-12-18T19:47:08.355Z",
+      "observationDate": "2026-12-25",
+      "publicationDate": "2026-12-25",
+      "verifiedAt": "2027-01-02T11:56:52.782Z",
       "frequency": "weekly",
       "historyPoints": 476,
-      "ageDays": 22,
-      "freshness": "DELAYED",
-      "stale": true
+      "ageDays": 8,
+      "freshness": "LIVE",
+      "stale": false
     },
     {
       "id": "di_petroleo_wti_us",
@@ -2687,14 +2687,14 @@
       "sourceId": "eia",
       "status": "verified",
       "comparability": "directional",
-      "observationDate": "2026-12-11",
-      "publicationDate": "2026-12-11",
-      "verifiedAt": "2026-12-18T19:47:08.355Z",
+      "observationDate": "2026-12-25",
+      "publicationDate": "2026-12-25",
+      "verifiedAt": "2027-01-02T11:56:52.782Z",
       "frequency": "weekly",
       "historyPoints": 492,
-      "ageDays": 22,
-      "freshness": "DELAYED",
-      "stale": true
+      "ageDays": 8,
+      "freshness": "LIVE",
+      "stale": false
     },
     {
       "id": "di_porcino_picnic_cerdo_us",
