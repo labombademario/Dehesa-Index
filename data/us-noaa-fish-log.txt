@@ -35,3 +35,4 @@
 2024 3137 registros 5038.2 MUSD
 2025 3191 registros 5717.3 MUSD
 2026 sin registros
+2027 sin registros
