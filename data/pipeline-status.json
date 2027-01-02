@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T02:55:00Z",
+ "generatedAt": "2027-01-02T03:03:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 332,
+  "ok": 333,
   "late": 2,
-  "error": 22,
+  "error": 21,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-01T23:38:21.661624+00:00",
   "repoGeneratedAt": "2027-01-01T23:38:21.661624+00:00",
-  "checkedAt": "2027-01-02T02:55:00Z"
+  "checkedAt": "2027-01-02T03:03:00Z"
  },
  "pipelines": [
   {
@@ -5973,18 +5973,18 @@
     },
     {
      "path": "data/series-registry.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/watch"
     },
     {
      "path": "data/daily-brief.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/product-compare.json",
-     "lastChange": "2026-12-31T21:26:41Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/catalog"
@@ -5997,26 +5997,26 @@
     },
     {
      "path": "data/quality.json",
-     "lastChange": "2027-01-02T02:47:49Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/freshness.json",
-     "lastChange": "2027-01-02T02:47:49Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/products"
     },
     {
      "path": "data/relationships.json",
-     "lastChange": "2027-01-01T06:45:09Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-02T02:49:19Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/source-candidates.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/commercial-catalog.json",
@@ -6040,38 +6040,38 @@
     },
     {
      "path": "data/coverage-gaps.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/country-pending.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/premium-tracker.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/ers-cost-reference.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/sowing"
     },
     {
      "path": "data/dehesa.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/fv-products.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/fv-farm.json",
-     "lastChange": "2027-01-01T06:45:09Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/home-tape.json",
-     "lastChange": "2027-01-01T17:29:37Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/home-explore.json",
@@ -6079,7 +6079,7 @@
     },
     {
      "path": "data/cap/index.json",
-     "lastChange": "2027-01-01T06:45:09Z"
+     "lastChange": "2027-01-02T02:59:54Z"
     },
     {
      "path": "data/blog/posts.json",
@@ -6093,20 +6093,20 @@
     }
    ],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2027-01-01T23:40:58Z",
-    "durationSec": 826,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53216648520"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-02T02:53:15Z",
+    "durationSec": 407,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53238451795"
    },
    "recent": {
-    "runs": 9,
-    "success": 7,
+    "runs": 10,
+    "success": 8,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 3.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-pl-diesel.yml",
