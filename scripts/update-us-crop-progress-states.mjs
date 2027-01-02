@@ -3,6 +3,7 @@
    Publica data/us-crop-progress/<ESTADO>.json (campana actual y anterior) y data/us-crop-progress/index.json.
    Para cada cultivo y estado: valoracion semanal (% muy mala, mala, regular, buena, excelente) y avance por etapa (% sembrado, cosechado...) con la media de 5 anos
    que publica el propio NASS. Solo valores numericos publicados; los "(D)" o vacios se descartan. Si la descarga no cuadra no se sobrescribe nada. */
+import { UA } from './lib/ua.mjs';
 import fs from 'node:fs'; import path from 'node:path';
 const KEY = process.env.NASS_API_KEY;
 if (!KEY) { console.error('Falta NASS_API_KEY'); process.exit(1); }
@@ -14,7 +15,7 @@ const CLASSES = { 'PCT VERY POOR': 0, 'PCT POOR': 1, 'PCT FAIR': 2, 'PCT GOOD': 
 async function q(params) {
   const u = 'https://quickstats.nass.usda.gov/api/api_GET/?' + new URLSearchParams({ key: KEY, format: 'JSON', source_desc: 'SURVEY', freq_desc: 'WEEKLY', agg_level_desc: 'STATE', ...params });
   for (let i = 0; i < 3; i++) {
-    const r = await fetch(u);
+    const r = await fetch(u, { headers: { 'User-Agent': UA } });
     if (r.ok) return (await r.json()).data || [];
     if (r.status === 400) return [];
     await new Promise(s => setTimeout(s, 3000 * (i + 1)));

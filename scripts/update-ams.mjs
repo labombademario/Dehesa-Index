@@ -15,6 +15,7 @@
  *
  * Requiere MARS_API_KEY. Uso: node scripts/update-ams.mjs [id,id,...]
  */
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -76,7 +77,7 @@ async function get(id, from, to) {
   let err = '';
   for (let i = 0; i < 5; i++) {
     try {
-      const r = await fetch(url, { signal: AbortSignal.timeout(120000), headers: { Authorization: 'Basic ' + Buffer.from(KEY + ':').toString('base64'), Accept: 'application/json' } });
+      const r = await fetch(url, { signal: AbortSignal.timeout(120000), headers: { 'User-Agent': UA, Authorization: 'Basic ' + Buffer.from(KEY + ':').toString('base64'), Accept: 'application/json' } });
       if (!r.ok) { err = 'HTTP ' + r.status; await new Promise(z => setTimeout(z, 3000 * (i + 1))); continue; }
       const d = await r.json();
       return Array.isArray(d) ? d : [d];

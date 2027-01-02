@@ -2,6 +2,7 @@
 // Ventas de exportación de EE. UU. (USDA FAS, Export Sales Reporting). Semanal. Datos públicos del Gobierno de EE. UU.
 // Clave: FAS_API_KEY (api.data.gov). Escribe data/export-sales.json. No inventa nada: copia cifras de la API;
 // los totales son la suma de los destinos publicados. Si algo no cuadra no se sobrescribe el fichero.
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { ISO3TO2 } from './lib/iso.mjs';
 const KEY = process.env.FAS_API_KEY;
@@ -13,7 +14,7 @@ async function get(p) {
   let err = '';
   for (let i = 0; i < 5; i++) {
     try {
-      const r = await fetch(B + p, { headers: { 'X-Api-Key': KEY }, signal: AbortSignal.timeout(120000) });
+      const r = await fetch(B + p, { headers: { 'User-Agent': UA, 'X-Api-Key': KEY }, signal: AbortSignal.timeout(120000) });
       if (!r.ok) { err = 'HTTP ' + r.status; await new Promise(z => setTimeout(z, 3000 * (i + 1))); continue; }
       return await r.json();
     } catch (e) { err = e.message; await new Promise(z => setTimeout(z, 3000)); }

@@ -15,6 +15,7 @@
  * Requiere MARS_API_KEY (usuario de autenticación básica; contraseña vacía).
  * Uso: MARS_API_KEY=xxxx node scripts/update-mars-us.mjs
  */
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -43,7 +44,7 @@ async function fetchAll() {
   const from = '09/01/2024';
   const to = String(today.getUTCMonth() + 1).padStart(2, '0') + '/' + String(today.getUTCDate()).padStart(2, '0') + '/' + today.getUTCFullYear();
   const url = BASE + '?q=report_begin_date=' + from + ':' + to + '&allSections=true';
-  const res = await fetch(url, { headers: { Authorization: 'Basic ' + Buffer.from(KEY + ':').toString('base64'), Accept: 'application/json' } });
+  const res = await fetch(url, { headers: { 'User-Agent': UA, Authorization: 'Basic ' + Buffer.from(KEY + ':').toString('base64'), Accept: 'application/json' } });
   if (!res.ok) fail('HTTP ' + res.status);
   const doc = await res.json();
   const sec = n => { const s = (Array.isArray(doc) ? doc : [doc]).find(x => x.reportSection === n); return s && Array.isArray(s.results) ? s.results : []; };

@@ -3,6 +3,7 @@
 // regiones productoras (NASA POWER, reanálisis MERRA-2). Mide desviación frente a la media 2001-2020 del
 // mismo mes. NO son estaciones ni promedios de región: es la celda de la malla que contiene el punto.
 // Si la fuente falla o devuelve -999, ese dato no se escribe (no se inventa ni se rellena).
+import { UA } from './lib/ua.mjs';
 import {readFile,writeFile} from 'node:fs/promises'; import path from 'node:path';
 const root=process.cwd(); const B='https://power.larc.nasa.gov/api/temporal';
 const LOCATIONS=[
@@ -93,7 +94,7 @@ const LOCATIONS=[
 const NAMES=JSON.parse(await readFile(path.join(root,'scripts','ref','climate-names.json'),'utf8'));
 const MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
 const round=(n,d=1)=>Number(n.toFixed(d));
-async function getJson(url){for(let i=0;i<3;i++){try{const r=await fetch(url);if(r.ok)return await r.json();console.error('HTTP',r.status,url)}catch(e){console.error(e.message)}await new Promise(r=>setTimeout(r,2000*(i+1)))}return null}
+async function getJson(url){for(let i=0;i<3;i++){try{const r=await fetch(url, { headers: { 'User-Agent': UA } });if(r.ok)return await r.json();console.error('HTTP',r.status,url)}catch(e){console.error(e.message)}await new Promise(r=>setTimeout(r,2000*(i+1)))}return null}
 const year=new Date().getUTCFullYear();
 const HIST_START=1981; // toda la historia mensual que da la fuente (NASA POWER empieza en 1981)
 const out=[],missing=[],hist=[];

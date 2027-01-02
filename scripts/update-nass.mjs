@@ -2,6 +2,7 @@
 // USDA NASS Quick Stats: ganadería y lácteo (livestock) y precios pagados por los agricultores (prices).
 // Uso: node scripts/update-nass.mjs livestock|prices|crops|received   Clave: NASS_API_KEY
 // Copia las cifras tal como las publica NASS (sin recalcular ni estimar). Cada serie = short_desc de Quick Stats.
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { keepPrevious } from './lib/nass-keep.mjs';
 const KEY = process.env.NASS_API_KEY; if (!KEY) { console.error('falta NASS_API_KEY'); process.exit(1); }
@@ -18,7 +19,7 @@ async function q(params) {
   let err = '';
   for (let i = 0; i < 5; i++) {
     try {
-      const r = await fetch(B + '?' + p, { signal: AbortSignal.timeout(120000) });
+      const r = await fetch(B + '?' + p, { signal: AbortSignal.timeout(120000), headers: { 'User-Agent': UA } });
       if (r.status === 400) return [];
       if (r.ok) { const j = await r.json(); return j.data || []; }
       err = 'HTTP ' + r.status;

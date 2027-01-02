@@ -14,6 +14,7 @@
  * Uso: node scripts/update-fx.mjs   (no requiere variables de entorno)
  */
 
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -27,7 +28,7 @@ function fmt(v) {
 }
 
 async function fetchEcbRates() {
-  const res = await fetch(ECB_URL);
+  const res = await fetch(ECB_URL, { headers: { 'User-Agent': UA } });
   if (!res.ok) {
     throw new Error('El feed del BCE respondió ' + res.status + ' ' + res.statusText);
   }

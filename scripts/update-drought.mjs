@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Monitor de sequía de EE. UU. (U.S. Drought Monitor, NDMC/USDA/NOAA). Semanal (se publica los jueves; mapa válido al martes).
 // Sin clave. Copia el % de superficie de cada estado en D0–D4 (acumulado: D1 incluye D2-D4, etc.) tal como lo publica la API.
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 const D = 'https://usdmdataservices.unl.edu/api/';
 const OUT = 'data/drought.json';
@@ -11,7 +12,7 @@ const start = new Date(now.getTime() - 3 * 365 * 864e5);
 async function get(url) {
   let err = '';
   for (let i = 0; i < 5; i++) {
-    try { const r = await fetch(url, { signal: AbortSignal.timeout(90000) }); if (r.ok) return await r.text(); err = 'HTTP ' + r.status; } catch (e) { err = e.message; }
+    try { const r = await fetch(url, { signal: AbortSignal.timeout(90000), headers: { 'User-Agent': UA } }); if (r.ok) return await r.text(); err = 'HTTP ' + r.status; } catch (e) { err = e.message; }
     await new Promise(z => setTimeout(z, 2500 * (i + 1)));
   }
   throw new Error(url + ' ' + err);

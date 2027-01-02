@@ -2,6 +2,7 @@
 // Comercio agrario de EE. UU. por país (USDA FAS GATS, datos del Census Bureau). Mensual.
 // Clave: FAS_API_KEY. Escribe data/gats.json (acumula meses; solo pide los que faltan).
 // Solo copia cifras de la API: valor en USD y cantidad en toneladas cuando la unidad del Census es el kilo.
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { ISO3TO2 } from './lib/iso.mjs';
 const KEY = process.env.FAS_API_KEY;
@@ -26,7 +27,7 @@ async function get(p, ok404 = true) {
   let err = '';
   for (let i = 0; i < 40; i++) {
     try {
-      const r = await fetch(B + p, { headers: { 'X-Api-Key': KEY }, signal: AbortSignal.timeout(90000) });
+      const r = await fetch(B + p, { headers: { 'User-Agent': UA, 'X-Api-Key': KEY }, signal: AbortSignal.timeout(90000) });
       if (r.status === 404) return ok404 ? [] : null;
       if (r.status === 429) { err = 'HTTP 429'; if (Date.now() - T0 > 48 * 60000) { const e = new Error('LIMIT'); e.limit = true; throw e; } await new Promise(z => setTimeout(z, 70000)); continue; }
       if (!r.ok) { err = 'HTTP ' + r.status; await new Promise(z => setTimeout(z, 2500 * (i + 1))); continue; }

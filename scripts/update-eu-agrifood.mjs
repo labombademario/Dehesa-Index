@@ -20,6 +20,7 @@
  * No inventa nada: si la API no devuelve datos válidos termina con error sin
  * tocar ningún archivo.
  */
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -292,7 +293,7 @@ async function fetchRows(cfg, members) {
   if (cfg.recent) url += '&beginDate=' + euDate(monthStart(new Date(Date.now() - HISTORY_DAYS * 864e5)));
   let res;
   for (let attempt = 1; attempt <= 3; attempt++) {
-    res = await fetch(url, { headers: { Accept: 'application/json' } });
+    res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
     if (res.ok) break;
     await new Promise(r => setTimeout(r, 15000 * attempt));
   }

@@ -2,6 +2,7 @@
 /* Dehesa Index — Estado de los cultivos (USDA NASS Crop Progress), semanal, EE. UU.
    Usa la API Quick Stats (NASS_API_KEY). Publica data/crop-progress.json.
    Nunca inventa: solo valores numéricos publicados; los "(D)" se descartan. Si la descarga no cuadra, no sobrescribe. */
+import { UA } from './lib/ua.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 const KEY = process.env.NASS_API_KEY;
@@ -23,7 +24,7 @@ const CLASSES = { 'PCT VERY POOR': 've', 'PCT POOR': 'p', 'PCT FAIR': 'f', 'PCT 
 async function q(params) {
   const u = 'https://quickstats.nass.usda.gov/api/api_GET/?' + new URLSearchParams({ key: KEY, format: 'JSON', source_desc: 'SURVEY', freq_desc: 'WEEKLY', ...params });
   for (let i = 0; i < 3; i++) {
-    const r = await fetch(u);
+    const r = await fetch(u, { headers: { 'User-Agent': UA } });
     if (r.ok) return (await r.json()).data || [];
     if (r.status === 400) return []; // sin datos para esa consulta
     await new Promise(s => setTimeout(s, 3000 * (i + 1)));

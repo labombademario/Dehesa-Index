@@ -19,6 +19,7 @@
  * Uso: NASS_API_KEY=xxxx node scripts/update-nass-us.mjs <trigo|maiz|arroz|cebada|avena|colza|sorgo|leche|huevos|cerdo|vaca|pollo>
  */
 
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -160,7 +161,7 @@ async function fetchSeries() {
   let res, lastErr;
   for (let i = 0; i < 4 && !res; i++) {   // fallos de red (fetch failed) y 5xx: hasta 4 intentos con espera creciente
     try {
-      const r = await fetch(url, { signal: AbortSignal.timeout(90000) });
+      const r = await fetch(url, { signal: AbortSignal.timeout(90000), headers: { 'User-Agent': UA } });
       if (r.status >= 500 && i < 3) { lastErr = new Error('HTTP ' + r.status); await new Promise(function (ok) { setTimeout(ok, 20000 * (i + 1)); }); continue; }
       res = r;
     } catch (e) { lastErr = e; await new Promise(function (ok) { setTimeout(ok, 20000 * (i + 1)); }); }

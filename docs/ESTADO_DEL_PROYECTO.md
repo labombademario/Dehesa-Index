@@ -10,6 +10,8 @@ Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página 
 
 ## Hecho recientemente
 
+- 2-ene-2027: todas las descargas se identifican (`scripts/lib/ua.mjs`). La EIA respondía 403 a peticiones sin User-Agent; con él y `EIA_API_KEY` vuelven gasóleo, gas y petróleo.
+- 2-ene-2027: el vigilante reintenta un fallo programado lanzando el workflow sobre main, no repitiendo el commit antiguo (`rerun-failed-jobs` creaba fallos falsos).
 - 2-ene-2027: Valonia (SPW) envía su certificado sin el intermedio; se añade el de GlobalSign en `scripts/trust-globalsign-r46.sh`, con la verificación TLS activa.
 - 2-ene-2027: las series antiguas ya no desaparecen al cambiar de año. El corte de antigüedad queda fijo en 2026 (`scripts/lib_age.py`), se recuperaron 411 series del 31-dic y la ficha de país marca los datos antiguos.
 - Buscador (2-ene-2027): preguntas sobre el ibérico en los 4 idiomas (denominaciones y sus consejos reguladores, censo de cerdas y de cebo, peso sobre el porcino, evolución y recorrido del precio, y aviso claro de lo que no se publica). En la web y en la app (la app sin probar en un dispositivo).

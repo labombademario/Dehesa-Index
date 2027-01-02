@@ -80,4 +80,19 @@ for _name, _args, _outs, _want in [
     ("GET vacio = 3 intentos y fallo", ("repos/o/r/actions/runs",), [(0, "")], (1, 3)),
     ("GET con cuerpo = exito", ("repos/o/r/actions/runs",), [(0, "{}")], (0, 1))]:
     _got = _gh_case(rc, _args, _outs); _ok = _got == _want; bad += not _ok; print(("OK   " if _ok else "FALLO"), "gh():", _name, _got)
+# main(): el reintento de un fallo lanza el workflow sobre main (no repite la ejecucion antigua)
+import json as _j, os as _o
+_ts = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M:%SZ")
+_posts = []
+def _fake_gh(*a):
+    if "POST" in a: _posts.append(a); return 0, "", ""
+    if "actions/runs?" in a[0]: return 0, _j.dumps({"workflow_runs": [run(400, "update-zz-retry.yml", _ts, concl="failure")] if a[0].endswith("page=1") else []}), ""
+    return 1, "", ""
+_old = rc.gh; rc.gh = _fake_gh; _o.environ["GITHUB_REPOSITORY"] = "o/r"
+try: rc.main()
+except SystemExit: pass
+finally: rc.gh = _old
+_mine = [a for a in _posts if "update-zz-retry.yml" in a[2]]
+ok = _mine == [("-X", "POST", "repos/o/r/actions/workflows/update-zz-retry.yml/dispatches", "-f", "ref=main")] and not any("rerun" in a[2] for a in _posts)
+bad += not ok; print(("OK   " if ok else "FALLO"), "main(): reintento = dispatch sobre main", _mine)
 raise SystemExit(1 if bad else 0)

@@ -23,6 +23,7 @@
  * Uso: node scripts/update-eu-catalog.mjs [familia ...]   (sin argumentos: todas)
  * Pruebas locales: EU_FIXTURE_DIR=<dir con <endpoint>.json> usa datos de prueba.
  */
+import { UA } from './lib/ua.mjs';
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { parseEuDate, parsePrice } from './update-eu-agrifood.mjs';
@@ -108,7 +109,7 @@ async function fetchRows(fam) {
   let last = '';
   for (let attempt = 1; attempt <= 3; attempt++) {
     try {
-      const res = await fetch(url, { headers: { Accept: 'application/json' } });
+      const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' } });
       if (res.ok) return await res.json();
       last = 'HTTP ' + res.status;
     } catch (e) { last = e.message; }

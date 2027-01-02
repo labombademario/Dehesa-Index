@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Vigilante de ejecuciones canceladas o fallidas.
 (1) Cancelada en cola: se relanza (workflow_dispatch). (2) Fallida en una ejecucion PROGRAMADA, primer intento y hace menos de RETRY_H horas:
-se reintenta una sola vez (rerun-failed-jobs). Casi todos los fallos reales son cortes momentaneos del proveedor; un segundo fallo se queda en rojo. GitHub cancela una ejecucion EN COLA cuando entra otra del mismo grupo de concurrencia (solo cabe una en espera);
+se reintenta una sola vez lanzandolo de nuevo sobre main (NO con rerun-failed-jobs, que repite el commit antiguo, choca con lo que esa misma
+ejecucion u otra ya publico y deja fallos falsos). Casi todos los fallos reales son cortes momentaneos del proveedor; un segundo fallo se queda en rojo. GitHub cancela una ejecucion EN COLA cuando entra otra del mismo grupo de concurrencia (solo cabe una en espera);
 esa ejecucion nunca llega a arrancar y el dato se queda sin actualizar. Este script detecta, para cada workflow de datos, que su ULTIMA ejecucion
 termino cancelada SIN haber ejecutado ni un job (cancelacion por cola, no un fallo ni una cancelacion a mitad) y la vuelve a lanzar.
 Salvaguardas: maximo MAX_PER_RUN relanzamientos por pasada, maximo MAX_PER_DAY por workflow y dia, y nada si ya hay una ejecucion suya en curso.
@@ -102,7 +103,7 @@ def decide_late(doc, runs, now, created=None):
     return out
 def gh(*a):
     # la API de GitHub devuelve a ratos una respuesta vacia o 5xx: hasta 3 intentos con espera antes de dar el error.
-    # Las acciones (POST: lanzar con /dispatches, relanzar con /rerun-failed-jobs) responden 204/201 SIN cuerpo cuando salen bien:
+    # Las acciones (POST: lanzar con /dispatches) responden 204/201 SIN cuerpo cuando salen bien:
     # ahi un codigo 0 es exito y NO se reintenta (antes se repetian y cada workflow se lanzaba 3 veces). Solo las lecturas exigen cuerpo.
     post = "-X" in a and a[a.index("-X") + 1].upper() == "POST"
     for i in range(3):
@@ -139,8 +140,7 @@ def main():
     bad = 0
     for a, p, rid in todo:
         if dry: continue
-        if a == "dispatch": rc, out, err = gh("-X", "POST", "repos/%s/actions/workflows/%s/dispatches" % (repo, p.split("/")[-1]), "-f", "ref=main")
-        else: rc, out, err = gh("-X", "POST", "repos/%s/actions/runs/%d/rerun-failed-jobs" % (repo, rid))
+        rc, out, err = gh("-X", "POST", "repos/%s/actions/workflows/%s/dispatches" % (repo, p.split("/")[-1]), "-f", "ref=main")
         print(("%s OK " % a if rc == 0 else "FALLO %s " % a) + p.split("/")[-1], err[:150]); bad += rc != 0
     sys.exit(1 if bad else 0)
 if __name__ == "__main__": main()

@@ -3,6 +3,7 @@
 // mensuales frente a la media 2001-2020 del mismo mes (NASA POWER, reanalisis MERRA-2) en UN punto por region: su ciudad principal.
 // NO son estaciones ni promedios de la region: es la celda de la malla (~50 km) que contiene esa ciudad. Misma metodologia que
 // scripts/update-es-climate.mjs. Si la fuente falla o devuelve -999, ese dato no se escribe (no se inventa ni se rellena).
+import { UA } from './lib/ua.mjs';
 import {readFile,writeFile} from 'node:fs/promises'; import path from 'node:path';
 const root=process.cwd(); const B=process.env.POWER_BASE||'https://power.larc.nasa.gov/api/temporal';
 // pais -> [id de la region en la ficha, ciudad de referencia, lat, lon]
@@ -16,7 +17,7 @@ const C={
 const MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
 const round=(n,d=1)=>Number(n.toFixed(d));
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-async function getJson(url){for(let i=0;i<3;i++){try{const r=await fetch(url);if(r.ok)return await r.json();console.error('HTTP',r.status,url)}catch(e){console.error(e.message)}await wait(2000*(i+1))}return null}
+async function getJson(url){for(let i=0;i<3;i++){try{const r=await fetch(url, { headers: { 'User-Agent': UA } });if(r.ok)return await r.json();console.error('HTTP',r.status,url)}catch(e){console.error(e.message)}await wait(2000*(i+1))}return null}
 const year=new Date().getUTCFullYear();
 const countries={},missing=[],bad=[];
 for(const cc of Object.keys(C)){ const regs={};
