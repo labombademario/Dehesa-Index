@@ -5,6 +5,7 @@
 import {readFile,writeFile,mkdir} from 'node:fs/promises'; import path from 'node:path';
 const root=process.cwd(), dir=path.join(root,'data','snapshots');
 const key=process.env.EIA_API_KEY||'DEMO_KEY';
+const UA={headers:{'User-Agent':'Dehesa-Index-data-bot/1.0 (+https://dehesaindex.com)'}}; // la EIA responde 403 a las peticiones que no se identifican
 const SERIES=[
   {route:'natural-gas/pri/fut',series:'RNGWHHD',product:'gas_natural',region:'us',id:'di_gas_natural_us',unit:'mmbtu',label:'Henry Hub gas',daily:true},
   {route:'petroleum/pri/spt',series:'RWTC',product:'petroleo_wti',region:'us',id:'di_petroleo_wti_us',unit:'barril',label:'WTI crude'},
@@ -17,7 +18,7 @@ let ok=0;
 for(const s of SERIES){
   try{
     const url='https://api.eia.gov/v2/'+s.route+'/data/?frequency=weekly&data[0]=value&facets[series][]='+s.series+'&sort[0][column]=period&sort[0][direction]=asc&offset=0&length=5000&api_key='+encodeURIComponent(key);
-    const r=await fetch(url); if(!r.ok) throw new Error('HTTP '+r.status);
+    const r=await fetch(url,UA); if(!r.ok) throw new Error('HTTP '+r.status);
     const j=await r.json(); const rows=(j.response?.data||[]).filter(x=>Number.isFinite(Number(x.value)));
     if(rows.length<30) throw new Error('insufficient history: '+rows.length);
     const points=rows.map(x=>({period:String(x.period),value:Number(x.value)}));
@@ -25,7 +26,7 @@ for(const s of SERIES){
     if(s.daily){
       try{
         const du='https://api.eia.gov/v2/'+s.route+'/data/?frequency=daily&data[0]=value&facets[series][]='+s.series+'&sort[0][column]=period&sort[0][direction]=desc&offset=0&length=30&api_key='+encodeURIComponent(key);
-        const dr=await fetch(du); if(!dr.ok) throw new Error('HTTP '+dr.status);
+        const dr=await fetch(du,UA); if(!dr.ok) throw new Error('HTTP '+dr.status);
         const dj=await dr.json(); const d=(dj.response?.data||[]).filter(x=>Number.isFinite(Number(x.value))).map(x=>({period:String(x.period),value:Number(x.value)}));
         if(d.length>=2&&d[0].period>latest.period){
           const t0=Date.parse(d[0].period)-7*864e5; const wk=d.find(x=>Date.parse(x.period)<=t0)||d[d.length-1];

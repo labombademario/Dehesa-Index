@@ -23,6 +23,8 @@ jobs:
       - run: pip install openpyxl
       - name: Update EIA diesel
         run: node scripts/update-eia-diesel-us.mjs
+        env:
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
       - name: Update EU Oil Bulletin diesel
         run: python scripts/update-ec-diesel-eu.py
       - uses: ./.github/actions/price-engine
