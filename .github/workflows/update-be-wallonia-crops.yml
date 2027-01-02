@@ -15,6 +15,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
+      - run: bash scripts/trust-globalsign-r46.sh
       - id: fetch
         run: bash scripts/annotate-failure.sh python3 scripts/update-be-wallonia-crops.py
         timeout-minutes: 12

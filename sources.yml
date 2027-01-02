@@ -1416,6 +1416,7 @@ sources:
   - id: be-wallonia-crops
     name: Update Wallonia crop areas (SPW anonymised SIGEC parcel register, CAP)
     cron: ['20 7 8 * *']
+    pre: ['bash scripts/trust-globalsign-r46.sh']
     script: scripts/update-be-wallonia-crops.py
     timeout: 15
     script_timeout: 12
