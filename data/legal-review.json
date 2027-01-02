@@ -2,13 +2,13 @@
  "schemaVersion": 1,
  "checkedAt": "2027-01-02",
  "ok": true,
- "textHash": "c81b7eb1a8925b4025e672e6818ec26c0e775c6dea4c8989f91f102bd562b82b",
- "textChangedAt": "2026-12-25",
+ "textHash": "c52681fa0a1c6617dc82c626e2bf3f4f7b5ec718e6b209ad82eb1b55b4308683",
+ "textChangedAt": "2027-01-02",
  "checks": [
   {
    "id": "storage-keys-listed",
    "ok": true,
-   "detail": "30 claves de almacenamiento local en el codigo, todas nombradas en el aviso"
+   "detail": "31 claves de almacenamiento local en el codigo, todas nombradas en el aviso"
   },
   {
    "id": "four-languages-same-keys",
