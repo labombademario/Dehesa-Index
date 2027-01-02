@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T16:00:00Z",
+ "generatedAt": "2027-01-02T17:10:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 336,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-02T13:41:02.458887+00:00",
   "repoGeneratedAt": "2027-01-02T13:41:02.458887+00:00",
-  "checkedAt": "2027-01-02T16:00:00Z"
+  "checkedAt": "2027-01-02T17:10:00Z"
  },
  "pipelines": [
   {
@@ -5629,9 +5629,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2027-01-02T07:11:19Z",
-    "durationSec": 77,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53264547684"
+    "startedAt": "2027-01-02T16:36:23Z",
+    "durationSec": 92,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53325752070"
    },
    "recent": {
     "runs": 10,
@@ -6037,7 +6037,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-02T15:55:16Z"
+     "lastChange": "2027-01-02T16:03:50Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6628,19 +6628,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-29T19:52:52Z",
-    "durationSec": 670,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52574802746",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · File \"/home/runner/work/Dehesa-Index/Dehesa-Index/scripts/update-sk-statdata.py\", line 157, in main"
+    "startedAt": "2027-01-02T16:28:49Z",
+    "durationSec": 653,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53324799816",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · File \"/home/runner/work/Dehesa-Index/Dehesa-Index/scripts/update-sk-statdata.py\", line 160, in main"
    },
    "recent": {
-    "runs": 7,
+    "runs": 8,
     "success": 6,
-    "failed": 1
+    "failed": 2
    },
    "status": "error",
    "expectedEveryHours": 672.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 2
   },
   {
    "workflow": "update-source-watch.yml",
@@ -6749,13 +6749,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-26T16:31:45Z",
-    "durationSec": 118,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/51975802377"
+    "startedAt": "2027-01-02T16:58:36Z",
+    "durationSec": 99,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53328380560"
    },
    "recent": {
-    "runs": 7,
-    "success": 6,
+    "runs": 8,
+    "success": 7,
     "failed": 1
    },
    "status": "ok",
@@ -8200,7 +8200,7 @@
    "crons": [
     "40 16 1-8,20 * *"
    ],
-   "nextRun": "2027-01-02T16:40:00Z",
+   "nextRun": "2027-01-03T16:40:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
