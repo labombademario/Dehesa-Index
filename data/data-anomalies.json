@@ -569,6 +569,7 @@
    "status": "KNOWN_VERIFIED_ANOMALY",
    "detected": "Sacrificio mensual de otras aves (CZ): el aviso salta de 2030.0 a 5920.0 en 2022-11 (mediana de los 12 puntos previos 160). Valores en torno al salto: 2022-08=350.0, 2022-09=260.0, 2022-10=2030.0, 2022-11=5920.0, 2022-12=240.0.",
    "hypothesis": "Posible cambio de cobertura o de definicion en la fuente, o base muy pequeña antes del salto; sin verificar.",
+   "retired": {"at": "2027-01-02", "lastPeriod": "2023-12"},
    "since": "2026-10-27",
    "verifier": {
     "kind": "eurostat",

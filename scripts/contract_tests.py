@@ -1733,7 +1733,10 @@ def data_anomalies(doc, errs, warns, stats):
         seen.add(a["series"])
         if not (D / a["file"]).exists(): errs.append("%s: fichero %s inexistente" % (a["series"], a["file"])); continue
         cc, sid = a["series"].split("/", 1)
-        if not any(s["id"] == sid for s in json.loads((D / a["file"]).read_text(encoding="utf-8"))["countries"].get(cc, {}).get("series", [])): errs.append("%s: la serie no existe en %s" % (a["series"], a["file"]))
+        # "retired": la serie dejo de publicarse por antigua (su ultimo dato quedo fuera de la ventana de 3 anos). El registro se conserva; si el dato no es viejo, sigue siendo error.
+        old = a.get("retired")
+        if old and not int(str(old.get("lastPeriod", "9999"))[:4]) < datetime.date.today().year - 3: errs.append("%s: marcada como retirada pero su ultimo dato (%s) no es antiguo" % (a["series"], old.get("lastPeriod")))
+        if not old and not any(s["id"] == sid for s in json.loads((D / a["file"]).read_text(encoding="utf-8"))["countries"].get(cc, {}).get("series", [])): errs.append("%s: la serie no existe en %s" % (a["series"], a["file"]))
         if a["status"] == "KNOWN_VERIFIED_ANOMALY":
             for k in ("evidence", "verifiedAt", "sourceUrl"):
                 if not a.get(k): errs.append("%s: KNOWN_VERIFIED_ANOMALY sin %s" % (a["series"], k))

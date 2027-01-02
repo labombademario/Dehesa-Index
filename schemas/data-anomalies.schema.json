@@ -46,6 +46,7 @@
      "since": {
       "type": "string"
      },
+     "retired": {"type": "object", "required": ["at", "lastPeriod"], "properties": {"at": {"type": "string"}, "lastPeriod": {"type": "string"}}},
      "verifier": {
       "type": "object",
       "required": [
