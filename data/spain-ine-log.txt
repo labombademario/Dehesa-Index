@@ -1,4 +1,4 @@
-tabla t=79184: 235612 filas, último periodo 2026-11
+tabla t=79184: 236400 filas, último periodo 2026-11
 IPC: tabla 79184, 59 series, último 2026-11
 tabla t=61525: 550732 filas, último periodo 2026-11
 IPRI: tabla 61525, 36 series, último 2026-11
