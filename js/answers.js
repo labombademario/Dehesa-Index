@@ -1039,6 +1039,11 @@
         return answer(f.q, lang, e2).then(function (a) { if (a) { (a.notes = a.notes || []).unshift(X.understood(f.q, lang)); a.intent.follow = f.q; if (!a.intent.q) a.intent.q = f.q; } return a; });
       }
     }
+    var IB = MORE || root.DehesaAnswersMore, ib = IB && IB.iber && IB.iber(query, lang, helpers(lang, env));
+    if (ib) return ib.then(function (r) { if (r) { r.intent.q = query; return r; } return farm(query, lang, env, X); });
+    return farm(query, lang, env, X);
+  }
+  function farm(query, lang, env, X) {
     var FA = FARM || root.DehesaAnswersFarm;
     if (FA) { var fa = null; try { fa = FA.answer(query, lang, helpers(lang, env)); } catch (e) { fa = null; } if (fa) return fa.then(function (r) { if (r) { r.intent.q = query; return r; } return extra(query, lang, env, X); }); }
     return extra(query, lang, env, X);

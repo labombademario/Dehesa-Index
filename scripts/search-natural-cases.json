@@ -708,5 +708,350 @@
   "q": "mayor exportador de pistolas",
   "lang": "es",
   "noEnter": true
+ },
+ {
+  "q": "tenemos datos de los productos con denominación ibérica",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "jamón ibérico",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "denominaciones de origen de jamón ibérico",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "producción de jamón ibérico",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "producción de jamón ibérico Guijuelo",
+  "lang": "es",
+  "u": "denominaciones/espana/guijuelo/"
+ },
+ {
+  "q": "precio del jamón de Jabugo",
+  "lang": "es",
+  "u": "denominaciones/espana/jabugo/"
+ },
+ {
+  "q": "iberian ham designations",
+  "lang": "en",
+  "u": "en/designations/spain/"
+ },
+ {
+  "q": "appellations jambon ibérique",
+  "lang": "fr",
+  "u": "en/designations/spain/"
+ },
+ {
+  "q": "denominazioni del prosciutto iberico",
+  "lang": "it",
+  "u": "en/designations/spain/"
+ },
+ {
+  "q": "cuántos cerdos ibéricos hay en España",
+  "lang": "es",
+  "u": "ganaderia.html"
+ },
+ {
+  "q": "precio del cerdo ibérico",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "jamón Guijuelo",
+  "lang": "es",
+  "u": "denominaciones/espana/guijuelo/"
+ },
+ {
+  "q": "consejo regulador Guijuelo",
+  "lang": "es",
+  "u": "denominaciones/espana/guijuelo/"
+ },
+ {
+  "q": "información sobre el jamón de Guijuelo",
+  "lang": "es",
+  "u": "denominaciones/espana/guijuelo/"
+ },
+ {
+  "q": "precio del jamón de Guijuelo",
+  "lang": "es",
+  "u": "denominaciones/espana/guijuelo/"
+ },
+ {
+  "q": "jamón ibérico Guijuelo",
+  "lang": "es",
+  "u": "denominaciones/espana/guijuelo/"
+ },
+ {
+  "q": "cuándo se registró Jabugo",
+  "lang": "es",
+  "u": "denominaciones/espana/jabugo/"
+ },
+ {
+  "q": "pliego de condiciones Jabugo",
+  "lang": "es",
+  "u": "denominaciones/espana/jabugo/"
+ },
+ {
+  "q": "cuántos jamones produce Jabugo",
+  "lang": "es",
+  "u": "denominaciones/espana/jabugo/"
+ },
+ {
+  "q": "paleta ibérica Jabugo",
+  "lang": "es",
+  "u": "denominaciones/espana/jabugo/"
+ },
+ {
+  "q": "jamón de Dehesa de Extremadura",
+  "lang": "es",
+  "u": "denominaciones/espana/dehesa-de-extremadura/"
+ },
+ {
+  "q": "dirección del consejo regulador de Dehesa de Extremadura",
+  "lang": "es",
+  "u": "denominaciones/espana/dehesa-de-extremadura/"
+ },
+ {
+  "q": "producción de jamón Dehesa de Extremadura",
+  "lang": "es",
+  "u": "denominaciones/espana/dehesa-de-extremadura/"
+ },
+ {
+  "q": "denominación de origen Dehesa de Extremadura",
+  "lang": "es",
+  "u": "denominaciones/espana/dehesa-de-extremadura/"
+ },
+ {
+  "q": "jamón Los Pedroches",
+  "lang": "es",
+  "u": "denominaciones/espana/los-pedroches/"
+ },
+ {
+  "q": "consejo regulador Los Pedroches",
+  "lang": "es",
+  "u": "denominaciones/espana/los-pedroches/"
+ },
+ {
+  "q": "información sobre el jamón de Los Pedroches",
+  "lang": "es",
+  "u": "denominaciones/espana/los-pedroches/"
+ },
+ {
+  "q": "precio del jamón de Los Pedroches",
+  "lang": "es",
+  "u": "denominaciones/espana/los-pedroches/"
+ },
+ {
+  "q": "jamón ibérico Los Pedroches",
+  "lang": "es",
+  "u": "denominaciones/espana/los-pedroches/"
+ },
+ {
+  "q": "paleta ibérica",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "denominaciones ibéricas",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "cuáles son las denominaciones de jamón ibérico",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "jamón de bellota",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "cuántos jamones ibéricos se producen",
+  "lang": "es",
+  "u": "denominaciones/espana/"
+ },
+ {
+  "q": "cuántas cerdas ibéricas hay",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "madres ibéricas en España",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "qué porcentaje de los cerdos son ibéricos",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "ha subido el censo de cerdo ibérico",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "histórico de cerdos ibéricos",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "precio mínimo del cerdo ibérico",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "precio de la bellota de montanera",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "precio de la montanera",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "sacrificio de cerdos ibéricos",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "exportaciones de jamón ibérico",
+  "lang": "es",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "jamón de Huelva",
+  "lang": "es",
+  "u": "denominaciones/espana/jabugo/"
+ },
+ {
+  "q": "Guijuelo ham",
+  "lang": "en",
+  "u": "en/designations/spain/guijuelo/"
+ },
+ {
+  "q": "Guijuelo ham production",
+  "lang": "en",
+  "u": "en/designations/spain/guijuelo/"
+ },
+ {
+  "q": "when was Jabugo registered",
+  "lang": "en",
+  "u": "en/designations/spain/jabugo/"
+ },
+ {
+  "q": "Jabugo ham price",
+  "lang": "en",
+  "u": "en/designations/spain/jabugo/"
+ },
+ {
+  "q": "Dehesa de Extremadura regulatory council",
+  "lang": "en",
+  "u": "en/designations/spain/dehesa-de-extremadura/"
+ },
+ {
+  "q": "Los Pedroches ham",
+  "lang": "en",
+  "u": "en/designations/spain/los-pedroches/"
+ },
+ {
+  "q": "Los Pedroches ham production",
+  "lang": "en",
+  "u": "en/designations/spain/los-pedroches/"
+ },
+ {
+  "q": "acorn fed ham designations",
+  "lang": "en",
+  "u": "en/designations/spain/"
+ },
+ {
+  "q": "how many iberian sows are there",
+  "lang": "en",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "what share of pigs are iberian",
+  "lang": "en",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "highest iberian pig price",
+  "lang": "en",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "iberian ham exports",
+  "lang": "en",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "jambon Jabugo",
+  "lang": "fr",
+  "u": "en/designations/spain/jabugo/"
+ },
+ {
+  "q": "conseil régulateur Dehesa de Extremadura",
+  "lang": "fr",
+  "u": "en/designations/spain/dehesa-de-extremadura/"
+ },
+ {
+  "q": "jambon ibérique",
+  "lang": "fr",
+  "u": "en/designations/spain/"
+ },
+ {
+  "q": "combien de truies ibériques",
+  "lang": "fr",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "évolution du prix du porc ibérique",
+  "lang": "fr",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "exportations de jambon ibérique",
+  "lang": "fr",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "prosciutto Jabugo",
+  "lang": "it",
+  "u": "en/designations/spain/jabugo/"
+ },
+ {
+  "q": "consiglio regolatore Dehesa de Extremadura",
+  "lang": "it",
+  "u": "en/designations/spain/dehesa-de-extremadura/"
+ },
+ {
+  "q": "prosciutto iberico",
+  "lang": "it",
+  "u": "en/designations/spain/"
+ },
+ {
+  "q": "quante scrofe iberiche ci sono",
+  "lang": "it",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "andamento del prezzo del suino iberico",
+  "lang": "it",
+  "u": "dehesa.html"
+ },
+ {
+  "q": "esportazioni di prosciutto iberico",
+  "lang": "it",
+  "u": "dehesa.html"
  }
 ]

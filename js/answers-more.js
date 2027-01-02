@@ -134,6 +134,68 @@
   var LONJA = [['trigo_duro', ['trigo duro', 'durum wheat', 'ble dur', 'grano duro']], ['trigo', ['trigo', 'wheat', 'ble', 'frumento']], ['cebada', ['cebada', 'barley', 'orge', 'orzo']], ['maiz', ['maiz', 'corn', 'maize', 'mais']]];
   var OIL = ['aceite de oliva virgen extra', 'aceite virgen extra', 'aceite de oliva', 'aceite', 'aove', 'oliva virgen extra', 'extra virgin olive oil', 'olive oil', 'huile d olive vierge extra', 'huile d olive', 'olio extra vergine di oliva', 'olio extravergine', 'olio di oliva', 'olio d oliva'];
 
+  // Denominaciones de ibérico: las cuatro DOP de jamón y paleta ibéricos del registro de la UE (datos del registro en data/gi/ES.json)
+  var IBDOP = [['PDO-ES-0076', ['dehesa de extremadura']], ['PDO-ES-0077', ['guijuelo']], ['PDO-ES-0009', ['jabugo', 'jamon de huelva']], ['PDO-ES-0506', ['los pedroches', 'pedroches']]];
+  var IBW = set('iberico ibericos iberica ibericas iberian iberique iberiques iberici iberiche');
+  var IBDEN = set('denominacion denominaciones dop igp designation designations appellation appellations denominazione denominazioni aop pdo');
+  var IBHAM = set('jamon jamones paleta paletas ham hams shoulder shoulders jambon jambons epaule prosciutto prosciutti spalla embutido embutidos');
+  var IBDAT = set('producto productos product products produit produits prodotto prodotti datos data donnees dati');
+  var IBPROD = set('produccion produce producen production produced produzione toneladas tonnes tons tonnellate piezas pieces pezzi valor value valeur valore ventas sales ventes vendite');
+  var IBFILL = set('denominacion denominaciones dop origen protegida protegidas designation designations appellation appellations denominazione denominazioni aop pdo protected origin origine controlee protegee protetta de del con sobre tenemos teneis tienes tiene hay tengo dame ver muestra cuales que cuantas cuantos son existen es los las el la un una do we have you got is are there which what how many any of the about show list with quelles quels sont avons nous y a il des le les sur avec quali quante sono abbiamo ci i gli su sui con espana spain espagne spagna espanol spanish espagnol spagnolo relacionados relacionadas related bellota cebo pata negra');
+
+  // Más preguntas sobre el ibérico: censo (cerdas, cebo, peso sobre el total, evolución), precio y su recorrido, datos de cada DOP y lo que no se publica
+  var IBPIG = set('cerdo cerdos porcino porcinos cochino cochinos marrano marranos guarro guarros ganado cabana censo cabezas animales pig pigs swine hog hogs herd census head porc porcs porcin porcins cheptel cochon cochons suino suini suinicolo maiale maiali mandria censimento capi');
+  var IBSOW = set('cerda cerdas madre madres reproductora reproductoras reproductor reproductores sow sows breeding truie truies reproductrices scrofa scrofe riproduttrici');
+  var IBFAT = set('cebo cebados engorde fattening fattened engraissement ingrasso');
+  var IBCOUNT = set('cuantos cuantas cuanto numero censo cabezas total hay how many number census head combien nombre effectif tetes quanti quante numero censimento capi');
+  var IBSHARE = set('porcentaje proporcion peso parte cuota pct percentage percent share proportion pourcentage part percentuale quota proporzione');
+  var IBTREND = set('evolucion tendencia subido sube subiendo bajado baja bajando caido crecido crece aumentado aumenta disminuido historico historia grafico serie anos trend evolution history historical rose risen fallen fell up down increased decreased growth chart evolution tendance augmente baisse historique andamento salito sceso aumentato diminuito storico');
+  var IBEXT = set('maximo minimo record mas alto bajo caro barato highest lowest maximum minimum peak plus haut bas massimo minimo piu alto basso');
+  var IBRANK = set('mas mayor mayores principal principales ranking donde lider lideres most top largest biggest where plus ou principaux piu dove maggiore principale');
+  var IBNOP = set('bellota bellotas montanera acorn acorns gland glands ghianda ghiande montanara fed alimentados alimentado nourri nourris alimentati');
+  var IBSLAU = set('sacrificio sacrificios sacrificados sacrificadas matanza matanzas slaughter slaughtered abattage abattages macellazione macellazioni');
+  var IBEXP = set('exportacion exportaciones exporta exportan exportado importacion importaciones export exports exported import imports exportation exportations esportazione esportazioni importazioni');
+  var IBDOPQ = set('cuando registro registrada registrado registrar consejo regulador sede direccion contacto pliego condiciones documento donde esta ficha informacion info desde ano fecha when was registered registration regulatory council address contact specification where is date since quand enregistree enregistrement conseil regulateur adresse cahier charges ou depuis quando registrata registrazione consiglio regolatore indirizzo contatto disciplinare dove dal');
+  var IBMORE = set('hoy actual ahora ultimo ultima dato datos cifra cifras espana spain espagne spagna spanish iberico ibericos iberica ibericas iberian iberique iberiques iberici iberiche today current latest data figure figures actuel aujourd hui dernier donnees chiffres oggi attuale ultimo dati cifre ci sono il y a t en ha han como va van de del tipo raza race breed razza vivo vivos live on in at en the of are is there il la le les los un una che qual cual cuales what which que quel quelle quale quali sur su sul sulla');
+  // Comunidad o provincia de la sede del consejo regulador de cada DOP (la zona de producción puede ser más amplia: se dice en la respuesta)
+  var IBSEAT = { 'PDO-ES-0076': ['EX', '06'], 'PDO-ES-0077': ['CL', '37'], 'PDO-ES-0009': ['AN', '21'], 'PDO-ES-0506': ['AN', '14'] };
+
+  function parseIber(n) {
+    var spain = false, m = n.replace(SPAIN, function () { spain = true; return ' '; }), ws = m.trim() ? m.trim().split(' ') : [];
+    var iber = has(ws, IBW), ham = has(ws, IBHAM), bel = has(ws, IBNOP), one = pick(m, IBDOP, 1), pl, rest, rw, ok;
+    if (!iber && !ham && !bel && !one) return null;
+    var only = function (w, extra) { return !left(w, [IBFILL, IBMORE].concat(extra)).length; };
+    // una DOP por su nombre: alta, consejo regulador, pliego…
+    if (one) {
+      rw = one.n.trim() ? one.n.trim().split(' ') : [];
+      return (has(rw, IBDOPQ) || has(ws, IBHAM) || has(rw, IBW) || has(rw, IBDEN) || has(rw, IBNOP)) && only(rw, [IBDOPQ, IBHAM, IBDEN, IBDAT, IBPROD, IBNOP, PRICE, IBCOUNT]) ? { k: 'ibgi', one: one.row[0] } : null;
+    }
+    pl = findPlace(m); rest = pl ? pl.n : m; rw = rest.trim() ? rest.trim().split(' ') : [];
+    var price = has(ws, PRICE) || / (a cuanto|a como) /.test(m), pig = has(rw, IBPIG) || has(rw, IBSOW), dop = has(rw, IBDEN) || ham;
+    // denominaciones según la comunidad o provincia de la sede
+    if (pl && dop && !pig && !price) {
+      var cc = placeCc(pl.pl || pl), id = (pl.pl || pl).id, seat = Object.keys(IBSEAT).filter(function (f) { var z = IBSEAT[f]; return (pl.pl || pl).t === 'c' ? z[0] === id : z[1] === id; });
+      if (seat.length && (iber || bel || id === 'EX' || (pl.pl || pl).t === 'p') && only(rw, [IBHAM, IBDEN, IBDAT, IBNOP, IBCOUNT, IBPROD])) return { k: 'ibgi', seat: seat };
+      return null;
+    }
+    // exportación o sacrificio del ibérico: no se publica separado
+    if ((iber || bel) && (has(rw, IBEXP) || has(rw, IBSLAU)) && only(rw, [IBPIG, IBHAM, IBEXP, IBSLAU, IBCOUNT, IBTREND, IBPROD, IBNOP])) return pl ? null : { k: 'ibno', what: has(rw, IBEXP) ? 'exp' : 'slau' };
+    // bellota, montanera o jamón: no hay precio publicado
+    if (price && bel && only(rw, [IBHAM, IBPIG, IBNOP, IBFAT, PRICE, IBTREND, IBEXT])) return { k: 'ibno', what: 'price' };
+    if (!price && bel && (ham || iber) && only(rw, [IBHAM, IBDEN, IBDAT, IBNOP, IBPIG, IBPROD, IBCOUNT])) return pig ? null : { k: 'ibgi' };
+    if (!iber) return null;
+    // precio del cerdo: recorrido, máximo y mínimo
+    if ((price || has(rw, IBTREND) && !pig && has(rw, IBFAT)) && (has(rw, IBTREND) || has(rw, IBEXT)) && only(rw, [IBPIG, IBFAT, PRICE, IBTREND, IBEXT]) && (!pl || placeCc(pl.pl || pl) === 'CL')) return { k: 'ibprice' };
+    if (price || pl && !has(rw, IBSHARE)) return null;
+    if (has(rw, IBSOW) && only(rw, [IBPIG, IBSOW, IBCOUNT, IBTREND])) return { k: 'ibcensus', s: 'iberianSows' };
+    if (has(rw, IBFAT) && (pig || has(rw, IBCOUNT)) && only(rw, [IBPIG, IBFAT, IBCOUNT, IBTREND])) return { k: 'ibcensus', s: 'iberianFattening' };
+    if (has(rw, IBSHARE) && only(rw, [IBPIG, IBSHARE, IBCOUNT])) return pl ? { k: 'live', p: SPEC[0], pl: pl.pl || pl } : { k: 'ibcensus', s: 'iberian', share: true };
+    if (has(rw, IBTREND) && only(rw, [IBPIG, IBTREND, IBCOUNT])) return { k: 'ibcensus', s: 'iberian', trend: true };
+    if (pig && has(rw, IBRANK) && only(rw, [IBPIG, IBRANK, IBCOUNT, set('provincia provincias province provinces hay')])) return { k: 'liverank', p: SPEC[0], by: / (comunidad|comunidades|region|regions|regione|regioni) /.test(m) ? 'c' : 'p' };
+    if (pig && has(rw, IBCOUNT) && only(rw, [IBPIG, IBCOUNT])) return { k: 'live', p: SPEC[0], pl: null };
+    return null;
+  }
+
   /* ---------- textos ---------- */
   var T = {
     es: { calc: 'Suma de provincias y cuotas: cálculo de Dehesa Index con las cifras de la fuente.', share: 'del total de España', prev: 'un año antes', prov: 'provisional', camp: 'campaña', ares: 'Superficie', prodl: 'Producción', harv: 'Superficie cosechada', openR: 'Ver {c}', openEs: 'Ver España', rain: 'Lluvia', norm: 'Normal del mes ({b})', vs: 'frente a lo normal', tmp: 'Temperatura media', cap: 'Punto de {c}, no la media de la provincia. Es un reanálisis de la NASA, no una estación.', reg: 'Media de toda la comunidad. Es un reanálisis de la NASA, no una estación.', dry: 'La sequía de España se publica por cuenca, no por comunidad ni provincia.', dryL: 'Ver la sequía por cuencas', priceL: 'Precio de la tierra', rentL: 'Arrendamiento de la tierra', perYear: 'al año', noProvRent: 'El MAPA publica el arrendamiento por comunidad, no por provincia. Este es el de {c}.', noType: 'No hay precio publicado de ese tipo de tierra en {c}.', heads: 'cabezas', most: 'Dónde hay más', mostP: 'Dónde se produce más', mostA: 'Dónde hay más superficie', dearest: 'Dónde es más cara la tierra', slau: 'Sacrificio', carc: 'Peso canal', thou: 'miles', sum12: 'Suma de los 12 meses publicados (cálculo de Dehesa Index).', sumN: 'Suma de los {n} meses publicados de {y}; faltan los demás (cálculo de Dehesa Index).', noSl: 'No hay sacrificio publicado de {p} en {c}.', milk: 'Producción de leche de vaca', noCrop: 'El MAPA no publica {p} en {c}.', noLive: 'No hay censo publicado de {p} en {c}.', wine: 'Es uva para vino, no litros de vino.', oil: 'Son toneladas de aceituna, no de aceite.', noPrice: 'No hay un precio publicado de {p} en {c}. Este es el de España.', noPrice0: 'No hay un precio publicado de {p} en {c}.', isIn: 'Lo hay en: {l}.', lonL: 'Ver los mercados con precio', noJam: 'No publicamos el precio del jamón. Esto es el cerdo ibérico de cebo vivo.', onlyCyl: 'Es el precio de Castilla y León, no el de toda España.', max: 'Máximo', min: 'Mínimo', avg: 'Media', series: 'serie desde {d}', pts: '{n} datos', calcAvg: 'Media simple de los datos publicados del periodo (cálculo de Dehesa Index).', partial: 'El año {y} no está completo: llega hasta {d}.', histNote: 'Precios tal como se publicaron, sin descontar la inflación.', wr: { production: 'Mayores productores', exports: 'Mayores exportadores', imports: 'Mayores importadores', consumption: 'Mayores consumidores' }, wn: 'La UE cuenta como un solo bloque. Estimación del USDA para la campaña {y}.', wl: 'Ver el balance mundial', wl2: 'Ver la producción mundial', wshare: 'del total mundial', pac: 'Cuándo se cobra la PAC', adv: 'Anticipo', bal: 'Saldo', advT: 'desde el {d}, hasta el {p} % de los pagos directos', balT: 'del {d} al {e}', pacN: 'Paga cada comunidad autónoma, que decide el día dentro de esos plazos.', pacL: 'Ver la PAC en España', aid: 'Ayudas de la PAC en España', aidN: 'Los importes por hectárea, los ecorregímenes y el complemento para jóvenes están en la página de la PAC, con calculadora.', cost: 'Costes de producción', costN: 'No publicamos un coste único por litro o por kilo. En esta página están los costes agrarios de cada país.', costL: 'Ver costes por país', marg: 'Calcular el margen', margN: 'El margen depende de tus costes: ponlos en la calculadora y usa el precio publicado.', margL: 'Abrir la calculadora', dirN: 'El directorio solo tiene mataderos, lácteas y fábricas de pienso. No tiene almazaras, bodegas ni otras empresas.', dirH: 'Directorio de empresas', dirL: 'Abrir el directorio', elec: 'Precio de la electricidad', elecN: 'No publicamos el precio de la luz para riego.', elecL: 'Ver el monitor de insumos', usl: { lv_all: 'Tierra agraria con edificios', lv_crop: 'Tierra de cultivo', lv_pasture: 'Pastos', rt_crop: 'Tierra de cultivo', rt_crop_irr: 'Cultivo de regadío', rt_crop_dry: 'Cultivo de secano', rt_pasture: 'Pastos' }, acre: 'USD por acre', both: 'Cada precio va en la unidad de su fuente: no son comparables sin más.', week: 'semana del', vsw: 'semana anterior', yago: 'hace un año' },
@@ -195,6 +257,13 @@
     if (/ (margen|margenes|margin|margins|marge|marges|margine|margini) /.test(n) && !/ (finca|fabrica|factory|gate|usine|industria) /.test(n)) { x = n.replace(/ (margen|margenes|margin|margins|marge|marges|margine|margini|beneficio|del|de|la|el|per|por|hectarea|ha|on|of|du|di|le) /g, ' ').replace(/ (del|de|la|el|per|por|on|of|du|di|le) /g, ' '); if (x.trim() && H.product(x)) return { k: 'topic', id: 'marg' }; }
     if (/ (empresas|companies|entreprises|imprese|aziende|almazaras|bodegas|cooperativas) /.test(n) && !/ (precio|price|prix|prezzo) /.test(n) && / (aceite|vino|almazaras|bodegas|oil|wine|huile|vin|olio|cooperativas) /.test(n) && !left(ws, [set('empresas companies entreprises imprese aziende almazaras bodegas cooperativas aceite oliva vino oil olive wine huile vin olio')]).filter(function (w) { return !findPlace(' ' + w + ' '); }).length) return { k: 'topic', id: 'dir' };
     if (/ (luz|electricidad|electricity|electricite|elettricita) /.test(n) && !left(ws, [PRICE, set('luz electricidad electricity electricite elettricita riego regadio irrigation campo tarifa')]).length) return { k: 'topic', id: 'elec' };
+
+    // ---- denominaciones de ibérico, o una de las cuatro DOP preguntada por su nombre
+    x = pick(n, IBDOP, 1);
+    if (x) {
+      var xw = x.n.trim() ? x.n.trim().split(' ') : [];
+      if ((has(xw, IBHAM) || has(xw, IBPROD) || has(xw, PRICE) || has(xw, IBDAT)) && !left(xw, [IBFILL, IBW, IBHAM, IBDAT, IBPROD, PRICE]).length) return { k: 'ibgi', one: x.row[0] };
+    } else if (has(ws, IBW) && (has(ws, IBDEN) || has(ws, IBHAM) || has(ws, IBDAT)) && !has(ws, PRICE) && !left(ws, [IBFILL, IBW, IBHAM, IBDAT, IBPROD]).length) return { k: 'ibgi' };
 
     // ---- jamón y cerdo ibérico
     if (/ (jamon|jamones|ham|jambon|prosciutto) /.test(n) && / (iberico|ibericos|iberian|iberique) /.test(n) && has(ws, PRICE) && !left(ws, [PRICE, set('jamon jamones ham jambon prosciutto iberico ibericos iberian iberique bellota cebo pata negra acorn')]).length) return { k: 'jcyl', p: { row: JCYL[0] }, pl: { t: 'c', id: 'CL' }, ham: true, only: true };
@@ -486,6 +555,66 @@
       return { kind: 'more', heading: h, cards: [kv({ sid: 'usda_nass', title: t.usl[ks[0]] + ' · ' + nm, big: H.nf(f[1], lang, 0), bigUnit: u, lines: (pv ? [t.prev + ': ' + H.nf(pv[1], lang, 0)] : []).concat(ks.slice(1).map(function (k) { return t.usl[k] + ': ' + H.nf(last(k)[1], lang, last(k)[1] % 1 ? 1 : 0); })), period: yr, dateTxt: yr, source: 'USDA NASS', href: url, raw: ks.map(function (k) { return { k: k, v: last(k)[1] }; }) })], notes: [], link: { href: url, label: fmt(t.openR, { c: nm }) } };
     });
   };
+  R.ibgi = function (I, lang, H) {
+    var opt = function (f) { return H.json(f).catch(function () { return null; }); };
+    return Promise.all([opt('gi/ES.json'), opt('dehesa.json'), opt('es-jcyl-prices.json')]).then(function (r) {
+      var food = r[0] && r[0].food; if (!food) return null;
+      var base = lang === 'es' ? 'denominaciones/espana/' : 'en/designations/spain/';
+      var dops = IBDOP.map(function (d) { return food.filter(function (f) { return f.f === d[0]; })[0]; }).filter(function (f) { return f && (!I.one || f.f === I.one) && (!I.seat || I.seat.indexOf(f.f) >= 0); });
+      if (!dops.length) return null;
+      var snap = String(r[0].generatedAt || '').slice(0, 10), snapTxt = snap ? dt(snap, lang) : '';   // fecha de la copia del registro, no la del alta de la DOP
+      var head = I.one ? dops[0].n[0] + ' · DOP' : L(['Denominaciones de ibérico', 'Iberian designations', 'Appellations ibériques', 'Denominazioni iberiche'], lang);
+      var cards = dops.map(function (f) {
+        var iso = f.d, day = dt(iso, lang);
+        return kv({ sid: 'eambrosia', title: f.n[0], big: 'DOP', bigUnit: '', lines: [L(['Registrada en la UE: ', 'Registered in the EU: ', 'Enregistrée dans l’UE : ', 'Registrata nell’UE: '], lang) + day].concat(f.g && f.g.a ? [L(['Consejo regulador: ', 'Regulatory council: ', 'Conseil régulateur : ', 'Consiglio regolatore: '], lang) + f.g.a] : []), period: snap, dateTxt: snapTxt, source: 'eAmbrosia', href: H.href(base + f.s + '/') });
+      });
+      var notes = [L(['No publicamos la producción, el valor ni el precio de estas denominaciones.', 'We do not publish production, value or prices for these designations.', 'Nous ne publions ni la production, ni la valeur, ni le prix de ces appellations.', 'Non pubblichiamo produzione, valore né prezzo di queste denominazioni.'], lang)];
+      if (I.seat) notes.push(L(['Filtradas por la sede del consejo regulador: la zona de producción puede abarcar otras regiones (está en cada pliego).', 'Filtered by the regulatory council’s seat: the production area may cover other regions (see each specification).', 'Filtrées selon le siège du conseil régulateur : la zone de production peut couvrir d’autres régions (voir chaque cahier des charges).', 'Filtrate per sede del consiglio regolatore: la zona di produzione può comprendere altre regioni (vedi il disciplinare).'], lang));
+      if (!I.one && !I.seat) {
+        cards.unshift(kv({ sid: 'eambrosia', title: L(['Jamón y paleta ibéricos · España', 'Iberian ham · Spain', 'Jambon ibérique · Espagne', 'Prosciutto iberico · Spagna'], lang), big: String(dops.length), bigUnit: 'DOP', lines: [dops.map(function (f) { return f.n[0]; }).join(' · ')], period: snap, dateTxt: snapTxt, source: 'eAmbrosia', href: H.href(base) }));
+        var se = r[1] && r[1].pigs && r[1].pigs.es && r[1].pigs.es.iberian, lp = se && se[se.length - 1];
+        if (lp) cards.push(kv({ sid: 'mapa_es', title: L(['Cerdos ibéricos · España', 'Iberian pigs · Spain', 'Porcs ibériques · Espagne', 'Suini iberici · Spagna'], lang), big: H.nf(lp[1], lang, 0), bigUnit: L(['cabezas', 'head', 'têtes', 'capi'], lang), period: lp[0], dateTxt: dt(lp[0], lang), source: MAPA, href: H.href('dehesa.html') }));
+        var jc = r[2] && r[2].products.filter(function (p) { return p.name === JCYL[0][0]; })[0], s = jc && jc.series.CYL, l = s && s[s.length - 1];
+        if (l) { var iso = String(l[0]).slice(0, 4) + '-' + String(l[0]).slice(4); if (H.age(iso + '-28') <= 370) cards.push(kv({ sid: 'jcyl_open_data', title: L(['Cerdo de cebo ibérico · Castilla y León', 'Iberian fattening pig · Castile and León', 'Porc ibérique d’engraissement · Castille-et-León', 'Suino iberico da ingrasso · Castiglia e León'], lang), big: H.nf(l[1], lang, 2), bigUnit: jc.unit, period: iso, dateTxt: dt(iso, lang), source: 'Junta de Castilla y León', href: H.href('dehesa.html') })); }
+      }
+      return { kind: 'more', heading: head, cards: cards, notes: notes, link: { href: H.href('dehesa.html'), label: L(['Ver los mercados de la dehesa', 'See the dehesa markets', 'Voir les marchés de la dehesa', 'Vedi i mercati della dehesa'], lang) } };
+    });
+  };
+  function ibLink(H, lang) { return { href: H.href('dehesa.html'), label: L(['Ver los mercados de la dehesa', 'See the dehesa markets', 'Voir les marchés de la dehesa', 'Vedi i mercati della dehesa'], lang) }; }
+  function ibAns(h, cards, notes, H, lang) { return { kind: 'more', heading: h, cards: cards, notes: notes, link: ibLink(H, lang) }; }
+  R.ibcensus = function (I, lang, H) {
+    return H.json('dehesa.json').then(function (d) {
+      var S = d && d.pigs && d.pigs.es, se = S && S[I.s], lp = se && se[se.length - 1]; if (!lp) return null;
+      var t = tx(lang), py = (+lp[0].slice(0, 4) - 1) + lp[0].slice(4), prev = se.filter(function (z) { return z[0] === py; })[0], lines = [], notes = [];
+      var name = L({ iberian: ['Cerdos ibéricos', 'Iberian pigs', 'Porcs ibériques', 'Suini iberici'], iberianSows: ['Cerdas ibéricas', 'Iberian sows', 'Truies ibériques', 'Scrofe iberiche'], iberianFattening: ['Cerdos ibéricos de cebo', 'Iberian fattening pigs', 'Porcs ibériques à l’engrais', 'Suini iberici da ingrasso'] }[I.s], lang);
+      var title = name + ' · ' + where(null, lang), total = S.total && S.total.filter(function (z) { return z[0] === lp[0]; })[0];
+      if (prev) { var ch = 100 * (lp[1] / prev[1] - 1); lines.push(t.prev + ': ' + H.nf(prev[1], lang, 0) + ' (' + (ch > 0 ? '+' : '') + H.nf(ch, lang, 1) + ' %)'); notes.push(L(['La variación es un cálculo de Dehesa Index con las dos cifras del censo.', 'The change is Dehesa Index’s own calculation from the two census figures.', 'La variation est un calcul de Dehesa Index à partir des deux chiffres du recensement.', 'La variazione è un calcolo di Dehesa Index sulle due cifre del censimento.'], lang)); }
+      if (I.trend) se.slice(-6, -1).forEach(function (z) { lines.push(dt(z[0], lang) + ': ' + H.nf(z[1], lang, 0)); });
+      var card = { sid: 'mapa_es', title: title, big: H.nf(lp[1], lang, 0), bigUnit: t.heads, lines: lines, period: lp[0], dateTxt: dt(lp[0], lang), source: MAPA, href: H.href('dehesa.html'), raw: [{ k: I.s, v: lp[1] }] };
+      if (I.share) { if (!total) return null; card.big = H.nf(100 * lp[1] / total[1], lang, 1); card.bigUnit = L(['% del porcino', '% of all pigs', '% des porcins', '% dei suini'], lang); card.lines = [H.nf(lp[1], lang, 0) + ' / ' + H.nf(total[1], lang, 0) + ' ' + t.heads].concat(lines); notes = [L(['Porcentaje calculado por Dehesa Index: cerdos ibéricos entre todo el porcino del censo.', 'Share computed by Dehesa Index: Iberian pigs over all pigs in the census.', 'Part calculée par Dehesa Index : porcs ibériques sur l’ensemble des porcins.', 'Quota calcolata da Dehesa Index: suini iberici su tutti i suini.'], lang)]; }
+      return ibAns(title, [kv(card)], notes, H, lang);
+    });
+  };
+  R.ibprice = function (I, lang, H) {
+    return H.json('es-jcyl-prices.json').then(function (d) {
+      var p = d && d.products.filter(function (x) { return x.name === JCYL[0][0]; })[0], s = p && p.series.CYL, l = s && s[s.length - 1]; if (!l) return null;
+      var t = tx(lang), iso = function (k) { return String(k).slice(0, 4) + '-' + String(k).slice(4); }; if (H.age(iso(l[0]) + '-28') > 370) return null;
+      var y = s.filter(function (z) { return z[0] === l[0] - 100; })[0], hi = s[0], lo = s[0]; s.forEach(function (z) { if (z[1] > hi[1]) hi = z; if (z[1] < lo[1]) lo = z; });
+      var f = function (z) { return H.nf(z[1], lang, 2) + ' (' + dt(iso(z[0]), lang) + ')'; }, lines = [];
+      if (y) { var ch = 100 * (l[1] / y[1] - 1); lines.push(t.yago + ': ' + H.nf(y[1], lang, 2) + ' (' + (ch > 0 ? '+' : '') + H.nf(ch, lang, 1) + ' %)'); }
+      lines.push(L(['Máximo', 'High', 'Maximum', 'Massimo'], lang) + ': ' + f(hi)); lines.push(L(['Mínimo', 'Low', 'Minimum', 'Minimo'], lang) + ': ' + f(lo));
+      var title = L(['Cerdo de cebo ibérico · Castilla y León', 'Iberian fattening pig · Castile and León', 'Porc ibérique d’engraissement · Castille-et-León', 'Suino iberico da ingrasso · Castiglia e León'], lang);
+      var note = L(['Máximo y mínimo desde {d}. Variación calculada por Dehesa Index.', 'High and low since {d}. Change computed by Dehesa Index.', 'Maximum et minimum depuis {d}. Variation calculée par Dehesa Index.', 'Massimo e minimo da {d}. Variazione calcolata da Dehesa Index.'], lang).replace('{d}', dt(iso(s[0][0]), lang));
+      return ibAns(title, [kv({ sid: 'jcyl_open_data', title: title, big: H.nf(l[1], lang, 2), bigUnit: p.unit, lines: lines, period: iso(l[0]), dateTxt: dt(iso(l[0]), lang), source: 'Junta de Castilla y León', href: H.href('dehesa.html'), raw: [{ k: 'CYL', v: l[1] }] })], [note, tx(lang).onlyCyl], H, lang);
+    });
+  };
+  R.ibno = function (I, lang, H) {
+    var h = L({ price: ['Precio de la bellota y del jamón', 'Acorn and ham prices', 'Prix du gland et du jambon', 'Prezzo della ghianda e del prosciutto'], exp: ['Comercio exterior del ibérico', 'Iberian pig trade', 'Commerce extérieur de l’ibérique', 'Commercio estero dell’iberico'], slau: ['Sacrificio de ibérico', 'Iberian pig slaughter', 'Abattage de porcs ibériques', 'Macellazione di suini iberici'] }[I.what], lang);
+    var n = L({ price: ['No publicamos precio de la bellota, de la montanera ni del jamón. El único precio de ibérico que tenemos es el del cerdo de cebo en Castilla y León.', 'We do not publish a price for acorns, montanera pigs or ham. The only Iberian price we have is the fattening pig in Castile and León.', 'Nous ne publions pas de prix du gland, de la montanera ni du jambon. Le seul prix ibérique disponible est celui du porc d’engraissement en Castille-et-León.', 'Non pubblichiamo il prezzo della ghianda, della montanera né del prosciutto. L’unico prezzo iberico è quello del suino da ingrasso in Castiglia e León.'],
+      exp: ['No publicamos el comercio exterior separado para el ibérico: las cifras de porcino juntan todas las razas.', 'We do not publish foreign trade for Iberian pork separately: pork figures cover all breeds.', 'Nous ne publions pas le commerce de l’ibérique à part : les chiffres du porc réunissent toutes les races.', 'Non pubblichiamo il commercio estero dell’iberico a parte: i dati sul suino comprendono tutte le razze.'],
+      slau: ['No publicamos el sacrificio separado para el ibérico: el dato de sacrificio junta todas las razas.', 'We do not publish Iberian slaughter separately: slaughter figures cover all breeds.', 'Nous ne publions pas l’abattage des ibériques à part : les chiffres réunissent toutes les races.', 'Non pubblichiamo la macellazione degli iberici a parte: i dati comprendono tutte le razze.'] }[I.what], lang);
+    return Promise.resolve(ibAns(h, [], [n], H, lang));
+  };
   R.pacdate = function (I, lang, H) {
     var t = tx(lang);
     return H.json('cap/index.json').then(function (d) {
@@ -499,15 +628,22 @@
   var TOPIC = { cost: ['cost', 'costN', 'costes-pais.html', 'costL'], marg: ['marg', 'margN', 'calculadora.html', 'margL'], dir: ['dirH', 'dirN', 'directorio.html', 'dirL'], elec: ['elec', 'elecN', 'monitor-insumos.html', 'elecL'] };
   R.topic = function (I, lang, H) { var t = tx(lang), x = TOPIC[I.id]; return Promise.resolve(none(t[x[0]], t[x[1]], { href: H.href(x[2]), label: t[x[3]] })); };
 
+  // Preguntas del ibérico: se miran antes que el resto (parseIber solo responde si entiende todas las palabras)
+  function iber(query, lang, H) {
+    var I = null; try { I = parseIber(' ' + H.norm(query) + ' '); } catch (e) { I = null; }
+    return I ? run(I, lang, H) : null;
+  }
   // Devuelve una promesa con la respuesta, o null si la pregunta no es de las de este módulo
   function answer(query, lang, H) {
     var I = null; try { I = parse(query, lang, H); } catch (e) { I = null; }
-    if (!I) return null;
+    return I ? run(I, lang, H) : null;
+  }
+  function run(I, lang, H) {
     return R[I.k](I, lang, H).then(function (a) {
       if (a) a.intent = { kind: a.kind, more: I.k, product: I.p && I.p.slug || null, place: I.pl ? I.pl.id : null, by: I.by, stat: I.kind, regions: I.regions || [], states: I.st ? [I.st] : [], countries: [], full: false };
       return a;
     }, function () { return null; });
   }
-  var API = { answer: answer, parse: parse, PROV: PROV, CCAA: CCAA, findPlace: findPlace, _: { left: left, has: has, pick: pick, RANK: RANK, PRICE: PRICE, PROD: PROD, AREA: AREA, LAND: LAND, RAIN: RAIN, TEMP: TEMP, MILK: MILK, MILKNOT: MILKNOT, COUNT: COUNT, SPEC: SPEC, CROPS: CROPS } };
+  var API = { answer: answer, iber: iber, parse: parse, PROV: PROV, CCAA: CCAA, findPlace: findPlace, _: { left: left, has: has, pick: pick, RANK: RANK, PRICE: PRICE, PROD: PROD, AREA: AREA, LAND: LAND, RAIN: RAIN, TEMP: TEMP, MILK: MILK, MILKNOT: MILKNOT, COUNT: COUNT, SPEC: SPEC, CROPS: CROPS } };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.DehesaAnswersMore = API;
 })(typeof window !== 'undefined' ? window : globalThis);
