@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T23:50:00Z",
+ "generatedAt": "2027-01-02T00:02:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 329,
+  "ok": 328,
   "late": 2,
-  "error": 25,
+  "error": 26,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-01T23:38:21.661624+00:00",
   "repoGeneratedAt": "2027-01-01T23:38:21.661624+00:00",
-  "checkedAt": "2027-01-01T23:50:00Z"
+  "checkedAt": "2027-01-02T00:02:00Z"
  },
  "pipelines": [
   {
@@ -6013,7 +6013,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-01T23:48:13Z"
+     "lastChange": "2027-01-01T23:53:43Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6094,20 +6094,20 @@
     }
    ],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2027-01-01T17:19:00Z",
-    "durationSec": 643,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53172151419"
+    "startedAt": "2027-01-01T23:40:58Z",
+    "durationSec": 826,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53216648520"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 8,
-    "failed": 0
+    "failed": 1
    },
-   "status": "ok",
+   "status": "error",
    "expectedEveryHours": 3.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-pl-diesel.yml",
@@ -6241,19 +6241,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2027-01-01T17:28:00Z",
-    "durationSec": 945,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53161011588",
+    "startedAt": "2027-01-01T23:40:59Z",
+    "durationSec": 946,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53207652188",
     "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · The action 'Run bash scripts/annotate-failure.sh python3 scripts/update-pl-zsrir.py' has timed out after 15 minutes."
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 3,
-    "failed": 6
+    "failed": 7
    },
    "status": "error",
    "expectedEveryHours": 3.0,
-   "consecutiveFailures": 2
+   "consecutiveFailures": 3
   },
   {
    "workflow": "update-poland-eurostat.yml",
@@ -7014,19 +7014,19 @@
    "last": {
     "conclusion": "failure",
     "event": "schedule",
-    "startedAt": "2026-12-29T23:41:49Z",
-    "durationSec": 40,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52617363524",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · demasiado pocas series: 0"
+    "startedAt": "2027-01-01T23:40:59Z",
+    "durationSec": 753,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53201997115",
+    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · File \"/usr/lib/python3.12/urllib/request.py\", line 532, in _open"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 5,
-    "failed": 4
+    "failed": 5
    },
    "status": "error",
    "expectedEveryHours": 96.0,
-   "consecutiveFailures": 4
+   "consecutiveFailures": 5
   },
   {
    "workflow": "update-sweden-scb.yml",
@@ -8637,7 +8637,7 @@
     "55 23 * * *",
     "40 6 * * 1"
    ],
-   "nextRun": "2027-01-01T23:55:00Z",
+   "nextRun": "2027-01-02T23:55:00Z",
    "files": [
     {
      "path": "data/news-archive"
