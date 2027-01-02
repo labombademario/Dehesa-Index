@@ -396,6 +396,7 @@
    }
   },
   "data/catalog/NL.json": {
+   "sizeVaries": true,
    "class": "RUNTIME",
    "note": "Metadatos de las series de Paises Bajos (sin puntos): la ficha del pais los pide por DISeries.country('NL').",
    "via": {
