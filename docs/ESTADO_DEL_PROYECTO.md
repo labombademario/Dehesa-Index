@@ -29,13 +29,33 @@ Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página 
 - Fichas de producto (26-dic): comercio exterior por país en euros y toneladas (`js/trade-block.js`), producción por país de la UE, calendario de España y denominaciones plegados (`js/product-extra.js`). Solo web. Comercio por fruta solo en la UE (Comext); EE. UU., Reino Unido y Chile solo en materias primas.
 - Ficha de aceite (26-dic): solo denominaciones de aceite de oliva, por país y comunidad, más aceitunas de mesa. El código de aduana de eAmbrosia no sirve para separarlo (solo 34 llevan 1509): se excluye por nombre.
 
+- 2-ene-2027: corregida la comprobación de calidad en rojo por la anomalía de aves de Chequia; relanzadas Fed, pesca de NOAA y estado de pipelines.
+
+## Fuentes que fallan (estado del 2-ene-2027, 13:12 UTC: 19 en error y 2 atrasadas)
+El estado vivo está en `data/pipeline-status.json`. Causas según lo revisado ese día:
+- Nuestra, ya arreglada: empleo agrario de Australia (cambio de versión en ABS); se comprueba en su ejecución del 15-ene.
+- Cierre anunciado hasta el 4-ene: ABS (macro por estados y estadísticas de país, que además depende de Dinamarca) y FranceAgriMer (precios, Céré'Obs, patata, vino a granel; salvo la patata, fallaban desde noviembre).
+- Fuente caída o en mantenimiento: MAPA (precios y RECAN), GUS de Polonia (general y powiats), Argentina (datos.gob.ar, 502).
+- Sin respuesta a GitHub, sin saber si es bloqueo: StatBank de Dinamarca, precios ZSRIR de Polonia, STATdata de Eslovaquia, madera UE (servidor sueco).
+- Error en el dato de origen: leche cruda de España (MAPA repite una cifra de nov-2025); se espera.
+- 403: aranceles USITC y directorio de empresas (FSIS de EE. UU. e Irlanda; Polonia no responde). No se intenta saltar el bloqueo.
+- Sin revisar: las dos atrasadas (ARC/PLC y tipos de préstamo FSA).
+
 ## Pendiente
+- Comprobar en su próxima ejecución programada las descargas con clave del USDA (NASS, AMS, MARS, exportaciones, GATS) tras añadir el User-Agent: solo se probaron sin clave.
+- Revisar desde el 4-ene que vuelven ABS y FranceAgriMer.
 - Nueva compilación de la app (Xcode y TestFlight) y prueba en iPhone.
 - App: `npx expo lint` no tiene configuración en el repo; al generarla salen más de 1.400 avisos sin revisar.
 - Fallo conocido: «precio del cerdo en Francia» y después «¿y hace un año?» responde con carne picada de vacuno.
 - Sin respuesta todavía en el buscador: inflación de alimentos por país, ranking de patata en la UE, gasóleo más barato de Europa; la carne de ave mensual solo llega a dic-2023.
 - Cattle on Feed, rendimientos por condado y calendario oficial: faltan las direcciones de NASS y WASDE.
 
+## A tener en cuenta
+- Los workflows que comparten grupo de concurrencia (p. ej. los de energía) se cancelan entre sí si se lanzan a la vez: lanzarlos de uno en uno.
+- Tras entrar datos nuevos, `relationships.json` puede quedar unos minutos por detrás del histórico y dejar en rojo la validación hasta que se rehacen los derivados.
+
 ## Propuesto, sin aprobar
+- Correos para pedir acceso a las fuentes con 403 (USITC, FSIS, directorio de empresas).
+- Aviso de «fuente caída» visible en la web.
 - Consumo por persona y límites de pesticidas: solo miradas las licencias (26-dic).
 - Atajos de Siri en la app (`expo-app-intents`; requiere actualizar de Expo 57 a 58). En Gemini, AppFunctions sigue en vista previa (consultado el 26-dic).
