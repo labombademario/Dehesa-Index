@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T12:05:00Z",
+ "generatedAt": "2027-01-02T12:17:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
   "ok": 335,
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-02T06:07:22.411198+00:00",
   "repoGeneratedAt": "2027-01-02T06:07:22.411198+00:00",
-  "checkedAt": "2027-01-02T12:05:00Z"
+  "checkedAt": "2027-01-02T12:17:00Z"
  },
  "pipelines": [
   {
@@ -2412,20 +2412,21 @@
    "nextRun": "2027-01-08T12:30:00Z",
    "files": [],
    "last": {
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "workflow_dispatch",
-    "startedAt": "2027-01-02T11:57:41Z",
-    "durationSec": 56,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53294034718"
+    "startedAt": "2027-01-02T11:57:43Z",
+    "durationSec": 682,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53294039044",
+    "note": "duplicate-after-success"
    },
    "recent": {
-    "runs": 9,
+    "runs": 10,
     "success": 4,
-    "failed": 3
+    "failed": 4
    },
    "status": "ok",
    "expectedEveryHours": 168.0,
-   "consecutiveFailures": 0
+   "consecutiveFailures": 1
   },
   {
    "workflow": "update-ers-baseline.yml",
@@ -5623,7 +5624,7 @@
    "crons": [
     "17 */3 * * *"
    ],
-   "nextRun": "2027-01-02T12:17:00Z",
+   "nextRun": "2027-01-02T15:17:00Z",
    "files": [
     {
      "path": "data/news.json",
@@ -5961,7 +5962,7 @@
    "crons": [
     "10 */3 * * *"
    ],
-   "nextRun": "2027-01-02T12:10:00Z",
+   "nextRun": "2027-01-02T15:10:00Z",
    "files": [
     {
      "path": "data/us-weekly-stats.json",
@@ -6012,7 +6013,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-02T11:51:29Z"
+     "lastChange": "2027-01-02T12:08:53Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6100,8 +6101,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53257134207"
    },
    "recent": {
-    "runs": 10,
-    "success": 8,
+    "runs": 9,
+    "success": 7,
     "failed": 1
    },
    "status": "ok",
@@ -6579,9 +6580,9 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2027-01-01T13:35:56Z",
-    "durationSec": 60,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53145945816"
+    "startedAt": "2027-01-02T12:08:20Z",
+    "durationSec": 95,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53295193582"
    },
    "recent": {
     "runs": 10,
