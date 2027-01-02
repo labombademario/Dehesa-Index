@@ -1,11 +1,11 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T02:46:00Z",
+ "generatedAt": "2027-01-02T02:55:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 329,
+  "ok": 332,
   "late": 2,
-  "error": 25,
+  "error": 22,
   "not_run": 2,
   "unknown": 0
  },
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-01T23:38:21.661624+00:00",
   "repoGeneratedAt": "2027-01-01T23:38:21.661624+00:00",
-  "checkedAt": "2027-01-02T02:46:00Z"
+  "checkedAt": "2027-01-02T02:55:00Z"
  },
  "pipelines": [
   {
@@ -701,21 +701,20 @@
    "nextRun": "2027-01-08T07:20:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "workflow_dispatch",
-    "startedAt": "2027-01-01T15:01:10Z",
-    "durationSec": 76,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53155594720",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · Traceback (most recent call last):"
+    "startedAt": "2027-01-02T02:53:53Z",
+    "durationSec": 85,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53238515352"
    },
    "recent": {
-    "runs": 5,
-    "success": 4,
+    "runs": 6,
+    "success": 5,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 744.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-be-weather.yml",
@@ -5432,13 +5431,13 @@
    "last": {
     "conclusion": "success",
     "event": "schedule",
-    "startedAt": "2026-12-28T22:51:21Z",
-    "durationSec": 60,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/52402803197"
+    "startedAt": "2027-01-02T02:47:03Z",
+    "durationSec": 53,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53237823704"
    },
    "recent": {
-    "runs": 9,
-    "success": 9,
+    "runs": 10,
+    "success": 10,
     "failed": 0
    },
    "status": "ok",
@@ -6013,7 +6012,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-02T02:32:27Z"
+     "lastChange": "2027-01-02T02:49:19Z"
     },
     {
      "path": "data/source-candidates.json",
@@ -6101,8 +6100,8 @@
     "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53216648520"
    },
    "recent": {
-    "runs": 10,
-    "success": 8,
+    "runs": 9,
+    "success": 7,
     "failed": 1
    },
    "status": "error",
@@ -7939,21 +7938,20 @@
    "nextRun": "2027-01-16T07:40:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
-    "event": "schedule",
-    "startedAt": "2026-12-16T18:53:13Z",
-    "durationSec": 36,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/49870224408",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · falta RXI$US_N.M.EU"
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-02T02:53:13Z",
+    "durationSec": 38,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53238447577"
    },
    "recent": {
-    "runs": 6,
-    "success": 5,
+    "runs": 7,
+    "success": 6,
     "failed": 1
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 744.0,
-   "consecutiveFailures": 1
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-fertilizer-imports.yml",
@@ -8204,21 +8202,20 @@
    "nextRun": "2027-01-11T06:35:00Z",
    "files": [],
    "last": {
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "workflow_dispatch",
-    "startedAt": "2026-12-18T13:46:53Z",
-    "durationSec": 35,
-    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/50308224111",
-    "reason": "un paso de actualizacion fallo (se publico lo que estaba bien) · 2016 sin registros"
+    "startedAt": "2027-01-02T02:53:14Z",
+    "durationSec": 61,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53238449689"
    },
    "recent": {
-    "runs": 6,
-    "success": 4,
+    "runs": 7,
+    "success": 5,
     "failed": 2
    },
-   "status": "error",
+   "status": "ok",
    "expectedEveryHours": 744.0,
-   "consecutiveFailures": 2
+   "consecutiveFailures": 0
   },
   {
    "workflow": "update-us-panel-prices.yml",
