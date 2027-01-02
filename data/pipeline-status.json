@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T15:43:00Z",
+ "generatedAt": "2027-01-02T16:00:00Z",
  "repo": "labombademario/Dehesa-Index",
  "summary": {
-  "ok": 335,
+  "ok": 336,
   "late": 2,
   "error": 19,
-  "not_run": 3,
+  "not_run": 2,
   "unknown": 0
  },
  "global": "error",
@@ -17,7 +17,7 @@
   "lagHours": 0.0,
   "prodGeneratedAt": "2027-01-02T13:41:02.458887+00:00",
   "repoGeneratedAt": "2027-01-02T13:41:02.458887+00:00",
-  "checkedAt": "2027-01-02T15:43:00Z"
+  "checkedAt": "2027-01-02T16:00:00Z"
  },
  "pipelines": [
   {
@@ -2933,16 +2933,6 @@
    "consecutiveFailures": 0
   },
   {
-   "workflow": "update-eu-outlook.yml",
-   "name": "Update EU short-term outlook (European Commission, DG AGRI)",
-   "crons": [
-    "50 9 * * 3"
-   ],
-   "nextRun": "2027-01-06T09:50:00Z",
-   "files": [],
-   "status": "not_run"
-  },
-  {
    "workflow": "update-eu-cap.yml",
    "name": "Update EU CAP allocations by Member State (Regulation 2021/2115, EUR-Lex)",
    "crons": [
@@ -3469,6 +3459,30 @@
     "runs": 10,
     "success": 8,
     "failed": 2
+   },
+   "status": "ok",
+   "expectedEveryHours": 168.0,
+   "consecutiveFailures": 0
+  },
+  {
+   "workflow": "update-eu-outlook.yml",
+   "name": "Update EU short-term outlook (European Commission, DG AGRI)",
+   "crons": [
+    "50 9 * * 3"
+   ],
+   "nextRun": "2027-01-06T09:50:00Z",
+   "files": [],
+   "last": {
+    "conclusion": "success",
+    "event": "workflow_dispatch",
+    "startedAt": "2027-01-02T15:50:39Z",
+    "durationSec": 37,
+    "url": "https://github.com/labombademario/Dehesa-Index/actions/runs/53320210081"
+   },
+   "recent": {
+    "runs": 1,
+    "success": 1,
+    "failed": 0
    },
    "status": "ok",
    "expectedEveryHours": 168.0,
@@ -5610,7 +5624,7 @@
    "crons": [
     "47 */3 * * *"
    ],
-   "nextRun": "2027-01-02T15:47:00Z",
+   "nextRun": "2027-01-02T18:47:00Z",
    "files": [],
    "last": {
     "conclusion": "success",
@@ -6023,7 +6037,7 @@
     },
     {
      "path": "data/observatory.json",
-     "lastChange": "2027-01-02T15:30:12Z"
+     "lastChange": "2027-01-02T15:55:16Z"
     },
     {
      "path": "data/source-candidates.json",
