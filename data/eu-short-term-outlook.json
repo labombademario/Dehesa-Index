@@ -1,0 +1,126 @@
+{
+ "_doc": "Cifras de la Comision Europea (DG AGRI), Short-term outlook: las que la propia pagina oficial da en texto para carne, leche y oleaginosas. Se copian a mano en cada edicion (no hay descarga); sin calculos propios. pct = variacion sobre el ano o campana anterior; Mt = millones de toneladas.",
+ "schemaVersion": "1",
+ "generatedAt": "2027-01-02T15:30:00Z",
+ "sourceId": "eu_agrifood",
+ "edition": "2026-autumn",
+ "year": "2026",
+ "season": "2026/27",
+ "url": "https://agriculture.ec.europa.eu/data-and-analysis/markets/outlook/short-term_en",
+ "products": {
+  "vacuno": [
+   {
+    "m": "prod",
+    "v": -2.2,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "exp",
+    "v": -2,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "imp",
+    "v": 5,
+    "u": "pct",
+    "p": "year"
+   }
+  ],
+  "cerdo": [
+   {
+    "m": "prod",
+    "v": 0.5,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "exp",
+    "v": -0.5,
+    "u": "pct",
+    "p": "year"
+   }
+  ],
+  "pollo": [
+   {
+    "m": "prod",
+    "v": 3.3,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "imp",
+    "v": 7,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "exp",
+    "v": 1,
+    "u": "pct",
+    "p": "year"
+   }
+  ],
+  "leche": [
+   {
+    "m": "milk_supply",
+    "v": 1.8,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "cheese_exp",
+    "v": 3,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "butter_prod",
+    "v": 7.5,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "butter_exp",
+    "v": 20,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "smp_prod",
+    "v": 7.5,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "smp_exp",
+    "v": 10,
+    "u": "pct",
+    "p": "year"
+   },
+   {
+    "m": "wmp_prod",
+    "v": -3.1,
+    "u": "pct",
+    "p": "year"
+   }
+  ],
+  "soja": [
+   {
+    "m": "prod",
+    "v": 2.2,
+    "u": "Mt",
+    "p": "season"
+   }
+  ],
+  "colza": [
+   {
+    "m": "prod",
+    "v": -3.8,
+    "u": "pct",
+    "p": "season"
+   }
+  ]
+ }
+}

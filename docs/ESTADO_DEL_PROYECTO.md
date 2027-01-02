@@ -10,7 +10,8 @@ Las de `CLAUDE.md` y `CONTRIBUTING.md`. Además: no añadir países sin página 
 
 ## Hecho recientemente
 
-- **Mi campaña de venta** (en `mis-compras`, 2-ene-2027): vendido, pendiente, precio medio frente al mercado y precio objetivo que crea un aviso de «Mi seguimiento». Todo en el navegador (`localStorage` `dehesaCampanas`). La app no lo tiene.
+- **Previsiones oficiales en la ficha de producto** (`js/producto-previsiones.js`, bloque plegado de `producto.html`, 2-ene-2027): balance de cereales de la Comision Europea, WASDE, PSD (mundo y UE) y proyeccion a diez anos del USDA ERS, cada uno con su organismo y fecha; no calcula nada. Carne, leche y oleaginosas a corto plazo: `data/eu-short-term-outlook.json`, **a mano** desde la pagina oficial en cada edicion (ahora: otono 2026; revisar al salir la siguiente). Faltan las proyecciones de medio plazo de la UE (DataM caido hasta el 3-ene; tarea del 4-ene). App: bloque igual en la ficha de precio (repo de la app, pendiente de subir; lee los mismos JSON de la web, asi que hay que publicar la web antes).
+- **Mi campaña de venta** (en `mis-compras`, 2-ene-2027): vendido, pendiente, precio medio frente al mercado y precio objetivo que crea un aviso de «Mi seguimiento». Todo en el navegador (`localStorage` `dehesaCampanas`). App: bloque igual en la ficha de precio (repo de la app, pendiente de subir; lee los mismos JSON de la web, asi que hay que publicar la web antes).
 - **Descargar imagen** en los graficos (`js/chart-export.js`, lo carga `shared.js`): PNG con titulo, leyenda, fuente visible junto al grafico y direccion de la pagina.
 - **Compartir receta con un enlace** en `modelo-costes` (la receta va en el fragmento `#r=`, no llega al servidor; no pisa la receta propia salvo «Guardar como la mia»).
 

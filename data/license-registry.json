@@ -7623,6 +7623,12 @@
    ],
    "notes": "Vistas pequenas para la app movil (scripts/build-app-views.mjs): copian valores ya publicados en data/ y cada uno conserva su sourceId; noticias solo con titular, medio y enlace."
   },
+  "data/eu-short-term-outlook.json": {
+   "sources": [
+    "eu_agrifood"
+   ],
+   "notes": "Cifras de la perspectiva a corto plazo de la Comision Europea (DG AGRI) para carne, leche y oleaginosas, copiadas a mano de la pagina oficial en cada edicion, sin calculos propios. Licencia: Decision 2011/833/UE."
+  },
   "data/supply-balances/": {
    "sources": [
     "statcan",

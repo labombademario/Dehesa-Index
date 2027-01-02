@@ -698,6 +698,12 @@
   }
 
   /* ---------- armazon de bloques y carga diferida ---------- */
+  /* ficheros pesados: un bloque plegado no descarga nada hasta que se abre */
+  function whenOpen(id, go) {
+    var det = document.querySelector('#pt-' + id + ' details.pt-fold');
+    if (!det || det.open) return go();
+    return new Promise(function (res, rej) { det.addEventListener('toggle', function h() { if (!det.open) return; det.removeEventListener('toggle', h); go().then(res, rej); }); });
+  }
   function blocks() {
     var loc = CBMAP[CTX.pid] ? [{ id: 'local', title: t('local'), hint: t('localHint'), load: blkLocal, html: htmlLocal }] : [];
     var prm = PRMAP[CTX.pid] ? [{ id: 'prem', title: t('prem'), hint: t('premHint'), load: blkPrem, html: htmlPrem }] : [];
@@ -706,6 +712,7 @@
       { id: 'compare', title: t('compare'), hint: t('compareHint'), load: loadCompare, html: htmlCompare },
       { id: 'hist', title: t('hist'), hint: t('histHint'), load: loadHist, html: htmlHist },
       { id: 'sd', title: t('sd'), hint: t('sdHint'), load: blkSd, html: htmlSd },
+      window.DIForecast && window.DIForecast.has(CTX.pid) ? { id: 'fcst', title: window.DIForecast.title(), hint: window.DIForecast.hint(), load: function () { var pid = CTX.pid; return whenOpen('fcst', function () { return window.DIForecast.load(J, pid); }); }, html: function (d) { return window.DIForecast.html(d, CTX.pid); } } : null,
       { id: 'trade', title: t('trade'), hint: t('tradeHint'), load: blkSd, html: htmlTrade },
       HS[CTX.pid] ? { id: 'ctrade', title: t('ctrade'), hint: t('ctradeHint'), load: blkCtrade, html: htmlCtrade } : null,
       { id: 'tariffs', title: t('tariffs'), hint: t('tariffsHint'), load: blkSd, html: htmlTariffs },
@@ -720,7 +727,7 @@
   // Tres tipos de informacion que no deben parecer lo mismo: dato publicado, lectura de Dehesa (texto generado a partir de cifras) y relacion historica (descriptiva).
   var KIND = { drivers: 'insight', rels: 'rel' }, KT = { data: ['Dato publicado', 'Published data', 'Donnée publiée', 'Dato pubblicato'], insight: ['Lectura de Dehesa', 'Dehesa reading', 'Lecture de Dehesa', 'Lettura di Dehesa'], rel: ['Relación histórica', 'Historical relationship', 'Relation historique', 'Relazione storica'] };
   // Disclosure progresivo: lo esencial (precio, cambios, países, histórico, noticias) va abierto; el detalle profundo va plegado y se abre al pulsar o al saltar desde la barra fija.
-  var FOLD = { sd: 1, trade: 1, ctrade: 1, tariffs: 1, costs: 1, rels: 1, drivers: 1 };
+  var FOLD = { sd: 1, fcst: 1, trade: 1, ctrade: 1, tariffs: 1, costs: 1, rels: 1, drivers: 1 };
   function secHtml(b) {
     var k = KIND[b.id] || 'data', head = '<div class="di-movers-head-row"><h2 id="pt-' + b.id + '-h">' + esc(b.title) + '</h2>' + (k === 'data' ? '' : '<span class="pt-kind pt-kind-' + k + '">' + esc(KT[k][li()]) + '</span>') + '<span class="di-movers-hint">' + esc(b.hint) + '</span></div>', body = '<div class="pt-body"><div class="pt-skel">' + esc(t('loading')) + '</div></div>';
     return '<section class="pt-sec pt-k-' + k + '" id="pt-' + b.id + '" data-blk="' + b.id + '" aria-labelledby="pt-' + b.id + '-h">' + (FOLD[b.id] ? '<details class="pt-fold"><summary>' + head + '</summary>' + body + '</details>' : head + body) + '</section>';
@@ -754,7 +761,7 @@
       '<label class="pt-tabs-sel"><span>' + esc(({ es: 'Producto', en: 'Product', fr: 'Produit', it: 'Prodotto' })[['es', 'en', 'fr', 'it'][li()]]) + '</span> <select data-di-act="go" data-di-base="producto.html?p=">' + Object.keys(META.products).map(function (k) { return '<option value="' + k + '"' + (k === ST.p ? ' selected' : '') + '>' + esc(nm(k)) + '</option>'; }).join('') + '</select></label>';
   }
   // Barra contextual fija bajo el menu: salta a cada bloque de ESTA ficha (solo los que existen para el producto).
-  var CTXL = { head: ['Precio', 'Price', 'Prix', 'Prezzo'], alerts: ['Alertas', 'Alerts', 'Alertes', 'Avvisi'], changed: ['Cambios', 'Changes', 'Changements', 'Cambiamenti'], local: ['Ofertas locales', 'Local bids', 'Offres locales', 'Offerte locali'], ctrade: ['Comercio por país', 'Trade by country', 'Commerce par pays', 'Commercio per paese'], prem: ['Prima', 'Premium', 'Prime', 'Premio'], compare: ['Países', 'Countries', 'Pays', 'Paesi'], hist: ['Histórico', 'History', 'Historique', 'Storico'], sd: ['Oferta y demanda', 'Supply & demand', 'Offre et demande', 'Offerta e domanda'], trade: ['Comercio', 'Trade', 'Commerce', 'Commercio'], tariffs: ['Aranceles', 'Tariffs', 'Droits de douane', 'Dazi'], costs: ['Costes', 'Costs', 'Coûts', 'Costi'], rels: ['Relaciones', 'Relationships', 'Relations', 'Relazioni'], drivers: ['Factores', 'Factors', 'Facteurs', 'Fattori'], news: ['Noticias', 'News', 'Actualités', 'Notizie'] },
+  var CTXL = { head: ['Precio', 'Price', 'Prix', 'Prezzo'], alerts: ['Alertas', 'Alerts', 'Alertes', 'Avvisi'], changed: ['Cambios', 'Changes', 'Changements', 'Cambiamenti'], local: ['Ofertas locales', 'Local bids', 'Offres locales', 'Offerte locali'], ctrade: ['Comercio por país', 'Trade by country', 'Commerce par pays', 'Commercio per paese'], prem: ['Prima', 'Premium', 'Prime', 'Premio'], compare: ['Países', 'Countries', 'Pays', 'Paesi'], hist: ['Histórico', 'History', 'Historique', 'Storico'], sd: ['Oferta y demanda', 'Supply & demand', 'Offre et demande', 'Offerta e domanda'], fcst: ['Previsiones', 'Forecasts', 'Prévisions', 'Previsioni'], trade: ['Comercio', 'Trade', 'Commerce', 'Commercio'], tariffs: ['Aranceles', 'Tariffs', 'Droits de douane', 'Dazi'], costs: ['Costes', 'Costs', 'Coûts', 'Costi'], rels: ['Relaciones', 'Relationships', 'Relations', 'Relazioni'], drivers: ['Factores', 'Factors', 'Facteurs', 'Fattori'], news: ['Noticias', 'News', 'Actualités', 'Notizie'] },
     CTXA = ['Alertas', 'Alerts', 'Alertes', 'Avvisi'];
   function ctxBar() {
     var ids = ['head', 'alerts'].concat(CUR.map(function (b) { return b.id; })).filter(function (id) { return CTXL[id]; });
